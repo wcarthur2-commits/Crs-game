@@ -45021,6 +45021,283 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "Q2B-1484",
+   "track": "CRS2",
+   "title": "揾錯處：「HKMA 為銀行同其他 FI 維持 CBDC 帳戶，就呢項活動 HKMA 唔再係 NRFI。」",
+   "short": "錯：例外只限帳戶持有人唔係 FI 等",
+   "detail": "新 Sch 17C Pt 2 s.4：HKMA 係 NRFI，例外 (b) 只涵蓋為「唔係」financial institutions、governmental entities、international organizations、central banks 或 HKMA 嘅帳戶持有人維持 CBDC。為銀行／FI 維持 CBDC 唔觸發呢個例外。",
+   "quotes": [
+    {
+     "text": "The Hong Kong Monetary Authority is a non-reporting financial institution, other than with respect to— (a) a payment that is derived from an obligation held in connection with a commercial financial activity of a type engaged in by a specified insurance company, custodial institution or depository institution; or (b) an activity of maintaining central bank digital currencies for account holders which are not financial institutions, governmental entities, international organizations, central banks or the Hong Kong Monetary Authority.",
+     "pin": "Ord. No. 8 of 2026 s.23(3)，新 Sch 17C Pt 2 s.4（PDF p.122–123）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：任何 CBDC 活動都令 HKMA 失去 NRFI 地位",
+    "錯：例外 (b) 只適用於帳戶持有人唔係 FI、政府實體、國際組織、中央銀行或 HKMA 嘅情況",
+    "錯：HKMA 根本唔係 NRFI"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文只係就特定 CBDC 活動設例外，唔係任何 CBDC 活動。",
+    "s.4(b) 明文排除咗 FI 等帳戶持有人。",
+    "s.4 開首就寫明 HKMA 係 NRFI（除咗兩個例外）。"
+   ],
+   "explain": "新 Sch 17C Pt 2 s.4：HKMA 係 NRFI，例外 (b) 只涵蓋為「唔係」financial institutions、governmental entities、international organizations、central banks 或 HKMA 嘅帳戶持有人維持 CBDC。為銀行／FI 維持 CBDC 唔觸發呢個例外。\n✗ A：條文只係就特定 CBDC 活動設例外，唔係任何 CBDC 活動。\n✓ B：s.4(b) 明文排除咗 FI 等帳戶持有人。\n✗ C：s.4 開首就寫明 HKMA 係 NRFI（除咗兩個例外）。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS 部分按條例訂明嘅生效日期實施）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "Q2B-1485",
+   "track": "CRS2",
+   "title": "邊條適用？一個香港慈善團體章程寫明：解散時剩餘資產平分俾創會會員。佢申請做 qualified non-profit entity，邊個條件出問題？",
+   "short": "s.14(e)：解散資產要歸政府實體／QNPE 或政府",
+   "detail": "新 Sch 17C Pt 2 s.14(e)：法例或成立文件要規定清盤或解散時所有資產分派俾政府實體或另一個符合條件嘅實體，或者歸政府（escheated to the Government）。分俾創會會員唔符合；而 (d) 亦唔准將收入或資產分派俾私人（除列明例外）。QNPE 仲要局長確認。",
+   "quotes": [
+    {
+     "text": "the laws of Hong Kong or the entity's formation documents require that, on the entity's liquidation or dissolution, all of its assets are to be distributed to a governmental entity or other entity that meets the conditions set out in this paragraph and paragraphs (a), (b), (c) and (d), or be escheated to the Government.",
+     "pin": "Ord. No. 8 of 2026 s.23(6)，新 Sch 17C Pt 2 s.14(e)（PDF p.124–125）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the laws of Hong Kong or the entity's formation documents do not permit any income or assets of the entity to be distributed to, or applied for the benefit of, a private person or a non-charitable entity other than— (i) pursuant to the conduct of the entity's charitable activities; (ii) as payment of reasonable compensation for the services rendered; or (iii) as payment representing the fair market value of property which the entity has purchased; and",
+     "pin": "Ord. No. 8 of 2026 s.23(6)，新 Sch 17C Pt 2 s.14(d)（PDF p.124）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An entity is a non-reporting financial institution if it is resident in Hong Kong and has obtained a confirmation by the Commissioner that it meets all of the following conditions—",
+     "pin": "Ord. No. 8 of 2026 s.23(6)，新 Sch 17C Pt 2 s.14（PDF p.123）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.14(e)（解散時資產去向），連帶 (d)（唔准分派俾私人）",
+    "只係 s.14(b)（豁免所得稅）",
+    "冇問題：只要佢係 s.88 慈善團體就自動係 NRFI"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "(e) 要求資產歸政府實體、合資格實體或政府；(d) 只容許三種例外分派。",
+    "題目冇講稅務豁免出問題；問題喺資產分派安排。",
+    "s.14 開首要求局長確認佢符合所有條件，唔係自動。"
+   ],
+   "explain": "新 Sch 17C Pt 2 s.14(e)：法例或成立文件要規定清盤或解散時所有資產分派俾政府實體或另一個符合條件嘅實體，或者歸政府（escheated to the Government）。分俾創會會員唔符合；而 (d) 亦唔准將收入或資產分派俾私人（除列明例外）。QNPE 仲要局長確認。\n✓ A：(e) 要求資產歸政府實體、合資格實體或政府；(d) 只容許三種例外分派。\n✗ B：題目冇講稅務豁免出問題；問題喺資產分派安排。\n✗ C：s.14 開首要求局長確認佢符合所有條件，唔係自動。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS 部分按條例訂明嘅生效日期實施）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "Q2B-1486",
+   "track": "CRS2",
+   "title": "揾錯處：「公司增資失敗，增資帳戶嘅款項扣除服務費後，可以按董事指示轉去任何第三方。」",
+   "short": "錯：退款只可以俾出資嘅人",
+   "detail": "新 Sch 17C Pt 3 s.5(e)(iv)：增資失敗時，扣除 service provider fees 同類似費用後，退款「solely」俾出資嘅人。轉俾第三方會唔符合 excluded account 條件。",
+   "quotes": [
+    {
+     "text": "repayment of any amounts resulting from a failed foundation or capital increase, net of service provider fees and similar fees, are made solely to the persons who contributed the amounts; and",
+     "pin": "Ord. No. 8 of 2026 s.23(8)，新 Sch 17C Pt 3 s.5(e)(iv)（PDF p.125）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：扣費後點分配由公司決定",
+    "錯：退款只可以俾出資嘅人（solely to the persons who contributed the amounts）",
+    "錯：增資失敗唔可以扣任何費用"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文限制退款對象。",
+    "(iv) 原文寫明 solely to the persons who contributed the amounts。",
+    "(iv) 容許扣除 service provider fees and similar fees。"
+   ],
+   "explain": "新 Sch 17C Pt 3 s.5(e)(iv)：增資失敗時，扣除 service provider fees 同類似費用後，退款「solely」俾出資嘅人。轉俾第三方會唔符合 excluded account 條件。\n✗ A：條文限制退款對象。\n✓ B：(iv) 原文寫明 solely to the persons who contributed the amounts。\n✗ C：(iv) 容許扣除 service provider fees and similar fees。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS 部分按條例訂明嘅生效日期實施）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "Q2B-1487",
+   "track": "CRS2",
+   "title": "邊條適用？以下邊項「唔係」新 Sch 17D Pt 7 s.2 明文列出、令 RFI 唔可以依賴 self-cert 嘅情況？",
+   "short": "表格唔係用 IRD 範本唔喺 s.2 列明情況",
+   "detail": "Ord 8 s.24(6) 喺 Sch 17D Pt 7 s.2「unreliable」後面加咗三種情況：(a) 高風險 CBI/RBI 稅區疑問而冇進一步查證；(b) 冇 TIN 而 OECD 資料顯示該稅區向所有居民發 TIN；(c) AML/KYC 程序修訂後新資料同 self-cert 唔一致。「冇用 IRD 範本」唔係呢三項之一。",
+   "quotes": [
+    {
+     "text": "unreliable, including under any of the following circumstances with respect to the self-certification—",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2 修訂字句（PDF p.127）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the institution has doubts as to the jurisdiction of residence of an account holder or controlling person related to the fact that such account holder or controlling person is claiming residence in a jurisdiction offering a potentially high-risk citizenship or residence by investment scheme, and the institution has not taken further measures to ascertain the jurisdiction of residence of such account holder or controlling person",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2(a)（PDF p.127）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the self-certification does not contain a TIN and the information disseminated by the Organisation for Economic Co-operation and Development indicates that the reportable jurisdiction issues TINs to all residents for tax purposes;",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2(b)（PDF p.128）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "there is an amendment to the applicable AML/KYC procedures and additional information obtained under the amended AML/KYC procedures is inconsistent with the claims made by an account holder or controlling person in a self-certification.",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2(c)（PDF p.128）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "客戶聲稱係高風險 CBI/RBI 稅區居民，RFI 有疑問但冇進一步查證",
+    "self-cert 冇 TIN，而 OECD 資料顯示該稅區向所有居民發 TIN",
+    "修訂 AML/KYC 程序後新資料同 self-cert 唔一致",
+    "self-cert 用咗 RFI 自己設計嘅表格，唔係 IRD 範本"
+   ],
+   "answer": 3,
+   "option_explains": [
+    "s.2(a)。",
+    "s.2(b)。",
+    "s.2(c)。",
+    "唔喺 s.2 列明嘅三種情況入面（題目只問條文列明情況）。"
+   ],
+   "explain": "Ord 8 s.24(6) 喺 Sch 17D Pt 7 s.2「unreliable」後面加咗三種情況：(a) 高風險 CBI/RBI 稅區疑問而冇進一步查證；(b) 冇 TIN 而 OECD 資料顯示該稅區向所有居民發 TIN；(c) AML/KYC 程序修訂後新資料同 self-cert 唔一致。「冇用 IRD 範本」唔係呢三項之一。\n✗ A：s.2(a)。\n✗ B：s.2(b)。\n✗ C：s.2(c)。\n✓ D：唔喺 s.2 列明嘅三種情況入面（題目只問條文列明情況）。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS 部分按條例訂明嘅生效日期實施）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -67499,6 +67776,286 @@
    "source_id": "O4P",
    "batch": "integ/batch_001",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "QIB-005",
+   "track": "INTEG",
+   "title": "揾錯處：「『高風險 CBI/RBI 稅區』令 self-cert 唔可靠嗰條規定，只係 CARF 先有，amended CRS 冇。」",
+   "short": "錯：CRS 同 CARF 附表 s.2(a) 都有",
+   "detail": "Ord 8 喺 CARF（Sch 17EA Pt 6 s.2(a)）同 amended CRS（Sch 17D Pt 7 s.2(a)）都寫入同一個情況：對聲稱係提供潛在高風險 CBI/RBI 計劃稅區居民有疑問，而冇採取進一步措施查證居民身份，就唔可以依賴 self-cert。",
+   "quotes": [
+    {
+     "text": "the HKRCASP has doubts as to the jurisdiction of residence of a crypto-asset user or controlling person related to the fact that such user or controlling person is claiming residence in a jurisdiction offering a potentially high-risk citizenship or residence by investment scheme, and the HKRCASP has not taken further measures to ascertain the jurisdiction of residence of such user or controlling person",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 6 s.2(a)（PDF p.70–71）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the institution has doubts as to the jurisdiction of residence of an account holder or controlling person related to the fact that such account holder or controlling person is claiming residence in a jurisdiction offering a potentially high-risk citizenship or residence by investment scheme, and the institution has not taken further measures to ascertain the jurisdiction of residence of such account holder or controlling person",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2(a)（PDF p.127）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：CRS 只睇 AML/KYC，冇呢條",
+    "錯：兩制都有，CRS 喺 Sch 17D Pt 7 s.2(a)，CARF 喺 Sch 17EA Pt 6 s.2(a)",
+    "錯：只係 CRS 有，CARF 冇"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Ord 8 s.24(6) 已經將呢個情況加入 CRS Sch 17D。",
+    "兩個附表用差唔多一樣嘅字眼。",
+    "Sch 17EA Pt 6 s.2(a) 對 HKRCASP 有同樣規定。"
+   ],
+   "explain": "Ord 8 喺 CARF（Sch 17EA Pt 6 s.2(a)）同 amended CRS（Sch 17D Pt 7 s.2(a)）都寫入同一個情況：對聲稱係提供潛在高風險 CBI/RBI 計劃稅區居民有疑問，而冇採取進一步措施查證居民身份，就唔可以依賴 self-cert。\n✗ A：Ord 8 s.24(6) 已經將呢個情況加入 CRS Sch 17D。\n✓ B：兩個附表用差唔多一樣嘅字眼。\n✗ C：Sch 17EA Pt 6 s.2(a) 對 HKRCASP 有同樣規定。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文；CRS 同 CARF 部分各按條例訂明日期生效。教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_002",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "QIB-006",
+   "track": "INTEG",
+   "title": "一間銀行同時係 RFI 同 HKRCASP。客戶 self-cert 聲稱係 A 國居民，冇填 TIN，話 A 國冇發 TIN 俾佢；但 OECD 公布資料顯示 A 國向所有居民發 TIN。兩制下點處理？",
+   "short": "兩制都唔可以依賴呢份冇 TIN 嘅 self-cert",
+   "detail": "CARF Sch 17EA Pt 5 s.4(a) 雖然容許稅區冇向該人發 TIN 時唔收集 TIN，但 Sch 17EA Pt 6 s.2(b) 同 CRS Sch 17D Pt 7 s.2(b) 都列明：self-cert 冇 TIN 而 OECD 資料顯示該稅區向所有居民發 TIN，就屬唔可以依賴 self-cert 嘅情況。銀行要喺兩邊都跟進（例如追問 TIN 或釐清）。",
+   "quotes": [
+    {
+     "text": "the self-certification does not contain a TIN and the information disseminated by the Organisation for Economic Co-operation and Development indicates that the reportable jurisdiction issues TINs to all residents for tax purposes;",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 6 s.2(b)（PDF p.71）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the self-certification does not contain a TIN and the information disseminated by the Organisation for Economic Co-operation and Development indicates that the reportable jurisdiction issues TINs to all residents for tax purposes;",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2(b)（PDF p.128）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "no TIN is required to be collected if— (a) the jurisdiction of residence of the reportable person does not issue a TIN to the reportable person; or",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 5 s.4(a)（PDF p.69）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "sc",
+    "csc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "兩制都可以接受，因為客戶自己話冇 TIN",
+    "只係 CARF 唔可以依賴；CRS 冇呢條",
+    "CRS 同 CARF 都屬唔可以依賴 self-cert 嘅情況，要跟進"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "客戶講法同 OECD 資料矛盾，兩個附表 s.2(b) 都話唔可以依賴。",
+    "Ord 8 s.24(6) 已將同一情況加入 CRS Sch 17D Pt 7 s.2(b)。",
+    "兩制 s.2(b) 字眼幾乎一樣。跟進方法屬實務做法。"
+   ],
+   "explain": "CARF Sch 17EA Pt 5 s.4(a) 雖然容許稅區冇向該人發 TIN 時唔收集 TIN，但 Sch 17EA Pt 6 s.2(b) 同 CRS Sch 17D Pt 7 s.2(b) 都列明：self-cert 冇 TIN 而 OECD 資料顯示該稅區向所有居民發 TIN，就屬唔可以依賴 self-cert 嘅情況。銀行要喺兩邊都跟進（例如追問 TIN 或釐清）。\n✗ A：客戶講法同 OECD 資料矛盾，兩個附表 s.2(b) 都話唔可以依賴。\n✗ B：Ord 8 s.24(6) 已將同一情況加入 CRS Sch 17D Pt 7 s.2(b)。\n✓ C：兩制 s.2(b) 字眼幾乎一樣。跟進方法屬實務做法。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文；CRS 同 CARF 部分各按條例訂明日期生效。教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_002",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "QIB-007",
+   "track": "INTEG",
+   "title": "邊條適用？Amended CRS 嘅 Sch 17C 用「central bank digital currency」呢個詞，佢嘅定義由邊條提供？",
+   "short": "s.50M(1)（Part 8B，CARF）",
+   "detail": "Ord 8 s.23(2) 喺 Sch 17C Pt 1 s.1 加入：CBDC 跟 s.50M(1)（CARF 嘅 Part 8B 定義條文），SEMP 跟 s.50A(1)（CRS 嘅 Part 8A）。即係 CRS 附表借用 CARF 部分嘅定義。",
+   "quotes": [
+    {
+     "text": "central bank digital currency (中央銀行數碼貨幣) has the meaning given by section 50M(1); specified electronic money product (指明電子貨幣產品) has the meaning given by section 50A(1).",
+     "pin": "Ord. No. 8 of 2026 s.23(2)，Sch 17C Pt 1 s.1 新定義（PDF p.121）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50A(1)（Part 8A，CRS）",
+    "s.50M(1)（Part 8B，CARF）",
+    "Sch 17C 自己另外定義，同 CARF 無關"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50A(1) 係 SEMP 嘅定義出處，唔係 CBDC。",
+    "Sch 17C 原文：has the meaning given by section 50M(1)。",
+    "Sch 17C 明文引用 s.50M(1)。"
+   ],
+   "explain": "Ord 8 s.23(2) 喺 Sch 17C Pt 1 s.1 加入：CBDC 跟 s.50M(1)（CARF 嘅 Part 8B 定義條文），SEMP 跟 s.50A(1)（CRS 嘅 Part 8A）。即係 CRS 附表借用 CARF 部分嘅定義。\n✗ A：s.50A(1) 係 SEMP 嘅定義出處，唔係 CBDC。\n✓ B：Sch 17C 原文：has the meaning given by section 50M(1)。\n✗ C：Sch 17C 明文引用 s.50M(1)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文；CRS 同 CARF 部分各按條例訂明日期生效。教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_002",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "QIB-008",
+   "track": "INTEG",
+   "title": "一間銀行同時係 RFI 同 HKRCASP，同一套 AML/KYC 程序修訂咗。新收集嘅資料同客戶 CRS 同 CARF self-cert 嘅聲明唔一致。點？",
+   "short": "兩制都屬唔可以依賴 self-cert 嘅情況",
+   "detail": "CRS Sch 17D Pt 7 s.2(c) 同 CARF Sch 17EA Pt 6 s.2(c) 都列明：適用嘅 AML/KYC 程序修訂後，新資料同 self-cert 聲明唔一致，屬唔可以依賴 self-cert 嘅情況。共用 AML/KYC 程序嘅銀行要兩邊都處理。",
+   "quotes": [
+    {
+     "text": "there is an amendment to the applicable AML/KYC procedures and additional information obtained under the amended AML/KYC procedures is inconsistent with the claims made by an account holder or controlling person in a self-certification.",
+     "pin": "Ord. No. 8 of 2026 s.24(6)，Sch 17D Pt 7 s.2(c)（PDF p.128）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "there is an amendment to the applicable AML/KYC procedures and the additional information obtained under the amended AML/KYC procedures is inconsistent with the claims made by the user or controlling person in a self-certification.",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 6 s.2(c)（PDF p.71）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An HKRCASP may not rely on self-certification or documentary evidence if the HKRCASP knows, or has reason to know, that the self-certification or documentary evidence is incorrect or unreliable, including under any of the following circumstances with respect to the self- certification—",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 6 s.2（PDF p.70）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "coc2",
+    "coc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "只影響 CRS，CARF self-cert 照用",
+    "兩制都屬唔可以依賴 self-cert 嘅情況",
+    "唔影響：self-cert 簽咗就一直有效"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Sch 17EA Pt 6 s.2(c) 對 HKRCASP 有同一規定。",
+    "兩個附表 s.2(c)。",
+    "兩條條文都明文列出呢個情況。"
+   ],
+   "explain": "CRS Sch 17D Pt 7 s.2(c) 同 CARF Sch 17EA Pt 6 s.2(c) 都列明：適用嘅 AML/KYC 程序修訂後，新資料同 self-cert 聲明唔一致，屬唔可以依賴 self-cert 嘅情況。共用 AML/KYC 程序嘅銀行要兩邊都處理。\n✗ A：Sch 17EA Pt 6 s.2(c) 對 HKRCASP 有同一規定。\n✓ B：兩個附表 s.2(c)。\n✗ C：兩條條文都明文列出呢個情況。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文；CRS 同 CARF 部分各按條例訂明日期生效。教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_002",
+   "updated": "2026-11-28"
   }
  ]
 }

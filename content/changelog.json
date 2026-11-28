@@ -13951,6 +13951,94 @@
    "baseline": true
   },
   {
+   "date": "2026-11-28",
+   "item_id": "Q2B-1484",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "Q2B-1485",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "Q2B-1486",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "Q2B-1487",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "QIB-005",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "QIB-006",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "QIB-007",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "QIB-008",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "F2B-802",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "F2B-803",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "F2B-804",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -14190,6 +14278,21 @@
    "batch": "crs2/batch_016",
    "counts": {
     "quiz": 83
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "batch-crs2-017",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-11-28）：NRFI／QNPE／增資帳戶／self-cert 可靠性 4 題、3 張卡",
+   "note": "CRS 2.0 每日加題（2026-11-28）：NRFI／QNPE／增資帳戶／self-cert 可靠性 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_017",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
    }
   },
   {
@@ -14456,6 +14559,20 @@
    "counts": {
     "quiz": 4,
     "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-11-28",
+   "item_id": "batch-integ-002",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-11-28）：兩制 self-cert 可靠性情況同 CBDC 定義 4 題",
+   "note": "INTEG 每日加題（2026-11-28）：兩制 self-cert 可靠性情況同 CBDC 定義 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_002",
+   "counts": {
+    "quiz": 4
    }
   }
  ]

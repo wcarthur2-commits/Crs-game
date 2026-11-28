@@ -2629,6 +2629,109 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "F2B-802",
+   "track": "CRS2",
+   "title": "退休基金分成多個 sub-fund：5% 單一受益人測試喺邊個層面做？",
+   "short": "每個 sub-fund 層面（Sch 17C Pt 2 s.6(2)）",
+   "detail": "如果 sub-fund 實際上係獨立退休產品（包括資產、風險同收入分隔），測試喺每個 sub-fund 層面做（新 Sch 17C Pt 2 s.6(2)）。",
+   "quotes": [
+    {
+     "text": "For subsection (1)(b)(i), in case the fund is compartmentalized into sub-funds that are in practice working as separated pension products, including through the segregation of the assets, risks and income attributed to such sub-funds, the test of whether a single beneficiary has a right to more than 5% of the fund's assets must be applied at the level of each sub-fund.",
+     "pin": "Ord. No. 8 of 2026 s.23(5)，新 Sch 17C Pt 2 s.6(2)（PDF p.123）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "退休基金分成多個 sub-fund：5% 單一受益人測試喺邊個層面做？",
+   "back": "如果 sub-fund 實際上係獨立退休產品（包括資產、風險同收入分隔），測試喺每個 sub-fund 層面做（新 Sch 17C Pt 2 s.6(2)）。",
+   "source_id": "O8",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "F2B-803",
+   "track": "CRS2",
+   "title": "Sch 17C 入面 CBDC 同 SEMP 嘅定義跟邊條？",
+   "short": "CBDC → s.50M(1)；SEMP → s.50A(1)",
+   "detail": "CBDC：跟 s.50M(1)（Part 8B）；SEMP：跟 s.50A(1)（Part 8A）（Ord 8 s.23(2)）。",
+   "quotes": [
+    {
+     "text": "central bank digital currency (中央銀行數碼貨幣) has the meaning given by section 50M(1); specified electronic money product (指明電子貨幣產品) has the meaning given by section 50A(1).",
+     "pin": "Ord. No. 8 of 2026 s.23(2)，Sch 17C Pt 1 s.1 新定義（PDF p.121）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Sch 17C 入面 CBDC 同 SEMP 嘅定義跟邊條？",
+   "back": "CBDC：跟 s.50M(1)（Part 8B）；SEMP：跟 s.50A(1)（Part 8A）（Ord 8 s.23(2)）。",
+   "source_id": "O8",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
+   "id": "F2B-804",
+   "track": "CRS2",
+   "title": "政府實體（governmental entity）做 NRFI 有咩兩個例外？",
+   "short": "商業金融活動付款；為非 FI 等維持 CBDC",
+   "detail": "(a) 源自同指明保險公司、託管機構或存款機構同類商業金融活動嘅責任嘅付款；(b) 為非 FI／政府實體／國際組織／中央銀行／HKMA 嘅帳戶持有人維持 CBDC（新 Sch 17C Pt 2 s.1）。",
+   "quotes": [
+    {
+     "text": "A governmental entity is a non-reporting financial institution, other than with respect to— (a) a payment that is derived from an obligation held in connection with a commercial financial activity of a type engaged in by a specified insurance company, custodial institution or depository institution; or (b) an activity of maintaining central bank digital currencies for account holders which are not financial institutions, governmental entities, international organizations, central banks or the Hong Kong Monetary Authority.",
+     "pin": "Ord. No. 8 of 2026 s.23(3)，新 Sch 17C Pt 2 s.1（PDF p.121）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "政府實體（governmental entity）做 NRFI 有咩兩個例外？",
+   "back": "(a) 源自同指明保險公司、託管機構或存款機構同類商業金融活動嘅責任嘅付款；(b) 為非 FI／政府實體／國際組織／中央銀行／HKMA 嘅帳戶持有人維持 CBDC（新 Sch 17C Pt 2 s.1）。",
+   "source_id": "O8",
+   "batch": "crs2/batch_017",
+   "updated": "2026-11-28"
+  },
+  {
    "id": "FCB-001",
    "track": "CARF",
    "title": "CARF 報表嘅金額要標明咩？",
