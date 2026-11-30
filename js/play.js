@@ -1,9 +1,9 @@
 // Session runner and the game engines for every level kind.
-import { h, icon, btn, ring, bar, sheet, toast } from './ui.js?v=v7';
-import { D, IX, P, save, nav, route, trackName } from './state.js?v=v7';
-import { rng, shuffle, score, quickPoints, writeKeywordHits, dayKey, badgeEarned, mastery } from './engine.js?v=v7';
-import { srcLink, quoteBlock, detailSheet, statusChips, screenHead, elementSheet, caveatNote } from './common.js?v=v7';
-import { treeWalker } from './screens.js?v=v7';
+import { h, icon, btn, ring, bar, sheet, toast } from './ui.js?v=e2e2';
+import { D, IX, P, save, nav, route, trackName } from './state.js?v=e2e2';
+import { rng, shuffle, score, quickPoints, writeKeywordHits, dayKey, badgeEarned, mastery } from './engine.js?v=e2e2';
+import { srcLink, quoteBlock, detailSheet, statusChips, screenHead, elementSheet, caveatNote } from './common.js?v=e2e2';
+import { treeWalker } from './screens.js?v=e2e2';
 
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 const kindLabel = (k) => (D.levels.kinds || {})[k] || k;
