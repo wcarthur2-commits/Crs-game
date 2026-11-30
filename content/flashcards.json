@@ -4046,6 +4046,129 @@
    "source_id": "O4P",
    "batch": "integ/batch_001",
    "updated": "2026-11-27"
+  },
+  {
+   "id": "FIB-004",
+   "track": "INTEG",
+   "title": "CRS publications 同 CARF publications 點樣處理 OECD FAQ？",
+   "short": "兩邊都包括 OECD 嘅 FAQ（2025 年 12 月更新），並包括之後嘅…",
+   "detail": "兩邊都包括 OECD 嘅 FAQ（2025 年 12 月更新），並包括之後嘅更新：CRS 係 s.50L(4) para (e)，CARF 係 s.50M(1) para (b)。",
+   "quotes": [
+    {
+     "text": "the document entitled CRS-related Frequently Asked Questions, published by the Organisation for Economic Co-operation and Development and updated in December 2025, and as further updated from time to time;",
+     "pin": "Ord. No. 8 of 2026 s.22(5)，s.50L(4) CRS publications 新 para (e)（PDF p.120）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the document entitled Crypto-Asset Reporting Framework: Frequently Asked Questions, published by the Organisation for Economic Co-operation and Development and updated in December 2025, and as further updated from time to time;",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) CARF publications para (b)（PDF p.14）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS publications 同 CARF publications 點樣處理 OECD FAQ？",
+   "back": "兩邊都包括 OECD 嘅 FAQ（2025 年 12 月更新），並包括之後嘅更新：CRS 係 s.50L(4) para (e)，CARF 係 s.50M(1) para (b)。",
+   "source_id": "O8",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "FIB-005",
+   "track": "INTEG",
+   "title": "OECD 2023 年 6 月 8 日嗰份文件，兩制各用邊部分？",
+   "short": "CARF publications：Part I（CARF）。CRS pub…",
+   "detail": "CARF publications：Part I（CARF）。CRS publications：Part II 嘅 Commentaries on the Amendments to the CRS（s.50L(4)(c)）。",
+   "quotes": [
+    {
+     "text": "Part I of the document entitled International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard, published by the Organisation for Economic Co-operation and Development on 8 June 2023; and",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) CARF publications para (a)（PDF p.14）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the Commentaries on the Amendments to the Common Reporting Standard contained in Part II of the International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard, published by the Organisation for Economic Co-operation and Development on 8 June 2023;",
+     "pin": "Ord. No. 8 of 2026 s.22(5)，s.50L(4) CRS publications 新 para (c)（PDF p.120）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "OECD 2023 年 6 月 8 日嗰份文件，兩制各用邊部分？",
+   "back": "CARF publications：Part I（CARF）。CRS publications：Part II 嘅 Commentaries on the Amendments to the CRS（s.50L(4)(c)）。",
+   "source_id": "O8",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "FIB-006",
+   "track": "INTEG",
+   "title": "CRS（s.50A）邊幾個詞要同 CARF 一致解讀？",
+   "short": "s.50A(16AAC)：central bank digital curr…",
+   "detail": "s.50A(16AAC)：central bank digital currency、crypto-asset、exchange transaction、fiat currency、relevant crypto-asset。",
+   "quotes": [
+    {
+     "text": "The definitions of central bank digital currency, crypto-asset, exchange transaction, fiat currency and relevant crypto-asset in subsection (1) must be interpreted in a way consistent with the CARF.",
+     "pin": "Ord. No. 8 of 2026 s.19(34)，新 s.50A(16AAC)（PDF p.116）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS（s.50A）邊幾個詞要同 CARF 一致解讀？",
+   "back": "s.50A(16AAC)：central bank digital currency、crypto-asset、exchange transaction、fiat currency、relevant crypto-asset。",
+   "source_id": "O8",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
   }
  ]
 }

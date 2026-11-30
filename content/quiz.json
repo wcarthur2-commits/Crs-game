@@ -45298,6 +45298,250 @@
    "updated": "2026-11-28"
   },
   {
+   "id": "Q2B-1488",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港銀行」幫客戶保管一份以 crypto-asset 形式發行嘅 SEMP 嘅備份私鑰，但每次轉帳都要客戶自己簽，銀行冇能力代客戶管理、買賣或轉讓。銀行係咪「為客戶持有」呢個 SEMP？",
+   "short": "s.50A(9A)(d)：(i)、(ii) 要同時符合",
+   "detail": "新 s.50A(9A)(d)：SEMP 或 CBDC 以 crypto-asset 形式發行時，實體只喺 (i) 保管或管理控制資產嘅工具「同」(ii) 有能力代客戶管理、買賣或轉讓俾第三者嘅範圍內，先算為客戶持有。呢度只有 (i)，冇 (ii)，所以就呢部分唔算銀行為客戶持有。",
+   "quotes": [
+    {
+     "text": "if a specified electronic money product or central bank digital currency has been issued as a crypto-asset, an entity is considered to hold such asset for the benefit of a customer to the extent that— (i) it safekeeps or administers the instruments enabling control over the asset; and (ii) it has the ability to manage, trade or transfer to third parties the underlying asset on behalf of the customer.",
+     "pin": "Ord. No. 8 of 2026 s.19(29)，新 s.50A(9A)(d)（PDF p.114）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "係：s.50A(9A)(a)，銀行保管咗就等於持有所有 SEMP",
+    "唔係：s.50A(9A)(d) 要 (i) 保管控制工具同 (ii) 有能力代客戶管理、買賣或轉讓兩樣都符合；呢度冇 (ii)",
+    "睇 Sch 17C Pt 3 s.5A 低值 SEMP 規則先決定"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(9A)(a) 講嘅係將所有 SEMP 合併當一個 depository account，前提係實體為客戶持有；crypto 形式嘅持有要先過 (9A)(d)。",
+    "條文用「and」連住 (i) 同 (ii)，缺一不可。",
+    "s.5A 係講 excluded account 嘅結餘門檻，唔係判斷有冇「持有」。"
+   ],
+   "explain": "新 s.50A(9A)(d)：SEMP 或 CBDC 以 crypto-asset 形式發行時，實體只喺 (i) 保管或管理控制資產嘅工具「同」(ii) 有能力代客戶管理、買賣或轉讓俾第三者嘅範圍內，先算為客戶持有。呢度只有 (i)，冇 (ii)，所以就呢部分唔算銀行為客戶持有。\n✗ A：(9A)(a) 講嘅係將所有 SEMP 合併當一個 depository account，前提係實體為客戶持有；crypto 形式嘅持有要先過 (9A)(d)。\n✓ B：條文用「and」連住 (i) 同 (ii)，缺一不可。\n✗ C：s.5A 係講 excluded account 嘅結餘門檻，唔係判斷有冇「持有」。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_018",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "Q2B-1489",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord 8 將 OECD 嘅 CRS-related FAQs 加入 s.50L『CRS publications』，但只限 2025 年 12 月嗰個版本，之後 OECD 再更新就唔計。」",
+   "short": "錯：條文包括之後嘅更新",
+   "detail": "Ord 8 s.22(5) 喺 s.50L(4) CRS publications 定義加入 para (e)：OECD 嘅 CRS-related Frequently Asked Questions，「updated in December 2025, and as further updated from time to time」。即係之後嘅更新都包括喺內，唔係凍結喺 2025 年 12 月版本。",
+   "quotes": [
+    {
+     "text": "the document entitled CRS-related Frequently Asked Questions, published by the Organisation for Economic Co-operation and Development and updated in December 2025, and as further updated from time to time;",
+     "pin": "Ord. No. 8 of 2026 s.22(5)，s.50L(4) CRS publications 新 para (e)（PDF p.120）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：只係 2025 年 12 月版本",
+    "錯：para (e) 寫明「and as further updated from time to time」，之後嘅更新都包括",
+    "錯：Ord 8 冇將任何 FAQ 加入 CRS publications"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文冇凍結版本。",
+    "「as further updated from time to time」涵蓋日後更新。",
+    "para (e) 明文加入咗 CRS-related FAQs。"
+   ],
+   "explain": "Ord 8 s.22(5) 喺 s.50L(4) CRS publications 定義加入 para (e)：OECD 嘅 CRS-related Frequently Asked Questions，「updated in December 2025, and as further updated from time to time」。即係之後嘅更新都包括喺內，唔係凍結喺 2025 年 12 月版本。\n✗ A：條文冇凍結版本。\n✓ B：「as further updated from time to time」涵蓋日後更新。\n✗ C：para (e) 明文加入咗 CRS-related FAQs。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_018",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "Q2B-1490",
+   "track": "CRS2",
+   "title": "邊條適用？合規主任想引用 OECD 2025 年 6 月出版嘅「Consolidated text of the Common Reporting Standard (2025)」入面嘅 Commentaries。Ord 8 喺 s.50L(4)「CRS publications」定義用邊一段納入佢？",
+   "short": "s.50L(4) CRS publications para (d)",
+   "detail": "Ord 8 s.22(5) 喺 s.50L(4) CRS publications 加咗三段：(c) 2023 年 6 月 8 日 OECD 文件 Part II 嘅 Commentaries on the Amendments to the CRS；(d) 2025 年 6 月 Consolidated text of the CRS (2025) 嘅 Commentaries；(e) CRS-related FAQs（2025 年 12 月更新，之後更新亦包括）。",
+   "quotes": [
+    {
+     "text": "the Commentaries on the Common Reporting Standard contained in the Consolidated text of the Common Reporting Standard (2025): Standard for Automatic Exchange of Financial Account Information in Tax Matters, published by the Organisation for Economic Co-operation and Development in June 2025; and",
+     "pin": "Ord. No. 8 of 2026 s.22(5)，s.50L(4) CRS publications 新 para (d)（PDF p.120）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the Commentaries on the Amendments to the Common Reporting Standard contained in Part II of the International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard, published by the Organisation for Economic Co-operation and Development on 8 June 2023;",
+     "pin": "Ord. No. 8 of 2026 s.22(5)，s.50L(4) CRS publications 新 para (c)（PDF p.120）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "para (c)",
+    "para (d)",
+    "para (e)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(c) 係 2023 年 6 月 8 日文件 Part II 嘅 Commentaries on the Amendments。",
+    "(d) 正係 Consolidated text of the CRS (2025) 嘅 Commentaries（June 2025）。",
+    "(e) 係 OECD 嘅 CRS-related FAQs。"
+   ],
+   "explain": "Ord 8 s.22(5) 喺 s.50L(4) CRS publications 加咗三段：(c) 2023 年 6 月 8 日 OECD 文件 Part II 嘅 Commentaries on the Amendments to the CRS；(d) 2025 年 6 月 Consolidated text of the CRS (2025) 嘅 Commentaries；(e) CRS-related FAQs（2025 年 12 月更新，之後更新亦包括）。\n✗ A：(c) 係 2023 年 6 月 8 日文件 Part II 嘅 Commentaries on the Amendments。\n✓ B：(d) 正係 Consolidated text of the CRS (2025) 嘅 Commentaries（June 2025）。\n✗ C：(e) 係 OECD 嘅 CRS-related FAQs。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_018",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "Q2B-1491",
+   "track": "CRS2",
+   "title": "揾錯處：「銀行代客戶持有 CBDC 只係一個安排，冇正式開存款戶口，所以 amended CRS 下唔算 depository account。」",
+   "short": "錯：(9A)(c) 當呢種安排係 depository account",
+   "detail": "Ord 8 喺 s.50A(1) depository account 加入 para (e)（為客戶持有 CBDC 嘅帳戶），並喺新 s.50A(9A)(c) 寫明：實體為客戶持有 CBDC 嘅「arrangement」都當係 depository account。有冇正式戶口名稱唔影響。",
+   "quotes": [
+    {
+     "text": "an arrangement through which an entity holds central bank digital currencies for the benefit of a customer is regarded as a depository account;",
+     "pin": "Ord. No. 8 of 2026 s.19(29)，新 s.50A(9A)(c)（PDF p.114）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(e) an account that holds one or more central bank digital currencies for the benefit of a customer;",
+     "pin": "Ord. No. 8 of 2026 s.19(5)，s.50A(1) depository account 新 para (e)（PDF p.107）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：要有正式存款戶口先算",
+    "錯：s.50A(9A)(c) 將為客戶持有 CBDC 嘅安排當係 depository account",
+    "錯：CBDC 屬 custodial account，唔係 depository account"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文明文涵蓋「arrangement」，唔需要正式戶口。",
+    "(9A)(c) 直接咁規定。",
+    "Ord 8 將 CBDC 放喺 depository account 定義 para (e)。"
+   ],
+   "explain": "Ord 8 喺 s.50A(1) depository account 加入 para (e)（為客戶持有 CBDC 嘅帳戶），並喺新 s.50A(9A)(c) 寫明：實體為客戶持有 CBDC 嘅「arrangement」都當係 depository account。有冇正式戶口名稱唔影響。\n✗ A：條文明文涵蓋「arrangement」，唔需要正式戶口。\n✓ B：(9A)(c) 直接咁規定。\n✗ C：Ord 8 將 CBDC 放喺 depository account 定義 para (e)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_018",
+   "updated": "2026-11-29"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -68056,6 +68300,304 @@
    "caveat": "Ord. No. 8 of 2026 條文；CRS 同 CARF 部分各按條例訂明日期生效。教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_002",
    "updated": "2026-11-28"
+  },
+  {
+   "id": "QIB-009",
+   "track": "INTEG",
+   "title": "虛構例子：「海港銀行」同時係 RFI 同 HKRCASP，代客戶持有以 crypto-asset 形式發行嘅 CBDC，保管控制工具兼可以代客戶轉讓。兩制下點處理？",
+   "short": "CARF 排除 CBDC；CRS 當 depository account",
+   "detail": "CARF：s.50M(1) relevant crypto-asset 定義 (a) 排除 central bank digital currency，所以唔入 CARF 申報。Amended CRS：s.50A(9A)(c) 將為客戶持有 CBDC 嘅安排當 depository account；(9A)(d) 講明 crypto 形式時要保管控制工具「同」有能力代客戶轉讓——兩樣都有，所以銀行為客戶持有，按 CRS depository account 處理。",
+   "quotes": [
+    {
+     "text": "relevant crypto-asset (相關加密資產) means a crypto-asset that is not— (a) a central bank digital currency; (b) a specified electronic money product; or (c) a crypto-asset that, as adequately determined by a reporting crypto-asset service provider, cannot be used for payment or investment purposes;",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) relevant crypto-asset（PDF p.23）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "an arrangement through which an entity holds central bank digital currencies for the benefit of a customer is regarded as a depository account;",
+     "pin": "Ord. No. 8 of 2026 s.19(29)，新 s.50A(9A)(c)（PDF p.114）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "if a specified electronic money product or central bank digital currency has been issued as a crypto-asset, an entity is considered to hold such asset for the benefit of a customer to the extent that— (i) it safekeeps or administers the instruments enabling control over the asset; and (ii) it has the ability to manage, trade or transfer to third parties the underlying asset on behalf of the customer.",
+     "pin": "Ord. No. 8 of 2026 s.19(29)，新 s.50A(9A)(d)（PDF p.114）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cmp",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "CARF 要報：CBDC 以 crypto 形式發行就係 relevant crypto-asset；CRS 唔使理",
+    "CARF 唔報（relevant crypto-asset 排除 CBDC）；CRS 下屬 depository account（s.50A(9A)(c)、(d)）",
+    "兩制都唔涉及，因為 CBDC 係法定貨幣"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50M(1) 定義 (a) 明文排除 CBDC。",
+    "CARF 排除，CRS 用 depository account 接住。",
+    "CRS 新 depository account 定義 para (e) 同 (9A)(c) 涵蓋 CBDC。"
+   ],
+   "explain": "CARF：s.50M(1) relevant crypto-asset 定義 (a) 排除 central bank digital currency，所以唔入 CARF 申報。Amended CRS：s.50A(9A)(c) 將為客戶持有 CBDC 嘅安排當 depository account；(9A)(d) 講明 crypto 形式時要保管控制工具「同」有能力代客戶轉讓——兩樣都有，所以銀行為客戶持有，按 CRS depository account 處理。\n✗ A：s.50M(1) 定義 (a) 明文排除 CBDC。\n✓ B：CARF 排除，CRS 用 depository account 接住。\n✗ C：CRS 新 depository account 定義 para (e) 同 (9A)(c) 涵蓋 CBDC。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "QIB-010",
+   "track": "INTEG",
+   "title": "邊條適用？「海港銀行」（RFI 兼 HKRCASP）為客戶持有嘅所有 SEMP（部分以 crypto-asset 形式發行）合計，90 日滾動平均結餘全年任何一日都冇超過 $78,000。兩制下點解都唔使報？",
+   "short": "CARF：s.50M(1) 排除 SEMP；CRS：Sch 17C s.5A",
+   "detail": "CARF：relevant crypto-asset 定義 (b) 排除 specified electronic money product，SEMP 唔入 CARF。CRS：SEMP 帳戶係 depository account，但 Sch 17C Pt 3 新 s.5A 將代表客戶所有 SEMP、而 90 日滾動平均結餘任何一日都冇超過 $78,000 嘅 depository account 列為 excluded account。",
+   "quotes": [
+    {
+     "text": "relevant crypto-asset (相關加密資產) means a crypto-asset that is not— (a) a central bank digital currency; (b) a specified electronic money product; or (c) a crypto-asset that, as adequately determined by a reporting crypto-asset service provider, cannot be used for payment or investment purposes;",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) relevant crypto-asset（PDF p.23）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A depository account is an excluded account if— (a) it represents all specified electronic money products held for the benefit of a customer; and (b) the rolling average 90-day end-of-day aggregate account balance or value during any period of 90 consecutive days did not exceed $78,000 at any day during the calendar year or other appropriate reporting period.",
+     "pin": "Ord. No. 8 of 2026 s.23(9)，Sch 17C Pt 3 新 s.5A（PDF p.126）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "CARF：s.50M(1) relevant crypto-asset 定義 (b) 排除 SEMP；CRS：Sch 17C Pt 3 s.5A 低值 SEMP excluded account",
+    "CARF 要報（crypto 形式嘅 SEMP 係 relevant crypto-asset）；CRS 靠 s.5A 豁免",
+    "CARF 唔使報；但 CRS 冇低值豁免，SEMP 一律要報"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "兩條都啱：CARF 由定義排除，CRS 由 excluded account 豁免。",
+    "定義 (b) 排除 SEMP，唔理佢係咪 crypto 形式發行。",
+    "Sch 17C Pt 3 s.5A 就係低值 SEMP 嘅 excluded account。"
+   ],
+   "explain": "CARF：relevant crypto-asset 定義 (b) 排除 specified electronic money product，SEMP 唔入 CARF。CRS：SEMP 帳戶係 depository account，但 Sch 17C Pt 3 新 s.5A 將代表客戶所有 SEMP、而 90 日滾動平均結餘任何一日都冇超過 $78,000 嘅 depository account 列為 excluded account。\n✓ A：兩條都啱：CARF 由定義排除，CRS 由 excluded account 豁免。\n✗ B：定義 (b) 排除 SEMP，唔理佢係咪 crypto 形式發行。\n✗ C：Sch 17C Pt 3 s.5A 就係低值 SEMP 嘅 excluded account。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "QIB-011",
+   "track": "INTEG",
+   "title": "揾錯處：「SEMP 定義入面『純粹為按客戶指示轉帳』嘅例外（60 日規則），只寫喺 CARF 嘅 s.50M(15)；amended CRS 嘅 s.50A 冇呢個例外。」",
+   "short": "錯：CRS s.50A(16AAB) 有同樣例外同 60 日",
+   "detail": "Ord 8 喺 CARF s.50M(15) 同 CRS s.50A(16AAB) 用同一套字眼：SEMP 唔包括純粹為按客戶指示轉帳而設嘅產品；但如果正常業務下資金喺收到指示後持有超過 60 日（或冇指示時收款後超過 60 日），就唔當係純為轉帳。",
+   "quotes": [
+    {
+     "text": "(a) a specified electronic money product does not include a product created for the sole purpose of facilitating the transfer of funds from a customer to another person pursuant to the instructions of the customer; and",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(15)(a)（PDF p.30）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For the definition of specified electronic money product in subsection (1)— (a) a specified electronic money product does not include a product created for the sole purpose of facilitating the transfer of funds from a customer to another person pursuant to the instructions of the customer; and",
+     "pin": "Ord. No. 8 of 2026 s.19(34)，新 s.50A(16AAB)(a)（PDF p.115）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "if instructions to facilitate the transfer are received—the funds connected with the product are held longer than 60 days after the receipt of the instructions; or",
+     "pin": "Ord. No. 8 of 2026 s.19(34)，新 s.50A(16AAB)(b)(i)（PDF p.116）；s.50M(15)(b)(i) 同字眼（PDF p.30）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：只係 CARF 有",
+    "錯：CRS s.50A(16AAB) 有同一個例外同 60 日規則",
+    "錯：兩邊都有，但 CRS 用 90 日"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Ord 8 s.19(34) 喺 CRS 加咗 s.50A(16AAB)。",
+    "兩制字眼一樣。",
+    "CRS (16AAB)(b) 同 CARF 一樣係 60 日；90 日係 Sch 17C s.5A 低值 SEMP 嘅滾動平均期，唔好撈亂。"
+   ],
+   "explain": "Ord 8 喺 CARF s.50M(15) 同 CRS s.50A(16AAB) 用同一套字眼：SEMP 唔包括純粹為按客戶指示轉帳而設嘅產品；但如果正常業務下資金喺收到指示後持有超過 60 日（或冇指示時收款後超過 60 日），就唔當係純為轉帳。\n✗ A：Ord 8 s.19(34) 喺 CRS 加咗 s.50A(16AAB)。\n✓ B：兩制字眼一樣。\n✗ C：CRS (16AAB)(b) 同 CARF 一樣係 60 日；90 日係 Sch 17C s.5A 低值 SEMP 嘅滾動平均期，唔好撈亂。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
+  },
+  {
+   "id": "QIB-012",
+   "track": "INTEG",
+   "title": "虛構例子：「海港銀行」（RFI 兼 HKRCASP）喺 amended CRS 生效後為一間公司客戶開新帳戶，又為佢做 crypto 交易。按兩制都要 look-through，佢嘅控權人 Ms. Lee 係 B 國居民（reportable person）。兩份報表要唔要報 Ms. Lee 嘅控權人角色？",
+   "short": "兩制都要報角色；CRS 另報有冇有效 self-cert",
+   "detail": "CARF：s.50R(3)(c)(iii) 要報每位 reportable person 憑咩角色成為實體嘅控權人。CRS：新 s.50F(2)(c)(iii) 同樣要報角色，(iv) 仲要報每位 reportable person 有冇提供有效 self-cert。s.50G(3) 嘅過渡寬免只限 2027 年 12 月 31 日已維持嘅帳戶，新帳戶用唔到。",
+   "quotes": [
+    {
+     "text": "(iii) the role by virtue of which each reportable person is a controlling person of the entity; and",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50R(3)(c)(iii)（PDF p.41）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the role by virtue of which each reportable person is a controlling person of the entity; and (iv) whether a valid self-certification has been provided for each reportable person;",
+     "pin": "Ord. No. 8 of 2026 s.20(3)，新 s.50F(2)(c)(iii)–(iv)（PDF p.117）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "for a reportable account that is maintained by a reporting financial institution as at 31 December 2027 and for reporting periods ending on or before 31 December 2029, the information with respect to the role by virtue of which each reportable person is a controlling person or equity interest holder of the entity concerned is not required to be reported unless it is available in the electronically searchable data maintained by the institution.",
+     "pin": "Ord. No. 8 of 2026 s.21(2)，新 s.50G(3)（PDF p.118）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cmp",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "申報",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只係 CRS 要報角色，CARF 只報姓名地址",
+    "兩制都要報角色（CARF s.50R(3)(c)(iii)；CRS s.50F(2)(c)(iii)），CRS 仲要報 (iv) 有冇有效 self-cert",
+    "兩制都唔使報，因為 s.50G(3) 寬免到 2029 年"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50R(3)(c)(iii) 明文要求 CARF 報角色。",
+    "兩條都有角色欄；(iv) 係 CRS 新增。",
+    "s.50G(3) 只適用於 2027 年 12 月 31 日已維持嘅 reportable account，而且只係 CRS 條文。"
+   ],
+   "explain": "CARF：s.50R(3)(c)(iii) 要報每位 reportable person 憑咩角色成為實體嘅控權人。CRS：新 s.50F(2)(c)(iii) 同樣要報角色，(iv) 仲要報每位 reportable person 有冇提供有效 self-cert。s.50G(3) 嘅過渡寬免只限 2027 年 12 月 31 日已維持嘅帳戶，新帳戶用唔到。\n✗ A：s.50R(3)(c)(iii) 明文要求 CARF 報角色。\n✓ B：兩條都有角色欄；(iv) 係 CRS 新增。\n✗ C：s.50G(3) 只適用於 2027 年 12 月 31 日已維持嘅 reportable account，而且只係 CRS 條文。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_003",
+   "updated": "2026-11-29"
   }
  ]
 }

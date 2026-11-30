@@ -14039,6 +14039,94 @@
    "baseline": true
   },
   {
+   "date": "2026-11-29",
+   "item_id": "Q2B-1488",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "Q2B-1489",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "Q2B-1490",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "Q2B-1491",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "QIB-009",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "QIB-010",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "QIB-011",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "QIB-012",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "FIB-004",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "FIB-005",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "FIB-006",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -14293,6 +14381,20 @@
    "counts": {
     "quiz": 4,
     "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "batch-crs2-018",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-11-29）：crypto 形式 SEMP/CBDC 持有、CRS publications 4 題",
+   "note": "CRS 2.0 每日加題（2026-11-29）：crypto 形式 SEMP/CBDC 持有、CRS publications 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_018",
+   "counts": {
+    "quiz": 4
    }
   },
   {
@@ -14573,6 +14675,21 @@
    "batch": "integ/batch_002",
    "counts": {
     "quiz": 4
+   }
+  },
+  {
+   "date": "2026-11-29",
+   "item_id": "batch-integ-003",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-11-29）：CBDC／SEMP 兩制處理、控權人角色 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-11-29）：CBDC／SEMP 兩制處理、控權人角色 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_003",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
    }
   }
  ]
