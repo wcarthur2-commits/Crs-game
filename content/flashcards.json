@@ -4304,6 +4304,145 @@
    "source_id": "O8",
    "batch": "integ/batch_004",
    "updated": "2026-11-30"
+  },
+  {
+   "id": "FIB-010",
+   "track": "INTEG",
+   "title": "Commissioner 照收唔合形式要求嘅通知：CRS 同 CARF 各用邊條？",
+   "short": "CRS：s.50IA(3)（豁免 s.50D(7)／50I(2)，適用 s.5…",
+   "detail": "CRS：s.50IA(3)（豁免 s.50D(7)／50I(2)，適用 s.50D(3)、(4)、(5)、(6)(a) 通知）。CARF：s.50V(8)（豁免 s.50V(3)／(5)，適用 s.50S 通知）。",
+   "quotes": [
+    {
+     "text": "(3) The Commissioner may, either generally or in a particular case, accept a notification for the purposes of section 50D(3) or (6)(a), or a notice for the purposes of section 50D(4) or (5), despite a requirement under section 50D(7) or 50I(2) not being complied with in relation to the notification or notice.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(3)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) The Commissioner may, either generally or in a particular case, accept a notification or notice for the purposes of section 50S, despite a requirement under subsection (3) or (5) not being complied with in relation to the notification or notice.",
+     "pin": "Ord. No. 8 of 2026，新 s.50V(8)（PDF p.55）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "rec2",
+    "rec"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Commissioner 照收唔合形式要求嘅通知：CRS 同 CARF 各用邊條？",
+   "back": "CRS：s.50IA(3)（豁免 s.50D(7)／50I(2)，適用 s.50D(3)、(4)、(5)、(6)(a) 通知）。CARF：s.50V(8)（豁免 s.50V(3)／(5)，適用 s.50S 通知）。",
+   "source_id": "O4",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "FIB-011",
+   "track": "INTEG",
+   "title": "s.82C 同 s.82E 金錢罰則用 s.54 時，「year of assessment」點讀？",
+   "short": "兩制一樣：讀做「calendar year」（CRS s.82C(11)(a)…",
+   "detail": "兩制一樣：讀做「calendar year」（CRS s.82C(11)(a)；CARF s.82E(11)(a)）。罰則嘅繳付、追討同退還當稅處理（s.82C(10)／s.82E(10)）。",
+   "quotes": [
+    {
+     "text": "(11) For the purposes of subsection (10)— (a) section 54 applies in relation to a financial penalty as if a reference to “year of assessment” in that section were a reference to “calendar year”; (b) sections 77A and 79(3), (3A), (4) and (5) do not apply in relation to a financial penalty; and (c) section 79(1) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(11)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(10) For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax. (11) For the purposes of subsection (10)— (a) section 54 applies in relation to a financial penalty as if a reference to “year of assessment” in that section were a reference to “calendar year”;",
+     "pin": "Ord. No. 8 of 2026，新 s.82E(10)–(11)(a)（PDF p.96）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.82C 同 s.82E 金錢罰則用 s.54 時，「year of assessment」點讀？",
+   "back": "兩制一樣：讀做「calendar year」（CRS s.82C(11)(a)；CARF s.82E(11)(a)）。罰則嘅繳付、追討同退還當稅處理（s.82C(10)／s.82E(10)）。",
+   "source_id": "O4",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "FIB-012",
+   "track": "INTEG",
+   "title": "金錢罰則嘅意向通知同評定通知，要用咩方式發？",
+   "short": "兩制一樣：用 s.58(2) 為 s.62 評稅通知訂明嘅方式（CRS s.8…",
+   "detail": "兩制一樣：用 s.58(2) 為 s.62 評稅通知訂明嘅方式（CRS s.82C(6)；CARF s.82E(6)）。",
+   "quotes": [
+    {
+     "text": "(6) Notice of intention to make an assessment of financial penalty and notice of an assessment of financial penalty must be given in the same manner as is prescribed in section 58(2) for a notice of assessment under section 62.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(6)（PDF p.25）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Notice of intention to make an assessment of financial penalty and notice of an assessment of financial penalty must be given in the same manner as is prescribed in section 58(2) for a notice of assessment under section 62.",
+     "pin": "Ord. No. 8 of 2026，新 s.82E(6)（PDF p.95）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "金錢罰則嘅意向通知同評定通知，要用咩方式發？",
+   "back": "兩制一樣：用 s.58(2) 為 s.62 評稅通知訂明嘅方式（CRS s.82C(6)；CARF s.82E(6)）。",
+   "source_id": "O4",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
   }
  ]
 }

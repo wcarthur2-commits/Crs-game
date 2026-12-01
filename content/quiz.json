@@ -79,7 +79,8 @@
     "Q2B-1441",
     "Q2B-1442",
     "Q2B-1443",
-    "Q2B-1444"
+    "Q2B-1444",
+    "Q2B-1499"
    ]
   },
   {
@@ -45768,6 +45769,262 @@
    "updated": "2026-11-30"
   },
   {
+   "id": "Q2B-1496",
+   "track": "CRS2",
+   "title": "s.82C 金錢罰則按 s.54 處理時，條文入面嘅「year of assessment」要點讀？",
+   "short": "讀做「calendar year」（s.82C(11)(a)）",
+   "detail": "s.82C(10)：金錢罰則嘅繳付、追討同退還，s.54 同 Parts 12、13 當佢係稅咁適用，但受 s.82C(11) 調整：(a) s.54 入面「year of assessment」讀做「calendar year」；(b) s.77A 同 s.79(3)、(3A)、(4)、(5) 唔適用；(c) s.79(1) 嘅「year of assessment」亦讀做「calendar year」。",
+   "quotes": [
+    {
+     "text": "(11) For the purposes of subsection (10)— (a) section 54 applies in relation to a financial penalty as if a reference to “year of assessment” in that section were a reference to “calendar year”; (b) sections 77A and 79(3), (3A), (4) and (5) do not apply in relation to a financial penalty; and (c) section 79(1) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(11)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(10) For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(10)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "照讀「year of assessment」（4 月至翌年 3 月）",
+    "讀做「calendar year」",
+    "s.54 根本唔適用於金錢罰則"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(11)(a) 明文改讀，唔係照用課稅年度。",
+    "s.82C(11)(a)：reference to “year of assessment” 讀做 “calendar year”。",
+    "s.82C(10) 明文話 s.54 同 Parts 12、13 當罰則係稅咁適用。"
+   ],
+   "explain": "s.82C(10)：金錢罰則嘅繳付、追討同退還，s.54 同 Parts 12、13 當佢係稅咁適用，但受 s.82C(11) 調整：(a) s.54 入面「year of assessment」讀做「calendar year」；(b) s.77A 同 s.79(3)、(3A)、(4)、(5) 唔適用；(c) s.79(1) 嘅「year of assessment」亦讀做「calendar year」。\n✗ A：s.82C(11)(a) 明文改讀，唔係照用課稅年度。\n✓ B：s.82C(11)(a)：reference to “year of assessment” 讀做 “calendar year”。\n✗ C：s.82C(10) 明文話 s.54 同 Parts 12、13 當罰則係稅咁適用。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_020",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "Q2B-1497",
+   "track": "CRS2",
+   "title": "揾錯處：「IRD 打算向 RFI 評定 s.82C 金錢罰則，意向通知同評定通知用咩方式發都得，條例冇規定。」",
+   "short": "錯：要跟 s.58(2) 評稅通知嘅方式發",
+   "detail": "錯。s.82C(6)：擬評定金錢罰則嘅意向通知同評定通知，都要用 s.58(2) 為 s.62 評稅通知訂明嘅同一方式發出；條文冇講淨係用電郵或者口頭通知就得。",
+   "quotes": [
+    {
+     "text": "(6) Notice of intention to make an assessment of financial penalty and notice of an assessment of financial penalty must be given in the same manner as is prescribed in section 58(2) for a notice of assessment under section 62.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(6)（PDF p.25）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：條例冇講通知方式",
+    "錯：兩份通知都要用 s.58(2) 為 s.62 評稅通知訂明嘅方式發出",
+    "錯：只有評定通知有規定，意向通知就冇"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(6) 有明文規定方式。",
+    "s.82C(6) 原文：must be given in the same manner as is prescribed in section 58(2)。",
+    "s.82C(6) 同時涵蓋 notice of intention 同 notice of an assessment。"
+   ],
+   "explain": "錯。s.82C(6)：擬評定金錢罰則嘅意向通知同評定通知，都要用 s.58(2) 為 s.62 評稅通知訂明嘅同一方式發出；條文冇講淨係用電郵或者口頭通知就得。\n✗ A：s.82C(6) 有明文規定方式。\n✓ B：s.82C(6) 原文：must be given in the same manner as is prescribed in section 58(2)。\n✗ C：s.82C(6) 同時涵蓋 notice of intention 同 notice of an assessment。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_020",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "Q2B-1498",
+   "track": "CRS2",
+   "title": "邊條適用？一個基金停止做 RFI，但佢嘅 s.50D(4) 停止通知冇經 Commissioner 指定嘅系統發。Commissioner 照收嘅權力出自邊條？",
+   "short": "s.50IA(3)（豁免 s.50D(7)／50I(2) 要求）",
+   "detail": "s.50D(7) 要求 s.50D(3)／(6)(a) 嘅地址通知同 s.50D(4)／(5) 嘅停止／再成為 RFI 通知，用 Commissioner 指定系統嘅電子紀錄、按指明方式發出。s.50IA(3) 就俾 Commissioner 權力，一般地或個別個案照收唔符合 s.50D(7) 或 s.50I(2) 要求嘅通知。",
+   "quotes": [
+    {
+     "text": "(3) The Commissioner may, either generally or in a particular case, accept a notification for the purposes of section 50D(3) or (6)(a), or a notice for the purposes of section 50D(4) or (5), despite a requirement under section 50D(7) or 50I(2) not being complied with in relation to the notification or notice.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(3)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) A notification under subsection (3) or (6)(a), or a notice under subsection (4) or (5), must be given— (a) in the form of an electronic record that is sent by using a system designated by the Commissioner; and (b) in the manner specified by the Commissioner.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(7)（PDF p.8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rec2",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50IA(1)",
+    "s.50IA(3)",
+    "s.50D(7)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50IA(1) 係講 s.50AB 登記，唔係停止通知。",
+    "s.50IA(3) 涵蓋 s.50D(4)／(5) notice 同 s.50D(3)／(6)(a) notification。",
+    "s.50D(7) 係訂明形式嘅要求本身，唔係照收嘅權力。"
+   ],
+   "explain": "s.50D(7) 要求 s.50D(3)／(6)(a) 嘅地址通知同 s.50D(4)／(5) 嘅停止／再成為 RFI 通知，用 Commissioner 指定系統嘅電子紀錄、按指明方式發出。s.50IA(3) 就俾 Commissioner 權力，一般地或個別個案照收唔符合 s.50D(7) 或 s.50I(2) 要求嘅通知。\n✗ A：s.50IA(1) 係講 s.50AB 登記，唔係停止通知。\n✓ B：s.50IA(3) 涵蓋 s.50D(4)／(5) notice 同 s.50D(3)／(6)(a) notification。\n✗ C：s.50D(7) 係訂明形式嘅要求本身，唔係照收嘅權力。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_020",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "Q2B-1499",
+   "track": "CRS2",
+   "title": "虛構例子：「丁投資公司」2029 年已通知停止做 RFI，2030 年 5 月搬寫字樓，冇合理辯解冇通知新地址。後果係？",
+   "short": "s.80CA：第 3 級罰款＋法庭可命令補做",
+   "detail": "s.50D(6)(a)：實體發咗停止做 RFI 嘅通知之後、未發再成為 RFI 通知之前，改地址要喺 1 個月內通知 Commissioner；(b) 仲要繼續遵守 s.50D(1) 紀錄保存。s.80CA(1)：曾經係 RFI 嘅實體冇合理辯解唔遵守 s.50D(6) 即屬犯罪；(2) 定罪可罰第 3 級罰款，法庭仲可以命令佢喺指定時間內做返嗰件事。",
+   "quotes": [
+    {
+     "text": "(6) After an entity has given a notice under subsection (4) that it ceases to be a reporting financial institution but before a notice is given under subsection (5)— (a) if the entity changes its address—the entity must notify the Commissioner of its new address within 1 month after the change; and (b) the entity must ensure that the requirement under subsection (1) is complied with despite the cessation.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(6)（PDF pp.7–8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with section 50D(4) or (6) or a requirement under section 50D(12). (2) An entity that commits an offence under subsection (1) for failing to do an act is liable on conviction to a fine at level 3, and the court may order the entity to do the act within the time specified in the order.",
+     "pin": "Ord. No. 4 of 2026 s.14，新 s.80CA(1)–(2)（PDF p.18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rec2",
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "冇後果：已經唔係 RFI，s.50D 唔再適用",
+    "違反 s.50D(6)(a)，按 s.80CA 屬犯罪，定罪可罰第 3 級罰款，法庭仲可命令佢限期通知",
+    "只可以用 s.82C 金錢罰則處理"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50D(6) 正正係針對已發停止通知嘅實體。",
+    "s.50D(6)(a) 要 1 個月內通知；s.80CA(1)–(2) 訂明罪行同罰則。",
+    "s.82C(1)(a) 列明嘅失誤唔包 s.50D(6)；呢度用嘅係 s.80CA 刑事罪。"
+   ],
+   "explain": "s.50D(6)(a)：實體發咗停止做 RFI 嘅通知之後、未發再成為 RFI 通知之前，改地址要喺 1 個月內通知 Commissioner；(b) 仲要繼續遵守 s.50D(1) 紀錄保存。s.80CA(1)：曾經係 RFI 嘅實體冇合理辯解唔遵守 s.50D(6) 即屬犯罪；(2) 定罪可罰第 3 級罰款，法庭仲可以命令佢喺指定時間內做返嗰件事。\n✗ A：s.50D(6) 正正係針對已發停止通知嘅實體。\n✓ B：s.50D(6)(a) 要 1 個月內通知；s.80CA(1)–(2) 訂明罪行同罰則。\n✗ C：s.82C(1)(a) 列明嘅失誤唔包 s.50D(6)；呢度用嘅係 s.80CA 刑事罪。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_020",
+   "updated": "2026-12-01"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -69113,6 +69370,282 @@
    "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_004",
    "updated": "2026-11-30"
+  },
+  {
+   "id": "QIB-017",
+   "track": "INTEG",
+   "title": "揾錯處：「Commissioner 照收唔合形式要求嘅地址／停止通知嘅權力，只係 CRS 有（s.50IA(3)），CARF 冇對應條文。」",
+   "short": "錯：CARF 有 s.50V(8)",
+   "detail": "錯。CRS 有 s.50IA(3)；CARF 亦有對應嘅 s.50V(8)：Commissioner 可以一般地或個別個案，照收唔符合 s.50V(3)（電子紀錄形式）或 s.50V(5)（憲報指明要求）嘅 s.50S 通知。",
+   "quotes": [
+    {
+     "text": "(8) The Commissioner may, either generally or in a particular case, accept a notification or notice for the purposes of section 50S, despite a requirement under subsection (3) or (5) not being complied with in relation to the notification or notice.",
+     "pin": "Ord. No. 8 of 2026，新 s.50V(8)（PDF p.55）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) The Commissioner may, either generally or in a particular case, accept a notification for the purposes of section 50D(3) or (6)(a), or a notice for the purposes of section 50D(4) or (5), despite a requirement under section 50D(7) or 50I(2) not being complied with in relation to the notification or notice.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(3)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "rec2",
+    "rec"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：CARF 冇呢個權力",
+    "錯：CARF 嘅 s.50V(8) 都容許照收 s.50S 通知",
+    "錯：兩制都冇，要經法庭先可以豁免"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50V(8) 明文有呢個權力。",
+    "兩制平行：CRS s.50IA(3)、CARF s.50V(8)。",
+    "兩條都係 Commissioner 自己嘅權力，唔使經法庭。"
+   ],
+   "explain": "錯。CRS 有 s.50IA(3)；CARF 亦有對應嘅 s.50V(8)：Commissioner 可以一般地或個別個案，照收唔符合 s.50V(3)（電子紀錄形式）或 s.50V(5)（憲報指明要求）嘅 s.50S 通知。\n✗ A：s.50V(8) 明文有呢個權力。\n✓ B：兩制平行：CRS s.50IA(3)、CARF s.50V(8)。\n✗ C：兩條都係 Commissioner 自己嘅權力，唔使經法庭。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "QIB-018",
+   "track": "INTEG",
+   "title": "邊條適用？一位個人 HKRCASP 須被評定金錢罰則，Commissioner 認為佢即將離開香港，想唔發意向通知直接評定。",
+   "short": "s.82E(5)（CARF）",
+   "detail": "CARF s.82E(5)：個人 HKRCASP 或非法團 HKRCASP 嘅 specified person 即將離港，specified authority 可以唔發 s.82E(4)(a) 意向通知就評定。CRS 嘅 s.82C(5) 只講非法團 RFI 嘅 specified person（代 RFI 維持財務帳戶嘅人）。",
+   "quotes": [
+    {
+     "text": "(5) Despite subsection (4), if a specified authority intends to make an assessment of financial penalty in respect of an HKRCASP that is an individual (individual HKRCASP) or an HKRCASP that is an entity but not a corporation (non-corporate HKRCASP), and the authority is of the opinion that the individual HKRCASP or any person who acts for the non-corporate HKRCASP to maintain a relationship with its crypto-asset users (specified person) is about to leave Hong Kong, the authority may make an assessment in respect of the individual HKRCASP or the specified person without giving a notice under subsection (4)(a).",
+     "pin": "Ord. No. 8 of 2026，新 s.82E(5)（PDF p.95）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Despite subsection (4), if a specified authority intends to make an assessment of financial penalty in respect of a reporting financial institution that is not a corporation, and the authority is of the opinion that any person who acts for the institution to maintain financial accounts (specified person) is about to leave Hong Kong, the authority may make an assessment in respect of the specified person without giving a notice under subsection (4)(a).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(5)（PDF p.25）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen",
+    "pen2",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82C(5)",
+    "s.82E(5)",
+    "s.82E(4)(a)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(5) 係 CRS 條文，對象係非法團 RFI 嘅 specified person。",
+    "s.82E(5) 明文涵蓋 individual HKRCASP。",
+    "s.82E(4)(a) 係要發意向通知嘅一般規定，(5) 先係例外。"
+   ],
+   "explain": "CARF s.82E(5)：個人 HKRCASP 或非法團 HKRCASP 嘅 specified person 即將離港，specified authority 可以唔發 s.82E(4)(a) 意向通知就評定。CRS 嘅 s.82C(5) 只講非法團 RFI 嘅 specified person（代 RFI 維持財務帳戶嘅人）。\n✗ A：s.82C(5) 係 CRS 條文，對象係非法團 RFI 嘅 specified person。\n✓ B：s.82E(5) 明文涵蓋 individual HKRCASP。\n✗ C：s.82E(4)(a) 係要發意向通知嘅一般規定，(5) 先係例外。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "QIB-019",
+   "track": "INTEG",
+   "title": "虛構例子：「海港銀行」（RFI 兼 HKRCASP）已分別通知停止做 RFI 同停止做 HKRCASP，之後搬咗地址。佢要做咩？",
+   "short": "兩邊都要：1 個月內通知新地址＋繼續保存紀錄",
+   "detail": "兩制平行：CRS s.50D(6) 同 CARF s.50S(6) 都規定，發咗停止通知之後、未發再成為通知之前，(a) 改地址要喺 1 個月內通知 Commissioner；(b) 要繼續遵守紀錄保存要求（s.50D(1)／s.50S(1)）。實體兩樣身份都停咗，就兩邊都要做。",
+   "quotes": [
+    {
+     "text": "(6) After an entity has given a notice under subsection (4) that it ceases to be a reporting financial institution but before a notice is given under subsection (5)— (a) if the entity changes its address—the entity must notify the Commissioner of its new address within 1 month after the change; and (b) the entity must ensure that the requirement under subsection (1) is complied with despite the cessation.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(6)（PDF pp.7–8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) After an individual or entity has given a notice under subsection (4) that the individual or entity ceases to be an HKRCASP but before a notice is given under subsection (5)— (a) if the individual or entity changes the individual’s or entity’s address—the individual or entity must notify the Commissioner of the new address within 1 month after the change; and (b) the individual or entity must ensure that the requirement under subsection (1) is complied with despite the cessation.",
+     "pin": "Ord. No. 8 of 2026，新 s.50S(6)（PDF p.47）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "rec2",
+    "rec"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "紀錄同行政",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "唔使做：兩個身份都已停止",
+    "只係 CRS 要通知；CARF 停咗就冇責任",
+    "按 s.50D(6) 同 s.50S(6) 都要 1 個月內通知新地址，並繼續保存紀錄"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "s.50D(6) 同 s.50S(6) 正正針對已停止嘅實體。",
+    "CARF s.50S(6) 有同樣要求。",
+    "兩條條文 (a)(b) 內容一致。"
+   ],
+   "explain": "兩制平行：CRS s.50D(6) 同 CARF s.50S(6) 都規定，發咗停止通知之後、未發再成為通知之前，(a) 改地址要喺 1 個月內通知 Commissioner；(b) 要繼續遵守紀錄保存要求（s.50D(1)／s.50S(1)）。實體兩樣身份都停咗，就兩邊都要做。\n✗ A：s.50D(6) 同 s.50S(6) 正正針對已停止嘅實體。\n✗ B：CARF s.50S(6) 有同樣要求。\n✓ C：兩條條文 (a)(b) 內容一致。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
+  },
+  {
+   "id": "QIB-020",
+   "track": "INTEG",
+   "title": "「海港交易所」（HKRCASP 兼 RFI）已就一項 CARF 申報失誤被評定 s.82E 金錢罰則。IRD 可唔可以再就同一失誤按 s.80R 檢控？",
+   "short": "唔可以：s.82E(9)（CRS 對應 s.82C(9)）",
+   "detail": "唔可以。CARF s.82E(9)：HKRCASP 就某作為或不作為已被評定 s.82E 金錢罰則，就唔可以再就同一作為或不作為按 s.80R 被控。CRS 嘅對應係 s.82C(9)（對 s.80B）。",
+   "quotes": [
+    {
+     "text": "(9) An HKRCASP in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80R for the same act or omission.",
+     "pin": "Ord. No. 8 of 2026，新 s.82E(9)（PDF p.96）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(9) A reporting financial institution in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80B for the same act or omission.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(9)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-01",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen",
+    "pen2",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "可以：罰則同檢控可以並行",
+    "唔可以：s.82E(9) 排除就同一作為按 s.80R 檢控",
+    "可以，只要改用 CRS 嘅 s.80B 檢控"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82E(9) 明文排除。",
+    "s.82E(9) 原文：not liable to be charged with an offence under section 80R。",
+    "CARF 申報失誤係 Part 8B 責任；s.80B 係 CRS 罪行，唔係替代途徑。"
+   ],
+   "explain": "唔可以。CARF s.82E(9)：HKRCASP 就某作為或不作為已被評定 s.82E 金錢罰則，就唔可以再就同一作為或不作為按 s.80R 被控。CRS 嘅對應係 s.82C(9)（對 s.80B）。\n✗ A：s.82E(9) 明文排除。\n✓ B：s.82E(9) 原文：not liable to be charged with an offence under section 80R。\n✗ C：CARF 申報失誤係 Part 8B 責任；s.80B 係 CRS 罪行，唔係替代途徑。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_005",
+   "updated": "2026-12-01"
   }
  ]
 }
