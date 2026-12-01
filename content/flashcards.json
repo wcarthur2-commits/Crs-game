@@ -4169,6 +4169,141 @@
    "source_id": "O8",
    "batch": "integ/batch_003",
    "updated": "2026-11-29"
+  },
+  {
+   "id": "FIB-007",
+   "track": "INTEG",
+   "title": "CRS 同 CARF 嘅 change of circumstances 定義點對照？",
+   "short": "CRS（Sch 17D Pt 7 s.6(1)）：新增影響帳戶持有人／CP 身…",
+   "detail": "CRS（Sch 17D Pt 7 s.6(1)）：新增影響帳戶持有人／CP 身份嘅資料、或同身份衝突；帳戶（或合併計算嘅關聯帳戶）資料改變影響身份。CARF（Sch 17EA Pt 3 s.3(1)）：新增影響個人 user 身份嘅資料、或同身份唔一致；同 user 相關 profile 嘅資料改變影響身份。",
+   "quotes": [
+    {
+     "text": "(a) any change that results in the addition of information relevant to the status of an account holder or controlling person or otherwise conflicts with the status of such account holder or controlling person;",
+     "pin": "Ord. No. 8 of 2026，Sch 17D Pt 7 新 s.6(1)(a)（PDF p.129）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(a) any change that results in the addition of information relevant to an individual crypto- asset user’s status or otherwise inconsistent with the user’s status; (b) any change or addition of information to any profile associated with the user that affects the status of the user.",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 3 s.3(1)（PDF p.60）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "coc",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS 同 CARF 嘅 change of circumstances 定義點對照？",
+   "back": "CRS（Sch 17D Pt 7 s.6(1)）：新增影響帳戶持有人／CP 身份嘅資料、或同身份衝突；帳戶（或合併計算嘅關聯帳戶）資料改變影響身份。CARF（Sch 17EA Pt 3 s.3(1)）：新增影響個人 user 身份嘅資料、或同身份唔一致；同 user 相關 profile 嘅資料改變影響身份。",
+   "source_id": "O8",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "FIB-008",
+   "track": "INTEG",
+   "title": "CARF 入面，fiat currency 包唔包 SEMP？對 exchange transaction 有咩影響？",
+   "short": "包。s.50M(1) fiat currency (b) 包括 commerc…",
+   "detail": "包。s.50M(1) fiat currency (b) 包括 commercial bank money 同 electronic money products（包括 SEMP），所以 relevant crypto-asset 換 SEMP 屬 exchange transaction (a)。",
+   "quotes": [
+    {
+     "text": "(b) includes commercial bank money and electronic money products (including specified electronic money products);",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) fiat currency (b)（PDF p.18）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "exchange transaction (兌換交易) means— (a) an exchange between relevant crypto-assets and fiat currencies; and",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) exchange transaction (a)（PDF p.17）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rtx"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CARF 入面，fiat currency 包唔包 SEMP？對 exchange transaction 有咩影響？",
+   "back": "包。s.50M(1) fiat currency (b) 包括 commercial bank money 同 electronic money products（包括 SEMP），所以 relevant crypto-asset 換 SEMP 屬 exchange transaction (a)。",
+   "source_id": "O8",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "FIB-009",
+   "track": "INTEG",
+   "title": "信託嘅 controlling person，CARF 同 CRS 有冇分別？",
+   "short": "冇。CARF s.50M(1) 直接用 s.50A(1) 嘅定義：settlo…",
+   "detail": "冇。CARF s.50M(1) 直接用 s.50A(1) 嘅定義：settlor、trustee、protector（如有）、beneficiary 或 beneficiary 類別成員；佢哋係實體就望穿到控制嗰個實體嘅個人。",
+   "quotes": [
+    {
+     "text": "controlling person (控權人) has the meaning given by section 50A(1);",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) controlling person（PDF p.15）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) in relation to an entity that is a trust— (i) means an individual who is the settlor, trustee, protector (if any), or a beneficiary or a member of the class of beneficiaries, of the trust; or (ii) if the settlor, trustee, protector, or the beneficiary or the member of the class of beneficiaries, of the trust is another entity, means an individual who exercises control over that other entity; or",
+     "pin": "Ord. No. 22 of 2016（制定本） s.50A(1) controlling person para (b)（PDF p.14）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cp",
+    "ccp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "信託嘅 controlling person，CARF 同 CRS 有冇分別？",
+   "back": "冇。CARF s.50M(1) 直接用 s.50A(1) 嘅定義：settlor、trustee、protector（如有）、beneficiary 或 beneficiary 類別成員；佢哋係實體就望穿到控制嗰個實體嘅個人。",
+   "source_id": "O8",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
   }
  ]
 }

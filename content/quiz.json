@@ -140,7 +140,8 @@
     "Q2B-1223",
     "Q2B-1306",
     "Q2B-1319",
-    "Q2B-1324"
+    "Q2B-1324",
+    "Q2B-1494"
    ]
   },
   {
@@ -180,7 +181,8 @@
     "Q2B-1112",
     "Q2B-1206",
     "Q2B-1208",
-    "Q2B-1226"
+    "Q2B-1226",
+    "Q2B-1492"
    ]
   },
   {
@@ -45542,6 +45544,230 @@
    "updated": "2026-11-29"
   },
   {
+   "id": "Q2B-1492",
+   "track": "CRS2",
+   "title": "虛構例子：「丙基金公司」2028 年 12 月 31 日停止做 RFI，2034 年 3 月 1 日解散。解散前嘅董事使唔使按 s.50D(8) 通知 Commissioner？",
+   "short": "要：解散前 6 年內曾經係 RFI",
+   "detail": "s.50D(8)：實體解散，而喺解散前 6 年內任何時間曾經係 RFI，解散前一刻嘅每位董事（specified officer）要喺解散後 1 個月內通知 Commissioner，並確保 s.50D(1) 紀錄保存要求繼續遵守。2034-03-01 往前 6 年即 2028-03-01 起計，丙公司 2028 年 3 月至 12 月仍係 RFI，所以要。",
+   "quotes": [
+    {
+     "text": "If an entity is dissolved and, at any time during the 6 years before the dissolution, it was a reporting financial institution, every person who was a director of (or, if there was no director, every person who was a trustee of, or who was responsible for the management of) the entity immediately before the dissolution (specified officer) must— (a) give a notice of the dissolution to the Commissioner within 1 month after the dissolution; and (b) ensure that the requirement under subsection (1) is complied with despite the dissolution.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(8)（PDF p.8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "登記同紀錄",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "唔使：解散時已經唔係 RFI",
+    "要：解散前 6 年內任何時間曾經係 RFI，董事要喺解散後 1 個月內通知，並確保紀錄繼續保存",
+    "只有 IRD 發通知先要做"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文睇「解散前 6 年內任何時間」，唔係睇解散嗰刻。",
+    "符合 s.50D(8) 嘅 6 年回望測試。",
+    "s.50D(8) 係直接責任，唔使等通知。"
+   ],
+   "explain": "s.50D(8)：實體解散，而喺解散前 6 年內任何時間曾經係 RFI，解散前一刻嘅每位董事（specified officer）要喺解散後 1 個月內通知 Commissioner，並確保 s.50D(1) 紀錄保存要求繼續遵守。2034-03-01 往前 6 年即 2028-03-01 起計，丙公司 2028 年 3 月至 12 月仍係 RFI，所以要。\n✗ A：條文睇「解散前 6 年內任何時間」，唔係睇解散嗰刻。\n✓ B：符合 s.50D(8) 嘅 6 年回望測試。\n✗ C：s.50D(8) 係直接責任，唔使等通知。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_019",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "Q2B-1493",
+   "track": "CRS2",
+   "title": "揾錯處：「s.50D(8) 嘅解散通知同紀錄責任，只適用於解散嗰一刻仲係 RFI 嘅實體；之前停咗做 RFI 就唔使理。」",
+   "short": "錯：解散前 6 年內任何時間係 RFI 都適用",
+   "detail": "s.50D(8) 用「at any time during the 6 years before the dissolution, it was a reporting financial institution」做測試；就算解散時已經唔係 RFI，只要喺嗰 6 年內曾經係，specified officer 都要通知同確保紀錄保存。",
+   "quotes": [
+    {
+     "text": "If an entity is dissolved and, at any time during the 6 years before the dissolution, it was a reporting financial institution, every person who was a director of (or, if there was no director, every person who was a trustee of, or who was responsible for the management of) the entity immediately before the dissolution (specified officer) must— (a) give a notice of the dissolution to the Commissioner within 1 month after the dissolution; and (b) ensure that the requirement under subsection (1) is complied with despite the dissolution.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(8)（PDF p.8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "登記同紀錄",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "錯：測試係解散前 6 年內任何時間曾經係 RFI",
+    "錯：測試係解散前 3 年",
+    "啱：只睇解散嗰刻"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "條文原文「at any time during the 6 years before the dissolution」。",
+    "條文寫 6 年，唔係 3 年。",
+    "條文唔係只睇解散嗰刻。"
+   ],
+   "explain": "s.50D(8) 用「at any time during the 6 years before the dissolution, it was a reporting financial institution」做測試；就算解散時已經唔係 RFI，只要喺嗰 6 年內曾經係，specified officer 都要通知同確保紀錄保存。\n✓ A：條文原文「at any time during the 6 years before the dissolution」。\n✗ B：條文寫 6 年，唔係 3 年。\n✗ C：條文唔係只睇解散嗰刻。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_019",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "Q2B-1494",
+   "track": "CRS2",
+   "title": "虛構例子：「海港銀行」一個信託帳戶嘅受託人係「丁信託有限公司」（一間專業受託人公司）。按 s.50A(1) controlling person para (b)，受託人方面嘅 CP 係邊個？",
+   "short": "控制丁信託有限公司嘅個人（para (b)(ii)）",
+   "detail": "s.50A(1) controlling person para (b)(i) 列出信託嘅 settlor、trustee、protector（如有）、beneficiary；(b)(ii)：如果其中任何一個係另一實體，CP 係對嗰個實體行使控制嘅個人。受託人係公司，所以要望穿到控制丁信託有限公司嘅個人。",
+   "quotes": [
+    {
+     "text": "(b) in relation to an entity that is a trust— (i) means an individual who is the settlor, trustee, protector (if any), or a beneficiary or a member of the class of beneficiaries, of the trust; or (ii) if the settlor, trustee, protector, or the beneficiary or the member of the class of beneficiaries, of the trust is another entity, means an individual who exercises control over that other entity; or",
+     "pin": "Ord. No. 22 of 2016（制定本） s.50A(1) controlling person para (b)（PDF p.14）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "丁信託有限公司本身",
+    "對丁信託有限公司行使控制嘅個人",
+    "受託人係公司就唔使識別受託人方面嘅 CP"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CP 係 individual，唔係實體。",
+    "(b)(ii) 要求望穿到控制該實體嘅個人。",
+    "(b)(i) 明文包括 trustee；係實體就用 (b)(ii)。"
+   ],
+   "explain": "s.50A(1) controlling person para (b)(i) 列出信託嘅 settlor、trustee、protector（如有）、beneficiary；(b)(ii)：如果其中任何一個係另一實體，CP 係對嗰個實體行使控制嘅個人。受託人係公司，所以要望穿到控制丁信託有限公司嘅個人。\n✗ A：CP 係 individual，唔係實體。\n✓ B：(b)(ii) 要求望穿到控制該實體嘅個人。\n✗ C：(b)(i) 明文包括 trustee；係實體就用 (b)(ii)。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 22 of 2016 制定本嘅定義（之後可能經修訂，未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_019",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "Q2B-1495",
+   "track": "CRS2",
+   "title": "邊條適用？「海港銀行」有個客戶係一個唔叫 trust、但同 trust 相似嘅外地法律安排。邊條講點識別佢嘅 controlling person？",
+   "short": "s.50A(1) controlling person para (c)",
+   "detail": "s.50A(1) controlling person para (c)：同 trust 相等或相似、但唔叫 trust 嘅法律安排，CP 係喺該安排入面處於同 settlor、trustee、protector（如有）或 beneficiary 相似位置嘅個人；(c)(ii) 再處理相似位置係實體嘅情況。",
+   "quotes": [
+    {
+     "text": "(c) in relation to an entity that is a legal arrangement equivalent or similar to a trust but not in the name of a trust— (i) means an individual who, in relation to the legal arrangement, is in a position similar to the settlor, trustee, protector (if any), or a beneficiary or a member of the class of beneficiaries, of a trust; or",
+     "pin": "Ord. No. 22 of 2016（制定本） s.50A(1) controlling person para (c)（PDF p.14）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 1,
+   "format": "邊條適用？",
+   "options": [
+    "s.50A(1) controlling person para (a)",
+    "s.50A(1) controlling person para (b)",
+    "s.50A(1) controlling person para (c)"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "(a) 係一般實體，而且受 (b)、(c) 規限。",
+    "(b) 只適用於 trust。",
+    "(c) 專門處理同 trust 相似但唔叫 trust 嘅法律安排。"
+   ],
+   "explain": "s.50A(1) controlling person para (c)：同 trust 相等或相似、但唔叫 trust 嘅法律安排，CP 係喺該安排入面處於同 settlor、trustee、protector（如有）或 beneficiary 相似位置嘅個人；(c)(ii) 再處理相似位置係實體嘅情況。\n✗ A：(a) 係一般實體，而且受 (b)、(c) 規限。\n✗ B：(b) 只適用於 trust。\n✓ C：(c) 專門處理同 trust 相似但唔叫 trust 嘅法律安排。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 22 of 2016 制定本嘅定義（之後可能經修訂，未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_019",
+   "updated": "2026-11-30"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -68598,6 +68824,295 @@
    "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_003",
    "updated": "2026-11-29"
+  },
+  {
+   "id": "QIB-013",
+   "track": "INTEG",
+   "title": "虛構例子：「海港交易所」（HKRCASP 兼 RFI）有個 entity user 係一個信託（唔係 active entity、唔係 excluded person），信託嘅 settlor 係「甲有限公司」。CARF 盡職審查要識別邊個做 controlling person？",
+   "short": "CARF 借用 CRS s.50A(1)：睇控制甲公司嘅個人",
+   "detail": "CARF s.50P(1)(a)(i)(B) 要求就非 active entity、非 excluded person 嘅 entity user 識別 controlling person；s.50M(1) 話 controlling person 「has the meaning given by section 50A(1)」，即係同 CRS 一樣。s.50A(1) para (b)(ii)：settlor 係另一實體時，CP 係對嗰個實體行使控制嘅個人——所以要睇邊個個人控制甲公司。",
+   "quotes": [
+    {
+     "text": "(B) for an entity crypto-asset user that is an entity other than an active entity and an excluded person—the controlling person of the user;",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50P(1)(a)(i)(B)（PDF p.36）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "controlling person (控權人) has the meaning given by section 50A(1);",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) controlling person（PDF p.15）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) in relation to an entity that is a trust— (i) means an individual who is the settlor, trustee, protector (if any), or a beneficiary or a member of the class of beneficiaries, of the trust; or (ii) if the settlor, trustee, protector, or the beneficiary or the member of the class of beneficiaries, of the trust is another entity, means an individual who exercises control over that other entity; or",
+     "pin": "Ord. No. 22 of 2016（制定本） s.50A(1) controlling person para (b)（PDF p.14）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp",
+    "ccp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "甲有限公司本身就係 controlling person",
+    "對甲有限公司行使控制嘅個人（s.50A(1) para (b)(ii)，經 s.50M(1) 適用於 CARF）",
+    "CARF 有自己一套 CP 定義，信託只需要識別 trustee"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CP 一定係個人（individual）；settlor 係實體就要再望穿。",
+    "CARF 冇另立定義，直接用 CRS s.50A(1)。",
+    "s.50M(1) 冇另立定義；s.50A(1)(b)(i) 包括 settlor、trustee、protector、beneficiary。"
+   ],
+   "explain": "CARF s.50P(1)(a)(i)(B) 要求就非 active entity、非 excluded person 嘅 entity user 識別 controlling person；s.50M(1) 話 controlling person 「has the meaning given by section 50A(1)」，即係同 CRS 一樣。s.50A(1) para (b)(ii)：settlor 係另一實體時，CP 係對嗰個實體行使控制嘅個人——所以要睇邊個個人控制甲公司。\n✗ A：CP 一定係個人（individual）；settlor 係實體就要再望穿。\n✓ B：CARF 冇另立定義，直接用 CRS s.50A(1)。\n✗ C：s.50M(1) 冇另立定義；s.50A(1)(b)(i) 包括 settlor、trustee、protector、beneficiary。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。 s.50A(1) 引自 Ord. No. 22 of 2016 制定本嘅定義（之後可能經修訂，未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "QIB-014",
+   "track": "INTEG",
+   "title": "揾錯處：「AML/KYC 程序修訂後拎到嘅新資料，CRS 明文要求用嚟判斷有冇 change of circumstances；CARF 就冇相應條文，HKRCASP 唔使理。」錯喺邊？",
+   "short": "錯：Sch 17EA Pt 3 s.3(2) 一樣要判斷",
+   "detail": "CRS：Sch 17D Pt 7 新 s.6(2) 要求用 AML/KYC 修訂後取得嘅額外資料判斷有冇 change of circumstances。CARF：Sch 17EA Pt 3 s.3(2) 亦要求 HKRCASP 判斷透過 AML/KYC 程序或其他監管責任重新收集文件所得嘅新資料，係咪構成 change of circumstances。兩制都有。",
+   "quotes": [
+    {
+     "text": "If there is any amendment to the applicable AML/KYC procedures, the additional information obtained under such amended AML/KYC procedures must be used to determine whether there has been a change of circumstances in relation to the identity and reportable status of account holders or controlling persons",
+     "pin": "Ord. No. 8 of 2026，Sch 17D Pt 7 新 s.6(2)（PDF p.130）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The HKRCASP must determine whether new information obtained with respect to the individual crypto-asset user’s profile by way of re-documentation undertaken in accordance with AML/KYC procedures or other regulatory obligations includes new information that constitutes a change of circumstances.",
+     "pin": "Ord. No. 8 of 2026 s.4，Sch 17EA Pt 3 s.3(2)（PDF p.60）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "coc",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "錯：CARF Sch 17EA Pt 3 s.3(2) 一樣要求 HKRCASP 判斷 re-documentation 新資料係咪構成 change of circumstances",
+    "錯：兩制都冇呢個要求，只係 OECD 良好做法",
+    "啱：CARF 只要求客戶主動通知"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "兩制都有明文條文。",
+    "CRS 係 Sch 17D Pt 7 s.6(2)，CARF 係 Sch 17EA Pt 3 s.3(2)，都係法例。",
+    "條文冇話只靠客戶通知；HKRCASP 要自己判斷。"
+   ],
+   "explain": "CRS：Sch 17D Pt 7 新 s.6(2) 要求用 AML/KYC 修訂後取得嘅額外資料判斷有冇 change of circumstances。CARF：Sch 17EA Pt 3 s.3(2) 亦要求 HKRCASP 判斷透過 AML/KYC 程序或其他監管責任重新收集文件所得嘅新資料，係咪構成 change of circumstances。兩制都有。\n✓ A：兩制都有明文條文。\n✗ B：CRS 係 Sch 17D Pt 7 s.6(2)，CARF 係 Sch 17EA Pt 3 s.3(2)，都係法例。\n✗ C：條文冇話只靠客戶通知；HKRCASP 要自己判斷。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "QIB-015",
+   "track": "INTEG",
+   "title": "虛構例子：「海港錢包」（HKRCASP 兼 RFI）嘅客戶將 BTC 換成平台上嘅港元 SEMP 餘額（符合 specified electronic money product 條件）。喺 CARF 下屬邊類交易？",
+   "short": "BTC↔SEMP 屬 exchange transaction (a)",
+   "detail": "CARF：s.50M(1) fiat currency 定義 (b) 包括 specified electronic money products，所以 BTC 換 SEMP 屬 exchange transaction (a)「relevant crypto-assets and fiat currencies」之間嘅兌換；SEMP 本身唔係 relevant crypto-asset。（CRS 方面 SEMP 帳戶點處理，可以對照 QIB-010。）",
+   "quotes": [
+    {
+     "text": "exchange transaction (兌換交易) means— (a) an exchange between relevant crypto-assets and fiat currencies; and",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) exchange transaction (a)（PDF p.17）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) includes commercial bank money and electronic money products (including specified electronic money products);",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) fiat currency (b)（PDF p.18）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "relevant crypto-asset (相關加密資產) means a crypto-asset that is not— (a) a central bank digital currency; (b) a specified electronic money product;",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) relevant crypto-asset（PDF p.23）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rtx",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "兩種 relevant crypto-asset 之間嘅兌換（exchange transaction (b)）",
+    "Relevant crypto-asset 同 fiat currency 之間嘅兌換（exchange transaction (a)），因為 fiat currency 包括 SEMP",
+    "唔係 relevant transaction，因為 SEMP 唔係法定貨幣"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "SEMP 被 relevant crypto-asset 定義 (b) 排除，所以唔係 crypto 對 crypto。",
+    "fiat currency 定義 (b) 明文包括 SEMP。",
+    "fiat currency 定義 (b) 包括 electronic money products（包括 SEMP）。"
+   ],
+   "explain": "CARF：s.50M(1) fiat currency 定義 (b) 包括 specified electronic money products，所以 BTC 換 SEMP 屬 exchange transaction (a)「relevant crypto-assets and fiat currencies」之間嘅兌換；SEMP 本身唔係 relevant crypto-asset。（CRS 方面 SEMP 帳戶點處理，可以對照 QIB-010。）\n✗ A：SEMP 被 relevant crypto-asset 定義 (b) 排除，所以唔係 crypto 對 crypto。\n✓ B：fiat currency 定義 (b) 明文包括 SEMP。\n✗ C：fiat currency 定義 (b) 包括 electronic money products（包括 SEMP）。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
+  },
+  {
+   "id": "QIB-016",
+   "track": "INTEG",
+   "title": "邊條適用？「海港交易所」（HKRCASP）嘅 entity user「乙有限公司」係一間股票喺認可證券市場經常買賣嘅上市公司嘅 related entity。CARF 使唔使識別乙公司嘅 controlling person？",
+   "short": "excluded person (b)＋s.50P(1)(a)(i)(B)",
+   "detail": "s.50P(1)(a)(i)(B) 只要求就「entity other than an active entity and an excluded person」識別 controlling person。s.50M(1) excluded person (b) 包括上市實體嘅 related entity。所以乙公司係 excluded person，唔使識別佢嘅 CP。",
+   "quotes": [
+    {
+     "text": "(B) for an entity crypto-asset user that is an entity other than an active entity and an excluded person—the controlling person of the user;",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50P(1)(a)(i)(B)（PDF p.36）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "excluded person (豁除人士) means— (a) an entity the stock of which is regularly traded on one or more established securities markets; (b) an entity that is a related entity of an entity described in paragraph (a);",
+     "pin": "Ord. No. 8 of 2026 s.3，新 s.50M(1) excluded person (a)–(b)（PDF p.17）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-11-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "excl",
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50P(1)(a)(i)(B) ＋ excluded person (b)：唔使識別 CP",
+    "CRS s.50A(1) controlling person para (a)：一定要識別",
+    "s.50M(1) excluded person (a)：只有上市公司本身先豁除，related entity 都要識別"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "乙係 excluded person，條文只要求非 excluded person 嘅 entity user 識別 CP。",
+    "s.50A(1) 只係 CP 嘅定義，唔決定邊啲 entity user 要識別 CP。",
+    "(b) 明文涵蓋 (a) 類實體嘅 related entity。"
+   ],
+   "explain": "s.50P(1)(a)(i)(B) 只要求就「entity other than an active entity and an excluded person」識別 controlling person。s.50M(1) excluded person (b) 包括上市實體嘅 related entity。所以乙公司係 excluded person，唔使識別佢嘅 CP。\n✓ A：乙係 excluded person，條文只要求非 excluded person 嘅 entity user 識別 CP。\n✗ B：s.50A(1) 只係 CP 嘅定義，唔決定邊啲 entity user 要識別 CP。\n✗ C：(b) 明文涵蓋 (a) 類實體嘅 related entity。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_004",
+   "updated": "2026-11-30"
   }
  ]
 }
