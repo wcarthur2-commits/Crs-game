@@ -14431,6 +14431,155 @@
    "baseline": false
   },
   {
+   "date": "2026-12-02",
+   "item_id": "QCB-411",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-412",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-413",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-414",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-415",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-416",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-417",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-418",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-419",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QCB-420",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-30",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-31",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-32",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-030",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-031",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-032",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-30",
+   "file": "flashcards.json",
+   "change": "removed",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-31",
+   "file": "flashcards.json",
+   "change": "removed",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FCB-32",
+   "file": "flashcards.json",
+   "change": "removed",
+   "baseline": false
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -14992,6 +15141,21 @@
    "batch": "carf/batch_017",
    "counts": {
     "quiz": 49
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "batch-carf-018",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CARF 新增 10 題、3 張卡：OECD CARF FAQ（2026 年 12 月版）新增 Section II Q4（多位 Crypto-Asset User 各報全數）、Section III Q3（CBI/RBI 同 self-cert 合理性）、Section IV Q10（tokenised deposits）；全部 UNVERIFIED（IRD 仍連去 2025 年 12 月版）",
+   "note": "CARF 新增 10 題、3 張卡：OECD CARF FAQ（2026 年 12 月版）新增 Section II Q4（多位 Crypto-Asset User 各報全數）、Section III Q3（CBI/RBI 同 self-cert 合理性）、Section IV Q10（tokenised deposits）；全部 UNVERIFIED（IRD 仍連去 2025 年 12 月版）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "carf/batch_018",
+   "counts": {
+    "quiz": 10,
+    "flashcards": 3
    }
   },
   {

@@ -3924,6 +3924,108 @@
    "updated": "2026-11-27"
   },
   {
+   "id": "FCB-030",
+   "track": "CARF",
+   "title": "同一客戶關係有多位 Crypto-Asset User，Section II(A)(3) 資料點點歸屬？",
+   "short": "每位都歸屬全部資料",
+   "detail": "每位 Crypto-Asset User 都歸屬全部資料，唔使分攤（OECD CARF FAQ Section II Q4，2026 年 12 月版；香港採用情況 UNVERIFIED）。",
+   "quotes": [
+    {
+     "text": "Under these circumstances, each Crypto-Asset User is attributed the entirety of the information reportable under Section II(A)(3).",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q4，p.3",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "element_ids": [
+    "crep"
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "IRD 嘅 CARF 專頁（https://www.ird.gov.hk/eng/tax/dta_carf.htm，2026-12-02 查閱）仍然連去 2025 年 12 月版 OECD CARF FAQ （faqs-crypto-asset-reporting-framework(dec2025).pdf）；IRD 未確認香港採用 2026 年 12 月版新增或更新嘅 FAQ（OECD 原文本身已逐字核實）。",
+   "minutes": 0.5,
+   "front": "同一客戶關係有多位 Crypto-Asset User，Section II(A)(3) 資料點點歸屬？",
+   "back": "每位 Crypto-Asset User 都歸屬全部資料，唔使分攤（OECD CARF FAQ Section II Q4，2026 年 12 月版；香港採用情況 UNVERIFIED）。",
+   "source_id": "CARFFAQ26",
+   "batch": "carf/batch_018",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "FCB-031",
+   "track": "CARF",
+   "title": "Tokenised deposit 喺咩情況下唔屬 Crypto-Asset？",
+   "short": "存款申索＋永遠係帳戶結餘",
+   "detail": "Account Holder 嘅權益係存款申索，而且永遠記錄為 Depository Account 結餘嘅一部分，兩個條件都符合（OECD CARF FAQ Section IV Q10；香港採用情況 UNVERIFIED）。",
+   "quotes": [
+    {
+     "text": "Such tokens do not constitute a Crypto-Asset under those provisions where the Account Holder’s entitlement is: a) a deposit claim arising under its account relationship with a Depository Institution; and b) always recorded as part of the account balance of a Depository Account maintained with a Depository Institution.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q10，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "element_ids": [
+    "rca"
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "IRD 嘅 CARF 專頁（https://www.ird.gov.hk/eng/tax/dta_carf.htm，2026-12-02 查閱）仍然連去 2025 年 12 月版 OECD CARF FAQ （faqs-crypto-asset-reporting-framework(dec2025).pdf）；IRD 未確認香港採用 2026 年 12 月版新增或更新嘅 FAQ（OECD 原文本身已逐字核實）。",
+   "minutes": 0.5,
+   "front": "Tokenised deposit 喺咩情況下唔屬 Crypto-Asset？",
+   "back": "Account Holder 嘅權益係存款申索，而且永遠記錄為 Depository Account 結餘嘅一部分，兩個條件都符合（OECD CARF FAQ Section IV Q10；香港採用情況 UNVERIFIED）。",
+   "source_id": "CARFFAQ26",
+   "batch": "carf/batch_018",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "FCB-032",
+   "track": "CARF",
+   "title": "評估 self-cert 合理性，可唔可以考慮 OECD 公布嘅高風險 CBI/RBI 資料？",
+   "short": "可以：用嚟判斷 reason to know",
+   "detail": "可以，適當用嚟判斷有冇 reason to know self-cert 不正確或不可靠（OECD CARF FAQ Section III Q3；香港採用情況 UNVERIFIED）。",
+   "quotes": [
+    {
+     "text": "to take into account the OECD-published information on potentially high-risk CBI/RBI schemes in making the determination of whether they have a reason to know that a self-certification obtained from an Individual Crypto-Asset User or Controlling Person is incorrect or unreliable.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section III Q3，p.4",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "element_ids": [
+    "csc"
+   ],
+   "status": "UNVERIFIED",
+   "unverified_reason": "IRD 嘅 CARF 專頁（https://www.ird.gov.hk/eng/tax/dta_carf.htm，2026-12-02 查閱）仍然連去 2025 年 12 月版 OECD CARF FAQ （faqs-crypto-asset-reporting-framework(dec2025).pdf）；IRD 未確認香港採用 2026 年 12 月版新增或更新嘅 FAQ（OECD 原文本身已逐字核實）。",
+   "minutes": 0.5,
+   "front": "評估 self-cert 合理性，可唔可以考慮 OECD 公布嘅高風險 CBI/RBI 資料？",
+   "back": "可以，適當用嚟判斷有冇 reason to know self-cert 不正確或不可靠（OECD CARF FAQ Section III Q3；香港採用情況 UNVERIFIED）。",
+   "source_id": "CARFFAQ26",
+   "batch": "carf/batch_018",
+   "updated": "2026-12-02"
+  },
+  {
    "id": "FIB-001",
    "track": "INTEG",
    "title": "IRD 有咩工具幫實體自己判斷係咪 RFI？",

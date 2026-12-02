@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "content_version": "2026.12.02-2",
- "generated_at": "2026-12-02T08:46:41-05:00",
+ "content_version": "2026.12.02-4",
+ "generated_at": "2026-12-02T09:03:55-05:00",
  "last_checked": "2026-12-02T08:46:40-05:00",
  "last_checked_note": "2026-12-02 每日檢查：已重新抓取 IRD 頁面（dta_carf／dta_aeoi／guidance／FAQ／ordinance 頁無變）、OECD CARF／CRS FAQ（兩份均顯示 Last updated December 2026）同 OECD CARF commitments 名單（Last update 2 December 2026）。新增 5 張卡 N-2026-12-02-01 至 05。IRD 頁面同 OECD MCAA 簽署名單無新項目；HKICPA 仍係 TaxB 36。",
  "tracks": {
