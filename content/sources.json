@@ -218,7 +218,7 @@
   },
   "CRSFAQ": {
    "id": "CRSFAQ",
-   "title": "OECD CRS-related FAQs（Dec 2025）",
+   "title": "OECD CRS-related FAQs（2026-12 更新版；原有引文未變）",
    "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
    "kind": "oecd",
    "lang": "en",
@@ -278,6 +278,21 @@
    "lang": "en",
    "accessed": null,
    "link_check": null,
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-26"
+  },
+  "CARFFAQ26": {
+   "id": "CARFFAQ26",
+   "title": "OECD CARF FAQs（2026-12 更新版，OECD 原頁）",
+   "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "kind": "oecd",
+   "lang": "en",
+   "accessed": "2026-11-26",
+   "link_check": {
+    "http": 200,
+    "checked": "2026-11-26 23:02 EST"
+   },
    "status": "verified",
    "unverified_reason": null,
    "updated": "2026-11-26"

@@ -4443,6 +4443,146 @@
    "source_id": "O4",
    "batch": "integ/batch_005",
    "updated": "2026-12-01"
+  },
+  {
+   "id": "FIB-013",
+   "track": "INTEG",
+   "title": "Commissioner 照收唔合要求嘅申報表：CRS 同 CARF 各用邊條？",
+   "short": "CRS：s.50IA(2)（s.50C 申報表，豁免 s.50C(4)／50I…",
+   "detail": "CRS：s.50IA(2)（s.50C 申報表，豁免 s.50C(4)／50I(2)）。CARF：s.50V(7)（s.50Q(1) 申報表，豁免 s.50V(2)／(5)）。",
+   "quotes": [
+    {
+     "text": "(2) The Commissioner may, either generally or in a particular case, accept a return for the purposes of section 50C, despite a requirement under section 50C(4) or 50I(2) not being complied with in relation to the return.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(2)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) The Commissioner may, either generally or in a particular case, accept a return for the purposes of section 50Q(1) despite a requirement under subsection (2) or (5) not being complied with in relation to the return.",
+     "pin": "Ord. No. 8 of 2026，新 s.50V(7)（PDF p.55）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "ret"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Commissioner 照收唔合要求嘅申報表：CRS 同 CARF 各用邊條？",
+   "back": "CRS：s.50IA(2)（s.50C 申報表，豁免 s.50C(4)／50I(2)）。CARF：s.50V(7)（s.50Q(1) 申報表，豁免 s.50V(2)／(5)）。",
+   "source_id": "O4",
+   "batch": "integ/batch_006",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "FIB-014",
+   "track": "INTEG",
+   "title": "Commissioner 指明照收條件嘅法律性質（CRS 同 CARF）",
+   "short": "兩制一樣：唔係附屬法例。CRS s.50IA(5)（就 s.50IA(4) 指…",
+   "detail": "兩制一樣：唔係附屬法例。CRS s.50IA(5)（就 s.50IA(4) 指明）；CARF s.50V(10)（就 s.50V(9) 指明及 s.50V(5) 通知）。",
+   "quotes": [
+    {
+     "text": "(4) The Commissioner may, by a means that the Commissioner considers appropriate, specify the circumstances or conditions in or under which— (a) a registration may be accepted under subsection (1); or (b) a return, notification or notice may be accepted under subsection (2) or (3). (5) A specification under subsection (4) is not subsidiary legislation.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(4)–(5)（PDF pp.11–12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(9) The Commissioner may, by a means that the Commissioner considers appropriate, specify the circumstances or conditions in or on which— (a) a registration may be accepted under subsection (6); or (b) a return, notification or notice may be accepted under subsection (7) or (8). (10) A notice under subsection (5) and a specification under subsection (9) are not subsidiary legislation.",
+     "pin": "Ord. No. 8 of 2026，新 s.50V(9)–(10)（PDF p.55）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "ret",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Commissioner 指明照收條件嘅法律性質（CRS 同 CARF）",
+   "back": "兩制一樣：唔係附屬法例。CRS s.50IA(5)（就 s.50IA(4) 指明）；CARF s.50V(10)（就 s.50V(9) 指明及 s.50V(5) 通知）。",
+   "source_id": "O4",
+   "batch": "integ/batch_006",
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "FIB-015",
+   "track": "INTEG",
+   "title": "發現申報錯誤唔通知：CRS 同 CARF 罰款點計？",
+   "short": "兩制：第 3 級罰款或 $1,000 × 數目，取較高者。CRS s.80B(…",
+   "detail": "兩制：第 3 級罰款或 $1,000 × 數目，取較高者。CRS s.80B(7B) 按財務帳戶數；CARF s.80R(12) 按加密資產用戶及其控權人數目。",
+   "quotes": [
+    {
+     "text": "(7A) A reporting financial institution commits an offence if the institution, after furnishing a return in purported compliance with section 50C(1), or otherwise providing any information, or making any statement, that relates to the institution’s obligations under Part 8A— (a) discovers that the return, information or statement is misleading, false or inaccurate; and (b) without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time. (7B) A reporting financial institution that commits an offence under subsection (7A) is liable on conviction to— (a) a fine at level 3; or (b) a fine of $1,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher.",
+     "pin": "Ord. No. 4 of 2026 s.12，新 s.80B(7A)–(7B)（PDF pp.15–16）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(11) An HKRCASP commits an offence if the HKRCASP, after furnishing a return in purported compliance with section 50Q(1), or otherwise providing any information, or making any statement, that relates to the HKRCASP’s obligations under Part 8B— (a) discovers that the return, information or statement is misleading, false or inaccurate; and (b) without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time. (12) An HKRCASP that commits an offence under subsection (11) is liable on conviction to— (a) a fine at level 3; or (b) a fine of $1,000 multiplied by the number of the crypto-asset users and the controlling persons of the users who are the subjects of the offence, whichever is the higher.",
+     "pin": "Ord. No. 8 of 2026，新 s.80R(11)–(12)（PDF p.83）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen",
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "發現申報錯誤唔通知：CRS 同 CARF 罰款點計？",
+   "back": "兩制：第 3 級罰款或 $1,000 × 數目，取較高者。CRS s.80B(7B) 按財務帳戶數；CARF s.80R(12) 按加密資產用戶及其控權人數目。",
+   "source_id": "O4",
+   "batch": "integ/batch_006",
+   "updated": "2026-12-02"
   }
  ]
 }

@@ -3,6 +3,166 @@
  "order": "newest first; prepend new cards",
  "items": [
   {
+   "id": "N-2026-12-02-01",
+   "track": "CARF",
+   "date": "2026-12-02",
+   "title": "OECD CARF FAQ（2026年12月更新）：tokenised deposits 唔係 Crypto-Asset",
+   "short": "新 FAQ 講明銀行用 token 記錄存款權益",
+   "detail": "新 FAQ 講明銀行用 token 記錄存款權益，點樣先唔算 Crypto-Asset。FAQ 原文（Section IV 第 10 條）：如果持有人嘅權利係存款申索，而且永遠計入該存款帳戶結餘，就唔係 Crypto-Asset；兩個條件缺一，就要按完整 Crypto-Asset 定義評估。OECD 頁面顯示「Last updated December 2026」，2026-12-02 抓取到，確切發佈日期 UNVERIFIED。香港《稅務條例》新增 s.50M(1)「CARF publications」包括呢份 FAQ（原文：「updated in December 2025, and as further updated from time to time」），s.50Y 要求按最符合 CARF publications 嘅方式適用同解釋；不過 IRD CARF 頁仍然連去 2025 年 12 月版 FAQ，IRD 有冇確認採用 2026 年 12 月版、以及法律效果點樣，UNVERIFIED。呢張卡唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "Such tokens do not constitute a Crypto-Asset under those provisions where the Account Holder’s entitlement is: a) a deposit claim arising under its account relationship with a Depository Institution; and b) always recorded as part of the account balance of a Depository Account maintained with a Depository Institution. Where the above conditions are not met, the tokens must be assessed under the full Crypto-Asset definition.",
+     "pin": null,
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "status": "planned",
+   "verification": "UNVERIFIED",
+   "unverified_reason": "OECD 原文已核實；但香港法例下 2026 年 12 月更新版 FAQ 係咪適用、IRD 有冇確認，未核實；OECD 確切發佈日期亦未核實",
+   "element_ids": [
+    "rca"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "N-2026-12-02-02",
+   "track": "CRS2",
+   "date": "2026-12-02",
+   "title": "OECD CRS FAQ（2026年12月更新）：新增第 15 條 tokenised deposits",
+   "short": "amended CRS 同樣有新 FAQ",
+   "detail": "amended CRS 同樣有新 FAQ：銀行用 token 記錄存款帳戶權益，符合兩個條件就唔係 Crypto-Asset。FAQ 原文（第 15 條，標題「Tokenised deposits (amended CRS)」）同 CARF FAQ 第 10 條一致：持有人權利係存款申索，而且永遠計入存款帳戶結餘；條件唔符就要按完整定義評估。OECD 頁面顯示「Last updated December 2026」，2026-12-02 抓取到，確切發佈日期 UNVERIFIED。香港《稅務條例》s.50L(4)「CRS publications」（Ord. No. 8 of 2026 第 22 條加入 (e) 段，隨 amended CRS 由 2028-01-01 起生效）包括 CRS-related FAQ（原文：「updated in December 2025, and as further updated from time to time」）；IRD 有冇確認採用 2026 年 12 月版同法律效果，UNVERIFIED。呢張卡唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "Such tokens do not constitute a Crypto-Asset under those provisions where the Account Holder’s entitlement is: a) a deposit claim arising under its account relationship with a Depository Institution; and b) always recorded as part of the account balance of a Depository Account maintained with a Depository Institution. Where the above conditions are not met, the tokens must be assessed under the full Crypto-Asset definition.",
+     "pin": null,
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "status": "planned",
+   "verification": "UNVERIFIED",
+   "unverified_reason": "OECD 原文已核實；但香港法例下 2026 年 12 月更新版 FAQ 係咪適用、IRD 有冇確認，未核實；OECD 確切發佈日期亦未核實",
+   "element_ids": [
+    "dfp"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "N-2026-12-02-03",
+   "track": "CARF",
+   "date": "2026-12-02",
+   "title": "OECD CARF FAQ（2026年12月更新）：同一客戶關係有多過一個 Crypto-Asset User",
+   "short": "同一客戶關係有多個 Crypto-Asset User 時",
+   "detail": "同一客戶關係有多個 Crypto-Asset User 時，每個 User 都被歸屬全部申報資料。新 FAQ（Section II 第 4 條）：如果 RCASP 就同一個客戶關係識別到多過一個個人或實體做 Crypto-Asset User，每個 User 都被歸屬 Section II(A)(3) 規定嘅全部資料，即係每人都報全數，唔係分攤。OECD 頁面顯示「Last updated December 2026」，確切發佈日期 UNVERIFIED。香港《稅務條例》新增 s.50M(1)「CARF publications」包括呢份 FAQ（原文：「updated in December 2025, and as further updated from time to time」），s.50Y 要求按最符合 CARF publications 嘅方式適用同解釋；不過 IRD CARF 頁仍然連去 2025 年 12 月版 FAQ，IRD 有冇確認採用 2026 年 12 月版、以及法律效果點樣，UNVERIFIED。呢張卡唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "Under these circumstances, each Crypto-Asset User is attributed the entirety of the information reportable under Section II(A)(3).",
+     "pin": null,
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "status": "planned",
+   "verification": "UNVERIFIED",
+   "unverified_reason": "OECD 原文已核實；但香港法例下 2026 年 12 月更新版 FAQ 係咪適用、IRD 有冇確認，未核實；OECD 確切發佈日期亦未核實",
+   "element_ids": [
+    "crep"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "N-2026-12-02-04",
+   "track": "CARF",
+   "date": "2026-12-02",
+   "title": "OECD CARF FAQ（2026年12月更新）：高風險 CBI/RBI 計劃同 self-cert 合理性",
+   "short": "RCASP 確認 self-cert 合理性時",
+   "detail": "RCASP 確認 self-cert 合理性時，可以參考 OECD 公佈嘅高風險 CBI/RBI 計劃資料。新 FAQ（Section III 第 3 條）答「Yes」：RCASP 可以考慮 OECD 公佈嘅潛在高風險 CBI/RBI（投資入籍／居留）計劃資料，判斷有冇理由知悉個人 Crypto-Asset User 或 Controlling Person 嘅 self-cert 不正確或不可靠；問題提到係參照 CRS Commentary on Section VII 第 3bis 段對 RFI 嘅做法。OECD 頁面顯示「Last updated December 2026」，確切發佈日期 UNVERIFIED。香港《稅務條例》新增 s.50M(1)「CARF publications」包括呢份 FAQ（原文：「updated in December 2025, and as further updated from time to time」），s.50Y 要求按最符合 CARF publications 嘅方式適用同解釋；不過 IRD CARF 頁仍然連去 2025 年 12 月版 FAQ，IRD 有冇確認採用 2026 年 12 月版、以及法律效果點樣，UNVERIFIED。呢張卡唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "to take into account the OECD-published information on potentially high-risk CBI/RBI schemes in making the determination of whether they have a reason to know that a self-certification obtained from an Individual Crypto-Asset User or Controlling Person is incorrect or unreliable.",
+     "pin": null,
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "status": "planned",
+   "verification": "UNVERIFIED",
+   "unverified_reason": "OECD 原文已核實；但香港法例下 2026 年 12 月更新版 FAQ 係咪適用、IRD 有冇確認，未核實；OECD 確切發佈日期亦未核實",
+   "element_ids": [
+    "csc"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-02"
+  },
+  {
+   "id": "N-2026-12-02-05",
+   "track": "CARF",
+   "date": "2026-12-02",
+   "title": "OECD CARF commitments 名單更新（2026-12-02）：越南加入 2028 組，香港仍喺 2028 組",
+   "short": "OECD 名單頁顯示「Last update: 2 December 2026…",
+   "detail": "OECD 名單頁顯示「Last update: 2 December 2026」，2028 組由 27 個變 28 個，越南由「未承諾」轉入 2028 組。同 2026-09-14 版比較：未承諾剩 El Salvador、Georgia、India 三個；2027 組 46 個、2029 組 4 個冇變；香港仍然列喺 2028 組。呢個係 OECD 承諾名單，唔等於簽 MCAA：香港仍然唔喺 OECD CARF MCAA 簽署名單（2026-10-30 版）。唔改香港法例。",
+   "quotes": [
+    {
+     "text": "Jurisdictions undertaking first exchanges by 2028 (28) Australia, Bahamas, Bahrain, Barbados, Belize, Bermuda, British Virgin Islands, Canada, Costa Rica, Cyprus*, Gibraltar, Hong Kong (China), Israel, Kenya, Malaysia, Mauritius, Mongolia, Nigeria, Panama, Philippines, Saint Vincent and the Grenadines, Seychelles, Singapore, Switzerland, Thailand, Türkiye, United Arab Emirates, Viet Nam.",
+     "pin": null,
+     "source_id": "OECDC",
+     "url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+     "lang": "en",
+     "accessed": "2026-12-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECDC"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+   "status": "planned",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "mcaa"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-02"
+  },
+  {
    "id": "N-2026-11-26-01",
    "track": "CARF",
    "date": "2026-11-26",

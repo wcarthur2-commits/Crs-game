@@ -14303,6 +14303,134 @@
    "baseline": true
   },
   {
+   "date": "2026-12-02",
+   "item_id": "Q2B-1500",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "Q2B-1501",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "Q2B-1502",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "Q2B-1503",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QIB-021",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QIB-022",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QIB-023",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "QIB-024",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FIB-013",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FIB-014",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "FIB-015",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "N-2026-12-02-01",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "N-2026-12-02-02",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "N-2026-12-02-03",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "N-2026-12-02-04",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "N-2026-12-02-05",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -14597,6 +14725,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_020",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "batch-crs2-021",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-02）：s.50IA(2)、(4)–(5)、s.80B(7A)–(7B)、s.80CB 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-02）：s.50IA(2)、(4)–(5)、s.80B(7A)–(7B)、s.80CB 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_021",
    "counts": {
     "quiz": 4
    }
@@ -14921,6 +15063,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_005",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-02",
+   "item_id": "batch-integ-006",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-02）：Ord 8 第 8 條生效、照收申報表、發現錯誤罰款計法、解散後罪行 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-02）：Ord 8 第 8 條生效、照收申報表、發現錯誤罰款計法、解散後罪行 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_006",
    "counts": {
     "quiz": 4,
     "flashcards": 3
