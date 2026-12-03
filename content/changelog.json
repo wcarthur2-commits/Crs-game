@@ -14580,6 +14580,127 @@
    "baseline": false
   },
   {
+   "date": "2026-12-03",
+   "item_id": "Q2B-1505",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "Q2B-1506",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "Q2B-1507",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "Q2B-1508",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "QIB-025",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "QIB-026",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "QIB-027",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "QIB-028",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "FIB-016",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "FIB-017",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "FIB-018",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "Q2B-1506",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "quotes"
+   ],
+   "note": "更新：引文",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "QIB-026",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "quotes"
+   ],
+   "note": "更新：引文",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "FIB-017",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "quotes"
+   ],
+   "note": "更新：引文",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -14888,6 +15009,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_021",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "batch-crs2-022",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-03）：s.82C(8)、s.82DA(6)–(7)、s.80CB(4) 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-03）：s.82C(8)、s.82DA(6)–(7)、s.80CB(4) 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_022",
    "counts": {
     "quiz": 4
    }
@@ -15242,6 +15377,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_006",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "item_id": "batch-integ-007",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-03）：非法團實體代理人、officer 過身、officer 唔重複檢控、s.82DA 來源 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-03）：非法團實體代理人、officer 過身、officer 唔重複檢控、s.82DA 來源 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_007",
    "counts": {
     "quiz": 4,
     "flashcards": 3

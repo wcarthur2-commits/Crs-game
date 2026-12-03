@@ -4685,6 +4685,145 @@
    "source_id": "O4",
    "batch": "integ/batch_006",
    "updated": "2026-12-02"
+  },
+  {
+   "id": "FIB-016",
+   "track": "INTEG",
+   "title": "非法團報告實體：金錢罰則條文套落邊個人身上？",
+   "short": "CRS s.82C(8)：代 RFI 維持財務帳戶嘅人。CARF s.82E(…",
+   "detail": "CRS s.82C(8)：代 RFI 維持財務帳戶嘅人。CARF s.82E(8)：代非法團 HKRCASP 維持同加密資產用戶關係嘅人。",
+   "quotes": [
+    {
+     "text": "(8) In relation to a reporting financial institution that is not a corporation, this section applies to a person who acts for the institution to maintain financial accounts as if the references to a reporting financial institution were references to that person.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(8)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-03",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) In relation to a non-corporate HKRCASP, this section applies to a person who acts for the non-corporate HKRCASP to maintain a relationship with its crypto-asset users as if the references to an HKRCASP were references to that person.",
+     "pin": "Ord. No. 8 of 2026，新 s.82E(8)（PDF p.96）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-03",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen",
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "非法團報告實體：金錢罰則條文套落邊個人身上？",
+   "back": "CRS s.82C(8)：代 RFI 維持財務帳戶嘅人。CARF s.82E(8)：代非法團 HKRCASP 維持同加密資產用戶關係嘅人。",
+   "source_id": "O4",
+   "batch": "integ/batch_007",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "FIB-017",
+   "track": "INTEG",
+   "title": "解散實體 officer 已過身：金錢罰則點評定？",
+   "short": "CRS s.82DA(6)／CARF s.82G(6)：向遺囑執行人評定，罰則…",
+   "detail": "CRS s.82DA(6)／CARF s.82G(6)：向遺囑執行人評定，罰則作為遺產債項追討。",
+   "quotes": [
+    {
+     "text": "(6) If an individual officer is liable to have an assessment of financial penalty made in respect of him or her and the individual officer has died, the assessment may be made in respect of his or her executor, and the financial penalty is to be recovered as a debt due from and payable out of his or her estate.",
+     "pin": "Ord. No. 8 of 2026，s.34(3)，Ord. No. 4 新 s.82DA(6)（PDF p.143）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-03",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) If an individual officer is liable to have an assessment of financial penalty made in respect of him or her and the individual officer has died, the assessment may be made in respect of his or her executor, and the financial penalty is to be recovered as a debt due from and payable out of his or her estate.",
+     "pin": "Ord. No. 8 of 2026，新 s.82G(6)（PDF p.101）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-03",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "解散實體 officer 已過身：金錢罰則點評定？",
+   "back": "CRS s.82DA(6)／CARF s.82G(6)：向遺囑執行人評定，罰則作為遺產債項追討。",
+   "source_id": "O8",
+   "batch": "integ/batch_007",
+   "updated": "2026-12-03"
+  },
+  {
+   "id": "FIB-018",
+   "track": "INTEG",
+   "title": "officer 已被評定金錢罰則，可唔可以再被檢控？",
+   "short": "唔可以就同一作為或不作為再被控：CRS s.82DA(7) 排除 s.80CB…",
+   "detail": "唔可以就同一作為或不作為再被控：CRS s.82DA(7) 排除 s.80CB；CARF s.82G(7) 排除 s.80U。",
+   "quotes": [
+    {
+     "text": "(7) A specified officer, or a designated officer, in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80CB for the same act or omission.",
+     "pin": "Ord. No. 8 of 2026，s.34(3)，Ord. No. 4 新 s.82DA(7)（PDF p.143）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-03",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) A specified officer, or a designated officer, in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80U for the same act or omission.",
+     "pin": "Ord. No. 8 of 2026，新 s.82G(7)（PDF p.101）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-03",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "officer 已被評定金錢罰則，可唔可以再被檢控？",
+   "back": "唔可以就同一作為或不作為再被控：CRS s.82DA(7) 排除 s.80CB；CARF s.82G(7) 排除 s.80U。",
+   "source_id": "O8",
+   "batch": "integ/batch_007",
+   "updated": "2026-12-03"
   }
  ]
 }
