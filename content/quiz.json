@@ -948,7 +948,7 @@
   {
    "id": "QF-13",
    "track": "CARF",
-   "title": "HKRCASP 改地址要幾時通知？",
+   "title": "HKRCASP 更改地址之後，通知嘅時限係幾耐？",
    "short": "1 個月內",
    "detail": "s.50S(3)。",
    "quotes": [],
@@ -962,7 +962,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
+   "updated": "2026-12-04",
    "set": "quickfire",
    "topic": null,
    "difficulty": 1,
@@ -1104,7 +1104,7 @@
   {
    "id": "QF-18",
    "track": "CARF",
-   "title": "唔服 s.82E 評定，上訴去邊？",
+   "title": "如果唔服 s.82E 金錢罰則嘅評定，應該向邊個機構上訴？",
    "short": "Board of Review（1 個月內）",
    "detail": "s.82F(1)。",
    "quotes": [],
@@ -1118,7 +1118,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
+   "updated": "2026-12-04",
    "set": "quickfire",
    "topic": null,
    "difficulty": 1,
@@ -4361,7 +4361,7 @@
   {
    "id": "B-062",
    "track": "CARF",
-   "title": "s.82E 金錢罰則嘅上限係？",
+   "title": "Section 82E 金錢罰則嘅金額上限係咩？",
    "short": "唔可以超過如果被 s.80R 定罪要付嘅罰款",
    "detail": "而且只可以喺未就相同事實提出檢控嘅情況下使用。",
    "quotes": [
@@ -4386,7 +4386,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
+   "updated": "2026-12-04",
    "set": "bank",
    "topic": "罰則同執法",
    "framework_label": "CARF",
@@ -4541,7 +4541,7 @@
   {
    "id": "B-066",
    "track": "CARF",
-   "title": "唔服 s.82E 評定，點上訴？",
+   "title": "如果唔服 s.82E 金錢罰則嘅評定，應該點樣提出上訴？",
    "short": "向 Board of Review 上訴",
    "detail": "金錢罰則按稅款方式追收（s.82E(10)）。",
    "quotes": [
@@ -4566,7 +4566,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
+   "updated": "2026-12-04",
    "set": "bank",
    "topic": "罰則同執法",
    "framework_label": "CARF",
@@ -8224,7 +8224,7 @@
   {
    "id": "IQ-07",
    "track": "INTEG",
-   "title": "以多種貨幣計價嘅穩定幣，報邊度？",
+   "title": "以多種貨幣計價嘅穩定幣，應該喺邊個框架下申報？",
    "short": "CARF",
    "detail": "LegCo Brief fn 22。",
    "quotes": [
@@ -8250,7 +8250,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "定義同範圍",
    "difficulty": 2,
@@ -9324,7 +9324,7 @@
   {
    "id": "IQ-32",
    "track": "INTEG",
-   "title": "s.50P 要保存咩盡職審查紀錄？",
+   "title": "s.50P 要求保存咩盡職審查紀錄？",
    "short": "所依賴嘅證據同所採取步驟嘅紀錄",
    "detail": "s.50P(1)(a)(iii)。",
    "quotes": [
@@ -9350,7 +9350,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "盡職審查",
    "difficulty": 2,
@@ -10111,7 +10111,7 @@
   {
    "id": "IQ-50",
    "track": "INTEG",
-   "title": "無合理辯解唔遵從 s.50S(12) 查詢通知？",
+   "title": "如果無合理辯解而唔遵從 s.50S(12) 查詢通知，會有咩後果？",
    "short": "屬罪行",
    "detail": "s.80R(1)(b)。",
    "quotes": [
@@ -10137,7 +10137,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10155,7 +10155,7 @@
   {
    "id": "IQ-51",
    "track": "INTEG",
-   "title": "阻撓評稅主任行使 s.51BB(2) 權力？",
+   "title": "阻撓評稅主任行使 s.51BB(2) 嘅權力，法律上點處理？",
    "short": "屬罪行",
    "detail": "s.80R(1)(d)。",
    "quotes": [
@@ -10181,7 +10181,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10288,7 +10288,7 @@
   {
    "id": "IQ-54",
    "track": "INTEG",
-   "title": "交咗報表先發現資料唔準確，要做咩？",
+   "title": "喺提交報表之後先發現報表資料唔準確，要做咩？",
    "short": "合理時間內通知局長",
    "detail": "s.80R(11)：唔通知屬罪行。",
    "quotes": [
@@ -10314,7 +10314,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10375,7 +10375,7 @@
   {
    "id": "IQ-56",
    "track": "INTEG",
-   "title": "報表資料喺要項上唔正確或唔完整（無合理辯解）？",
+   "title": "如果報表資料喺要項上唔正確或唔完整，而且無合理辯解，法律上點處理？",
    "short": "屬罪行（s.80R(7)）",
    "detail": "罰則見 s.80R(8)。",
    "quotes": [
@@ -10401,7 +10401,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10549,7 +10549,7 @@
   {
    "id": "IQ-60",
    "track": "INTEG",
-   "title": "定罪之後，法庭仲可以點？",
+   "title": "定罪之後，法庭仲可以作出咩命令？",
    "short": "命令 HKRCASP 喺指定時間內做返未做嘅事",
    "detail": "s.80R(3)。",
    "quotes": [
@@ -10575,7 +10575,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10593,7 +10593,7 @@
   {
    "id": "IQ-61",
    "track": "INTEG",
-   "title": "唔遵從法庭命令？",
+   "title": "如果唔遵從法庭根據 s.80R 作出嘅命令，會有咩後果？",
    "short": "屬罪行，第 4 級罰款",
    "detail": "s.80R(6)。",
    "quotes": [
@@ -10618,7 +10618,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10636,7 +10636,7 @@
   {
    "id": "IQ-62",
    "track": "INTEG",
-   "title": "冇登記（s.50O(1)）定罪後仍然未改正？",
+   "title": "冇按 s.50O(1) 登記，被定罪後仍然未改正，持續罰款係點計？",
    "short": "每日再罰 $500",
    "detail": "s.80R(4)。",
    "quotes": [
@@ -10662,7 +10662,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10724,7 +10724,7 @@
   {
    "id": "IQ-64",
    "track": "INTEG",
-   "title": "評定金錢罰則前，申述期最少幾耐？",
+   "title": "喺評定 s.82E 金錢罰則之前，申述期最少要有幾耐？",
    "short": "通知發出後唔少於 21 日",
    "detail": "s.82E(4)(a)(iii)。",
    "quotes": [
@@ -10750,7 +10750,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10768,7 +10768,7 @@
   {
    "id": "IQ-65",
    "track": "INTEG",
-   "title": "s.82E 金錢罰則嘅上限？",
+   "title": "s.82E 金錢罰則嘅金額上限係點樣訂明？",
    "short": "唔超過 s.80R 定罪時嘅罰款",
    "detail": "s.82E(1)。",
    "quotes": [
@@ -10793,7 +10793,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10854,7 +10854,7 @@
   {
    "id": "IQ-67",
    "track": "INTEG",
-   "title": "唔服金錢罰則評定，向邊度上訴？",
+   "title": "唔服金錢罰則嘅評定時，應該向邊個機構上訴？",
    "short": "稅務上訴委員會（Board of Review）",
    "detail": "評定通知後 1 個月內（s.82F(1)）。",
    "quotes": [
@@ -10880,7 +10880,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -10898,7 +10898,7 @@
   {
    "id": "IQ-68",
    "track": "INTEG",
-   "title": "上訴通知要附咩？",
+   "title": "就金錢罰則評定提出上訴時，上訴通知要附上咩文件？",
    "short": "評定通知、上訴理由、意向通知同申述副本",
    "detail": "s.82F(2)(a)–(d)。",
    "quotes": [
@@ -10924,7 +10924,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 3,
@@ -11030,7 +11030,7 @@
   {
    "id": "IQ-71",
    "track": "INTEG",
-   "title": "CARF 報表要用咩形式？",
+   "title": "CARF 報表要以咩形式提交？",
    "short": "電子紀錄，按局長指明格式編排所需資料",
    "detail": "s.50V(2)(a)。",
    "quotes": [
@@ -11056,7 +11056,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "申報資料",
    "difficulty": 1,
@@ -11074,7 +11074,7 @@
   {
    "id": "IQ-72",
    "track": "INTEG",
-   "title": "CARF 報表幾時發出？",
+   "title": "按 IRD 簡報，CARF 報表幾時發出？",
    "short": "每年 1 月，由 2028 年開始",
    "detail": "IRD 簡報 slide p.25。",
    "quotes": [
@@ -11100,7 +11100,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "生效同時間表",
    "difficulty": 1,
@@ -11338,7 +11338,7 @@
   {
    "id": "IQ-78",
    "track": "INTEG",
-   "title": "Amended CRS 新增報咩資料（例子）？",
+   "title": "Amended CRS 新增要報嘅資料有咩例子？",
    "short": "有冇取得有效 self-cert",
    "detail": "IRD 簡報 slide p.55。",
    "quotes": [
@@ -11364,7 +11364,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "申報資料",
    "difficulty": 1,
@@ -11426,7 +11426,7 @@
   {
    "id": "IQ-80",
    "track": "INTEG",
-   "title": "CARF 公平市值點斷定？",
+   "title": "CARF 申報時，公平市值（fair market value）要點樣斷定？",
    "short": "以單一法定貨幣、一貫合理方式估值",
    "detail": "s.50R(6)：數據一致性。",
    "quotes": [
@@ -11452,7 +11452,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "申報資料",
    "difficulty": 2,
@@ -11470,7 +11470,7 @@
   {
    "id": "IQ-81",
    "track": "INTEG",
-   "title": "CARF 報表通常報邊段期間？",
+   "title": "CARF 報表通常報告邊一段期間嘅資料？",
    "short": "通知發出年度嘅上一個公曆年",
    "detail": "或者局長認為適當嘅其他期間（s.50Q(2)）。",
    "quotes": [
@@ -11495,7 +11495,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "申報資料",
    "difficulty": 1,
@@ -11687,7 +11687,7 @@
   {
    "id": "IQ-86",
    "track": "INTEG",
-   "title": "CARF 條文應點解讀？",
+   "title": "CARF 條文（s.50Y）應該點樣解讀？",
    "short": "最能確保同 CARF 刊物一致嘅方式",
    "detail": "s.50Y。",
    "quotes": [
@@ -11713,7 +11713,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "定義同範圍",
    "difficulty": 2,
@@ -11731,7 +11731,7 @@
   {
    "id": "IQ-87",
    "track": "INTEG",
-   "title": "OECD 期望各地有咩合規策略？",
+   "title": "OECD 期望各個稅區採用咩合規策略？",
    "short": "相稱、以風險為本嘅全面策略",
    "detail": "CARF Commentary on Section V ¶3。",
    "quotes": [
@@ -11757,7 +11757,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -11951,7 +11951,7 @@
   {
    "id": "IQ-92",
    "track": "INTEG",
-   "title": "OECD 期望罰則框架涵蓋咩？",
+   "title": "OECD 期望各個稅區嘅罰則框架涵蓋咩？",
    "short": "唔遵從程序，同唔回應當局要求",
    "detail": "¶19。",
    "quotes": [
@@ -11977,7 +11977,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -11995,7 +11995,7 @@
   {
    "id": "IQ-93",
    "track": "INTEG",
-   "title": "OECD 要求防止咩做法？",
+   "title": "OECD 要求稅區要防止咩做法？",
    "short": "意圖規避盡職審查同申報嘅做法",
    "detail": "¶21。",
    "quotes": [
@@ -12021,7 +12021,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -12039,7 +12039,7 @@
   {
    "id": "IQ-94",
    "track": "INTEG",
-   "title": "客戶喺 CARF self-cert 作虛假陳述？",
+   "title": "客戶喺 CARF self-cert 作出虛假陳述，法律上點處理？",
    "short": "可屬罪行（s.80(2ZD)），第 3 級罰款",
    "detail": "CRS 對應 s.80(2E)。",
    "quotes": [
@@ -12066,7 +12066,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "罰則同執法",
    "difficulty": 2,
@@ -12185,7 +12185,7 @@
   {
    "id": "IQ-97",
    "track": "INTEG",
-   "title": "每月合規委員會報告係咪法定要求？",
+   "title": "「每月合規委員會報告」係咪法定要求？",
    "short": "唔係；法定係登記、盡職審查、申報、紀錄",
    "detail": "委員會報告屬管治良好做法（G2）。",
    "quotes": [
@@ -12211,7 +12211,7 @@
    ],
    "status": "UNVERIFIED",
    "unverified_reason": "G2：培訓／委員會／監控測試屬良好做法，唔係法定要求",
-   "updated": "2026-11-27",
+   "updated": "2026-12-04",
    "set": "integ",
    "topic": "申報資料",
    "difficulty": 2,
@@ -13819,9 +13819,9 @@
   {
    "id": "Q2B-028",
    "track": "CRS2",
-   "title": "一間公司冇任何自然人透過擁有權控制，但有一位自然人透過股東協議實際控制。佢係咩 CP？",
+   "title": "一間公司（法人）冇任何自然人透過擁有權控制，但有一位自然人透過股東協議實際控制公司。呢位自然人屬於邊種控權人（CP，Controlling Person）類別？（呢題問 CP，唔係 EIH。）",
    "short": "Control through other means",
-   "detail": "XML 代碼 CRS802。",
+   "detail": "XML 代碼：CtrlgPersonType CRS802 = CP of legal person – other means。",
    "quotes": [
     {
      "text": "where no natural person(s) exercises control through ownership interests, the Controlling Person(s) of the Entity will be the natural person(s) who exercises control of the Entity through other means",
@@ -13877,10 +13877,10 @@
     "SMO 只係最後一層。",
     "透過其他方式控制都係 CP。"
    ],
-   "explain": "XML 代碼 CRS802。\n✓ A：Consolidated CRS Commentary on Section VIII ¶133：擁有權搵唔到，就睇其他方式控制嘅自然人。\n✗ B：SMO 只係最後一層。\n✗ C：透過其他方式控制都係 CP。",
+   "explain": "XML 代碼：CtrlgPersonType CRS802 = CP of legal person – other means。\n✓ A：Consolidated CRS Commentary on Section VIII ¶133：擁有權搵唔到，就睇其他方式控制嘅自然人。\n✗ B：SMO 只係最後一層。\n✗ C：透過其他方式控制都係 CP。",
    "source_id": "S4",
    "batch": "crs2/batch_001",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-029",
@@ -14304,7 +14304,7 @@
   {
    "id": "Q2B-037",
    "track": "CRS2",
-   "title": "Amended CRS XML：passive NFE 公司嘅 CP 係透過持股控制。CtrlgPersonType 填乜？",
+   "title": "Amended CRS XML：passive NFE 係公司，佢嘅控權人（CP，Controlling Person）係透過持股（擁有權）控制。呢位 CP 嘅 CtrlgPersonType 應填邊個代碼？（呢題問 CP 角色代碼 CRS8xx，唔係 EIH。）",
    "short": "CRS801",
    "detail": null,
    "quotes": [
@@ -14355,12 +14355,12 @@
    "explain": "✗ A：CRS101 係 AcctHolderType，唔係 CP 角色。\n✓ B：UG v4.0：「CRS801 = CP of legal person – ownership」。\n✗ C：CRS803 係 senior managing official。\n✗ D：CRS806 係信託 protector。",
    "source_id": "S12",
    "batch": "crs2/batch_001",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-038",
    "track": "CRS2",
-   "title": "Pre-existing 帳戶喺過渡期內 CP 角色唔喺電子資料，XML CtrlgPersonType 可以填乜？",
+   "title": "舊有（pre-existing）帳戶喺過渡期內，控權人（CP）嘅角色唔喺 RFI 嘅電子可搜尋資料入面。XML 嘅 CtrlgPersonType（CP 類型）可以填邊個值？",
    "short": "CRS800",
    "detail": "要配合 s.50G(3) 嘅過渡條件先可以唔報。",
    "quotes": [
@@ -14421,7 +14421,7 @@
    "explain": "要配合 s.50G(3) 嘅過渡條件先可以唔報。\n✗ A：CRS803 係 SMO，唔可以亂填。\n✓ B：UG v4.0：CRS800 係過渡用嘅「not reported」值。\n✗ C：Schema 提供 CRS800 呢個值。",
    "source_id": "S12",
    "batch": "crs2/batch_001",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-039",
@@ -14539,9 +14539,9 @@
   {
    "id": "Q2B-041",
    "track": "CRS2",
-   "title": "2028 年起，投資實體係信託（legal arrangement），佢嘅 equity interest holder 要額外報咩？",
+   "title": "2028 年起，投資實體（FI）本身係信託或其他法律安排時，要為佢嘅 equity interest holder（EIH，權益持有人）額外申報咩？（呢題問 EIH，唔係 controlling person。）",
    "short": "Equity interest holder 嘅角色",
-   "detail": "XML 用 EquityInterestType（CRS401–CRS410）。",
+   "detail": "XML 用 EquityInterestType（CRS401–CRS410）：CRS401–CRS405 係信託嘅 settlor／trustee／protector／beneficiary／other；CRS406–CRS410 係唔係信託嘅法律安排嘅 settlor／trustee／protector／beneficiary／other 等同人士。",
    "quotes": [
     {
      "text": "for an equity interest held in an investment entity that is a legal arrangement—the role by virtue of which the reportable person is an equity interest holder",
@@ -14586,7 +14586,7 @@
    "options": [
     "佢嘅持有成本",
     "佢有冇投票權",
-    "佢成為 equity interest holder 嘅角色"
+    "佢憑咩角色成為 equity interest holder（例如 settlor、受益人）"
    ],
    "answer": 2,
    "option_explains": [
@@ -14594,10 +14594,10 @@
     "唔係新增項目。",
     "新 s.50F(2)(ga)。"
    ],
-   "explain": "XML 用 EquityInterestType（CRS401–CRS410）。\n✗ A：唔係申報項目。\n✗ B：唔係新增項目。\n✓ C：新 s.50F(2)(ga)。",
+   "explain": "XML 用 EquityInterestType（CRS401–CRS410）：CRS401–CRS405 係信託嘅 settlor／trustee／protector／beneficiary／other；CRS406–CRS410 係唔係信託嘅法律安排嘅 settlor／trustee／protector／beneficiary／other 等同人士。\n✗ A：唔係申報項目。\n✗ B：唔係新增項目。\n✓ C：新 s.50F(2)(ga)。",
    "source_id": "O8",
    "batch": "crs2/batch_001",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-101",
@@ -14787,7 +14787,7 @@
   {
    "id": "Q2B-104",
    "track": "CRS2",
-   "title": "增資帳戶完成增資之後應該點？",
+   "title": "增資帳戶完成增資之後，帳戶應該點處理？",
    "short": "結束或轉做公司名下帳戶",
    "detail": "轉為公司名下之後，就按一般實體帳戶處理。",
    "quotes": [
@@ -14830,7 +14830,7 @@
    "explain": "轉為公司名下之後，就按一般實體帳戶處理。\n✗ A：唔符合 (iii)。\n✓ B：s.5(e)(iii)。\n✗ C：唔符合 (iii)。",
    "source_id": "O8",
    "batch": "crs2/batch_002",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-105",
@@ -16758,7 +16758,7 @@
   {
    "id": "Q2B-138",
    "track": "CRS2",
-   "title": "帳戶年中結束。報表要報咩？",
+   "title": "帳戶喺報告期中途結束，報表要報咩？",
    "short": "報已結束，唔使報結餘",
    "detail": null,
    "quotes": [
@@ -16809,7 +16809,7 @@
    "explain": "✓ A：OECD Commentary on Section I ¶14。\n✗ B：OECD 講明唔使報結餘，但要報已結束。\n✗ C：要報已結束。",
    "source_id": "OECD",
    "batch": "crs2/batch_002",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-139",
@@ -19063,7 +19063,7 @@
   {
    "id": "Q2B-236",
    "track": "CRS2",
-   "title": "上訴通知要附咩文件？",
+   "title": "就金錢罰則評定提出上訴時，上訴通知要附上咩文件？",
    "short": "評定通知、理由、擬評定通知、申述",
    "detail": null,
    "quotes": [
@@ -19106,7 +19106,7 @@
    "explain": "✓ A：Ord 4 新 s.82D(2)。\n✗ B：要附多份文件。\n✗ C：唔需要。",
    "source_id": "O4",
    "batch": "crs2/batch_003",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-237",
@@ -19159,7 +19159,7 @@
   {
    "id": "Q2B-238",
    "track": "CRS2",
-   "title": "上訴時 RFI 可以爭議咩？",
+   "title": "就金錢罰則評定提出上訴時，RFI 可以爭議咩？",
    "short": "責任、超上限、過重",
    "detail": null,
    "quotes": [
@@ -19202,7 +19202,7 @@
    "explain": "✗ A：唔係。\n✓ B：Ord 4 新 s.82D(4)。\n✗ C：金額都可以爭議。",
    "source_id": "O4",
    "batch": "crs2/batch_003",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-239",
@@ -23047,9 +23047,9 @@
   {
    "id": "Q2B-503",
    "track": "CRS2",
-   "title": "一個唔係信託嘅法律安排。RFI 點識別 CP？",
+   "title": "一個法律安排唔係信託（例如 foundation 或 fiducie），而且係 passive NFE。RFI 點識別佢嘅控權人（CP）？（呢題問 CP，唔係 EIH。）",
    "short": "相等或類似位置嘅人",
-   "detail": "XML 用 CRS809–CRS813（legal arrangement – other）。",
+   "detail": "XML 用 CtrlgPersonType CRS809–CRS813（CP of legal arrangement – other：settlor／trustee／protector／beneficiary／other 嘅等同人士）。",
    "quotes": [
     {
      "text": "Reporting Financial Institutions should identify and report persons in equivalent or similar positions, as those required to be identified and reported for trusts",
@@ -23104,17 +23104,17 @@
     "要識別。",
     "Consolidated CRS ¶135。"
    ],
-   "explain": "XML 用 CRS809–CRS813（legal arrangement – other）。\n✗ A：OECD 要求按類似信託處理。\n✗ B：要識別。\n✓ C：Consolidated CRS ¶135。",
+   "explain": "XML 用 CtrlgPersonType CRS809–CRS813（CP of legal arrangement – other：settlor／trustee／protector／beneficiary／other 嘅等同人士）。\n✗ A：OECD 要求按類似信託處理。\n✗ B：要識別。\n✓ C：Consolidated CRS ¶135。",
    "source_id": "S4",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-505",
    "track": "CRS2",
-   "title": "信託（passive NFE）嘅 settlor 係 reportable person。XML CtrlgPersonType 填乜？",
+   "title": "信託係 passive NFE，其 settlor（委託人）係 reportable person。呢位 settlor 屬 CP（控權人）角色，XML 嘅 CtrlgPersonType 應填邊個代碼？（呢題問 CP，唔係 EIH。）",
    "short": "CRS804",
-   "detail": "信託係 passive NFE → CP 代碼；信託係 FI → EquityInterestType 代碼。",
+   "detail": "信託係 passive NFE → 用 CP 代碼（CtrlgPersonType CRS8xx）；信託本身係 FI → 用 EIH 代碼（EquityInterestType CRS4xx）。",
    "quotes": [
     {
      "text": "CRS804 = CP of legal arrangement – trust – settlor",
@@ -23156,18 +23156,18 @@
    "answer": 0,
    "option_explains": [
     "UG v4.0：CRS804 = CP of legal arrangement – trust – settlor。",
-    "CRS401 係 FI 信託嘅 equity interest holder（settlor）。",
-    "CRS801 係法人 ownership。"
+    "CRS401 = EIH of legal arrangement – trust – settlor，係 FI 信託嘅 equity interest holder（EIH）settlor 代碼，唔係 CP 代碼。",
+    "CRS801 = CP of legal person – ownership，係法人（公司）透過擁有權控制，唔適用於信託。"
    ],
-   "explain": "信託係 passive NFE → CP 代碼；信託係 FI → EquityInterestType 代碼。\n✓ A：UG v4.0：CRS804 = CP of legal arrangement – trust – settlor。\n✗ B：CRS401 係 FI 信託嘅 equity interest holder（settlor）。\n✗ C：CRS801 係法人 ownership。",
+   "explain": "信託係 passive NFE → 用 CP 代碼（CtrlgPersonType CRS8xx）；信託本身係 FI → 用 EIH 代碼（EquityInterestType CRS4xx）。\n✓ A：UG v4.0：CRS804 = CP of legal arrangement – trust – settlor。\n✗ B：CRS401 = EIH of legal arrangement – trust – settlor，係 FI 信託嘅 equity interest holder（EIH）settlor 代碼，唔係 CP 代碼。\n✗ C：CRS801 = CP of legal person – ownership，係法人（公司）透過擁有權控制，唔適用於信託。",
    "source_id": "S12",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-506",
    "track": "CRS2",
-   "title": "信託係 investment entity（FI），受益人係 reportable person。報表用咩代碼表示佢嘅角色？",
+   "title": "信託本身係 investment entity（FI），其受益人係 reportable person。要報呢位受益人作為 EIH（equity interest holder，權益持有人）嘅角色，用邊個元素同代碼？（呢題問 EIH，唔係 CP。）",
    "short": "CRS404",
    "detail": null,
    "quotes": [
@@ -23232,19 +23232,19 @@
    ],
    "answer": 2,
    "option_explains": [
-    "CRS807 用於 passive NFE 信託嘅 CP。",
+    "CRS807 = CP of legal arrangement – trust – beneficiary，係 passive NFE 信託嘅控權人（CP）代碼，唔係 FI 信託嘅 EIH 代碼。",
     "2028 年起要報（過渡規則除外）。",
     "UG v4.0：CRS404 = EIH of legal arrangement – trust – beneficiary；新 s.50F(2)(ga)。"
    ],
-   "explain": "✗ A：CRS807 用於 passive NFE 信託嘅 CP。\n✗ B：2028 年起要報（過渡規則除外）。\n✓ C：UG v4.0：CRS404 = EIH of legal arrangement – trust – beneficiary；新 s.50F(2)(ga)。",
+   "explain": "✗ A：CRS807 = CP of legal arrangement – trust – beneficiary，係 passive NFE 信託嘅控權人（CP）代碼，唔係 FI 信託嘅 EIH 代碼。\n✗ B：2028 年起要報（過渡規則除外）。\n✓ C：UG v4.0：CRS404 = EIH of legal arrangement – trust – beneficiary；新 s.50F(2)(ga)。",
    "source_id": "S12",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-507",
    "track": "CRS2",
-   "title": "信託（FI）嘅 equity interest 由邊啲人持有？",
+   "title": "信託本身係 FI 時，邊啲人屬於信託嘅 equity interest holder（EIH，權益持有人）？",
    "short": "Settlor、受益人、最終控制人",
    "detail": "同一規則亦適用於類似信託嘅法律安排或屬 FI 嘅基金會。",
    "quotes": [
@@ -23301,7 +23301,7 @@
    "explain": "同一規則亦適用於類似信託嘅法律安排或屬 FI 嘅基金會。\n✗ A：唔係。\n✓ B：OECD Commentary on Section VIII ¶69。\n✗ C：受託人唔係列明嘅 EIH。",
    "source_id": "OECD",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-508",
@@ -23428,7 +23428,7 @@
   {
    "id": "Q2B-510",
    "track": "CRS2",
-   "title": "Passive NFE 信託有一位「其他最終有效控制」嘅自然人（唔係 settlor、受託人、protector 或受益人）。CtrlgPersonType 填乜？",
+   "title": "Passive NFE 係信託，有一位「其他最終有效控制」嘅自然人（唔係 settlor、受託人、protector 或受益人）。呢位係 CP（控權人），CtrlgPersonType 應填邊個代碼？（呢題問 CP，唔係 EIH。）",
    "short": "CRS808",
    "detail": null,
    "quotes": [
@@ -23482,19 +23482,19 @@
    ],
    "answer": 0,
    "option_explains": [
-    "UG v4.0。",
-    "CRS806 係 protector。",
-    "CRS803 係法人 SMO。"
+    "UG v4.0：CRS808 = CP of legal arrangement – trust – other。",
+    "CRS806 = CP of legal arrangement – trust – protector（信託嘅 protector，唔係「其他」）。",
+    "CRS803 = CP of legal person – senior managing official，係法人嘅高級管理人員，唔適用於信託。"
    ],
-   "explain": "✓ A：UG v4.0。\n✗ B：CRS806 係 protector。\n✗ C：CRS803 係法人 SMO。",
+   "explain": "✓ A：UG v4.0：CRS808 = CP of legal arrangement – trust – other。\n✗ B：CRS806 = CP of legal arrangement – trust – protector（信託嘅 protector，唔係「其他」）。\n✗ C：CRS803 = CP of legal person – senior managing official，係法人嘅高級管理人員，唔適用於信託。",
    "source_id": "S12",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-504",
    "track": "CRS2",
-   "title": "Passive NFE 係一個唔係信託嘅法律安排，有人擔任等同 protector 嘅角色。CtrlgPersonType 填乜？",
+   "title": "Passive NFE 本身係法律安排但唔係信託，有人擔任相當於 protector 嘅角色。呢位係 CP（控權人），CtrlgPersonType 應填邊個代碼？（呢題問 CP，唔係 EIH。）",
    "short": "CRS811",
    "detail": "Consolidated CRS ¶135：非信託法律安排要識別相等或類似位置嘅人。",
    "quotes": [
@@ -23549,14 +23549,14 @@
    ],
    "answer": 1,
    "option_explains": [
-    "CRS408 係 FI 法律安排嘅 EIH。",
+    "CRS408 = EIH of legal arrangement – other – protector-equivalent，係 FI 本身係非信託法律安排時，EIH（權益持有人）用嘅 EquityInterestType 代碼，唔係 CP 代碼。",
     "UG v4.0：CRS811 = CP of legal arrangement – other – protector-equivalent。",
-    "CRS806 係信託嘅 protector。"
+    "CRS806 = CP of legal arrangement – trust – protector，只適用於信託，唔適用於非信託法律安排。"
    ],
-   "explain": "Consolidated CRS ¶135：非信託法律安排要識別相等或類似位置嘅人。\n✗ A：CRS408 係 FI 法律安排嘅 EIH。\n✓ B：UG v4.0：CRS811 = CP of legal arrangement – other – protector-equivalent。\n✗ C：CRS806 係信託嘅 protector。",
+   "explain": "Consolidated CRS ¶135：非信託法律安排要識別相等或類似位置嘅人。\n✗ A：CRS408 = EIH of legal arrangement – other – protector-equivalent，係 FI 本身係非信託法律安排時，EIH（權益持有人）用嘅 EquityInterestType 代碼，唔係 CP 代碼。\n✓ B：UG v4.0：CRS811 = CP of legal arrangement – other – protector-equivalent。\n✗ C：CRS806 = CP of legal arrangement – trust – protector，只適用於信託，唔適用於非信託法律安排。",
    "source_id": "S12",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-511",
@@ -24260,7 +24260,7 @@
   {
    "id": "Q2B-527",
    "track": "CRS2",
-   "title": "OECD Section X 嘅 CP／EIH 角色過渡例外，涵蓋幾耐？",
+   "title": "OECD Section X 就 CP（控權人）同 EIH（權益持有人）角色嘅申報，訂明嘅過渡例外涵蓋幾耐？",
    "short": "到生效後第二個曆年",
    "detail": null,
    "quotes": [
@@ -24321,7 +24321,7 @@
    "explain": "✗ A：涵蓋到第二個曆年。\n✓ B：OECD Commentary on Section X ¶2；香港：報告期 2029-12-31 或之前結束。\n✗ C：有期限。",
    "source_id": "OECD",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-601",
@@ -29833,7 +29833,7 @@
   {
    "id": "Q2B-943",
    "track": "CRS2",
-   "title": "邊條適用？計外幣帳戶門檻時，用邊日嘅匯率？",
+   "title": "計算外幣帳戶門檻時，應該按邊條規則用邊日嘅匯率？",
    "short": "12 月 31 日即期匯率（保險用估值日）",
    "detail": null,
    "quotes": [
@@ -29886,7 +29886,7 @@
    "explain": "✓ A：Ch.14 ¶24。\n✗ B：唔係。\n✗ C：唔係。",
    "source_id": "GUID",
    "batch": "crs2/batch_010",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-944",
@@ -35753,7 +35753,7 @@
   {
    "id": "Q2B-1213",
    "track": "CRS2",
-   "title": "信託一定要有邊啲當事人？",
+   "title": "一個信託（trust）最少要有邊啲當事人？",
    "short": "Settlor、受託人、最少一位受益人",
    "detail": null,
    "quotes": [
@@ -35813,7 +35813,7 @@
    "explain": "✓ A：Ch.17 ¶5。\n✗ B：Protector 唔係必須（¶10）。\n✗ C：可以係實體。",
    "source_id": "GUID",
    "batch": "crs2/batch_013",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-1214",
@@ -35997,7 +35997,7 @@
   {
    "id": "Q2B-1217",
    "track": "CRS2",
-   "title": "信託最常見點樣成為 FI？",
+   "title": "信託最常見係喺咩情況下成為 Financial Institution（FI）？",
    "short": "受 FI 管理嘅投資實體",
    "detail": null,
    "quotes": [
@@ -36047,7 +36047,7 @@
    "explain": "✓ A：Ch.17 ¶11。\n✗ B：唔係。\n✗ C：唔係。",
    "source_id": "GUID",
    "batch": "crs2/batch_013",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-1218",
@@ -43890,7 +43890,7 @@
   {
    "id": "Q2B-1469",
    "track": "CRS2",
-   "title": "虛構例子：「翠林家族信託」喺銀行開戶。A 國居民 Mr. Lee 既係信託嘅 settlor，又係 beneficiary。2028 年起報控權人角色，要點報？",
+   "title": "虛構例子：「翠林家族信託」係 passive NFE，喺銀行開戶。A 國居民 Mr. Lee 既係信託嘅 settlor，又係 beneficiary。2028 年起要報 Mr. Lee 嘅控權人（CP）角色，要點報？",
    "short": "兩個角色都要報（CRS804＋CRS807）",
    "detail": "信託（或類似法律安排）嘅控權人有多過一個角色，要報晒每個角色（前提係 AML/KYC 程序要求識別呢啲角色）。OECD schema 嘅 CtrlgPersonType 可以重複，即係 CRS804（settlor）同 CRS807（beneficiary）。",
    "quotes": [
@@ -43988,12 +43988,12 @@
    "explain": "信託（或類似法律安排）嘅控權人有多過一個角色，要報晒每個角色（前提係 AML/KYC 程序要求識別呢啲角色）。OECD schema 嘅 CtrlgPersonType 可以重複，即係 CRS804（settlor）同 CRS807（beneficiary）。\n✗ A：要報晒每個角色。\n✗ B：角色次序只適用於非信託實體。\n✗ C：有明確角色就要報相應代碼。\n✓ D：OECD 2023 Commentary ¶7ter；UG v4.0 CtrlgPersonType「This element is repeatable」。",
    "source_id": "OECD",
    "batch": "crs2/batch_016",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-1470",
    "track": "CRS2",
-   "title": "虛構例子：「翠林家族信託」本身係 investment entity（FI），要報 B 國居民受益人 Ms. Chan 嘅 equity interest。2028 年起要多報咩？",
+   "title": "虛構例子：「翠林家族信託」本身係 investment entity（FI），要報 B 國居民受益人 Ms. Chan 嘅 equity interest。2028 年起要多報咩？（呢題問 EIH 角色，唔係控權人 CP。）",
    "short": "報佢憑咩角色係 EIH：受益人（CRS404）",
    "detail": "Ord 8 of 2026 新 s.50F(2)(ga)：投資實體係法律安排（例如信託）嘅話，要報申報對象憑咩角色成為 equity interest holder。OECD schema 對信託受益人用 CRS404。",
    "quotes": [
@@ -44058,7 +44058,7 @@
    "explain": "Ord 8 of 2026 新 s.50F(2)(ga)：投資實體係法律安排（例如信託）嘅話，要報申報對象憑咩角色成為 equity interest holder。OECD schema 對信託受益人用 CRS404。\n✗ A：CRS101 係 passive NFE 帳戶持有人類型。\n✗ B：2028 年起要報 EIH 角色（有過渡安排）。\n✓ C：s.50F(2)(ga) 同 UG v4.0。\n✗ D：Ms. Chan 係信託（FI）嘅 equity interest holder，唔係 NFE 嘅控權人。",
    "source_id": "O8",
    "batch": "crs2/batch_016",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "Q2B-1471",
@@ -49184,7 +49184,7 @@
   {
    "id": "QCB-049",
    "track": "CARF",
-   "title": "CARF 報表要用咩形式交？",
+   "title": "CARF 報表要以咩形式提交給 Commissioner？",
    "short": "經 Commissioner 指定系統傳送嘅電子紀錄，資料按 Commissi…",
    "detail": "s.50V(2)：s.50Q(1) 報表要係電子紀錄，經 Commissioner 指定嘅系統傳送，並按指明形式排列所需資料，以及按 s.50Q(2) 通知指明嘅方式。不符合時 Commissioner 可以按 s.50V(7) 酌情接受。",
    "quotes": [
@@ -49227,7 +49227,7 @@
    "explain": "s.50V(2)：s.50Q(1) 報表要係電子紀錄，經 Commissioner 指定嘅系統傳送，並按指明形式排列所需資料，以及按 s.50Q(2) 通知指明嘅方式。不符合時 Commissioner 可以按 s.50V(7) 酌情接受。",
    "source_id": "O8",
    "batch": "carf/batch_007",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "QCB-050",
@@ -53994,7 +53994,7 @@
   {
    "id": "QCB-131",
    "track": "CARF",
-   "title": "CARF 申報資料係以咩時點為準？",
+   "title": "CARF 申報資料應該以邊個時間點為準？",
    "short": "有關公曆年或其他適當申報期嘅期末",
    "detail": "Commentary on Section II ¶27：A(1) 至 A(3) 要申報嘅資料，係就有關公曆年或其他適當申報期期末而言。「appropriate reporting period」按各稅區當時嘅申報規則理解。香港 s.50Q(2) 申報期一般係發通知年度嘅上一個公曆年。",
    "quotes": [
@@ -54037,7 +54037,7 @@
    "explain": "Commentary on Section II ¶27：A(1) 至 A(3) 要申報嘅資料，係就有關公曆年或其他適當申報期期末而言。「appropriate reporting period」按各稅區當時嘅申報規則理解。香港 s.50Q(2) 申報期一般係發通知年度嘅上一個公曆年。",
    "source_id": "OECD",
    "batch": "carf/batch_012",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "QCB-132",

@@ -114,7 +114,7 @@
   {
    "id": "FC-06",
    "track": "CARF",
-   "title": "HKRCASP 登記限期？",
+   "title": "HKRCASP 嘅登記限期係幾時？",
    "short": "s.50O(2)",
    "detail": "s.50O(2)：首次符合 nexus 嗰個公曆年嘅翌年 1 月 31 日或之前。就算冇資料要報都要登記。",
    "quotes": [],
@@ -128,8 +128,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "HKRCASP 登記限期？",
+   "updated": "2026-12-04",
+   "front": "HKRCASP 嘅登記限期係幾時？",
    "back": "s.50O(2)：首次符合 nexus 嗰個公曆年嘅翌年 1 月 31 日或之前。就算冇資料要報都要登記。",
    "source_id": "O8"
   },
@@ -158,7 +158,7 @@
   {
    "id": "FC-08",
    "track": "CARF",
-   "title": "Reportable retail payment transaction 嘅門檻？",
+   "title": "Reportable retail payment transaction 嘅門檻係幾多？",
    "short": "以 relevant crypto-asset 換取貨品或服務",
    "detail": "以 relevant crypto-asset 換取貨品或服務，而價值超過 $390,000（s.50M）。",
    "quotes": [],
@@ -172,8 +172,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "Reportable retail payment transaction 嘅門檻？",
+   "updated": "2026-12-04",
+   "front": "Reportable retail payment transaction 嘅門檻係幾多？",
    "back": "以 relevant crypto-asset 換取貨品或服務，而價值超過 $390,000（s.50M）。",
    "source_id": "O8"
   },
@@ -203,7 +203,7 @@
   {
    "id": "FC-10",
    "track": "CARF",
-   "title": "Pre-existing crypto-asset user 嘅分界日？",
+   "title": "Pre-existing crypto-asset user 嘅分界日係邊日？",
    "short": "喺 2026 年 12 月 31 日或之前同 HKRCASP 建立關係",
    "detail": "喺 2026 年 12 月 31 日或之前同 HKRCASP 建立關係（s.50M）。IRD 話要喺 CARF 生效後 12 個月內取得 self-cert。",
    "quotes": [],
@@ -217,15 +217,15 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "Pre-existing crypto-asset user 嘅分界日？",
+   "updated": "2026-12-04",
+   "front": "Pre-existing crypto-asset user 嘅分界日係邊日？",
    "back": "喺 2026 年 12 月 31 日或之前同 HKRCASP 建立關係（s.50M）。IRD 話要喺 CARF 生效後 12 個月內取得 self-cert。",
    "source_id": "CARF"
   },
   {
    "id": "FC-11",
    "track": "INTEG",
-   "title": "Self-certification 作虛假陳述嘅罰則？",
+   "title": "Self-certification 作虛假陳述會有咩罰則？",
    "short": "明知或罔顧，罰第 3 級罰款（CRS 見 s.80(2E)/(2F)；",
    "detail": "明知或罔顧，罰第 3 級罰款（CRS 見 s.80(2E)/(2F)；CARF 見新 s.80(2ZD)/(2ZE)）。",
    "quotes": [],
@@ -242,8 +242,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "Self-certification 作虛假陳述嘅罰則？",
+   "updated": "2026-12-04",
+   "front": "Self-certification 作虛假陳述會有咩罰則？",
    "back": "明知或罔顧，罰第 3 級罰款（CRS 見 s.80(2E)/(2F)；CARF 見新 s.80(2ZD)/(2ZE)）。",
    "source_id": "COMP"
   },
@@ -306,7 +306,7 @@
   {
    "id": "FC-I02",
    "track": "INTEG",
-   "title": "避免重複申報係單向定雙向？",
+   "title": "CRS 同 CARF 避免重複申報嘅安排係單向定雙向？",
    "short": "單向：CARF 報咗，CRS 可以唔報；CRS 報咗，CARF 照報。",
    "detail": "單向：CARF 報咗，CRS 可以唔報；CRS 報咗，CARF 照報。",
    "quotes": [
@@ -331,8 +331,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "避免重複申報係單向定雙向？",
+   "updated": "2026-12-04",
+   "front": "CRS 同 CARF 避免重複申報嘅安排係單向定雙向？",
    "back": "單向：CARF 報咗，CRS 可以唔報；CRS 報咗，CARF 照報。",
    "source_id": "BRF",
    "new": true
@@ -340,7 +340,7 @@
   {
    "id": "FC-I03",
    "track": "INTEG",
-   "title": "穩定幣歸邊個框架？",
+   "title": "穩定幣歸邊個框架申報？",
    "short": "單一法定貨幣、符合 SEMP 條件 → amended CRS；",
    "detail": "單一法定貨幣、符合 SEMP 條件 → amended CRS；多種貨幣 → CARF。",
    "quotes": [
@@ -367,8 +367,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "穩定幣歸邊個框架？",
+   "updated": "2026-12-04",
+   "front": "穩定幣歸邊個框架申報？",
    "back": "單一法定貨幣、符合 SEMP 條件 → amended CRS；多種貨幣 → CARF。",
    "source_id": "S39",
    "new": true
@@ -376,7 +376,7 @@
   {
    "id": "FC-I04",
    "track": "INTEG",
-   "title": "兩制可唔可以共用盡職審查？",
+   "title": "CRS 同 CARF 兩個制度可唔可以共用盡職審查？",
    "short": "可以：同時係 RFI 嘅 HKRCASP 可以依賴 Sch 17D 已完成嘅程…",
    "detail": "可以：同時係 RFI 嘅 HKRCASP 可以依賴 Sch 17D 已完成嘅程序。",
    "quotes": [
@@ -401,8 +401,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "兩制可唔可以共用盡職審查？",
+   "updated": "2026-12-04",
+   "front": "CRS 同 CARF 兩個制度可唔可以共用盡職審查？",
    "back": "可以：同時係 RFI 嘅 HKRCASP 可以依賴 Sch 17D 已完成嘅程序。",
    "source_id": "O8",
    "new": true
@@ -410,7 +410,7 @@
   {
    "id": "FC-I05",
    "track": "INTEG",
-   "title": "兩制用咩系統登記？",
+   "title": "CRS 同 CARF 兩個制度各用咩系統登記？",
    "short": "CRS：AEOI Portal；",
    "detail": "CRS：AEOI Portal；CARF：CARF Portal（計劃 2027 年 9 月推出）。",
    "quotes": [
@@ -435,8 +435,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-26",
-   "front": "兩制用咩系統登記？",
+   "updated": "2026-12-04",
+   "front": "CRS 同 CARF 兩個制度各用咩系統登記？",
    "back": "CRS：AEOI Portal；CARF：CARF Portal（計劃 2027 年 9 月推出）。",
    "source_id": "BRF",
    "new": true
@@ -479,7 +479,7 @@
   {
    "id": "FC-I07",
    "track": "INTEG",
-   "title": "CARF 紀錄保存期？",
+   "title": "CARF 紀錄要保存幾耐？",
    "short": "報表到期日後 6 年（s.50S(2)）；",
    "detail": "報表到期日後 6 年（s.50S(2)）；CRS 都係 6 年（s.50D(2)）。",
    "quotes": [
@@ -505,8 +505,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "CARF 紀錄保存期？",
+   "updated": "2026-12-04",
+   "front": "CARF 紀錄要保存幾耐？",
    "back": "報表到期日後 6 年（s.50S(2)）；CRS 都係 6 年（s.50D(2)）。",
    "source_id": "O8",
    "new": true
@@ -514,7 +514,7 @@
   {
    "id": "FC-I08",
    "track": "INTEG",
-   "title": "改地址要幾時通知局長？",
+   "title": "改地址之後，要喺幾耐內通知局長？",
    "short": "1 個月內（CARF s.50S(3)；CRS s.50D(3)）。",
    "detail": "1 個月內（CARF s.50S(3)；CRS s.50D(3)）。",
    "quotes": [
@@ -540,8 +540,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "改地址要幾時通知局長？",
+   "updated": "2026-12-04",
+   "front": "改地址之後，要喺幾耐內通知局長？",
    "back": "1 個月內（CARF s.50S(3)；CRS s.50D(3)）。",
    "source_id": "O8",
    "new": true
@@ -584,7 +584,7 @@
   {
    "id": "FC-I10",
    "track": "INTEG",
-   "title": "交咗報表先發現錯誤？",
+   "title": "交咗報表之後先發現報表有錯誤，要點做？",
    "short": "合理時間內通知局長（s.80R(11)）。",
    "detail": "合理時間內通知局長（s.80R(11)）。",
    "quotes": [
@@ -610,8 +610,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "交咗報表先發現錯誤？",
+   "updated": "2026-12-04",
+   "front": "交咗報表之後先發現報表有錯誤，要點做？",
    "back": "合理時間內通知局長（s.80R(11)）。",
    "source_id": "O8",
    "new": true
@@ -619,7 +619,7 @@
   {
    "id": "FC-I11",
    "track": "INTEG",
-   "title": "金錢罰則邊個評定？",
+   "title": "金錢罰則由邊個評定？",
    "short": "局長或副局長親自（s.82E(3)）。",
    "detail": "局長或副局長親自（s.82E(3)）。",
    "quotes": [
@@ -645,8 +645,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "金錢罰則邊個評定？",
+   "updated": "2026-12-04",
+   "front": "金錢罰則由邊個評定？",
    "back": "局長或副局長親自（s.82E(3)）。",
    "source_id": "O8",
    "new": true
@@ -654,7 +654,7 @@
   {
    "id": "FC-I12",
    "track": "INTEG",
-   "title": "金錢罰則申述期？",
+   "title": "評定金錢罰則之前，申述期有幾長？",
    "short": "通知發出後唔少於 21 日（s.82E(4)(a)(iii)）。",
    "detail": "通知發出後唔少於 21 日（s.82E(4)(a)(iii)）。",
    "quotes": [
@@ -679,8 +679,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "金錢罰則申述期？",
+   "updated": "2026-12-04",
+   "front": "評定金錢罰則之前，申述期有幾長？",
    "back": "通知發出後唔少於 21 日（s.82E(4)(a)(iii)）。",
    "source_id": "O8",
    "new": true
@@ -688,7 +688,7 @@
   {
    "id": "FC-I13",
    "track": "INTEG",
-   "title": "唔服金錢罰則點算？",
+   "title": "唔服金錢罰則評定，可以點做？",
    "short": "評定通知後 1 個月內向 Board of Review 上訴",
    "detail": "評定通知後 1 個月內向 Board of Review 上訴（s.82F(1)）。",
    "quotes": [
@@ -714,8 +714,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "唔服金錢罰則點算？",
+   "updated": "2026-12-04",
+   "front": "唔服金錢罰則評定，可以點做？",
    "back": "評定通知後 1 個月內向 Board of Review 上訴（s.82F(1)）。",
    "source_id": "O8",
    "new": true
@@ -757,7 +757,7 @@
   {
    "id": "FC-I15",
    "track": "INTEG",
-   "title": "OECD 合規策略關鍵字？",
+   "title": "OECD 對合規策略嘅要求，關鍵字係咩？",
    "short": "Proportionate and risk-based（¶3）。",
    "detail": "Proportionate and risk-based（¶3）。",
    "quotes": [
@@ -783,8 +783,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "OECD 合規策略關鍵字？",
+   "updated": "2026-12-04",
+   "front": "OECD 對合規策略嘅要求，關鍵字係咩？",
    "back": "Proportionate and risk-based（¶3）。",
    "source_id": "OECD",
    "new": true
@@ -792,7 +792,7 @@
   {
    "id": "FC-I16",
    "track": "INTEG",
-   "title": "確保 self-cert 嘅 strong measure？",
+   "title": "OECD 提到確保 self-cert 有效嘅 strong measure 係咩？",
    "short": "收到有效 self-cert 先執行交易（¶20 例子）。",
    "detail": "收到有效 self-cert 先執行交易（¶20 例子）。",
    "quotes": [
@@ -818,8 +818,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "確保 self-cert 嘅 strong measure？",
+   "updated": "2026-12-04",
+   "front": "OECD 提到確保 self-cert 有效嘅 strong measure 係咩？",
    "back": "收到有效 self-cert 先執行交易（¶20 例子）。",
    "source_id": "OECD",
    "new": true
@@ -827,7 +827,7 @@
   {
    "id": "FC-I17",
    "track": "INTEG",
-   "title": "CARF 條文點解讀？",
+   "title": "CARF 條文應該點樣解讀？",
    "short": "最能確保同 CARF 刊物一致（s.50Y）。",
    "detail": "最能確保同 CARF 刊物一致（s.50Y）。",
    "quotes": [
@@ -853,8 +853,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "CARF 條文點解讀？",
+   "updated": "2026-12-04",
+   "front": "CARF 條文應該點樣解讀？",
    "back": "最能確保同 CARF 刊物一致（s.50Y）。",
    "source_id": "O8",
    "new": true
@@ -862,7 +862,7 @@
   {
    "id": "FC-I18",
    "track": "INTEG",
-   "title": "解散後邊個負責紀錄？",
+   "title": "實體解散後，邊個負責保存紀錄？",
    "short": "每名 specified officer",
    "detail": "每名 specified officer，或 designated officer（s.50S(7)）。",
    "quotes": [
@@ -888,8 +888,8 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
-   "front": "解散後邊個負責紀錄？",
+   "updated": "2026-12-04",
+   "front": "實體解散後，邊個負責保存紀錄？",
    "back": "每名 specified officer，或 designated officer（s.50S(7)）。",
    "source_id": "O8",
    "new": true
@@ -1098,7 +1098,7 @@
   {
    "id": "F2B-006",
    "track": "CRS2",
-   "title": "法人 CP 角色層級（OECD ¶7bis / ¶133）？",
+   "title": "法人嘅 CP 識別有咩角色層級（OECD ¶7bis / ¶133）？",
    "short": "Ownership → other means → SMO",
    "detail": "Ownership interests → control through other means → senior managing official。一人多角色，只報層級最高嗰個（法人）。",
    "quotes": [
@@ -1123,16 +1123,16 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "法人 CP 角色層級（OECD ¶7bis / ¶133）？",
+   "front": "法人嘅 CP 識別有咩角色層級（OECD ¶7bis / ¶133）？",
    "back": "Ownership interests → control through other means → senior managing official。一人多角色，只報層級最高嗰個（法人）。",
    "source_id": "OECD",
    "batch": "crs2/batch_001",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-007",
    "track": "CRS2",
-   "title": "信託 CP 一人多角色點報？",
+   "title": "信託嘅控權人（CP）如果有多個角色，要點樣申報？",
    "short": "每個角色都報",
    "detail": "每個角色都要報（如 AML/KYC 程序要求識別）；equity interest holder 嘅角色亦一樣。",
    "quotes": [
@@ -1157,11 +1157,11 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "信託 CP 一人多角色點報？",
+   "front": "信託嘅控權人（CP）如果有多個角色，要點樣申報？",
    "back": "每個角色都要報（如 AML/KYC 程序要求識別）；equity interest holder 嘅角色亦一樣。",
    "source_id": "OECD",
    "batch": "crs2/batch_001",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-008",
@@ -1406,7 +1406,7 @@
   {
    "id": "F2B-105",
    "track": "CRS2",
-   "title": "s.2A 暫時欠 self-cert：三點",
+   "title": "s.2A 暫時欠 self-cert 時，要符合邊三點？",
    "short": "暫用舊程序；報 new；唔係標準做法",
    "detail": "(1) 特殊情況下暫用 pre-existing 程序直到攞到並核實；(2) 報表仍當 new account；(3) 唔係標準程序，唔可以代替有效 self-cert。",
    "quotes": [
@@ -1451,11 +1451,11 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "s.2A 暫時欠 self-cert：三點",
+   "front": "s.2A 暫時欠 self-cert 時，要符合邊三點？",
    "back": "(1) 特殊情況下暫用 pre-existing 程序直到攞到並核實；(2) 報表仍當 new account；(3) 唔係標準程序，唔可以代替有效 self-cert。",
    "source_id": "O8",
    "batch": "crs2/batch_002",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-106",
@@ -1504,7 +1504,7 @@
   {
    "id": "F2B-107",
    "track": "CRS2",
-   "title": "XML AccountType 代碼？",
+   "title": "XML 嘅 AccountType 有咩代碼？",
    "short": "CRS1101–1104（1100 過渡）",
    "detail": "CRS1101 存款；CRS1102 託管；CRS1103 現金值保險／年金；CRS1104 投資實體債務或股權；CRS1100 過渡用 not reported。",
    "quotes": [
@@ -1559,16 +1559,16 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "XML AccountType 代碼？",
+   "front": "XML 嘅 AccountType 有咩代碼？",
    "back": "CRS1101 存款；CRS1102 託管；CRS1103 現金值保險／年金；CRS1104 投資實體債務或股權；CRS1100 過渡用 not reported。",
    "source_id": "S12",
    "batch": "crs2/batch_002",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-108",
    "track": "CRS2",
-   "title": "XML SelfCert（account holder）代碼？",
+   "title": "XML 嘅 SelfCert（account holder）有咩代碼？",
    "short": "CRS901／902／900",
    "detail": "CRS901 = true；CRS902 = false；CRS900 = not reported（過渡）。CP 用 CRS1001／1002／1000。",
    "quotes": [
@@ -1613,11 +1613,11 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "XML SelfCert（account holder）代碼？",
+   "front": "XML 嘅 SelfCert（account holder）有咩代碼？",
    "back": "CRS901 = true；CRS902 = false；CRS900 = not reported（過渡）。CP 用 CRS1001／1002／1000。",
    "source_id": "S12",
    "batch": "crs2/batch_002",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-201",
@@ -1838,7 +1838,7 @@
   {
    "id": "F2B-205",
    "track": "CRS2",
-   "title": "s.82C 程序重點？",
+   "title": "s.82C 程序有咩重點？",
    "short": "本人評定、21 日、唔雙重、1 個月上訴",
    "detail": "本人（局長／副局長）評定；先發擬評定通知，申述限期唔可以喺 21 日內；必須考慮申述；同一事實唔會雙重處罰；當稅款追討；1 個月內上訴 Board of Review。",
    "quotes": [
@@ -1893,11 +1893,11 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "s.82C 程序重點？",
+   "front": "s.82C 程序有咩重點？",
    "back": "本人（局長／副局長）評定；先發擬評定通知，申述限期唔可以喺 21 日內；必須考慮申述；同一事實唔會雙重處罰；當稅款追討；1 個月內上訴 Board of Review。",
    "source_id": "O4",
    "batch": "crs2/batch_003",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-206",
@@ -2297,7 +2297,7 @@
   {
    "id": "F2B-501",
    "track": "CRS2",
-   "title": "信託間接分派例子（OECD ¶70）？",
+   "title": "OECD ¶70 就信託間接分派舉咗咩例子？",
    "short": "代付學費、優惠貸款、撇帳",
    "detail": "代付學費、代還貸款、免息或低於市場利率嘅貸款、非公平條件、撇帳俾受益人嘅貸款（撇帳嗰年）。",
    "quotes": [
@@ -2342,18 +2342,18 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "信託間接分派例子（OECD ¶70）？",
+   "front": "OECD ¶70 就信託間接分派舉咗咩例子？",
    "back": "代付學費、代還貸款、免息或低於市場利率嘅貸款、非公平條件、撇帳俾受益人嘅貸款（撇帳嗰年）。",
    "source_id": "OECD",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-502",
    "track": "CRS2",
-   "title": "CP 代碼 vs EIH 代碼？",
-   "short": "Passive NFE 用 CRS8xx；FI 信託用 CRS4xx",
-   "detail": "Passive NFE（包括信託）→ CtrlgPersonType CRS801–813；投資實體係法律安排（例如信託 FI）→ EquityInterestType CRS401–410。",
+   "title": "CP 代碼同 EIH 代碼有咩分別？（CRS801–813 vs CRS401–410）",
+   "short": "CP 用 CRS8xx；EIH 用 CRS4xx",
+   "detail": "CP（控權人）：對象係 passive NFE，用 CtrlgPersonType：CRS801–803 係法人（擁有權／其他方式／高級管理人員）；CRS804–808 係信託（settlor／trustee／protector／beneficiary／other）；CRS809–813 係唔係信託嘅法律安排（settlor／trustee／protector／beneficiary／other 嘅等同人士）；CRS800 = not reported（過渡措施）。\nEIH（權益持有人）：對象係本身屬 FI 嘅法律安排，用 EquityInterestType：CRS401–405 係信託（settlor／trustee／protector／beneficiary／other）；CRS406–410 係唔係信託嘅法律安排（等同 settlor／trustee／protector／beneficiary／other）。\n例：FI 本身係非信託法律安排（例如 foundation），其受益人等同人士用 CRS409；同一類人如果喺 passive NFE 非信託法律安排內擔任 CP，就用 CRS812。",
    "quotes": [
     {
      "text": "CRS804 = CP of legal arrangement – trust – settlor",
@@ -2384,6 +2384,26 @@
      "accessed": "2026-11-26",
      "status": "verified",
      "unverified_reason": null
+    },
+    {
+     "text": "CRS409 = EIH of legal arrangement – other – beneficiary-equivalent",
+     "pin": "Amended CRS XML UG v4.0：EquityInterestType",
+     "source_id": "S12",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "CRS812 = CP of legal arrangement – other – beneficiary-equivalent",
+     "pin": "Amended CRS XML UG v4.0：CtrlgPersonType",
+     "source_id": "S12",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
     }
    ],
    "sources": [
@@ -2396,11 +2416,11 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "CP 代碼 vs EIH 代碼？",
-   "back": "Passive NFE（包括信託）→ CtrlgPersonType CRS801–813；投資實體係法律安排（例如信託 FI）→ EquityInterestType CRS401–410。",
+   "front": "CP 代碼同 EIH 代碼有咩分別？（CRS801–813 vs CRS401–410）",
+   "back": "CP（控權人）：對象係 passive NFE，用 CtrlgPersonType：CRS801–803 係法人（擁有權／其他方式／高級管理人員）；CRS804–808 係信託（settlor／trustee／protector／beneficiary／other）；CRS809–813 係唔係信託嘅法律安排（settlor／trustee／protector／beneficiary／other 嘅等同人士）；CRS800 = not reported（過渡措施）。\nEIH（權益持有人）：對象係本身屬 FI 嘅法律安排，用 EquityInterestType：CRS401–405 係信託（settlor／trustee／protector／beneficiary／other）；CRS406–410 係唔係信託嘅法律安排（等同 settlor／trustee／protector／beneficiary／other）。\n例：FI 本身係非信託法律安排（例如 foundation），其受益人等同人士用 CRS409；同一類人如果喺 passive NFE 非信託法律安排內擔任 CP，就用 CRS812。",
    "source_id": "S12",
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "F2B-601",
@@ -4595,7 +4615,7 @@
   {
    "id": "FIB-014",
    "track": "INTEG",
-   "title": "Commissioner 指明照收條件嘅法律性質（CRS 同 CARF）",
+   "title": "Commissioner 指明照收條件嘅法律性質係咩（CRS 同 CARF）？",
    "short": "兩制一樣：唔係附屬法例。CRS s.50IA(5)（就 s.50IA(4) 指…",
    "detail": "兩制一樣：唔係附屬法例。CRS s.50IA(5)（就 s.50IA(4) 指明）；CARF s.50V(10)（就 s.50V(9) 指明及 s.50V(5) 通知）。",
    "quotes": [
@@ -4633,11 +4653,11 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "Commissioner 指明照收條件嘅法律性質（CRS 同 CARF）",
+   "front": "Commissioner 指明照收條件嘅法律性質係咩（CRS 同 CARF）？",
    "back": "兩制一樣：唔係附屬法例。CRS s.50IA(5)（就 s.50IA(4) 指明）；CARF s.50V(10)（就 s.50V(9) 指明及 s.50V(5) 通知）。",
    "source_id": "O4",
    "batch": "integ/batch_006",
-   "updated": "2026-12-02"
+   "updated": "2026-12-04"
   },
   {
    "id": "FIB-015",
@@ -4863,7 +4883,7 @@
   {
    "id": "FIB-020",
    "track": "INTEG",
-   "title": "s.2(1) financial account 定義嘅排除",
+   "title": "s.2(1) financial account 定義有咩排除？",
    "short": "跟 s.50A(1)，但 s.15H 同 Schedules 17J、17K、…",
    "detail": "跟 s.50A(1)，但 s.15H 同 Schedules 17J、17K、61、62 除外。（Ord. No. 8 of 2026 s.5(4)）",
    "quotes": [
@@ -4889,7 +4909,7 @@
    ],
    "status": "verified",
    "unverified_reason": null,
-   "front": "s.2(1) financial account 定義嘅排除",
+   "front": "s.2(1) financial account 定義有咩排除？",
    "back": "跟 s.50A(1)，但 s.15H 同 Schedules 17J、17K、61、62 除外。（Ord. No. 8 of 2026 s.5(4)）",
    "source_id": "O8",
    "batch": "integ/batch_008",

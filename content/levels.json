@@ -6620,19 +6620,19 @@
     {
      "id": "L2B-101-p6",
      "left": "CRS805",
-     "right": "CP：信託 trustee",
+     "right": "CP（控權人）：passive NFE 係信託，其受託人 trustee",
      "source_id": "S12"
     },
     {
      "id": "L2B-101-p7",
      "left": "CRS404",
-     "right": "EIH：信託 beneficiary",
+     "right": "EIH（權益持有人）：FI 係信託，其受益人 beneficiary",
      "source_id": "S12"
     },
     {
      "id": "L2B-101-p8",
      "left": "CRS802",
-     "right": "CP：法人 other means",
+     "right": "CP（控權人）：passive NFE 係公司等法人，透過其他方式控制",
      "source_id": "S12"
     }
    ],
@@ -6697,7 +6697,7 @@
    "status": "verified",
    "unverified_reason": null,
    "batch": "crs2/batch_002",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "L2B-102",
@@ -8143,8 +8143,8 @@
    "id": "L2B-501",
    "track": "CRS2",
    "kind": "sort",
-   "title": "信託代碼",
-   "title_long": "分類：CP 代碼定 EIH 代碼",
+   "title": "CP 同 EIH 代碼",
+   "title_long": "分類：邊啲角色係 CP（控權人）代碼 CRS8xx，邊啲係 EIH（權益持有人）代碼 CRS4xx",
    "icon": "buckets",
    "difficulty": 3,
    "minutes": 2,
@@ -8161,64 +8161,64 @@
     "ret2"
    ],
    "buckets": [
-    "CtrlgPersonType（CRS8xx）",
-    "EquityInterestType（CRS4xx）"
+    "CP（控權人）：CtrlgPersonType（CRS801–813）",
+    "EIH（權益持有人）：EquityInterestType（CRS401–410）"
    ],
    "items": [
     {
      "id": "L2B-501-i1",
-     "text": "Passive NFE 信託嘅 settlor",
+     "text": "Passive NFE 係信託時，其「委託人」（settlor）嘅角色應使用邊類代碼？",
      "bucket": 0,
-     "explain": "CRS804。",
+     "explain": "CP 角色（控權人）→ CtrlgPersonType CRS804 = CP of legal arrangement – trust – settlor。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i2",
-     "text": "FI 信託嘅受益人",
+     "text": "FI 為 Investment Entity 而且係信託時，其「受益人」（beneficiary）應使用邊類代碼？",
      "bucket": 1,
-     "explain": "CRS404。",
+     "explain": "EIH 角色（權益持有人）→ EquityInterestType CRS404 = EIH of legal arrangement – trust – beneficiary。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i3",
-     "text": "Passive NFE 公司嘅大股東",
+     "text": "Passive NFE 係公司時，透過擁有權控制公司嘅大股東，其角色應使用邊類代碼？",
      "bucket": 0,
-     "explain": "CRS801。",
+     "explain": "CP 角色（控權人）→ CtrlgPersonType CRS801 = CP of legal person – ownership。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i4",
-     "text": "FI 信託嘅 settlor",
+     "text": "FI 為 Investment Entity 而且係信託時，其「委託人」（settlor）應使用邊類代碼？",
      "bucket": 1,
-     "explain": "CRS401。",
+     "explain": "EIH 角色（權益持有人）→ EquityInterestType CRS401 = EIH of legal arrangement – trust – settlor。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i5",
-     "text": "Passive NFE 信託嘅 protector",
+     "text": "Passive NFE 係信託時，其「protector」嘅角色應使用邊類代碼？",
      "bucket": 0,
-     "explain": "CRS806。",
+     "explain": "CP 角色（控權人）→ CtrlgPersonType CRS806 = CP of legal arrangement – trust – protector。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i6",
-     "text": "FI 法律安排（非信託）嘅受益人等同人",
+     "text": "FI 為 Investment Entity 而且係法律安排（非信託，例如 foundation / fiducie 等）時，其「受益人等同人士」（beneficiary-equivalent）應使用邊個代碼？",
      "bucket": 1,
-     "explain": "CRS409。",
+     "explain": "EIH 角色（權益持有人）→ EquityInterestType CRS409 = EIH of legal arrangement – other – beneficiary-equivalent。唔係 CP 代碼；CP 版本（CRS812）只用於 passive NFE 係非信託法律安排嘅情況。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i7",
-     "text": "Passive NFE 公司嘅 SMO",
+     "text": "Passive NFE 係公司時，其「高級管理人員」（senior managing official）嘅角色應使用邊類代碼？",
      "bucket": 0,
-     "explain": "CRS803。",
+     "explain": "CP 角色（控權人）→ CtrlgPersonType CRS803 = CP of legal person – senior managing official。",
      "source_id": "S12"
     },
     {
      "id": "L2B-501-i8",
-     "text": "Passive NFE 非信託法律安排嘅 settlor 等同人",
+     "text": "Passive NFE 係法律安排（非信託，例如 foundation / fiducie 等）時，其「委託人等同人士」（settlor-equivalent）嘅角色應使用邊類代碼？",
      "bucket": 0,
-     "explain": "CRS809。",
+     "explain": "CP 角色（控權人）→ CtrlgPersonType CRS809 = CP of legal arrangement – other – settlor-equivalent。",
      "source_id": "S12"
     }
    ],
@@ -8284,6 +8284,46 @@
      "accessed": "2026-11-26",
      "status": "verified",
      "unverified_reason": null
+    },
+    {
+     "text": "CRS801 = CP of legal person – ownership",
+     "pin": "Amended CRS XML UG v4.0：CtrlgPersonType",
+     "source_id": "S12",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "CRS803 = CP of legal person – senior managing official",
+     "pin": "Amended CRS XML UG v4.0：CtrlgPersonType",
+     "source_id": "S12",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "CRS806 = CP of legal arrangement – trust – protector",
+     "pin": "Amended CRS XML UG v4.0：CtrlgPersonType",
+     "source_id": "S12",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "CRS812 = CP of legal arrangement – other – beneficiary-equivalent",
+     "pin": "Amended CRS XML UG v4.0：CtrlgPersonType",
+     "source_id": "S12",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2024/10/amended-common-reporting-standard-xml-schema_27960161/dd7ee57a-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
     }
    ],
    "sources": [
@@ -8293,7 +8333,7 @@
    "status": "verified",
    "unverified_reason": null,
    "batch": "crs2/batch_006",
-   "updated": "2026-11-27"
+   "updated": "2026-12-04"
   },
   {
    "id": "L2B-502",

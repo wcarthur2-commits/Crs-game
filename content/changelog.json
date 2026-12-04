@@ -14797,6 +14797,949 @@
    "baseline": false
   },
   {
+   "date": "2026-12-04",
+   "item_id": "L2B-101",
+   "file": "levels.json",
+   "change": "modified",
+   "fields": [
+    "pairs"
+   ],
+   "note": "更新：pairs",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "L2B-501",
+   "file": "levels.json",
+   "change": "modified",
+   "fields": [
+    "buckets",
+    "items",
+    "quotes",
+    "title",
+    "title_long"
+   ],
+   "note": "更新：buckets、items、引文、標題、原標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-028",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "detail",
+    "explain",
+    "title"
+   ],
+   "note": "更新：詳情、explain、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-037",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-038",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-041",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "detail",
+    "explain",
+    "options",
+    "title"
+   ],
+   "note": "更新：詳情、explain、options、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-503",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "detail",
+    "explain",
+    "title"
+   ],
+   "note": "更新：詳情、explain、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-505",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "detail",
+    "explain",
+    "option_explains",
+    "title"
+   ],
+   "note": "更新：詳情、explain、option_explains、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-506",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "explain",
+    "option_explains",
+    "title"
+   ],
+   "note": "更新：explain、option_explains、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-507",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-510",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "explain",
+    "option_explains",
+    "title"
+   ],
+   "note": "更新：explain、option_explains、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-504",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "explain",
+    "option_explains",
+    "title"
+   ],
+   "note": "更新：explain、option_explains、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-527",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1469",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1470",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-502",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "back",
+    "detail",
+    "front",
+    "quotes",
+    "short",
+    "title"
+   ],
+   "note": "更新：back、詳情、front、引文、簡述、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "L2B-501",
+   "file": "levels.json",
+   "change": "modified",
+   "fields": [
+    "items"
+   ],
+   "note": "更新：items",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QF-13",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QF-18",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "B-062",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "B-066",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-07",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-32",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-50",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-51",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-54",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-56",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-60",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-61",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-62",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-64",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-65",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-67",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-68",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-71",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-72",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-78",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-80",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-81",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-86",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-87",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-92",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-93",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-94",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-97",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-104",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-138",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-236",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-238",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-943",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1213",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1217",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QCB-049",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QCB-131",
+   "file": "quiz.json",
+   "change": "modified",
+   "fields": [
+    "title"
+   ],
+   "note": "更新：標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-06",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-08",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-10",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-11",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I02",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I03",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I04",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I05",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I07",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I08",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I10",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I11",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I12",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I13",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I15",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I16",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I17",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I18",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-006",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-007",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-105",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-107",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-108",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-205",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-501",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-014",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-020",
+   "file": "flashcards.json",
+   "change": "modified",
+   "fields": [
+    "front",
+    "title"
+   ],
+   "note": "更新：front、標題",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -15521,6 +16464,646 @@
     "quiz": 4,
     "flashcards": 3
    }
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-502",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫：列明 CRS801–813（CP）同 CRS401–410（EIH）分段，分開信託同非信託法律安排，加 CRS409／CRS812 例子",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "L2B-101",
+   "file": "levels.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "L2B-501",
+   "file": "levels.json",
+   "change": "modified",
+   "note": "改寫：每項寫成完整問句，分類標籤清楚寫明 CP（CRS8xx）／EIH（CRS4xx），解釋引 OECD 代碼原文（含 CRS409 非信託法律安排受益人等同人）",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-028",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-037",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-038",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-041",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1469",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1470",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-503",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-504",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-505",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-506",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-507",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-510",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-527",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼：清楚寫明問 CP（控權人）定 EIH（權益持有人），分開信託同非信託法律安排；答案不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QF-13",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QF-18",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "B-062",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "B-066",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-07",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-32",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-54",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-60",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-61",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-64",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-65",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-67",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-68",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-71",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-72",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-80",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-81",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-86",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-87",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-92",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-93",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-97",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-50",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-51",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-56",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-62",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-94",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "IQ-78",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-104",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-138",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-236",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-238",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1213",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1217",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-943",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QCB-049",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QCB-131",
+   "file": "quiz.json",
+   "change": "modified",
+   "note": "改寫題目字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-06",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-08",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-10",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-11",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I02",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I03",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I04",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I05",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I07",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I08",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I10",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I11",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I12",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I13",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I15",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I16",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I17",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FC-I18",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-006",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-007",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-105",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-107",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-108",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-205",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "F2B-501",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-014",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-020",
+   "file": "flashcards.json",
+   "change": "modified",
+   "note": "改寫卡片正面字眼為完整句子；答案、事實、引文不變",
+   "baseline": false
   }
  ]
 }
