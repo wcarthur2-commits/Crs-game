@@ -1,5 +1,5 @@
 // App state: content (D), progress (P, localStorage only), indexes, navigation.
-import { emptyProgress, dayKey } from './engine.js?v=e2e2';
+import { emptyProgress, dayKey } from './engine.js?v=v9';
 
 export const STORE_KEY = 'crs-game-progress-v1';
 export const D = {};
@@ -54,12 +54,35 @@ export function setRoute(r) { P.route = r; save(); window.dispatchEvent(new Even
 
 export function nav(hash) { if (location.hash === hash) window.dispatchEvent(new Event('rerender')); else location.hash = hash; }
 
-// changelog "new" markers: only non-baseline entries from the last RECENT_DAYS count as new
-export const RECENT_DAYS = 7;
+// changelog "new" markers: ONLY the latest update counts as new = the non-baseline entries dated the max date
+// (several pushes on the same day are one update). Older entries keep browsing access but never get a red dot.
+export const RECENT_DAYS = 7; // browsing window of the 更新紀錄 list
 export const logKey = (e) => `${e.date}|${e.file}|${e.item_id}|${e.change}`;
 export function recentCut() { const d = new Date(); d.setDate(d.getDate() - RECENT_DAYS); return dayKey(d); }
-export const liveLog = () => { const cut = recentCut(); return (D.changelog.entries || []).filter((e) => e.baseline !== true && e.date > cut); };
+let _lc = null; // memo per changelog object: { nb, latest, live, batchOf }
+function lc() {
+  const c = D.changelog;
+  if (_lc && _lc.c === c) return _lc;
+  const nb = ((c && c.entries) || []).filter((e) => e.baseline !== true);
+  const latest = nb.reduce((m, e) => (e.date > m ? e.date : m), '');
+  _lc = { c, nb, latest, live: nb.filter((e) => e.date === latest), batchOf: null };
+  return _lc;
+}
+export const latestLogDate = () => lc().latest;
+export const liveLog = () => lc().live;                       // the latest update (new)
+export const recentLog = () => { const m = lc(), cut = recentCut(); return m.nb.filter((e) => e.date > cut || e.date === m.latest); }; // 更新紀錄 browsing list
 export const unseenLog = () => liveLog().filter((e) => !P.seenLog[logKey(e)]);
-export const isNewItem = (id) => liveLog().some((e) => e.item_id === id && e.change !== 'removed' && !P.seenLog[logKey(e)]);
+// item id → batch id (batch summary changelog entries carry `batch`, items carry the same `batch`)
+function batchOf() {
+  const m = lc(); if (m.batchOf) return m.batchOf;
+  const map = new Map();
+  [D.quiz && D.quiz.items, D.flashcards && D.flashcards.items, D.levels && D.levels.items, D.trees && D.trees.items].forEach((arr) => (arr || []).forEach((x) => { if (x.batch) map.set(x.id, x.batch); }));
+  return (m.batchOf = map);
+}
+export const isNewItem = (id) => {
+  const un = unseenLog().filter((e) => e.change !== 'removed'); if (!un.length) return false;
+  if (un.some((e) => e.item_id === id)) return true;
+  const b = batchOf().get(id); return !!b && un.some((e) => e.batch === b);
+};
 export const unreadNews = () => D.news.items.filter((n) => !P.newsRead[n.id]);
 export function sourceInfo(id) { return id ? IX.src[id] || null : null; }

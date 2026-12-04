@@ -150,6 +150,27 @@ export function mastery(D, elId, p) {
   if (qs && qs[1] > 0) vals.push(Math.round((100 * qs[0]) / qs[1]));
   return { m: vals.length ? Math.round(vals.reduce((a, b) => a + b, 0) / vals.length) : -1, played: ls.filter((l) => p.best[l.id] >= 0).length, total: ls.length };
 }
+// ---------- 練最弱項: pick the weakest few knowledge points of a route and draw questions from them ----------
+// Weakest = lowest mastery() among elements of the route that have been attempted (m >= 0); if fewer than `n`,
+// the rest are filled with unattempted ones (most questions first). Only elements that have route questions count.
+export function weakestPlan(D, r, p, opts = {}) {
+  const n = opts.n || 3, total = opts.total || 10, rnd = rng(opts.seed || 1);
+  const qs = D.quiz.items.filter((q) => q.track === r);
+  const cnt = {}; qs.forEach((q) => (q.element_ids || []).forEach((e) => { cnt[e] = (cnt[e] || 0) + 1; }));
+  const els = D.elements.items.filter((e) => e.track === r && cnt[e.id]).map((e) => ({ id: e.id, title: e.title, ...mastery(D, e.id, p), nq: cnt[e.id] }));
+  const att = els.filter((e) => e.m >= 0).sort((a, b) => a.m - b.m || b.nq - a.nq || (a.id < b.id ? -1 : 1));
+  const un = els.filter((e) => e.m < 0).sort((a, b) => b.nq - a.nq || (a.id < b.id ? -1 : 1));
+  const picked = att.concat(un).slice(0, n);
+  // within a knowledge point: questions answered wrong before first, then never answered, then ones already right
+  const prio = (q) => { const a = p.qa && p.qa[q.id]; return !a || !a[1] ? 1 : a[0] < a[1] ? 0 : 2; };
+  const pools = picked.map((e) => shuffle(qs.filter((q) => (q.element_ids || []).includes(e.id)), rnd).sort((a, b) => prio(a) - prio(b)));
+  const ids = []; const seen = new Set();
+  for (let k = 0; ids.length < total && pools.some((pl) => pl.length); k = (k + 1) % Math.max(1, pools.length)) {
+    const q = pools[k].shift(); if (q && !seen.has(q.id)) { seen.add(q.id); ids.push(q.id); }
+    if (!pools.some((pl) => pl.length)) break;
+  }
+  return { route: r, elements: picked, qids: shuffle(ids, rnd), attemptedCount: att.length };
+}
 export function trackPct(D, track, p) {
   const ls = D.levels.items.filter((l) => l.track === track);
   if (!ls.length) return 0;

@@ -1,10 +1,10 @@
 // All screens except play and the provision reader.
-import { h, s, icon, btn, ring, bar, sheet, seg, chips, toast, closeSheets } from './ui.js?v=e2e2';
-import { D, IX, P, save, nav, route, setRoute, TRACK, trackName, unreadNews, unseenLog, liveLog, logKey, isNewItem, storageOk, RECENT_DAYS } from './state.js?v=e2e2';
-import { buildSession, maxMinutes, queueMinutes, tonightLevel, trackPct, trackDone, mastery, badgeEarned, badgeKnown, caseActDone, dayKey, rng, shuffle, inTrack, inInfo, sessionPlan } from './engine.js?v=e2e2';
-import { screenHead, statusChips, card, detailSheet, detailBody, elementSheet, levelCard, srcLink, quoteBlock, sourcesList, termSheet, SCHEME, caveatNote } from './common.js?v=e2e2';
-import { startSession, playOne, mcqBody } from './play.js?v=e2e2';
-import { layeredGraph, treeFlow, venn } from './diagram.js?v=e2e2';
+import { h, s, icon, btn, ring, bar, sheet, seg, chips, toast, closeSheets } from './ui.js?v=v9';
+import { D, IX, P, save, nav, route, setRoute, TRACK, trackName, unreadNews, unseenLog, liveLog, recentLog, latestLogDate, logKey, isNewItem, storageOk, RECENT_DAYS } from './state.js?v=v9';
+import { buildSession, maxMinutes, queueMinutes, tonightLevel, trackPct, trackDone, mastery, badgeEarned, badgeKnown, caseActDone, dayKey, rng, shuffle, inTrack, inInfo, sessionPlan, weakestPlan } from './engine.js?v=v9';
+import { screenHead, statusChips, card, detailSheet, detailBody, elementSheet, levelCard, srcLink, quoteBlock, sourcesList, termSheet, SCHEME, caveatNote } from './common.js?v=v9';
+import { startSession, playOne, mcqBody } from './play.js?v=v9';
+import { layeredGraph, treeFlow, venn } from './diagram.js?v=v9';
 
 const kindLabel = (k) => (D.levels.kinds || {})[k] || k;
 const KIND_ICON = { match: 'link', sort: 'buckets', order: 'list', spot: 'search', story: 'chat', build: 'blocks', write: 'pen', quiz: 'timer' };
@@ -41,6 +41,7 @@ export function renderHome(root) {
       h('span', { class: 'hero-s' }, tl ? `${kindLabel(tl.kind)} · ${tl.title}` : '揀時長開一節'),
       h('span', { class: 'hero-x' }, nightDone ? '✓ 今晚已打卡 · 再玩一節' : '5／15／30 分鐘或自訂'),
       h('span', { class: 'hero-play', 'aria-hidden': 'true' }, icon('play', 26))),
+    weakBtn('weak-home'),
     h('div', { class: 'grid4' },
       tile('#/games', 'games', 'c-games', '遊戲中心', `${D.levels.items.filter(inTrack(route())).length} 關 · 8 款玩法`),
       tile('#/map', 'map', 'c-map', '知識地圖', `${mastered}/${els.length} 點已掌握`),
@@ -217,6 +218,37 @@ export function renderMini(root) {
   qs.forEach((q, i) => root.append(h('section', { class: 'panel' }, h('span', { class: 'muted small' }, `第 ${i + 1} 題`), mcqBody(q, miniSel[q.id], (k) => { miniSel[q.id] = k; const a = P.qa[q.id] || [0, 0]; P.qa[q.id] = [a[0] + (k === q.answer ? 1 : 0), a[1] + 1]; (q.element_ids || []).forEach((e) => { const o = P.qs[e] || [0, 0]; P.qs[e] = [o[0] + (k === q.answer ? 1 : 0), o[1] + 1]; }); save(); rerender(); }))));
   root.append(h('div', { class: 'row-btns' }, answered.length ? btn('重新做', () => { qs.forEach((q) => delete miniSel[q.id]); rerender(); }, 'ghost') : null,
     btn('換一組題目', () => { qs.forEach((q) => delete miniSel[q.id]); miniRound[route()] = (miniRound[route()] || 0) + 1; rerender(); window.scrollTo(0, 0); }, 'ghost')));
+}
+
+// ================= 練最弱項 (weakest knowledge points) =================
+const WEAK_N = 3, WEAK_Q = 10;
+let weak = { route: null, plan: null, sel: {}, round: 0 };
+export function resetWeak() { weak = { route: null, plan: null, sel: {}, round: weak.round + 1 }; }
+export function weakPlan() {
+  if (!weak.plan || weak.route !== route()) { weak.route = route(); weak.sel = {}; weak.plan = weakestPlan(D, route(), P, { n: WEAK_N, total: WEAK_Q, seed: (weak.round + 1) * 104729 + dayKey().length }); }
+  return weak.plan;
+}
+function weakBtn(cls) {
+  return h('button', { type: 'button', class: 'weak-btn ' + (cls || ''), onclick: () => { resetWeak(); nav('#/weak'); } },
+    h('span', { class: 'weak-ic', 'aria-hidden': 'true' }, icon('target', 22)), h('span', { class: 'weak-t' }, '練最弱項'), h('span', { class: 'weak-s' }, `${TRACK[route()].short} · 最弱 ${WEAK_N} 點 · ${WEAK_Q} 題`));
+}
+export function renderWeak(root) {
+  root.append(screenHead('練最弱項', { iconName: 'target' }));
+  const plan = weakPlan(); const qs = plan.qids.map((id) => IX.q[id]).filter(Boolean);
+  if (!qs.length) { root.append(h('p', { class: 'muted' }, '呢條路線未有題目可以練。')); return; }
+  const fill = plan.elements.some((e) => e.m < 0);
+  root.append(h('section', { class: 'panel weak-pick' }, h('h3', { class: 'sub' }, `今次揀咗最弱 ${plan.elements.length} 個知識點`),
+    h('ul', { class: 'weak-list' }, plan.elements.map((e) => h('li', null, h('button', { type: 'button', class: 'weak-el', onclick: () => IX.el[e.id] && elementSheet(IX.el[e.id]) },
+      h('b', null, e.title), h('span', { class: 'weak-m' + (e.m < 0 ? ' none' : '') }, e.m >= 0 ? `掌握 ${e.m}%` : '未練過'), h('span', { class: 'weak-n' }, `${e.nq} 題`))))),
+    h('p', { class: 'muted small' }, fill ? '練過嘅知識點唔夠，剩低嘅由未練過嘅補上。' : '按你而家嘅掌握度（關卡成績＋答題）自動揀，由最低開始。')));
+  const answered = qs.filter((q) => weak.sel[q.id] != null); const good = answered.filter((q) => weak.sel[q.id] === q.answer).length;
+  root.append(h('div', { class: 'progress-line' }, bar(qs.length ? (100 * answered.length) / qs.length : 0, 'var(--games)'), h('span', null, `已答 ${answered.length}/${qs.length} · 啱 ${good}`)));
+  qs.forEach((q, i) => root.append(h('section', { class: 'panel' }, h('span', { class: 'muted small' }, `第 ${i + 1} 題`), mcqBody(q, weak.sel[q.id], (k) => {
+    weak.sel[q.id] = k; const a = P.qa[q.id] || [0, 0]; P.qa[q.id] = [a[0] + (k === q.answer ? 1 : 0), a[1] + 1];
+    (q.element_ids || []).forEach((e) => { const o = P.qs[e] || [0, 0]; P.qs[e] = [o[0] + (k === q.answer ? 1 : 0), o[1] + 1]; }); save(); rerender();
+  }))));
+  if (answered.length === qs.length) root.append(h('div', { class: 'summary-lite pop' }, h('b', null, `完成：${good}/${qs.length}`), h('span', { class: 'muted small' }, '掌握度已更新；再練會重新揀最弱項。')));
+  root.append(h('div', { class: 'row-btns' }, btn(answered.length === qs.length ? '再練一組（重新揀最弱項）' : '重新揀最弱項', () => { resetWeak(); rerender(); window.scrollTo(0, 0); }, answered.length === qs.length ? 'primary' : 'ghost'), btn('返主畫面', () => nav('#/home'), 'ghost')));
 }
 
 // ================= QUESTION BANK =================
@@ -460,8 +492,9 @@ export function renderNews(root) {
     });
     root.append(list);
   } else {
-    const live = liveLog(); const liveSet = new Set(live);
-    const older = (D.changelog.entries || []).filter((e) => !liveSet.has(e));
+    const live = liveLog(); const liveSet = new Set(live); const latest = latestLogDate();
+    const recent = recentLog().filter((e) => !liveSet.has(e)); const recentSet = new Set(recent);
+    const older = (D.changelog.entries || []).filter((e) => !liveSet.has(e) && !recentSet.has(e));
     const CH = { added: '新增', modified: '修改', removed: '刪除' };
     const FL = { provisions: '條文', terms: '定義詞', quotes: '引文', title: '標題', title_long: '長標題', short: '摘要', detail: '詳情', sources: '來源', status: '核實狀態', options: '選項', answer: '答案', explain: '解釋', minutes: '時長', items: '內容', non_statutory: '非法定標記', zh: '中文本', zh_text: '中文本', zh_status: '中文本狀態', acts: '幕', text: '原文' };
     const logCard = (e) => {
@@ -474,10 +507,12 @@ export function renderNews(root) {
         isLive && !seen ? h('span', { class: 'reddot static', 'aria-label': '未睇' }) : h('span', { class: 'card-go' }, '›'));
     };
     const byDate = (arr) => { const g = {}; arr.forEach((e) => { (g[e.date] = g[e.date] || []).push(e); }); return Object.keys(g).sort().reverse().map((d) => [d, g[d]]); };
-    root.append(h('p', { class: 'muted small' }, `內容版本 ${D.meta.content_version} · 最近 ${RECENT_DAYS} 日 ${live.length} 項更新`),
+    root.append(h('p', { class: 'muted small' }, `內容版本 ${D.meta.content_version} · 最新一次更新${latest ? ' ' + latest : ''}：${live.length} 項 · 最近 ${RECENT_DAYS} 日紀錄 ${recent.length} 項`),
       unseen.length ? btn(`全部標為已讀（${unseen.length}）`, () => { live.forEach((e) => { P.seenLog[logKey(e)] = 1; }); save(); rerender(); }, 'ghost') : null);
-    if (!live.length) root.append(h('p', { class: 'muted' }, `最近 ${RECENT_DAYS} 日冇新更新。`));
-    byDate(live).forEach(([d, es]) => root.append(h('h3', { class: 'sub' }, d), h('div', { class: 'list' }, es.map(logCard))));
+    if (!live.length) root.append(h('p', { class: 'muted' }, '未有更新紀錄。'));
+    byDate(live).forEach(([d, es]) => root.append(h('h3', { class: 'sub' }, `${d} · 最新一次更新`), h('div', { class: 'list' }, es.map(logCard))));
+    if (recent.length) root.append(h('p', { class: 'muted small' }, `以下係最近 ${RECENT_DAYS} 日嘅舊紀錄（唔再標「新」）`));
+    byDate(recent).forEach(([d, es]) => root.append(h('h3', { class: 'sub' }, d), h('div', { class: 'list' }, es.map(logCard))));
     if (older.length) {
       const box = h('details', { class: 'more' }, h('summary', null, `較早／初版紀錄（${older.length}）`));
       box.addEventListener('toggle', () => { if (box.open && box.children.length === 1) byDate(older).forEach(([d, es]) => box.append(h('h3', { class: 'sub' }, d), h('div', { class: 'list' }, es.map(logCard)))); }, { once: false });
@@ -512,6 +547,7 @@ export function renderBadges(root) {
   const pl = playerLevel();
   const earned = D.badges.items.filter((b) => badgeEarned(D, b, P));
   root.append(h('div', { class: 'score-hero pop' }, ring(pl.pct, { size: 110, stroke: 11, color: 'var(--hero)', label: 'Lv' + pl.lv }), h('div', null, h('b', { class: 'big-num' }, String(pl.pts)), h('span', null, '總分'), h('span', { class: 'muted small' }, `下一級仲差 ${500 - (pl.pts % 500)} 分`))),
+    weakBtn('weak-wide'),
     h('div', { class: 'stats' },
       stat('徽章', `${earned.length}/${D.badges.items.length}`), stat('完成關卡', String(Object.keys(P.best).length)), stat('最長連勝', String(P.streakBest || 0)), stat('快答最高', String(P.quickBest || 0)), stat('打卡晚數', String(Object.keys(P.nights).length)), stat('連續打卡', String(streakDays()))),
     h('h3', { class: 'sub' }, '徽章牆'),

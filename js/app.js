@@ -1,9 +1,9 @@
 // Boot, router, layout (sidebar on wide screens), service worker.
-import { h, icon, closeSheets } from './ui.js?v=e2e2';
-import { D, P, loadContent, loadProgress, save, nav, route, unreadNews, TRACK } from './state.js?v=e2e2';
-import * as S from './screens.js?v=e2e2';
-import { renderPlay } from './play.js?v=e2e2';
-import { renderReader } from './reader.js?v=e2e2';
+import { h, icon, closeSheets } from './ui.js?v=v9';
+import { D, P, loadContent, loadProgress, save, nav, route, unreadNews, TRACK } from './state.js?v=v9';
+import * as S from './screens.js?v=v9';
+import { renderPlay } from './play.js?v=v9';
+import { renderReader } from './reader.js?v=v9';
 
 const NAV = [
   ['#/home', 'home', '主畫面'], ['#/tonight', 'play', '今晚一局'], ['#/games', 'games', '遊戲中心'], ['#/map', 'map', '知識地圖'], ['#/glossary', 'abc', '詞彙表'],
@@ -33,7 +33,7 @@ function render() {
   const R = {
     home: () => S.renderHome(view), tonight: () => S.renderTonight(view), play: () => renderPlay(view), level: () => S.renderLevel(view, a),
     games: () => S.renderGames(view, a), roles: () => S.renderRoles(view), trees: () => S.renderTrees(view), flash: () => S.renderFlash(view),
-    mini: () => S.renderMini(view), bank: () => S.renderBank(view), challenge: () => S.renderChallenge(view), adventure: () => S.renderAdventure(view),
+    mini: () => S.renderMini(view), weak: () => S.renderWeak(view), bank: () => S.renderBank(view), challenge: () => S.renderChallenge(view), adventure: () => S.renderAdventure(view),
     compare: () => S.renderCompare(view), map: () => S.renderMap(view, a), case: () => S.renderCase(view), news: () => S.renderNews(view),
     badges: () => S.renderBadges(view), library: () => S.renderLibrary(view), settings: () => S.renderSettings(view), reader: () => renderReader(view, a, b), glossary: () => S.renderGlossary(view),
   };
@@ -82,5 +82,5 @@ function registerSW() {
   });
 }
 
-window.__BUILD__ = 'e2e2';
+window.__BUILD__ = 'v9';
 boot().catch((err) => { console.error(err); if (window.__amFail) window.__amFail(err); });

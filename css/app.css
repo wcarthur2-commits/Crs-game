@@ -446,3 +446,19 @@ html{scroll-padding-top:calc(var(--head-h, 0px) + 12px)}
 /* v8 contrast: muted text on tinted/gradient panels */
 .rt.on span{color:var(--text2)}
 .score-hero .muted,.sum-hero .muted,.scene .muted,.result .muted{color:var(--text2)}
+
+/* v9: 練最弱項 */
+.weak-btn{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:6px 14px;border-radius:16px;border:1.5px solid #2f9e82;background:linear-gradient(120deg,#0b4a3d,#0d3a5a);color:#fff;text-align:left;flex:0 0 auto}
+.weak-ic{flex:none;width:34px;height:34px;border-radius:11px;background:#ffffff1f;display:grid;place-items:center;color:#a7f3d0}
+.weak-t{font-size:1.02rem;font-weight:800}
+.weak-s{margin-left:auto;font-size:.78rem;color:#d7efe8;text-align:right}
+.weak-wide{margin:12px 0 4px}
+.weak-pick .sub{margin-top:0}
+.weak-list{list-style:none;margin:6px 0 10px;padding:0;display:flex;flex-direction:column;gap:8px}
+.weak-el{display:flex;align-items:center;flex-wrap:wrap;gap:4px 10px;width:100%;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line2);background:var(--card2);color:var(--text);text-align:left}
+.weak-el b{flex:1 1 60%;font-size:.95rem;word-break:break-word}
+.weak-m{font-weight:800;font-size:.85rem;color:#ffb8c0}.weak-m.none{color:var(--text2)}
+.weak-n{font-size:.78rem;color:var(--text2)}
+.summary-lite{display:flex;flex-direction:column;align-items:center;gap:2px;padding:14px;border-radius:16px;background:var(--card2);border:1px solid var(--line2);margin:12px 0}
+.summary-lite b{font-size:1.2rem}
+@media (max-height:700px){.weak-btn{min-height:46px;padding:4px 12px}.weak-ic{width:30px;height:30px}}

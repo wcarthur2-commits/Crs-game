@@ -4,23 +4,23 @@
  * updates show on the next open; the cached copy is only an offline fallback.
  * This worker only touches Cache Storage entries starting with PREFIX. It never touches IndexedDB or
  * localStorage, where scores and progress live. */
-const BUILD = 'e2e2';
+const BUILD = 'v9';
 const PREFIX = 'crs-game-';
 const CACHE = `${PREFIX}${BUILD}`;
 const ASSETS = [
   "./",
   "./index.html",
-  "./manifest.json?v=e2e2",
-  "./css/app.css?v=e2e2",
-  "./js/app.js?v=e2e2",
-  "./js/common.js?v=e2e2",
-  "./js/diagram.js?v=e2e2",
-  "./js/engine.js?v=e2e2",
-  "./js/play.js?v=e2e2",
-  "./js/reader.js?v=e2e2",
-  "./js/screens.js?v=e2e2",
-  "./js/state.js?v=e2e2",
-  "./js/ui.js?v=e2e2",
+  "./manifest.json?v=v9",
+  "./css/app.css?v=v9",
+  "./js/app.js?v=v9",
+  "./js/common.js?v=v9",
+  "./js/diagram.js?v=v9",
+  "./js/engine.js?v=v9",
+  "./js/play.js?v=v9",
+  "./js/reader.js?v=v9",
+  "./js/screens.js?v=v9",
+  "./js/state.js?v=v9",
+  "./js/ui.js?v=v9",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-32.png",
   "./icons/icon-192.png",
