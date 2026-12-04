@@ -4824,6 +4824,111 @@
    "source_id": "O8",
    "batch": "integ/batch_007",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "FIB-019",
+   "track": "INTEG",
+   "title": "s.2(1) reportable jurisdiction：CRS 同 CARF 各跟邊條？",
+   "short": "Part 8A 同 Sch. 17D、17E：s.50A(1)。Part 8B…",
+   "detail": "Part 8A 同 Sch. 17D、17E：s.50A(1)。Part 8B（CARF）：s.50M(1)。（Ord. No. 8 of 2026 s.5(2)）",
+   "quotes": [
+    {
+     "text": "(2) Section 2(1)— Repeal the definition of reportable jurisdiction Substitute “reportable jurisdiction (申報稅務管轄區)— (a) in relation to a provision of Part 8A and Schedules 17D and 17E—has the meaning given by section 50A(1); or (b) in relation to a provision of Part 8B—has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.5(2)，s.2(1) reportable jurisdiction（PDF p.72）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.2(1) reportable jurisdiction：CRS 同 CARF 各跟邊條？",
+   "back": "Part 8A 同 Sch. 17D、17E：s.50A(1)。Part 8B（CARF）：s.50M(1)。（Ord. No. 8 of 2026 s.5(2)）",
+   "source_id": "O8",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "FIB-020",
+   "track": "INTEG",
+   "title": "s.2(1) financial account 定義嘅排除",
+   "short": "跟 s.50A(1)，但 s.15H 同 Schedules 17J、17K、…",
+   "detail": "跟 s.50A(1)，但 s.15H 同 Schedules 17J、17K、61、62 除外。（Ord. No. 8 of 2026 s.5(4)）",
+   "quotes": [
+    {
+     "text": "(4) Section 2(1)— Add in alphabetical order “financial account (財務帳户), except in relation to section 15H and Schedules 17J, 17K, 61 and 62, has the meaning given by section 50A(1); HKRCASP (香港申報提供者) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.5(4)，s.2(1) financial account（PDF pp.73–74）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.2(1) financial account 定義嘅排除",
+   "back": "跟 s.50A(1)，但 s.15H 同 Schedules 17J、17K、61、62 除外。（Ord. No. 8 of 2026 s.5(4)）",
+   "source_id": "O8",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "FIB-021",
+   "track": "INTEG",
+   "title": "s.2(1) service provider：s.51BA 同 s.51BB 各跟邊條？",
+   "short": "s.51BA（同 Part 8A）：s.50A(1)。s.51BB（同 Par…",
+   "detail": "s.51BA（同 Part 8A）：s.50A(1)。s.51BB（同 Part 8B）：s.50M(1)。（Ord. No. 8 of 2026 s.5(3)）",
+   "quotes": [
+    {
+     "text": "(3) Section 2(1)— Repeal the definition of service provider Substitute “service provider (服務提供者)— (a) in relation to a provision of Part 8A, or section 51B (in so far as it relates to a service provider engaged by a reporting financial institution) or section 51BA under Part 9, or a provision of Part 14 (in so far as it relates to such a service provider)—has the meaning given by section 50A(1); (b) in relation to a provision of Part 8B, or section 51B (in so far as it relates to a service provider engaged by an HKRCASP) or section 51BB under Part 9, or a provision of Part 14 (in so far as it relates to such a service provider)—has the meaning given by section 50M(1);",
+     "pin": "Ord. No. 8 of 2026，s.5(3)，s.2(1) service provider（PDF pp.72–73）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.2(1) service provider：s.51BA 同 s.51BB 各跟邊條？",
+   "back": "s.51BA（同 Part 8A）：s.50A(1)。s.51BB（同 Part 8B）：s.50M(1)。（Ord. No. 8 of 2026 s.5(3)）",
+   "source_id": "O8",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
   }
  ]
 }

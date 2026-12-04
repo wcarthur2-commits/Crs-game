@@ -297,6 +297,21 @@
    "unverified_reason": null,
    "updated": "2026-11-26"
   },
+  "ADD26": {
+   "id": "ADD26",
+   "title": "OECD CRS MCAA Addendum 簽署名單（Status as of 3 December 2026）",
+   "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/addendum-crs-mcaa-signatories.pdf",
+   "kind": "oecd",
+   "lang": "en",
+   "accessed": "2026-11-26",
+   "link_check": {
+    "http": 403,
+    "checked": "2026-11-26 23:02 EST"
+   },
+   "status": "verified",
+   "unverified_reason": null,
+   "updated": "2026-11-26"
+  },
   "O4": {
    "id": "O4",
    "title": "Inland Revenue (Amendment) (Automatic Exchange of Information) Ordinance 2026（Ord. No. 4 of 2026）",

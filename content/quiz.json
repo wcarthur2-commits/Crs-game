@@ -82,7 +82,8 @@
     "Q2B-1444",
     "Q2B-1499",
     "Q2B-1503",
-    "Q2B-1508"
+    "Q2B-1508",
+    "Q2B-1510"
    ]
   },
   {
@@ -46484,6 +46485,230 @@
    "updated": "2026-12-03"
   },
   {
+   "id": "Q2B-1509",
+   "track": "CRS2",
+   "title": "揾錯處：「經 Ord. No. 4 of 2026 取代嘅 s.80B(9)(a)(i)，罰款係 level 5 罰款同 $10,000 乘以涉及帳戶數目，以較低者為準。」",
+   "short": "錯：係以較高者為準",
+   "detail": "Ord. No. 4 of 2026 s.12(13) 取代 s.80B(9)(a)(i)：罰款係 level 5 罰款，或者 $10,000 乘以涉及罪行嘅財務帳戶數目，以較高者為準（whichever is the higher），唔係較低者。",
+   "quotes": [
+    {
+     "text": "(13) Section 80B(9)(a)— Repeal subparagraph (i) Substitute “(i) the following fine— (A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher; and”.",
+     "pin": "Ord. No. 4 of 2026 s.12(13)，取代 s.80B(9)(a)(i)（PDF p.16）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：以較低者為準",
+    "錯：條文寫 whichever is the higher，以較高者為準",
+    "錯：乘數係申報稅務管轄區數目，唔係帳戶數目"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文寫 whichever is the higher。",
+    "s.80B(9)(a)(i)：(A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher。",
+    "乘數係 the number of the financial accounts that are the subjects of the offence。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.12(13) 取代 s.80B(9)(a)(i)：罰款係 level 5 罰款，或者 $10,000 乘以涉及罪行嘅財務帳戶數目，以較高者為準（whichever is the higher），唔係較低者。\n✗ A：條文寫 whichever is the higher。\n✓ B：s.80B(9)(a)(i)：(A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher。\n✗ C：乘數係 the number of the financial accounts that are the subjects of the offence。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；level 5／level 6 罰款嘅實際金額唔喺本題引文內，要另查 Cap. 221；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_023",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "Q2B-1510",
+   "track": "CRS2",
+   "title": "虛構例子：法庭按 s.80B(9)(b) 判處「港灣銀行」，涉及罪行嘅財務帳戶有 25 個。按經 Ord. No. 4 取代嘅 s.80B(9)(b)(i)，罰款點計？",
+   "short": "level 6 同 $500,000 取較高者",
+   "detail": "Ord. No. 4 of 2026 s.12(14) 取代 s.80B(9)(b)(i)：罰款係 level 6 罰款，或者 $20,000 乘以涉及罪行嘅財務帳戶數目，以較高者為準。25 個帳戶 × $20,000 = $500,000，同 level 6 比較，取較高者。",
+   "quotes": [
+    {
+     "text": "(14) Section 80B(9)(b)— Repeal subparagraph (i) Substitute “(i) the following fine— (A) a fine at level 6; or (B) a fine of $20,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher; and”.",
+     "pin": "Ord. No. 4 of 2026 s.12(14)，取代 s.80B(9)(b)(i)（PDF pp.16–17）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "固定 level 6 罰款，唔理帳戶數目",
+    "level 6 罰款或 $20,000 × 25 = $500,000，以較高者為準",
+    "$10,000 × 25 = $250,000，以較低者為準"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(b)(i) 有 (B) 按帳戶數目計嘅選項。",
+    "s.80B(9)(b)(i)：(A) a fine at level 6; or (B) a fine of $20,000 multiplied by the number of the financial accounts…whichever is the higher。",
+    "$10,000 係 (9)(a)(i) 嘅乘數，而且係取較高者。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.12(14) 取代 s.80B(9)(b)(i)：罰款係 level 6 罰款，或者 $20,000 乘以涉及罪行嘅財務帳戶數目，以較高者為準。25 個帳戶 × $20,000 = $500,000，同 level 6 比較，取較高者。\n✗ A：(b)(i) 有 (B) 按帳戶數目計嘅選項。\n✓ B：s.80B(9)(b)(i)：(A) a fine at level 6; or (B) a fine of $20,000 multiplied by the number of the financial accounts…whichever is the higher。\n✗ C：$10,000 係 (9)(a)(i) 嘅乘數，而且係取較高者。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；level 5／level 6 罰款嘅實際金額唔喺本題引文內，要另查 Cap. 221；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_023",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "Q2B-1511",
+   "track": "CRS2",
+   "title": "邊條適用？RFI 收到 s.82C 意向通知後交咗書面申述同證據。規定 specified authority 評定前必須考慮同顧及呢啲申述嘅係邊條？",
+   "short": "s.82C(4)(b)",
+   "detail": "s.82C(4)(b)：specified authority 作出金錢罰則評定前，必須考慮並顧及 RFI 按 (a)(ii) 提交嘅申述同證據。(a)(ii) 係通知要講明 RFI 可以提交書面申述同證據；(a)(iii) 係通知要指明提交限期（唔可以喺通知發出後 21 日內）。",
+   "quotes": [
+    {
+     "text": "(4) Before making an assessment of financial penalty for the purposes of subsection (1), the specified authority must— (a) give notice to the reporting financial institution of the specified authority’s intention to assess financial penalty, and the notice must— (i) inform the institution of the alleged failure to comply with section 50AB(1), 50B(1) or (2) or 50C(1) (as may be appropriate), the allegation that the return mentioned in subsection (1)(a)(iv), or the information or statement mentioned in subsection (1)(a)(v), is incorrect or incomplete in a material particular, or the alleged failure to make the notification mentioned in subsection (1)(a)(vi) within a reasonable time; (ii) state that, with regard to the proposed assessment of financial penalty in respect of the institution, the institution may submit a written representation and evidence to the specified authority; and (iii) specify the date, which must not be within 21 days after the notice is given, by which the representation and evidence that the institution wishes to submit under subparagraph (ii) must be received by the specified authority; and (b) consider and take into account any representation and evidence submitted by the institution under paragraph (a)(ii).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(4)（PDF pp.24–25）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82C(4)(a)(ii)",
+    "s.82C(4)(a)(iii)",
+    "s.82C(4)(b)"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "(a)(ii) 係通知要講明 RFI 可以提交 a written representation and evidence。",
+    "(a)(iii) 係通知要指明限期，which must not be within 21 days after the notice is given。",
+    "(b)：consider and take into account any representation and evidence submitted by the institution under paragraph (a)(ii)。"
+   ],
+   "explain": "s.82C(4)(b)：specified authority 作出金錢罰則評定前，必須考慮並顧及 RFI 按 (a)(ii) 提交嘅申述同證據。(a)(ii) 係通知要講明 RFI 可以提交書面申述同證據；(a)(iii) 係通知要指明提交限期（唔可以喺通知發出後 21 日內）。\n✗ A：(a)(ii) 係通知要講明 RFI 可以提交 a written representation and evidence。\n✗ B：(a)(iii) 係通知要指明限期，which must not be within 21 days after the notice is given。\n✓ C：(b)：consider and take into account any representation and evidence submitted by the institution under paragraph (a)(ii)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_023",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "Q2B-1512",
+   "track": "CRS2",
+   "title": "s.82C(4)(a)(ii) 要求意向通知講明 RFI 可以向 specified authority 提交咩？",
+   "short": "書面申述同證據",
+   "detail": "s.82C(4)(a)(ii)：意向通知必須講明，就建議嘅金錢罰則評定，RFI 可以向 specified authority 提交書面申述同證據（a written representation and evidence）。",
+   "quotes": [
+    {
+     "text": "(4) Before making an assessment of financial penalty for the purposes of subsection (1), the specified authority must— (a) give notice to the reporting financial institution of the specified authority’s intention to assess financial penalty, and the notice must— (i) inform the institution of the alleged failure to comply with section 50AB(1), 50B(1) or (2) or 50C(1) (as may be appropriate), the allegation that the return mentioned in subsection (1)(a)(iv), or the information or statement mentioned in subsection (1)(a)(v), is incorrect or incomplete in a material particular, or the alleged failure to make the notification mentioned in subsection (1)(a)(vi) within a reasonable time; (ii) state that, with regard to the proposed assessment of financial penalty in respect of the institution, the institution may submit a written representation and evidence to the specified authority; and (iii) specify the date, which must not be within 21 days after the notice is given, by which the representation and evidence that the institution wishes to submit under subparagraph (ii) must be received by the specified authority; and (b) consider and take into account any representation and evidence submitted by the institution under paragraph (a)(ii).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(4)(a)(ii)（PDF pp.24–25）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 1,
+   "format": "概念題",
+   "options": [
+    "只可以口頭申述",
+    "書面申述同證據",
+    "只可以交證據，唔可以申述"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文寫 a written representation。",
+    "s.82C(4)(a)(ii)：the institution may submit a written representation and evidence to the specified authority。",
+    "條文同時講 representation and evidence。"
+   ],
+   "explain": "s.82C(4)(a)(ii)：意向通知必須講明，就建議嘅金錢罰則評定，RFI 可以向 specified authority 提交書面申述同證據（a written representation and evidence）。\n✗ A：條文寫 a written representation。\n✓ B：s.82C(4)(a)(ii)：the institution may submit a written representation and evidence to the specified authority。\n✗ C：條文同時講 representation and evidence。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_023",
+   "updated": "2026-12-04"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -71279,6 +71504,235 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_007",
    "updated": "2026-12-03"
+  },
+  {
+   "id": "QIB-029",
+   "track": "INTEG",
+   "title": "經 Ord. No. 8 of 2026 修訂後，s.2(1) 嘅 reportable jurisdiction 定義點樣處理 CRS 同 CARF？",
+   "short": "8A 跟 s.50A(1)，8B 跟 s.50M(1)",
+   "detail": "Ord. No. 8 of 2026 s.5(2) 取代 s.2(1) 嘅 reportable jurisdiction（申報稅務管轄區）定義：就 Part 8A 同 Schedules 17D、17E 嘅條文，跟 s.50A(1)；就 Part 8B（CARF）嘅條文，跟 s.50M(1)。即係兩制各自有自己嘅申報稅務管轄區定義。",
+   "quotes": [
+    {
+     "text": "(2) Section 2(1)— Repeal the definition of reportable jurisdiction Substitute “reportable jurisdiction (申報稅務管轄區)— (a) in relation to a provision of Part 8A and Schedules 17D and 17E—has the meaning given by section 50A(1); or (b) in relation to a provision of Part 8B—has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.5(2)，s.2(1) reportable jurisdiction（PDF p.72）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "兩制共用 s.50A(1) 嘅定義",
+    "Part 8A 跟 s.50A(1)；Part 8B 跟 s.50M(1)",
+    "兩制共用 s.50M(1) 嘅定義"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Part 8B 唔係跟 s.50A(1)。",
+    "(a) in relation to a provision of Part 8A…section 50A(1); or (b) in relation to a provision of Part 8B…section 50M(1)。",
+    "Part 8A 唔係跟 s.50M(1)。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.5(2) 取代 s.2(1) 嘅 reportable jurisdiction（申報稅務管轄區）定義：就 Part 8A 同 Schedules 17D、17E 嘅條文，跟 s.50A(1)；就 Part 8B（CARF）嘅條文，跟 s.50M(1)。即係兩制各自有自己嘅申報稅務管轄區定義。\n✗ A：Part 8B 唔係跟 s.50A(1)。\n✓ B：(a) in relation to a provision of Part 8A…section 50A(1); or (b) in relation to a provision of Part 8B…section 50M(1)。\n✗ C：Part 8A 唔係跟 s.50M(1)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "QIB-030",
+   "track": "INTEG",
+   "title": "揾錯處：「Ord. No. 8 of 2026 喺 s.2(1) 加入嘅 financial account 定義跟 s.50A(1)，適用於成條條例，包括 Schedules 61 同 62。」",
+   "short": "錯：s.15H 同 Sch. 17J、17K、61、62 除外",
+   "detail": "錯。Ord. No. 8 of 2026 s.5(4) 加入嘅 s.2(1) financial account（財務帳户）定義跟 s.50A(1)，但明文排除 s.15H 同 Schedules 17J、17K、61、62（except in relation to…）。",
+   "quotes": [
+    {
+     "text": "(4) Section 2(1)— Add in alphabetical order “financial account (財務帳户), except in relation to section 15H and Schedules 17J, 17K, 61 and 62, has the meaning given by section 50A(1); HKRCASP (香港申報提供者) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.5(4)，s.2(1) financial account（PDF pp.73–74）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：適用於成條條例",
+    "錯：s.15H 同 Schedules 17J、17K、61、62 除外",
+    "錯：定義跟 s.50M(1)，唔係 s.50A(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文有 except in relation to 嘅排除。",
+    "financial account (財務帳户), except in relation to section 15H and Schedules 17J, 17K, 61 and 62, has the meaning given by section 50A(1)。",
+    "條文寫 has the meaning given by section 50A(1)。"
+   ],
+   "explain": "錯。Ord. No. 8 of 2026 s.5(4) 加入嘅 s.2(1) financial account（財務帳户）定義跟 s.50A(1)，但明文排除 s.15H 同 Schedules 17J、17K、61、62（except in relation to…）。\n✗ A：條文有 except in relation to 嘅排除。\n✓ B：financial account (財務帳户), except in relation to section 15H and Schedules 17J, 17K, 61 and 62, has the meaning given by section 50A(1)。\n✗ C：條文寫 has the meaning given by section 50A(1)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "QIB-031",
+   "track": "INTEG",
+   "title": "邊條適用？引用 s.51BB 時，service provider 嘅意思跟邊條定義？",
+   "short": "s.50M(1)",
+   "detail": "Ord. No. 8 of 2026 s.5(3) 取代 s.2(1) service provider 定義：就 Part 8B、s.51B（涉及 HKRCASP 聘用嘅 service provider）或 s.51BB 而言，跟 s.50M(1)。s.50A(1) 係 Part 8A／s.51BA 用；s.51AAD(8) 係 Part 9 涉及納稅人聘用嘅 service provider 用。",
+   "quotes": [
+    {
+     "text": "(3) Section 2(1)— Repeal the definition of service provider Substitute “service provider (服務提供者)— (a) in relation to a provision of Part 8A, or section 51B (in so far as it relates to a service provider engaged by a reporting financial institution) or section 51BA under Part 9, or a provision of Part 14 (in so far as it relates to such a service provider)—has the meaning given by section 50A(1); (b) in relation to a provision of Part 8B, or section 51B (in so far as it relates to a service provider engaged by an HKRCASP) or section 51BB under Part 9, or a provision of Part 14 (in so far as it relates to such a service provider)—has the meaning given by section 50M(1);",
+     "pin": "Ord. No. 8 of 2026，s.5(3)，s.2(1) service provider（PDF pp.72–73）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50A(1)",
+    "s.50M(1)",
+    "s.51AAD(8)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50A(1) 係 Part 8A、s.51BA 等用。",
+    "(b) in relation to a provision of Part 8B…or section 51BB under Part 9…has the meaning given by section 50M(1)。",
+    "s.51AAD(8) 係 Part 9 涉及 a service provider engaged by a taxpayer。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.5(3) 取代 s.2(1) service provider 定義：就 Part 8B、s.51B（涉及 HKRCASP 聘用嘅 service provider）或 s.51BB 而言，跟 s.50M(1)。s.50A(1) 係 Part 8A／s.51BA 用；s.51AAD(8) 係 Part 9 涉及納稅人聘用嘅 service provider 用。\n✗ A：s.50A(1) 係 Part 8A、s.51BA 等用。\n✓ B：(b) in relation to a provision of Part 8B…or section 51BB under Part 9…has the meaning given by section 50M(1)。\n✗ C：s.51AAD(8) 係 Part 9 涉及 a service provider engaged by a taxpayer。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
+  },
+  {
+   "id": "QIB-032",
+   "track": "INTEG",
+   "title": "虛構例子：「海港數碼」（RFI 兼 HKRCASP）聘用同一間外判商處理 CRS 同 CARF。就 s.51BA 同 s.51BB，「service provider」分別跟邊條定義？",
+   "short": "51BA 跟 s.50A(1)；51BB 跟 s.50M(1)",
+   "detail": "s.2(1) service provider 定義按情況分：(a) Part 8A、s.51B（涉及 RFI 聘用嘅 service provider）、s.51BA → s.50A(1)；(b) Part 8B、s.51B（涉及 HKRCASP 聘用嘅 service provider）、s.51BB → s.50M(1)。同一間外判商同時服務兩邊，要按引用嘅條文睇。",
+   "quotes": [
+    {
+     "text": "(3) Section 2(1)— Repeal the definition of service provider Substitute “service provider (服務提供者)— (a) in relation to a provision of Part 8A, or section 51B (in so far as it relates to a service provider engaged by a reporting financial institution) or section 51BA under Part 9, or a provision of Part 14 (in so far as it relates to such a service provider)—has the meaning given by section 50A(1); (b) in relation to a provision of Part 8B, or section 51B (in so far as it relates to a service provider engaged by an HKRCASP) or section 51BB under Part 9, or a provision of Part 14 (in so far as it relates to such a service provider)—has the meaning given by section 50M(1);",
+     "pin": "Ord. No. 8 of 2026，s.5(3)，s.2(1) service provider（PDF pp.72–73）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "sp",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "兩條都跟 s.50A(1)",
+    "s.51BA 跟 s.50A(1)；s.51BB 跟 s.50M(1)",
+    "兩條都跟 s.50M(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.51BB 屬 (b)，跟 s.50M(1)。",
+    "(a)…section 51BA under Part 9…section 50A(1)；(b)…section 51BB under Part 9…section 50M(1)。",
+    "s.51BA 屬 (a)，跟 s.50A(1)。"
+   ],
+   "explain": "s.2(1) service provider 定義按情況分：(a) Part 8A、s.51B（涉及 RFI 聘用嘅 service provider）、s.51BA → s.50A(1)；(b) Part 8B、s.51B（涉及 HKRCASP 聘用嘅 service provider）、s.51BB → s.50M(1)。同一間外判商同時服務兩邊，要按引用嘅條文睇。\n✗ A：s.51BB 屬 (b)，跟 s.50M(1)。\n✓ B：(a)…section 51BA under Part 9…section 50A(1)；(b)…section 51BB under Part 9…section 50M(1)。\n✗ C：s.51BA 屬 (a)，跟 s.50A(1)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_008",
+   "updated": "2026-12-04"
   }
  ]
 }

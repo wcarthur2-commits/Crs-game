@@ -14701,6 +14701,102 @@
    "baseline": true
   },
   {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1509",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1510",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1511",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "Q2B-1512",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QIB-029",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QIB-030",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QIB-031",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "QIB-032",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-019",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-020",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "FIB-021",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "N-2026-12-04-01",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -15023,6 +15119,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_022",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "batch-crs2-023",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-04）：s.80B(9)(a)(i)/(b)(i) 罰款計法、s.82C(4)(a)(ii)/(b) 申述 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-04）：s.80B(9)(a)(i)/(b)(i) 罰款計法、s.82C(4)(a)(ii)/(b) 申述 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_023",
    "counts": {
     "quiz": 4
    }
@@ -15392,6 +15502,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_007",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-04",
+   "item_id": "batch-integ-008",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-04）：s.2(1) reportable jurisdiction／financial account／service provider 定義 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-04）：s.2(1) reportable jurisdiction／financial account／service provider 定義 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_008",
    "counts": {
     "quiz": 4,
     "flashcards": 3

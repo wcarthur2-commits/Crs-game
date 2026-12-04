@@ -3,6 +3,38 @@
  "order": "newest first; prepend new cards",
  "items": [
   {
+   "id": "N-2026-12-04-01",
+   "track": "CRS2",
+   "date": "2026-12-04",
+   "title": "OECD CRS MCAA Addendum 簽署名單更新（3 Dec 2026）：91 個，香港未列入",
+   "short": "OECD 名單頁顯示「Status as of 3 December 2026…",
+   "detail": "OECD 名單頁顯示「Status as of 3 December 2026」，簽署者由 88 個增至 91 個。同 2026-11-10 版比較，新增 Dominica（簽署日 01-10-2026）、Jamaica（12-11-2026）同 Samoa（01-12-2026），冇移除或改動其他項目。Addendum 係 amended CRS 嘅多邊交換法律基礎之一；名單冇列香港（Hong Kong），呢個只係名單狀態，唔代表香港將會或唔會用其他方式交換，香港嘅交換安排以 IRD 公佈為準。OECD 確切發佈日期 UNVERIFIED，名單頁只寫 status as of 3 December 2026。唔改香港法例，亦唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "SIGNATORIES OF THE ADDENDUM TO THE MULTILATERAL COMPETENT AUTHORITY AGREEMENT ON AUTOMATIC EXCHANGE OF FINANCIAL ACCOUNT INFORMATION ADDENDUM TO THE CRS-MCAA Status as of 3 December 2026",
+     "pin": null,
+     "source_id": "ADD26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/addendum-crs-mcaa-signatories.pdf",
+     "lang": "en",
+     "accessed": "2026-12-04",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "ADD26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/addendum-crs-mcaa-signatories.pdf",
+   "status": "planned",
+   "verification": "UNVERIFIED",
+   "unverified_reason": "OECD 名單內容已核實；名單發佈日期未核實，香港交換安排（雙邊或多邊）IRD 未就 Addendum 作公佈",
+   "element_ids": [
+    "mcaa"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-04"
+  },
+  {
    "id": "N-2026-12-02-01",
    "track": "CARF",
    "date": "2026-12-02",
