@@ -83,7 +83,8 @@
     "Q2B-1499",
     "Q2B-1503",
     "Q2B-1508",
-    "Q2B-1510"
+    "Q2B-1510",
+    "Q2B-1516"
    ]
   },
   {
@@ -46709,6 +46710,284 @@
    "updated": "2026-12-04"
   },
   {
+   "id": "Q2B-1513",
+   "track": "CRS2",
+   "title": "Ord. No. 4 of 2026 s.17 喺 s.80F(1) 同 (2) 嘅「80C,」之後加入咗邊兩條？",
+   "short": "80CA、80CB",
+   "detail": "Ord. No. 4 of 2026 s.17 修訂 s.80F（關於 RFI 等罪行嘅雜項條文）：喺 s.80F(1) 同 (2) 嘅「80C,」之後加入「80CA, 80CB,」，即係將新增嘅 s.80CA 同 s.80CB 罪行都納入 s.80F。",
+   "quotes": [
+    {
+     "text": "17. Section 80F amended (miscellaneous provisions for certain offences relating to reporting financial institutions, etc.) Section 80F(1) and (2), after “80C,”— Add “80CA, 80CB,”.",
+     "pin": "Ord. No. 4 of 2026 s.17，修訂 s.80F(1)、(2)（PDF p.22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 1,
+   "format": "概念題",
+   "options": [
+    "82C、82D",
+    "80CA、80CB",
+    "80CC、80CD"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "82C、82D 係 Ord. No. 4 s.18 加入嘅金錢罰則同上訴條文，唔係 s.17 加落 s.80F 嘅字。",
+    "s.17：Section 80F(1) and (2), after “80C,”— Add “80CA, 80CB,”。",
+    "條例冇 s.80CC、s.80CD。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.17 修訂 s.80F（關於 RFI 等罪行嘅雜項條文）：喺 s.80F(1) 同 (2) 嘅「80C,」之後加入「80CA, 80CB,」，即係將新增嘅 s.80CA 同 s.80CB 罪行都納入 s.80F。\n✗ A：82C、82D 係 Ord. No. 4 s.18 加入嘅金錢罰則同上訴條文，唔係 s.17 加落 s.80F 嘅字。\n✓ B：s.17：Section 80F(1) and (2), after “80C,”— Add “80CA, 80CB,”。\n✗ C：條例冇 s.80CC、s.80CD。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_024",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "Q2B-1514",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord. No. 8 of 2026 冇改過 Ord. No. 4 s.11；s.54 proviso 新加嘅字眼仍然只提 s.82C 嘅金錢罰則。」",
+   "short": "錯：Ord. No. 8 s.32 改為 82C or 82DA",
+   "detail": "Ord. No. 4 of 2026 s.11 原本喺 s.54 proviso (a) 同 (c) 加入「or an assessment to financial penalty under section 82C」。之後 Ord. No. 8 of 2026 s.32 修訂 Ord. No. 4 s.11，將呢句改為「assessment of financial penalty under section 82C or 82DA」。s.82DA 係 s.80CB 情況下對 specified officer 或 designated officer 嘅代替檢控金錢罰則。",
+   "quotes": [
+    {
+     "text": "11. Section 54 amended (liability of executor of deceased taxpayer) (1) Section 54, proviso, paragraph (a), after “82A”— Add “or an assessment to financial penalty under section 82C”.",
+     "pin": "Ord. No. 4 of 2026 s.11，修訂 s.54 proviso (a)、(c)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Section 11(1)— Repeal “assessment to financial penalty under section 82C” Substitute “assessment of financial penalty under section 82C or 82DA”.",
+     "pin": "Ord. No. 8 of 2026，s.32，修訂 Ord. No. 4 s.11（PDF p.139）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "“82DA. Financial penalty on specified officers or designated officer in lieu of prosecution in certain cases under section 80CB",
+     "pin": "Ord. No. 8 of 2026，s.34(3)，新 s.82DA 標題（PDF p.141）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：只提 s.82C",
+    "錯：Ord. No. 8 s.32 將字眼改為 section 82C or 82DA",
+    "錯：Ord. No. 8 將 s.82C 刪走，只留 s.82DA"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Ord. No. 8 s.32 有修訂 Ord. No. 4 s.11(1)、(2)。",
+    "s.32：Repeal “assessment to financial penalty under section 82C” Substitute “assessment of financial penalty under section 82C or 82DA”。",
+    "新字眼係 82C or 82DA，兩條都有。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.11 原本喺 s.54 proviso (a) 同 (c) 加入「or an assessment to financial penalty under section 82C」。之後 Ord. No. 8 of 2026 s.32 修訂 Ord. No. 4 s.11，將呢句改為「assessment of financial penalty under section 82C or 82DA」。s.82DA 係 s.80CB 情況下對 specified officer 或 designated officer 嘅代替檢控金錢罰則。\n✗ A：Ord. No. 8 s.32 有修訂 Ord. No. 4 s.11(1)、(2)。\n✓ B：s.32：Repeal “assessment to financial penalty under section 82C” Substitute “assessment of financial penalty under section 82C or 82DA”。\n✗ C：新字眼係 82C or 82DA，兩條都有。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_024",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "Q2B-1515",
+   "track": "CRS2",
+   "title": "邊條適用？經 Ord. No. 8 of 2026 s.31 修訂後，s.50I(2)(b)(i) 講點樣喺登記加數碼簽署或密碼。指嘅係邊條下嘅登記？",
+   "short": "s.50AB(1)",
+   "detail": "Ord. No. 4 of 2026 s.9(3) 取代 s.50I(2)(b)，第 (i) 節原本寫「a registration under section 50AB(2)」。Ord. No. 8 of 2026 s.31 將新 s.50I(2)(b)(i) 嘅「50AB(2)」改為「50AB(1)」，所以數碼簽署／密碼規定針對嘅係 s.50AB(1) 下嘅登記。",
+   "quotes": [
+    {
+     "text": "(3) Section 50I(2)— Repeal paragraph (b) Substitute “(b) how a digital signature is to be affixed to, or a password is to be included with— (i) a registration under section 50AB(2);",
+     "pin": "Ord. No. 4 of 2026 s.9(3)，取代 s.50I(2)(b)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "31. Section 9 amended (section 50I amended (Commissioner may designate system or specify requirements for electronic record, etc.)) Section 9(3), new section 50I(2)(b)(i)— Repeal “50AB(2)” Substitute “50AB(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.31，修訂 Ord. No. 4 s.9(3)（PDF p.139）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "reg2",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50AB(2)",
+    "s.50AB(1)",
+    "s.50C(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "50AB(2) 係 Ord. No. 4 原文；Ord. No. 8 s.31 已將佢改走。",
+    "s.31：new section 50I(2)(b)(i)— Repeal “50AB(2)” Substitute “50AB(1)”。",
+    "s.50C(1) 係 (ii) 嘅報表（a return furnished under section 50C(1)），唔係登記。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.9(3) 取代 s.50I(2)(b)，第 (i) 節原本寫「a registration under section 50AB(2)」。Ord. No. 8 of 2026 s.31 將新 s.50I(2)(b)(i) 嘅「50AB(2)」改為「50AB(1)」，所以數碼簽署／密碼規定針對嘅係 s.50AB(1) 下嘅登記。\n✗ A：50AB(2) 係 Ord. No. 4 原文；Ord. No. 8 s.31 已將佢改走。\n✓ B：s.31：new section 50I(2)(b)(i)— Repeal “50AB(2)” Substitute “50AB(1)”。\n✗ C：s.50C(1) 係 (ii) 嘅報表（a return furnished under section 50C(1)），唔係登記。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_024",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "Q2B-1516",
+   "track": "CRS2",
+   "title": "虛構例子：「海港信託」（前 RFI）解散前，全體 specified officer 書面同意按 s.50D(13) 指定陳小姐做 designated officer。經 Ord. No. 8 修訂後，s.80CB 涵唔涵蓋陳小姐？",
+   "short": "涵蓋：s.80CB(1) 包括 designated officer",
+   "detail": "Ord. No. 8 of 2026 s.33 修訂 Ord. No. 4 加入嘅 s.80CB：標題改為包括「designated officer」；s.80CB(1) 將「within the meaning of section 50D(8)」改為「, or a designated officer, as defined by section 50D(20)」。s.50D(20)：designated officer 指根據 s.50D(13) 被指定嘅人。所以被指定嘅人都喺 s.80CB 範圍內；另外 s.82DA 提供 s.80CB 情況下嘅代替檢控金錢罰則。",
+   "quotes": [
+    {
+     "text": "33. Section 14 amended (sections 80CA and 80CB added) (1) Section 14, new section 80CB, heading— Repeal everything after “officers” Substitute “or designated officer in relation to entity that was reporting financial institution within 6 years before dissolution”. (2) Section 14, new section 80CB(1)— Repeal “within the meaning of section 50D(8)” Substitute “, or a designated officer, as defined by section 50D(20)”.",
+     "pin": "Ord. No. 8 of 2026，s.33(1)、(2)，修訂新 s.80CB（PDF pp.139–140）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "designated officer (指定人員) means a person designated under subsection (13);",
+     "pin": "Ord. No. 8 of 2026，s.30(5)，新 s.50D(20) designated officer（PDF p.138）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "“82DA. Financial penalty on specified officers or designated officer in lieu of prosecution in certain cases under section 80CB",
+     "pin": "Ord. No. 8 of 2026，s.34(3)，新 s.82DA 標題（PDF p.141）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "唔涵蓋：s.80CB 只適用於 s.50D(8) 意義下嘅 specified officer",
+    "涵蓋：s.80CB(1) 改為包括 s.50D(20) 所界定嘅 designated officer",
+    "唔涵蓋：designated officer 只會面對 s.82DA 罰則，唔會有 s.80CB 罪行"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "呢個係 Ord. No. 4 原文；Ord. No. 8 s.33(2) 已將 within the meaning of section 50D(8) 改走。",
+    "s.33(2)：Substitute “, or a designated officer, as defined by section 50D(20)”；s.50D(20)：a person designated under subsection (13)。",
+    "s.82DA 係 in lieu of prosecution in certain cases under section 80CB 嘅金錢罰則，唔代表 s.80CB 唔適用。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.33 修訂 Ord. No. 4 加入嘅 s.80CB：標題改為包括「designated officer」；s.80CB(1) 將「within the meaning of section 50D(8)」改為「, or a designated officer, as defined by section 50D(20)」。s.50D(20)：designated officer 指根據 s.50D(13) 被指定嘅人。所以被指定嘅人都喺 s.80CB 範圍內；另外 s.82DA 提供 s.80CB 情況下嘅代替檢控金錢罰則。\n✗ A：呢個係 Ord. No. 4 原文；Ord. No. 8 s.33(2) 已將 within the meaning of section 50D(8) 改走。\n✓ B：s.33(2)：Substitute “, or a designated officer, as defined by section 50D(20)”；s.50D(20)：a person designated under subsection (13)。\n✗ C：s.82DA 係 in lieu of prosecution in certain cases under section 80CB 嘅金錢罰則，唔代表 s.80CB 唔適用。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_024",
+   "updated": "2026-12-05"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -71733,6 +72012,256 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_008",
    "updated": "2026-12-04"
+  },
+  {
+   "id": "QIB-033",
+   "track": "INTEG",
+   "title": "經 Ord. No. 8 of 2026 修訂後，CRS（s.50A(1)）嘅 custodial institution 定義跟邊度？",
+   "short": "跟 s.50M(1)（CARF 部分）",
+   "detail": "Ord. No. 8 of 2026 s.19(3) 取代 s.50A(1)（CRS）嘅 custodial institution（託管機構）定義：而家「has the meaning given by section 50M(1)」，即係跟 Part 8B（CARF）嘅定義，兩制用同一個定義。",
+   "quotes": [
+    {
+     "text": "Repeal the definition of custodial institution Substitute “custodial institution (託管機構) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.19(3)，s.50A(1) custodial institution（PDF p.107）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 1,
+   "format": "概念題",
+   "options": [
+    "保留 s.50A(1) 自己獨立嘅定義",
+    "跟 s.50M(1)",
+    "跟 Schedule 17D"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Ord. No. 8 s.19(3) 已經 Repeal 舊定義。",
+    "custodial institution (託管機構) has the meaning given by section 50M(1)。",
+    "條文冇指向 Schedule 17D。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.19(3) 取代 s.50A(1)（CRS）嘅 custodial institution（託管機構）定義：而家「has the meaning given by section 50M(1)」，即係跟 Part 8B（CARF）嘅定義，兩制用同一個定義。\n✗ A：Ord. No. 8 s.19(3) 已經 Repeal 舊定義。\n✓ B：custodial institution (託管機構) has the meaning given by section 50M(1)。\n✗ C：條文冇指向 Schedule 17D。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "QIB-034",
+   "track": "INTEG",
+   "title": "揾錯處：「Ord. No. 8 之後，CRS 嘅 depository institution 同 financial asset 仍然各自用 s.50A(1) 嘅獨立定義，同 CARF 無關。」",
+   "short": "錯：兩個都改為跟 s.50M(1)",
+   "detail": "錯。Ord. No. 8 of 2026 s.19(6) 同 s.19(8) 取代 s.50A(1) 嘅 depository institution（存款機構）同 financial asset（財務資產）定義，兩個都改為「has the meaning given by section 50M(1)」。",
+   "quotes": [
+    {
+     "text": "Repeal the definition of depository institution Substitute “depository institution (存款機構) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.19(6)，s.50A(1) depository institution（PDF p.107）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Repeal the definition of financial asset Substitute “financial asset (財務資產) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.19(8)，s.50A(1) financial asset（PDF p.108）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：兩個都保留獨立定義",
+    "錯：兩個都改為 has the meaning given by section 50M(1)",
+    "錯：只有 financial asset 改咗，depository institution 冇改"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.19(6)、(8) 都 Repeal 咗舊定義。",
+    "depository institution (存款機構)…financial asset (財務資產) has the meaning given by section 50M(1)。",
+    "s.19(6) 都有取代 depository institution。"
+   ],
+   "explain": "錯。Ord. No. 8 of 2026 s.19(6) 同 s.19(8) 取代 s.50A(1) 嘅 depository institution（存款機構）同 financial asset（財務資產）定義，兩個都改為「has the meaning given by section 50M(1)」。\n✗ A：s.19(6)、(8) 都 Repeal 咗舊定義。\n✓ B：depository institution (存款機構)…financial asset (財務資產) has the meaning given by section 50M(1)。\n✗ C：s.19(6) 都有取代 depository institution。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "QIB-035",
+   "track": "INTEG",
+   "title": "邊條適用？經 Ord. No. 8 of 2026 s.8(1) 修訂後，s.54 proviso (a) 列出嘅金錢罰則評定，以下邊條唔喺清單？",
+   "short": "s.82D",
+   "detail": "Ord. No. 8 of 2026 s.8(1) 修訂 s.54 proviso (a)：「82A」之後改為「or an assessment of financial penalty under section 82C, 82DA, 82E or 82G…」。82C／82DA 屬 CRS（Part 8A）嘅金錢罰則；82E／82G 屬 CARF。s.82D 係對 s.82C 評定嘅上訴條文，唔喺呢個清單。",
+   "quotes": [
+    {
+     "text": "8. Section 54 amended (liability of executor of deceased taxpayer) (1) Section 54, proviso, paragraph (a)— Repeal everything after “82A” Substitute “or an assessment of financial penalty under section 82C, 82DA, 82E or 82G, shall be instituted against the executor under the provisions of Part 14 in respect of any act or default of the deceased person;”.",
+     "pin": "Ord. No. 8 of 2026，s.8(1)，修訂 s.54 proviso (a)（PDF p.78）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82DA",
+    "s.82G",
+    "s.82D"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "s.82DA 喺清單：section 82C, 82DA, 82E or 82G。",
+    "s.82G 喺清單。",
+    "清單係 82C, 82DA, 82E or 82G，冇 s.82D（上訴）。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.8(1) 修訂 s.54 proviso (a)：「82A」之後改為「or an assessment of financial penalty under section 82C, 82DA, 82E or 82G…」。82C／82DA 屬 CRS（Part 8A）嘅金錢罰則；82E／82G 屬 CARF。s.82D 係對 s.82C 評定嘅上訴條文，唔喺呢個清單。\n✗ A：s.82DA 喺清單：section 82C, 82DA, 82E or 82G。\n✗ B：s.82G 喺清單。\n✓ C：清單係 82C, 82DA, 82E or 82G，冇 s.82D（上訴）。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "QIB-036",
+   "track": "INTEG",
+   "title": "虛構例子：「海港數碼」（RFI 兼 HKRCASP）合規主任讀 Schedule 17EA 時見到「financial institution」，讀 Part 8A 時見到「FATF Recommendations」。兩個詞分別點搵定義？",
+   "short": "FI 跟 s.2(1)（已涵蓋 17EA）；FATF 跟 s.50M(1)",
+   "detail": "(1) Ord. No. 8 of 2026 s.5(1) 將 s.2(1) financial institution 定義嘅適用範圍由「Part 8A and Schedules 17C and 17D」改為「Parts 8A and 8B and Schedules 17C, 17D and 17EA」，所以 Schedule 17EA（CARF 盡職審查）都用同一個定義。(2) s.19(7) 將 s.50A(1) 嘅 FATF Recommendations 定義改為跟 s.50M(1)。",
+   "quotes": [
+    {
+     "text": "(1) Section 2(1), definition of financial institution— Repeal “Part 8A and Schedules 17C and 17D” Substitute “Parts 8A and 8B and Schedules 17C, 17D and 17EA”.",
+     "pin": "Ord. No. 8 of 2026，s.5(1)，s.2(1) financial institution（PDF p.72）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Repeal the definition of FATF Recommendations Substitute “FATF Recommendations (《財務行動特別組織的建議》) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.19(7)，s.50A(1) FATF Recommendations（PDF p.107）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "fi",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "FI 喺 Schedule 17EA 冇定義；FATF 跟 s.50A(1) 自己嘅定義",
+    "FI 跟 s.2(1)（適用範圍包括 Schedule 17EA）；FATF Recommendations 跟 s.50M(1)",
+    "兩個都只跟 Schedule 17C"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.5(1) 已將 Schedule 17EA 加入 s.2(1) 定義範圍；FATF 定義亦已改為跟 s.50M(1)。",
+    "s.5(1)：Substitute “Parts 8A and 8B and Schedules 17C, 17D and 17EA”；s.19(7)：FATF Recommendations…has the meaning given by section 50M(1)。",
+    "條文冇咁講。"
+   ],
+   "explain": "(1) Ord. No. 8 of 2026 s.5(1) 將 s.2(1) financial institution 定義嘅適用範圍由「Part 8A and Schedules 17C and 17D」改為「Parts 8A and 8B and Schedules 17C, 17D and 17EA」，所以 Schedule 17EA（CARF 盡職審查）都用同一個定義。(2) s.19(7) 將 s.50A(1) 嘅 FATF Recommendations 定義改為跟 s.50M(1)。\n✗ A：s.5(1) 已將 Schedule 17EA 加入 s.2(1) 定義範圍；FATF 定義亦已改為跟 s.50M(1)。\n✓ B：s.5(1)：Substitute “Parts 8A and 8B and Schedules 17C, 17D and 17EA”；s.19(7)：FATF Recommendations…has the meaning given by section 50M(1)。\n✗ C：條文冇咁講。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
   }
  ]
 }

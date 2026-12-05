@@ -4949,6 +4949,122 @@
    "source_id": "O8",
    "batch": "integ/batch_008",
    "updated": "2026-12-04"
+  },
+  {
+   "id": "FIB-022",
+   "track": "INTEG",
+   "title": "CRS 嘅 custodial／depository institution 定義而家跟邊條？",
+   "short": "兩個都跟 s.50M(1)（CARF 部分）。（Ord. No. 8 of 2…",
+   "detail": "兩個都跟 s.50M(1)（CARF 部分）。（Ord. No. 8 of 2026 s.19(3)、(6)）",
+   "quotes": [
+    {
+     "text": "Repeal the definition of custodial institution Substitute “custodial institution (託管機構) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.19(3)，s.50A(1) custodial institution（PDF p.107）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Repeal the definition of depository institution Substitute “depository institution (存款機構) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.19(6)，s.50A(1) depository institution（PDF p.107）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS 嘅 custodial／depository institution 定義而家跟邊條？",
+   "back": "兩個都跟 s.50M(1)（CARF 部分）。（Ord. No. 8 of 2026 s.19(3)、(6)）",
+   "source_id": "O8",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "FIB-023",
+   "track": "INTEG",
+   "title": "s.54 proviso (a)（經 Ord. No. 8 s.8(1)）列出邊幾條金錢罰則評定？",
+   "short": "s.82C、82DA（CRS）同 s.82E、82G（CARF）。",
+   "detail": "s.82C、82DA（CRS）同 s.82E、82G（CARF）。",
+   "quotes": [
+    {
+     "text": "8. Section 54 amended (liability of executor of deceased taxpayer) (1) Section 54, proviso, paragraph (a)— Repeal everything after “82A” Substitute “or an assessment of financial penalty under section 82C, 82DA, 82E or 82G, shall be instituted against the executor under the provisions of Part 14 in respect of any act or default of the deceased person;”.",
+     "pin": "Ord. No. 8 of 2026，s.8(1)，修訂 s.54 proviso (a)（PDF p.78）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.54 proviso (a)（經 Ord. No. 8 s.8(1)）列出邊幾條金錢罰則評定？",
+   "back": "s.82C、82DA（CRS）同 s.82E、82G（CARF）。",
+   "source_id": "O8",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
+  },
+  {
+   "id": "FIB-024",
+   "track": "INTEG",
+   "title": "s.2(1) financial institution 定義而家適用於邊度？",
+   "short": "Parts 8A 同 8B，以及 Schedules 17C、17D、17EA…",
+   "detail": "Parts 8A 同 8B，以及 Schedules 17C、17D、17EA。（Ord. No. 8 of 2026 s.5(1)）",
+   "quotes": [
+    {
+     "text": "(1) Section 2(1), definition of financial institution— Repeal “Part 8A and Schedules 17C and 17D” Substitute “Parts 8A and 8B and Schedules 17C, 17D and 17EA”.",
+     "pin": "Ord. No. 8 of 2026，s.5(1)，s.2(1) financial institution（PDF p.72）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-05",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.2(1) financial institution 定義而家適用於邊度？",
+   "back": "Parts 8A 同 8B，以及 Schedules 17C、17D、17EA。（Ord. No. 8 of 2026 s.5(1)）",
+   "source_id": "O8",
+   "batch": "integ/batch_009",
+   "updated": "2026-12-05"
   }
  ]
 }

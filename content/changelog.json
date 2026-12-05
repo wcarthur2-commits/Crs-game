@@ -15740,6 +15740,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-05",
+   "item_id": "Q2B-1513",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "Q2B-1514",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "Q2B-1515",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "Q2B-1516",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "QIB-033",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "QIB-034",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "QIB-035",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "QIB-036",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "FIB-022",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "FIB-023",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "FIB-024",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -16076,6 +16164,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_023",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "batch-crs2-024",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-05）：s.80F、s.54 proviso（82C or 82DA）、s.50I(2)(b)(i)、s.80CB designated officer 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-05）：s.80F、s.54 proviso（82C or 82DA）、s.50I(2)(b)(i)、s.80CB designated officer 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_024",
    "counts": {
     "quiz": 4
    }
@@ -16460,6 +16562,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_008",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-05",
+   "item_id": "batch-integ-009",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-05）：CRS 定義跟 s.50M(1)、s.54 proviso (a) 罰則清單、s.2(1) financial institution 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-05）：CRS 定義跟 s.50M(1)、s.54 proviso (a) 罰則清單、s.2(1) financial institution 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_009",
    "counts": {
     "quiz": 4,
     "flashcards": 3
