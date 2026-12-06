@@ -15828,6 +15828,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-06",
+   "item_id": "Q2B-1517",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "Q2B-1518",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "Q2B-1519",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "Q2B-1520",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "QIB-037",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "QIB-038",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "QIB-039",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "QIB-040",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "FIB-025",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "FIB-026",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "FIB-027",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -16178,6 +16266,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_024",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "batch-crs2-025",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-06）：investment entity (e)(ii)、passive income (f)(g)、Note→s.50A(14B)、(ea) vs dealer 案例 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-06）：investment entity (e)(ii)、passive income (f)(g)、Note→s.50A(14B)、(ea) vs dealer 案例 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_025",
    "counts": {
     "quiz": 4
    }
@@ -16577,6 +16679,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_009",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-06",
+   "item_id": "batch-integ-010",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-06）：s.50M(16) CRS 一致解釋、Sch 17D/17E/17EA 方括號、custodial institution 定義路徑 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-06）：s.50M(16) CRS 一致解釋、Sch 17D/17E/17EA 方括號、custodial institution 定義路徑 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_010",
    "counts": {
     "quiz": 4,
     "flashcards": 3

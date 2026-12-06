@@ -5065,6 +5065,131 @@
    "source_id": "O8",
    "batch": "integ/batch_009",
    "updated": "2026-12-05"
+  },
+  {
+   "id": "FIB-025",
+   "track": "INTEG",
+   "title": "s.50M(16) 要求邊類定義跟 CRS 一致解釋？",
+   "short": "annuity contract、cash value、custodial／d…",
+   "detail": "annuity contract、cash value、custodial／depository institution、financial asset、financial institution 等 12 個定義。",
+   "quotes": [
+    {
+     "text": "(16) The definitions of annuity contract, cash value, cash value insurance contract, central bank, custodial institution, depository institution, financial asset, financial institution, governmental entity, insurance contract, international organization and specified insurance company in subsection (1) must be interpreted in a way consistent with the Common Reporting Standard.",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50M(16)（PDF p.30）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-06",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.50M(16) 要求邊類定義跟 CRS 一致解釋？",
+   "back": "annuity contract、cash value、custodial／depository institution、financial asset、financial institution 等 12 個定義。",
+   "source_id": "O8",
+   "batch": "integ/batch_010",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "FIB-026",
+   "track": "INTEG",
+   "title": "Ord. No. 8 點改 Schedule 17D／17E 嘅方括號？",
+   "short": "17D：「Sch. 17C]」→「Schs. 17C & 17EA]」（s.1…",
+   "detail": "17D：「Sch. 17C]」→「Schs. 17C & 17EA]」（s.13）；17E：「[ss. 50A(1)」→「[ss. 2(1), 50A(1)」（s.14）。",
+   "quotes": [
+    {
+     "text": "13. Schedule 17D amended (due diligence requirements) Schedule 17D— Repeal “Sch. 17C]” Substitute “Schs. 17C & 17EA]”.",
+     "pin": "Ord. No. 8 of 2026，s.13，修訂 Schedule 17D（PDF p.104）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-06",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "14. Schedule 17E amended (reportable jurisdictions and participating jurisdictions) Schedule 17E— Repeal “[ss. 50A(1)” Substitute “[ss. 2(1), 50A(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.14，修訂 Schedule 17E（PDF p.104）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-06",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Ord. No. 8 點改 Schedule 17D／17E 嘅方括號？",
+   "back": "17D：「Sch. 17C]」→「Schs. 17C & 17EA]」（s.13）；17E：「[ss. 50A(1)」→「[ss. 2(1), 50A(1)」（s.14）。",
+   "source_id": "O8",
+   "batch": "integ/batch_010",
+   "updated": "2026-12-06"
+  },
+  {
+   "id": "FIB-027",
+   "track": "INTEG",
+   "title": "CRS passive income 定義喺 crypto 方面有咩改動？",
+   "short": "加 (ea) income derived from relevant cry…",
+   "detail": "加 (ea) income derived from relevant crypto-assets；(f)、(g) 加入 relevant crypto-assets；dealer NFE 例外見 s.50A(14B)。",
+   "quotes": [
+    {
+     "text": "(12) Section 50A(1), definition of passive income, after paragraph (e)— Add “(ea) income derived from relevant crypto-assets;”.",
+     "pin": "Ord. No. 8 of 2026，s.19(12)，passive income 新 (ea)（PDF p.108）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-06",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(14B) The definition of passive income in subsection (1) does not include, in the case of an NFE that regularly acts as a dealer in financial assets or relevant crypto-assets, any income from a transaction entered into in the ordinary course of the NFE’s business as such a dealer.",
+     "pin": "Ord. No. 8 of 2026，s.19(33)，新 s.50A(14B)（PDF p.115）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-06",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS passive income 定義喺 crypto 方面有咩改動？",
+   "back": "加 (ea) income derived from relevant crypto-assets；(f)、(g) 加入 relevant crypto-assets；dealer NFE 例外見 s.50A(14B)。",
+   "source_id": "O8",
+   "batch": "integ/batch_010",
+   "updated": "2026-12-06"
   }
  ]
 }
