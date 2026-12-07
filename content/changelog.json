@@ -15916,6 +15916,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-07",
+   "item_id": "Q2B-1521",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "Q2B-1522",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "Q2B-1523",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "Q2B-1524",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "QIB-041",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "QIB-042",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "QIB-043",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "QIB-044",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "FIB-028",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "FIB-029",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "FIB-030",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -16280,6 +16368,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_025",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "batch-crs2-026",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-07）：investment entity trading→dealing、Sch 17D new account 定義、controlling person Note、Sch 17D Part 6 s.5 重新編號 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-07）：investment entity trading→dealing、Sch 17D new account 定義、controlling person Note、Sch 17D Part 6 s.5 重新編號 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_026",
    "counts": {
     "quiz": 4
    }
@@ -16694,6 +16796,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_010",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "item_id": "batch-integ-011",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-07）：s.51B(1AAAD) 糾正通知涵蓋 RFI 同 HKRCASP、51BB(1) 定義、(1AAAE)/(3) 加 51BB(1) 4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-07）：s.51B(1AAAD) 糾正通知涵蓋 RFI 同 HKRCASP、51BB(1) 定義、(1AAAE)/(3) 加 51BB(1) 4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_011",
    "counts": {
     "quiz": 4,
     "flashcards": 3

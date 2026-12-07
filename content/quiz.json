@@ -146,7 +146,8 @@
     "Q2B-1306",
     "Q2B-1319",
     "Q2B-1324",
-    "Q2B-1494"
+    "Q2B-1494",
+    "Q2B-1524"
    ]
   },
   {
@@ -47268,6 +47269,250 @@
    "updated": "2026-12-06"
   },
   {
+   "id": "Q2B-1521",
+   "track": "CRS2",
+   "title": "邊條適用？Ord. No. 8 of 2026 s.25(2) 將 s.50A(1) investment entity 定義邊幾段嘅「trading」改為「dealing」？",
+   "short": "paras (a)(ii) 同 (b)(ii)",
+   "detail": "Ord. No. 8 of 2026 s.25(2)（Division 3—Miscellaneous Amendments）將 s.50A(1) investment entity 定義 paras (a)(ii) 同 (b)(ii) 嘅「trading」改為「dealing」。呢個係字眼修訂；條文本身冇講改動嘅原因。",
+   "quotes": [
+    {
+     "text": "(2) Section 50A(1), definition of investment entity, paragraphs (a)(ii) and (b)(ii)— Repeal “trading” Substitute “dealing”",
+     "pin": "Ord. No. 8 of 2026，s.25(2)，s.50A(1) investment entity (a)(ii)、(b)(ii)（PDF p.130）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "paras (a)(ii) 同 (b)(ii)",
+    "para (d)(iii)",
+    "para (e)(ii)"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "s.25(2)：definition of investment entity, paragraphs (a)(ii) and (b)(ii)— Repeal “trading” Substitute “dealing”。",
+    "(d)(iii) 係 s.19(9) 修訂（加入 relevant crypto-assets），唔係 trading→dealing。",
+    "(e)(ii) 係 s.19(10) 修訂（assets 之後加 or relevant crypto-assets）。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.25(2)（Division 3—Miscellaneous Amendments）將 s.50A(1) investment entity 定義 paras (a)(ii) 同 (b)(ii) 嘅「trading」改為「dealing」。呢個係字眼修訂；條文本身冇講改動嘅原因。\n✓ A：s.25(2)：definition of investment entity, paragraphs (a)(ii) and (b)(ii)— Repeal “trading” Substitute “dealing”。\n✗ B：(d)(iii) 係 s.19(9) 修訂（加入 relevant crypto-assets），唔係 trading→dealing。\n✗ C：(e)(ii) 係 s.19(10) 修訂（assets 之後加 or relevant crypto-assets）。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_026",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "Q2B-1522",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord. No. 8 of 2026 之後，Schedule 17D 繼續保留自己一套獨立嘅 new account 定義，同 s.50A(1) 無關。」",
+   "short": "錯：s.24(2) 改為跟 s.50A(1) 嘅定義",
+   "detail": "Ord. No. 8 of 2026 s.24(2) 廢除 Schedule 17D Part 1 section 1 原有嘅 new account 定義，改為「new account (新帳户) has the meaning given by section 50A(1);」；s.24(1) 亦喺 Schedule 17D 標題「Requirements」之後加「on Reporting Financial Institutions」。即係 Sch 17D 唔再自己定義 new account，要跟 s.50A(1)。",
+   "quotes": [
+    {
+     "text": "(2) Schedule 17D, Part 1, section 1— Repeal the definition of new account Substitute “new account (新帳户) has the meaning given by section 50A(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.24(2)，Schedule 17D Part 1 s.1 new account（PDF p.126）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Schedule 17D, heading, after “Requirements”— Add “on Reporting Financial Institutions”.",
+     "pin": "Ord. No. 8 of 2026，s.24(1)，Schedule 17D 標題（PDF p.126）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：Sch 17D 定義維持不變",
+    "錯：s.24(2) 廢除舊定義，new account 改為 has the meaning given by section 50A(1)",
+    "錯：new account 定義搬咗去 Schedule 17EA"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.24(2) 明文 Repeal the definition of new account。",
+    "s.24(2)：Substitute “new account (新帳户) has the meaning given by section 50A(1);”。",
+    "Sch 17EA 係 HKRCASP 盡職審查附表；s.24(2) 指向嘅係 s.50A(1)。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.24(2) 廢除 Schedule 17D Part 1 section 1 原有嘅 new account 定義，改為「new account (新帳户) has the meaning given by section 50A(1);」；s.24(1) 亦喺 Schedule 17D 標題「Requirements」之後加「on Reporting Financial Institutions」。即係 Sch 17D 唔再自己定義 new account，要跟 s.50A(1)。\n✗ A：s.24(2) 明文 Repeal the definition of new account。\n✓ B：s.24(2)：Substitute “new account (新帳户) has the meaning given by section 50A(1);”。\n✗ C：Sch 17EA 係 HKRCASP 盡職審查附表；s.24(2) 指向嘅係 s.50A(1)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_026",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "Q2B-1523",
+   "track": "CRS2",
+   "title": "Ord. No. 8 of 2026 s.25(1) 喺 s.50A(1) controlling person 定義尾加嘅 Note 叫讀者「See also」邊幾款？",
+   "short": "s.50A(6) 同 (7)",
+   "detail": "Ord. No. 8 of 2026 s.25(1) 喺 s.50A(1) controlling person（控權人）定義尾加 Note：「See also subsections (6) and (7).」。呢題只考 Note 指向邊兩款；s.50A(6)、(7) 嘅內容本題冇引述，請睇 Cap. 112 綜合本。",
+   "quotes": [
+    {
+     "text": "(1) Section 50A(1), at the end of the definition of controlling person— Add “Note— See also subsections (6) and (7).”.",
+     "pin": "Ord. No. 8 of 2026，s.25(1)，s.50A(1) controlling person 定義尾 Note（PDF p.130）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 1,
+   "format": "概念題",
+   "options": [
+    "s.50A(14B)",
+    "s.50A(6) 同 (7)",
+    "s.50M(16)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(14B) 係 passive income 定義尾 Note（s.19(15)）指向嘅條文。",
+    "s.25(1)：Add “Note— See also subsections (6) and (7).”。",
+    "s.50M(16) 屬 CARF 部分，唔係呢個 Note 指向嘅條文。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.25(1) 喺 s.50A(1) controlling person（控權人）定義尾加 Note：「See also subsections (6) and (7).」。呢題只考 Note 指向邊兩款；s.50A(6)、(7) 嘅內容本題冇引述，請睇 Cap. 112 綜合本。\n✗ A：(14B) 係 passive income 定義尾 Note（s.19(15)）指向嘅條文。\n✓ B：s.25(1)：Add “Note— See also subsections (6) and (7).”。\n✗ C：s.50M(16) 屬 CARF 部分，唔係呢個 Note 指向嘅條文。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_026",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "Q2B-1524",
+   "track": "CRS2",
+   "title": "虛構例子：「維港基金」合規手冊引用「Schedule 17D Part 6 section 5」講確定 controlling persons。Ord. No. 8 生效後，手冊應點更新引用？",
+   "short": "原條改引 s.5(1)，新增 s.5(2) 規則",
+   "detail": "(1) Ord. No. 8 s.24(4)：Schedule 17D Part 6 原 section 5 重新編號為 section 5(1)。(2) s.24(5)：喺 5(1) 之後加 5(2)：如機構無法律責任應用符合 FATF Recommendations 嘅 AML/KYC 程序，就要應用 substantially similar procedures 去確定 controlling persons。所以修訂後內部手冊引用原有規則要寫 Part 6 s.5(1)，新規則係 s.5(2)。",
+   "quotes": [
+    {
+     "text": "(4) Schedule 17D, Part 6— Renumber section 5 as section 5(1).",
+     "pin": "Ord. No. 8 of 2026，s.24(4)，Schedule 17D Part 6 重新編號（PDF p.127）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Schedule 17D, Part 6, after section 5(1)— Add “(2) If the institution is not legally required to apply AML/KYC procedures that are consistent with the FATF Recommendations, it must apply substantially similar procedures for the purpose of determining the controlling persons.”.",
+     "pin": "Ord. No. 8 of 2026，s.24(5)，Schedule 17D Part 6 新 s.5(2)（PDF p.127）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "唔使改：section 5 冇郁過",
+    "原有規則改引 Part 6 s.5(1)；另加新 s.5(2)（無 FATF 一致 AML/KYC 責任時用 substantially similar procedures）",
+    "section 5 已廢除，改引 Schedule 17EA"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.24(4) 已將 section 5 重新編號為 5(1)，s.24(5) 亦加咗 5(2)。",
+    "s.24(4)：Renumber section 5 as section 5(1)；s.24(5)：(2) If the institution is not legally required to apply AML/KYC procedures that are consistent with the FATF Recommendations, it must apply substantially similar procedures…。",
+    "s.24 冇廢除 Part 6 section 5；Sch 17EA 係 HKRCASP 附表。"
+   ],
+   "explain": "(1) Ord. No. 8 s.24(4)：Schedule 17D Part 6 原 section 5 重新編號為 section 5(1)。(2) s.24(5)：喺 5(1) 之後加 5(2)：如機構無法律責任應用符合 FATF Recommendations 嘅 AML/KYC 程序，就要應用 substantially similar procedures 去確定 controlling persons。所以修訂後內部手冊引用原有規則要寫 Part 6 s.5(1)，新規則係 s.5(2)。\n✗ A：s.24(4) 已將 section 5 重新編號為 5(1)，s.24(5) 亦加咗 5(2)。\n✓ B：s.24(4)：Renumber section 5 as section 5(1)；s.24(5)：(2) If the institution is not legally required to apply AML/KYC procedures that are consistent with the FATF Recommendations, it must apply substantially similar procedures…。\n✗ C：s.24 冇廢除 Part 6 section 5；Sch 17EA 係 HKRCASP 附表。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_026",
+   "updated": "2026-12-07"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -72810,6 +73055,265 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_010",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "QIB-041",
+   "track": "INTEG",
+   "title": "揾錯處：「經 Ord. No. 8 修訂後，s.51B(1AAAD) 嘅糾正合規系統通知仍然只可以發俾 reporting financial institution 或佢嘅 service provider。」",
+   "short": "錯：(b) 段已涵蓋 HKRCASP 同佢嘅 service provider",
+   "detail": "Ord. No. 8 of 2026 s.6(9) 重寫 s.51B(1AAAD)：如 Commissioner 或 authorized officer 認為 (a) reporting financial institution 或 service provider 相當可能未能履行 s.50B(1) 或 (2) 或 50C(1) 嘅責任；或 (b) HKRCASP 或 service provider 相當可能未能履行 s.50P(1) 或 (2) 或 50Q(1) 嘅責任，可以發通知，要求喺合理時間內、按通知指明方式採取所需行動，糾正 s.51BA(1) 或 51BB(1)（as the case requires）所界定嘅 compliance system and process。",
+   "quotes": [
+    {
+     "text": "(9) Section 51B(1AAAD)— Repeal everything after “opinion” Substitute “that— (a) the reporting financial institution or service provider is likely to fail to carry out the obligations under section 50B(1) or (2) or 50C(1); or (b) the HKRCASP or service provider is likely to fail to carry out the obligations under section 50P(1) or (2) or 50Q(1), the Commissioner or authorized officer may give notice to the institution, HKRCASP or service provider, as the case may be, requiring the institution or its service provider, or the HKRCASP or the HKRCASP’s service provider, to take, within a reasonable time and in a manner specified in the notice, any action as specified in the notice that is necessary for rectifying the compliance system and process as defined by section 51BA(1) or 51BB(1) (as the case requires) of the institution, HKRCASP or service provider.”.",
+     "pin": "Ord. No. 8 of 2026，s.6(9)，s.51B(1AAAD)（PDF pp.75–76）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：只適用 CRS",
+    "錯：新 (1AAAD)(b) 涵蓋 HKRCASP 或 service provider 未能履行 s.50P(1)、(2) 或 50Q(1) 嘅情況",
+    "錯：(1AAAD) 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.6(9) 重寫後有 (a)（RFI）同 (b)（HKRCASP）兩段。",
+    "(b) the HKRCASP or service provider is likely to fail to carry out the obligations under section 50P(1) or (2) or 50Q(1)…。",
+    "s.6(9) 係 Repeal everything after “opinion” 再 Substitute，唔係廢除成款。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.6(9) 重寫 s.51B(1AAAD)：如 Commissioner 或 authorized officer 認為 (a) reporting financial institution 或 service provider 相當可能未能履行 s.50B(1) 或 (2) 或 50C(1) 嘅責任；或 (b) HKRCASP 或 service provider 相當可能未能履行 s.50P(1) 或 (2) 或 50Q(1) 嘅責任，可以發通知，要求喺合理時間內、按通知指明方式採取所需行動，糾正 s.51BA(1) 或 51BB(1)（as the case requires）所界定嘅 compliance system and process。\n✗ A：s.6(9) 重寫後有 (a)（RFI）同 (b)（HKRCASP）兩段。\n✓ B：(b) the HKRCASP or service provider is likely to fail to carry out the obligations under section 50P(1) or (2) or 50Q(1)…。\n✗ C：s.6(9) 係 Repeal everything after “opinion” 再 Substitute，唔係廢除成款。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "QIB-042",
+   "track": "INTEG",
+   "title": "邊條適用？s.51B(1AAAD) 糾正通知涉及 HKRCASP 時，「compliance system and process」嘅定義喺邊條？",
+   "short": "s.51BB(1)",
+   "detail": "s.51B(1AAAD) 要糾正嘅係「compliance system and process as defined by section 51BA(1) or 51BB(1) (as the case requires)」。Ord. No. 8 s.7 加入嘅 s.51BB(1) 將 compliance system and process 界定為同 HKRCASP 或 service provider 為履行 s.50P(1) 或 (2) 或 50Q(1) 而須應用嘅程序有關嘅系統同程序。所以涉及 HKRCASP 時，定義喺 s.51BB(1)。",
+   "quotes": [
+    {
+     "text": "(9) Section 51B(1AAAD)— Repeal everything after “opinion” Substitute “that— (a) the reporting financial institution or service provider is likely to fail to carry out the obligations under section 50B(1) or (2) or 50C(1); or (b) the HKRCASP or service provider is likely to fail to carry out the obligations under section 50P(1) or (2) or 50Q(1), the Commissioner or authorized officer may give notice to the institution, HKRCASP or service provider, as the case may be, requiring the institution or its service provider, or the HKRCASP or the HKRCASP’s service provider, to take, within a reasonable time and in a manner specified in the notice, any action as specified in the notice that is necessary for rectifying the compliance system and process as defined by section 51BA(1) or 51BB(1) (as the case requires) of the institution, HKRCASP or service provider.”.",
+     "pin": "Ord. No. 8 of 2026，s.6(9)，s.51B(1AAAD)（PDF pp.75–76）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "compliance system and process (合規系統及程序) means the system and process, including any information or data that is recorded (whether by means of a computer or otherwise) in a legible or non-legible form, that relate to the procedures required to be applied by an HKRCASP or service provider (as the case requires) for carrying out the obligations under section 50P(1) or (2) or 50Q(1).",
+     "pin": "Ord. No. 8 of 2026，s.7，新 s.51BB(1) compliance system and process（PDF p.77）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.51BA(1)",
+    "s.51BB(1)",
+    "s.50M(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(1AAAD) 寫明 51BA(1) or 51BB(1) (as the case requires)；s.51BB(1) 嘅定義先係講 HKRCASP 同 s.50P/50Q 責任。",
+    "s.51BB(1)：compliance system and process…relate to the procedures required to be applied by an HKRCASP or service provider…for carrying out the obligations under section 50P(1) or (2) or 50Q(1)。",
+    "(1AAAD) 冇指向 s.50M(1) 去界定 compliance system and process。"
+   ],
+   "explain": "s.51B(1AAAD) 要糾正嘅係「compliance system and process as defined by section 51BA(1) or 51BB(1) (as the case requires)」。Ord. No. 8 s.7 加入嘅 s.51BB(1) 將 compliance system and process 界定為同 HKRCASP 或 service provider 為履行 s.50P(1) 或 (2) 或 50Q(1) 而須應用嘅程序有關嘅系統同程序。所以涉及 HKRCASP 時，定義喺 s.51BB(1)。\n✗ A：(1AAAD) 寫明 51BA(1) or 51BB(1) (as the case requires)；s.51BB(1) 嘅定義先係講 HKRCASP 同 s.50P/50Q 責任。\n✓ B：s.51BB(1)：compliance system and process…relate to the procedures required to be applied by an HKRCASP or service provider…for carrying out the obligations under section 50P(1) or (2) or 50Q(1)。\n✗ C：(1AAAD) 冇指向 s.50M(1) 去界定 compliance system and process。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "QIB-043",
+   "track": "INTEG",
+   "title": "Ord. No. 8 of 2026 s.6(10)、(11) 喺 s.51B 邊兩處嘅「section 51BA(1)」之後加入 51BB(1)？",
+   "short": "s.51B(1AAAE) 同 s.51B(3)",
+   "detail": "Ord. No. 8 of 2026 s.6(10) 喺 s.51B(1AAAE) 嘅「section 51BA(1)」之後加「or 51BB(1) (as the case requires)」；s.6(11) 喺 s.51B(3) 嘅「section 51BA(1)」之後加「or 51BB(1)」。即係 s.51B 呢兩處引用 51BA(1) 嘅地方都加入 51BB(1)。",
+   "quotes": [
+    {
+     "text": "(10) Section 51B(1AAAE), after “section 51BA(1)”— Add “or 51BB(1) (as the case requires)”.",
+     "pin": "Ord. No. 8 of 2026，s.6(10)，s.51B(1AAAE)（PDF p.76）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(11) Section 51B(3), after “section 51BA(1)”— Add “or 51BB(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.6(11)，s.51B(3)（PDF p.76）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 1,
+   "format": "概念題",
+   "options": [
+    "s.51B(1AAA) 同 (1AAAB)",
+    "s.51B(1AAAE) 同 s.51B(3)",
+    "s.51BA(1) 同 s.51BB(2)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.6(1)–(8) 改 (1AAA)、(1AAAB) 係加 HKRCASP 字眼，唔係喺 51BA(1) 之後加 51BB(1)。",
+    "s.6(10)：Section 51B(1AAAE), after “section 51BA(1)”— Add “or 51BB(1) (as the case requires)”；s.6(11)：Section 51B(3)…Add “or 51BB(1)”。",
+    "s.6 修訂嘅係 s.51B，唔係 s.51BA 或 51BB。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.6(10) 喺 s.51B(1AAAE) 嘅「section 51BA(1)」之後加「or 51BB(1) (as the case requires)」；s.6(11) 喺 s.51B(3) 嘅「section 51BA(1)」之後加「or 51BB(1)」。即係 s.51B 呢兩處引用 51BA(1) 嘅地方都加入 51BB(1)。\n✗ A：s.6(1)–(8) 改 (1AAA)、(1AAAB) 係加 HKRCASP 字眼，唔係喺 51BA(1) 之後加 51BB(1)。\n✓ B：s.6(10)：Section 51B(1AAAE), after “section 51BA(1)”— Add “or 51BB(1) (as the case requires)”；s.6(11)：Section 51B(3)…Add “or 51BB(1)”。\n✗ C：s.6 修訂嘅係 s.51B，唔係 s.51BA 或 51BB。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "QIB-044",
+   "track": "INTEG",
+   "title": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP。Commissioner 認為佢相當可能未能履行 s.50C(1) 同 s.50Q(1) 嘅責任。按經修訂 s.51B(1AAAD)，點樣處理？",
+   "short": "(a)、(b) 兩段都適用，可發糾正通知",
+   "detail": "(1) 「海港數碼」同時係 reporting financial institution（CRS）同 HKRCASP（CARF）。(2) 如 Commissioner 認為佢相當可能未能履行 s.50C(1)（CRS 報表）責任，屬 s.51B(1AAAD)(a)；相當可能未能履行 s.50Q(1) 責任，屬 (b)。(3) 兩種情況都可以按同一款 (1AAAD) 發通知，要求喺合理時間內、按通知指明方式採取所需行動，糾正 compliance system and process（按情況用 s.51BA(1) 或 51BB(1) 嘅定義）。條文冇講兩方面一定要用同一份通知。",
+   "quotes": [
+    {
+     "text": "(9) Section 51B(1AAAD)— Repeal everything after “opinion” Substitute “that— (a) the reporting financial institution or service provider is likely to fail to carry out the obligations under section 50B(1) or (2) or 50C(1); or (b) the HKRCASP or service provider is likely to fail to carry out the obligations under section 50P(1) or (2) or 50Q(1), the Commissioner or authorized officer may give notice to the institution, HKRCASP or service provider, as the case may be, requiring the institution or its service provider, or the HKRCASP or the HKRCASP’s service provider, to take, within a reasonable time and in a manner specified in the notice, any action as specified in the notice that is necessary for rectifying the compliance system and process as defined by section 51BA(1) or 51BB(1) (as the case requires) of the institution, HKRCASP or service provider.”.",
+     "pin": "Ord. No. 8 of 2026，s.6(9)，s.51B(1AAAD)（PDF pp.75–76）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "compliance system and process (合規系統及程序) means the system and process, including any information or data that is recorded (whether by means of a computer or otherwise) in a legible or non-legible form, that relate to the procedures required to be applied by an HKRCASP or service provider (as the case requires) for carrying out the obligations under section 50P(1) or (2) or 50Q(1).",
+     "pin": "Ord. No. 8 of 2026，s.7，新 s.51BB(1) compliance system and process（PDF p.77）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "gov",
+    "prog"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只可以處理 CRS 部分，CARF 要另外起訴",
+    "(1AAAD)(a) 涵蓋 s.50C(1)、(b) 涵蓋 s.50Q(1)；可發通知要求喺合理時間內糾正 compliance system and process",
+    "(1AAAD) 只授權搜查令，唔可以發通知"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(1AAAD)(b) 明文涵蓋 HKRCASP 同 s.50Q(1)。",
+    "(1AAAD)：(a)…50C(1); or (b)…50Q(1), the Commissioner or authorized officer may give notice…requiring…to take, within a reasonable time…any action…necessary for rectifying the compliance system and process…。",
+    "(1AAAD) 係發通知要求糾正嘅權力。"
+   ],
+   "explain": "(1) 「海港數碼」同時係 reporting financial institution（CRS）同 HKRCASP（CARF）。(2) 如 Commissioner 認為佢相當可能未能履行 s.50C(1)（CRS 報表）責任，屬 s.51B(1AAAD)(a)；相當可能未能履行 s.50Q(1) 責任，屬 (b)。(3) 兩種情況都可以按同一款 (1AAAD) 發通知，要求喺合理時間內、按通知指明方式採取所需行動，糾正 compliance system and process（按情況用 s.51BA(1) 或 51BB(1) 嘅定義）。條文冇講兩方面一定要用同一份通知。\n✗ A：(1AAAD)(b) 明文涵蓋 HKRCASP 同 s.50Q(1)。\n✓ B：(1AAAD)：(a)…50C(1); or (b)…50Q(1), the Commissioner or authorized officer may give notice…requiring…to take, within a reasonable time…any action…necessary for rectifying the compliance system and process…。\n✗ C：(1AAAD) 係發通知要求糾正嘅權力。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
   }
  ]
 }

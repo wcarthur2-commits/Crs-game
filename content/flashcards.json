@@ -5190,6 +5190,121 @@
    "source_id": "O8",
    "batch": "integ/batch_010",
    "updated": "2026-12-06"
+  },
+  {
+   "id": "FIB-028",
+   "track": "INTEG",
+   "title": "s.51B(1AAAD) 經 Ord. No. 8 修訂後涵蓋邊兩類？",
+   "short": "(a) RFI／service provider（s.50B(1)、(2)、5…",
+   "detail": "(a) RFI／service provider（s.50B(1)、(2)、50C(1)）；(b) HKRCASP／service provider（s.50P(1)、(2)、50Q(1)）。",
+   "quotes": [
+    {
+     "text": "(9) Section 51B(1AAAD)— Repeal everything after “opinion” Substitute “that— (a) the reporting financial institution or service provider is likely to fail to carry out the obligations under section 50B(1) or (2) or 50C(1); or (b) the HKRCASP or service provider is likely to fail to carry out the obligations under section 50P(1) or (2) or 50Q(1), the Commissioner or authorized officer may give notice to the institution, HKRCASP or service provider, as the case may be, requiring the institution or its service provider, or the HKRCASP or the HKRCASP’s service provider, to take, within a reasonable time and in a manner specified in the notice, any action as specified in the notice that is necessary for rectifying the compliance system and process as defined by section 51BA(1) or 51BB(1) (as the case requires) of the institution, HKRCASP or service provider.”.",
+     "pin": "Ord. No. 8 of 2026，s.6(9)，s.51B(1AAAD)（PDF pp.75–76）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.51B(1AAAD) 經 Ord. No. 8 修訂後涵蓋邊兩類？",
+   "back": "(a) RFI／service provider（s.50B(1)、(2)、50C(1)）；(b) HKRCASP／service provider（s.50P(1)、(2)、50Q(1)）。",
+   "source_id": "O8",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "FIB-029",
+   "track": "INTEG",
+   "title": "s.51BB(1) 點界定 compliance system and process？",
+   "short": "同 HKRCASP 或 service provider 為履行 s.50P(…",
+   "detail": "同 HKRCASP 或 service provider 為履行 s.50P(1)、(2) 或 50Q(1) 而須應用嘅程序有關嘅系統同程序（包括紀錄嘅資料）。",
+   "quotes": [
+    {
+     "text": "compliance system and process (合規系統及程序) means the system and process, including any information or data that is recorded (whether by means of a computer or otherwise) in a legible or non-legible form, that relate to the procedures required to be applied by an HKRCASP or service provider (as the case requires) for carrying out the obligations under section 50P(1) or (2) or 50Q(1).",
+     "pin": "Ord. No. 8 of 2026，s.7，新 s.51BB(1) compliance system and process（PDF p.77）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.51BB(1) 點界定 compliance system and process？",
+   "back": "同 HKRCASP 或 service provider 為履行 s.50P(1)、(2) 或 50Q(1) 而須應用嘅程序有關嘅系統同程序（包括紀錄嘅資料）。",
+   "source_id": "O8",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
+  },
+  {
+   "id": "FIB-030",
+   "track": "INTEG",
+   "title": "Ord. No. 8 點改 Schedule 17D 嘅 new account 定義？",
+   "short": "s.24(2)：廢除舊定義，改為「has the meaning given …",
+   "detail": "s.24(2)：廢除舊定義，改為「has the meaning given by section 50A(1)」；s.24(1) 標題加「on Reporting Financial Institutions」。",
+   "quotes": [
+    {
+     "text": "(2) Schedule 17D, Part 1, section 1— Repeal the definition of new account Substitute “new account (新帳户) has the meaning given by section 50A(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.24(2)，Schedule 17D Part 1 s.1 new account（PDF p.126）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Schedule 17D, heading, after “Requirements”— Add “on Reporting Financial Institutions”.",
+     "pin": "Ord. No. 8 of 2026，s.24(1)，Schedule 17D 標題（PDF p.126）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-07",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Ord. No. 8 點改 Schedule 17D 嘅 new account 定義？",
+   "back": "s.24(2)：廢除舊定義，改為「has the meaning given by section 50A(1)」；s.24(1) 標題加「on Reporting Financial Institutions」。",
+   "source_id": "O8",
+   "batch": "integ/batch_011",
+   "updated": "2026-12-07"
   }
  ]
 }
