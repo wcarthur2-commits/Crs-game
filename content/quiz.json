@@ -84,7 +84,8 @@
     "Q2B-1503",
     "Q2B-1508",
     "Q2B-1510",
-    "Q2B-1516"
+    "Q2B-1516",
+    "Q2B-1528"
    ]
   },
   {
@@ -47513,6 +47514,250 @@
    "updated": "2026-12-07"
   },
   {
+   "id": "Q2B-1525",
+   "track": "CRS2",
+   "title": "邊條適用？Ord. No. 8 of 2026 s.19(31) 修訂 s.50A(13)(b) 時，喺「reinvesting」之後嘅字眼加入咗邊類資產？",
+   "short": "relevant crypto-assets",
+   "detail": "Ord. No. 8 of 2026 s.19(31) 修訂 s.50A(13)(b)：Repeal everything after “reinvesting” Substitute “or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or”。即係 s.50A(13)(b) 修訂後嘅字眼變成「or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or」：除 financial assets 外加入 relevant crypto-assets，準則仍然係 s.50A(14)。",
+   "quotes": [
+    {
+     "text": "(31) Section 50A(13)(b)— Repeal everything after “reinvesting” Substitute “or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or”.",
+     "pin": "Ord. No. 8 of 2026，s.19(31)，s.50A(13)(b)（PDF p.114）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "specified electronic money products",
+    "relevant crypto-assets",
+    "central bank digital currencies"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.19(31) 加入嘅係 relevant crypto-assets，唔係 SEMP。",
+    "s.19(31)：Substitute “or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or”。",
+    "s.19(31) 冇提 central bank digital currencies。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.19(31) 修訂 s.50A(13)(b)：Repeal everything after “reinvesting” Substitute “or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or”。即係 s.50A(13)(b) 修訂後嘅字眼變成「or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or」：除 financial assets 外加入 relevant crypto-assets，準則仍然係 s.50A(14)。\n✗ A：s.19(31) 加入嘅係 relevant crypto-assets，唔係 SEMP。\n✓ B：s.19(31)：Substitute “or trading in financial assets or relevant crypto-assets if it meets the criterion set out in subsection (14); or”。\n✗ C：s.19(31) 冇提 central bank digital currencies。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_027",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "Q2B-1526",
+   "track": "CRS2",
+   "title": "揾錯處：「經 Ord. No. 8 of 2026 修訂後，assessor 按 s.50D(11) 發出嘅資料要求通知，仍然只可以發俾 reporting financial institution、曾經係 RFI 嘅實體或 specified officer，唔包括 designated officer。」",
+   "short": "錯：s.30(3) 加入 designated officer (if any)",
+   "detail": "Ord. No. 8 of 2026 s.30(3) 修訂 Ord. No. 4 加入嘅 s.50D(11)：將「reporting financial institution or a specified officer requiring the institution, the entity or the officer」改為「reporting financial institution, a specified officer or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned」。s.30(4) 亦將 s.50D(12) 嘅「entity or specified officer」改為「entity, specified officer or designated officer (if any)」。所以 assessor 按 s.50D(11) 發通知嘅對象，同須遵從通知嘅人，都加入咗 designated officer（如有）。",
+   "quotes": [
+    {
+     "text": "(3) Section 6(3), new section 50D(11)— Repeal “reporting financial institution or a specified officer requiring the institution, the entity or the officer” Substitute “reporting financial institution, a specified officer or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned”.",
+     "pin": "Ord. No. 8 of 2026，s.30(3)，Ord. No. 4 新 s.50D(11)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) Section 6(3), new section 50D(12)— Repeal “entity or specified officer” Substitute “entity, specified officer or designated officer (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.30(4)，Ord. No. 4 新 s.50D(12)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：s.50D(11) 冇改過",
+    "錯：s.30(3) 喺 s.50D(11) 加入 designated officer (if any)；s.30(4) 亦喺 s.50D(12) 加入",
+    "錯：s.50D(11) 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.30(3) 明文修訂 s.50D(11)，加入 designated officer (if any)。",
+    "s.30(3)：…a specified officer or a designated officer (if any)…；s.30(4)：s.50D(12) 改為 entity, specified officer or designated officer (if any)。",
+    "s.30(3) 係局部取代字眼，唔係廢除 s.50D(11)。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.30(3) 修訂 Ord. No. 4 加入嘅 s.50D(11)：將「reporting financial institution or a specified officer requiring the institution, the entity or the officer」改為「reporting financial institution, a specified officer or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned」。s.30(4) 亦將 s.50D(12) 嘅「entity or specified officer」改為「entity, specified officer or designated officer (if any)」。所以 assessor 按 s.50D(11) 發通知嘅對象，同須遵從通知嘅人，都加入咗 designated officer（如有）。\n✗ A：s.30(3) 明文修訂 s.50D(11)，加入 designated officer (if any)。\n✓ B：s.30(3)：…a specified officer or a designated officer (if any)…；s.30(4)：s.50D(12) 改為 entity, specified officer or designated officer (if any)。\n✗ C：s.30(3) 係局部取代字眼，唔係廢除 s.50D(11)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_027",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "Q2B-1527",
+   "track": "CRS2",
+   "title": "Ord. No. 4 of 2026 s.8 點樣修改 s.50H（engagement of service provider）？",
+   "short": "s.50H(1) 同 (2) 都加入 s.50AB(1)",
+   "detail": "Ord. No. 4 of 2026 s.8 修訂 s.50H（engagement of service provider）：(1) 將 s.50H(1)(a) 重新編號為 (ab)；(2) 喺 (ab) 之前加入新 (a)「section 50AB(1);」；(3) 喺 s.50H(2) 嘅「section」之後加入「50AB(1),」。即係 s.50H(1) 列出、service provider 可以被委託代 RFI 履行嘅責任，加入咗 s.50AB(1) 登記；s.50H(2) 亦將 s.50AB(1) 加入佢所提述嘅條文。",
+   "quotes": [
+    {
+     "text": "8. Section 50H amended (engagement of service provider) (1) Section 50H(1)— Renumber paragraph (a) as paragraph (ab). (2) Before section 50H(1)(ab)— Add “(a) section 50AB(1);”. (3) Section 50H(2), after “section”— Add “50AB(1),”.",
+     "pin": "Ord. No. 4 of 2026 s.8，修訂 s.50H（PDF pp.9–10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "廢除 s.50H",
+    "原 (a) 重新編號為 (ab)，前面加入新 (a) section 50AB(1)；s.50H(2) 亦加入 50AB(1)",
+    "只改標題，內容不變"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.8 冇廢除 s.50H。",
+    "s.8(1) 將 (a) 重新編號為 (ab)；s.8(2) 加入新 (a) section 50AB(1)；s.8(3) 喺 s.50H(2) 加入 50AB(1)。",
+    "s.8 有實質加入 s.50AB(1)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.8 修訂 s.50H（engagement of service provider）：(1) 將 s.50H(1)(a) 重新編號為 (ab)；(2) 喺 (ab) 之前加入新 (a)「section 50AB(1);」；(3) 喺 s.50H(2) 嘅「section」之後加入「50AB(1),」。即係 s.50H(1) 列出、service provider 可以被委託代 RFI 履行嘅責任，加入咗 s.50AB(1) 登記；s.50H(2) 亦將 s.50AB(1) 加入佢所提述嘅條文。\n✗ A：s.8 冇廢除 s.50H。\n✓ B：s.8(1) 將 (a) 重新編號為 (ab)；s.8(2) 加入新 (a) section 50AB(1)；s.8(3) 喺 s.50H(2) 加入 50AB(1)。\n✗ C：s.8 有實質加入 s.50AB(1)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_027",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "Q2B-1528",
+   "track": "CRS2",
+   "title": "虛構例子：「海港信託」已解散，解散前 6 年內曾經係 RFI，並已指定 designated officer 陳小姐。Assessor 想按 s.50D(11) 發通知索取資料，核實報表是否準確完整。經 Ord. No. 8 s.30(3)、(4)，點處理？",
+   "short": "可發俾 designated officer；佢須遵從",
+   "detail": "(1) 「海港信託」已解散，解散前 6 年內曾經係 RFI，並已指定 designated officer 陳小姐。(2) Ord. No. 8 s.30(3) 修訂 s.50D(11)：assessor 可以發通知嘅對象加入「a designated officer (if any)」，目的係核實按 s.50C(1) 提交嘅報表資料是否準確完整。(3) s.30(4) 修訂 s.50D(12)：須遵從該通知嘅人亦加入 designated officer (if any)，要喺通知指明嘅期限內、按指明方式遵從。所以 assessor 可以發通知俾陳小姐，陳小姐須遵從。",
+   "quotes": [
+    {
+     "text": "(3) Section 6(3), new section 50D(11)— Repeal “reporting financial institution or a specified officer requiring the institution, the entity or the officer” Substitute “reporting financial institution, a specified officer or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned”.",
+     "pin": "Ord. No. 8 of 2026，s.30(3)，Ord. No. 4 新 s.50D(11)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) Section 6(3), new section 50D(12)— Repeal “entity or specified officer” Substitute “entity, specified officer or designated officer (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.30(4)，Ord. No. 4 新 s.50D(12)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只可以發俾 specified officer；designated officer 唔使理",
+    "可以發俾 designated officer (if any)；s.50D(12) 亦要求 designated officer 遵從通知",
+    "s.50D(11) 已被廢除，assessor 冇權發通知"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.30(3) 加入 designated officer (if any)。",
+    "s.30(3)：…or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned；s.30(4)：s.50D(12) 改為 The reporting financial institution, entity, specified officer or designated officer (if any) must comply…。",
+    "s.30 只係修訂字眼，冇廢除 s.50D(11)。"
+   ],
+   "explain": "(1) 「海港信託」已解散，解散前 6 年內曾經係 RFI，並已指定 designated officer 陳小姐。(2) Ord. No. 8 s.30(3) 修訂 s.50D(11)：assessor 可以發通知嘅對象加入「a designated officer (if any)」，目的係核實按 s.50C(1) 提交嘅報表資料是否準確完整。(3) s.30(4) 修訂 s.50D(12)：須遵從該通知嘅人亦加入 designated officer (if any)，要喺通知指明嘅期限內、按指明方式遵從。所以 assessor 可以發通知俾陳小姐，陳小姐須遵從。\n✗ A：s.30(3) 加入 designated officer (if any)。\n✓ B：s.30(3)：…or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned；s.30(4)：s.50D(12) 改為 The reporting financial institution, entity, specified officer or designated officer (if any) must comply…。\n✗ C：s.30 只係修訂字眼，冇廢除 s.50D(11)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_027",
+   "updated": "2026-12-08"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -73314,6 +73559,334 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_011",
    "updated": "2026-12-07"
+  },
+  {
+   "id": "QIB-045",
+   "track": "INTEG",
+   "title": "揾錯處：「Ord. No. 8 of 2026 只將 s.51B(1AAAD) 嘅糾正通知擴展到 HKRCASP；搜查令下 s.51B(1AAAB) 嘅權力仍然只講 reporting financial institution 或其 service provider。」",
+   "short": "錯：s.6(5)–(8) 喺 (1AAAB) 加入 HKRCASP",
+   "detail": "Ord. No. 8 of 2026 s.6(5)–(8) 喺 s.51B(1AAAB) 四處加入 HKRCASP 或其 service provider：(5) (1AAAB)(a) 加入「or of the HKRCASP or a service provider of the HKRCASP (if any),」；(6) (a)(i) 加入「, or the HKRCASP or the service provider of the HKRCASP (if any),」；(7) (c)(i)、(8) (c)(ii) 同樣加入。s.51B(1AAAB) 係列出搜查令下權力嘅條文。所以呢啲權力亦涵蓋 HKRCASP 或其 service provider。",
+   "quotes": [
+    {
+     "text": "(5) Section 51B(1AAAB)(a), after “financial institution or its service provider (if any),”— Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(5)，s.51B(1AAAB)(a)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 51B(1AAAB)(a)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(6)，s.51B(1AAAB)(a)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) Section 51B(1AAAB)(c)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.6(7)，s.51B(1AAAB)(c)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) Section 51B(1AAAB)(c)(ii), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(8)，s.51B(1AAAB)(c)(ii)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：(1AAAB) 冇改過",
+    "錯：s.6(5)–(8) 喺 s.51B(1AAAB)(a)、(a)(i)、(c)(i)、(c)(ii) 加入 HKRCASP 或其 service provider",
+    "錯：(1AAAB) 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.6(5)–(8) 明文修訂 (1AAAB)。",
+    "s.6(5)：Section 51B(1AAAB)(a), after “financial institution or its service provider (if any),”— Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”；s.6(6)–(8) 對 (a)(i)、(c)(i)、(c)(ii) 作同類加入。",
+    "s.6 冇廢除 (1AAAB)。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.6(5)–(8) 喺 s.51B(1AAAB) 四處加入 HKRCASP 或其 service provider：(5) (1AAAB)(a) 加入「or of the HKRCASP or a service provider of the HKRCASP (if any),」；(6) (a)(i) 加入「, or the HKRCASP or the service provider of the HKRCASP (if any),」；(7) (c)(i)、(8) (c)(ii) 同樣加入。s.51B(1AAAB) 係列出搜查令下權力嘅條文。所以呢啲權力亦涵蓋 HKRCASP 或其 service provider。\n✗ A：s.6(5)–(8) 明文修訂 (1AAAB)。\n✓ B：s.6(5)：Section 51B(1AAAB)(a), after “financial institution or its service provider (if any),”— Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”；s.6(6)–(8) 對 (a)(i)、(c)(i)、(c)(ii) 作同類加入。\n✗ C：s.6 冇廢除 (1AAAB)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "QIB-046",
+   "track": "INTEG",
+   "title": "邊條適用？Ord. No. 8 of 2026 s.6(5)–(8) 喺 s.51B(1AAAB) 邊幾段加入 HKRCASP 或其 service provider？",
+   "short": "(a)、(a)(i)、(c)(i) 同 (c)(ii)",
+   "detail": "Ord. No. 8 of 2026 s.6(5) 修訂 s.51B(1AAAB)(a)；s.6(6) 修訂 (1AAAB)(a)(i)；s.6(7) 修訂 (1AAAB)(c)(i)；s.6(8) 修訂 (1AAAB)(c)(ii)。四處都加入 HKRCASP 或其 service provider。s.6 冇修訂 (1AAAB)(b) 或 (d)。",
+   "quotes": [
+    {
+     "text": "(5) Section 51B(1AAAB)(a), after “financial institution or its service provider (if any),”— Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(5)，s.51B(1AAAB)(a)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 51B(1AAAB)(a)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(6)，s.51B(1AAAB)(a)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) Section 51B(1AAAB)(c)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.6(7)，s.51B(1AAAB)(c)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) Section 51B(1AAAB)(c)(ii), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(8)，s.51B(1AAAB)(c)(ii)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "只有 (b)",
+    "(a)、(a)(i)、(c)(i) 同 (c)(ii)",
+    "(d) 同 (1AAAC)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.6 冇修訂 (1AAAB)(b)。",
+    "s.6(5) 改 (a)；s.6(6) 改 (a)(i)；s.6(7) 改 (c)(i)；s.6(8) 改 (c)(ii)。",
+    "s.6 冇修訂 (1AAAB)(d) 或 (1AAAC)。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.6(5) 修訂 s.51B(1AAAB)(a)；s.6(6) 修訂 (1AAAB)(a)(i)；s.6(7) 修訂 (1AAAB)(c)(i)；s.6(8) 修訂 (1AAAB)(c)(ii)。四處都加入 HKRCASP 或其 service provider。s.6 冇修訂 (1AAAB)(b) 或 (d)。\n✗ A：s.6 冇修訂 (1AAAB)(b)。\n✓ B：s.6(5) 改 (a)；s.6(6) 改 (a)(i)；s.6(7) 改 (c)(i)；s.6(8) 改 (c)(ii)。\n✗ C：s.6 冇修訂 (1AAAB)(d) 或 (1AAAC)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "QIB-047",
+   "track": "INTEG",
+   "title": "Ord. No. 8 of 2026 s.6(2)、(4) 喺 s.51B(1AAA) 新加入邊兩段，作為同 HKRCASP 有關嘅搜查令理由？",
+   "short": "(ab) 同 (c)",
+   "detail": "Ord. No. 8 of 2026 s.6(2) 喺 s.51B(1AAA)(a) 之後加入 (ab)：HKRCASP 或其 service provider 冇遵守法庭根據 s.80R(3)(a) 或 80V(10)(a) 作出、指示佢遵守 s.50Q(1) 要求嘅命令。s.6(4) 喺 s.51B(1AAA)(b) 之後加入 (c)：有合理理由懷疑 HKRCASP 或其 service provider 冇遵守 s.50P(1) 或 (2) 或 50Q(1)，而且係冇合理辯解、並非無心之失或遺漏。s.6(1)、(3) 亦相應將 (a) 尾嘅「; or」改為分號、(b) 尾嘅「omission,」改為「omission; or」。",
+   "quotes": [
+    {
+     "text": "(2) After section 51B(1AAA)(a)— Add “(ab) that an HKRCASP or a service provider of an HKRCASP (if any) has failed to comply with an order of a court made under section 80R(3)(a) or 80V(10)(a) directing the HKRCASP or the service provider (if any) to comply with a requirement under section 50Q(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.6(2)，s.51B(1AAA) 新 (ab)（PDF p.74）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) After section 51B(1AAA)(b)— Add “(c) that there are reasonable grounds for suspecting that an HKRCASP or a service provider of an HKRCASP (if any) has failed to comply with section 50P(1) or (2) or 50Q(1) and has done so without reasonable excuse and not through an innocent oversight or omission,”.",
+     "pin": "Ord. No. 8 of 2026，s.6(4)，s.51B(1AAA) 新 (c)（PDF pp.74–75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "(aa) 同 (d)",
+    "(ab) 同 (c)",
+    "(1AAAE) 同 (1AAAF)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.6 冇加入 (aa) 或 (d)。",
+    "s.6(2)：After section 51B(1AAA)(a)— Add “(ab)…”；s.6(4)：After section 51B(1AAA)(b)— Add “(c)…”。",
+    "(1AAAE) 係 s.6(10) 加入 51BB(1) 嘅地方，唔係新搜查令理由。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.6(2) 喺 s.51B(1AAA)(a) 之後加入 (ab)：HKRCASP 或其 service provider 冇遵守法庭根據 s.80R(3)(a) 或 80V(10)(a) 作出、指示佢遵守 s.50Q(1) 要求嘅命令。s.6(4) 喺 s.51B(1AAA)(b) 之後加入 (c)：有合理理由懷疑 HKRCASP 或其 service provider 冇遵守 s.50P(1) 或 (2) 或 50Q(1)，而且係冇合理辯解、並非無心之失或遺漏。s.6(1)、(3) 亦相應將 (a) 尾嘅「; or」改為分號、(b) 尾嘅「omission,」改為「omission; or」。\n✗ A：s.6 冇加入 (aa) 或 (d)。\n✓ B：s.6(2)：After section 51B(1AAA)(a)— Add “(ab)…”；s.6(4)：After section 51B(1AAA)(b)— Add “(c)…”。\n✗ C：(1AAAE) 係 s.6(10) 加入 51BB(1) 嘅地方，唔係新搜查令理由。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "QIB-048",
+   "track": "INTEG",
+   "title": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP。裁判官已按 s.51B(1AAA) 簽發搜查令。按經 Ord. No. 8 s.6(5)–(8) 修訂嘅 s.51B(1AAAB)，搜查權力包唔包括佢作為 HKRCASP 或其 service provider 嘅物件或數據？",
+   "short": "包括：s.6(5)–(8) 已加入 HKRCASP",
+   "detail": "(1) 「海港數碼」同時係 reporting financial institution（CRS）同 HKRCASP（CARF）。(2) s.51B(1AAAB) 係列出搜查令下權力嘅條文。(3) Ord. No. 8 s.6(5)–(8) 喺 (1AAAB)(a)、(a)(i)、(c)(i)、(c)(ii) 加入「the HKRCASP or a service provider of the HKRCASP (if any)」。所以搜查令下嘅權力亦涵蓋 HKRCASP 或其 service provider，唔限於 RFI 部分。",
+   "quotes": [
+    {
+     "text": "(5) Section 51B(1AAAB)(a), after “financial institution or its service provider (if any),”— Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(5)，s.51B(1AAAB)(a)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 51B(1AAAB)(a)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(6)，s.51B(1AAAB)(a)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) Section 51B(1AAAB)(c)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.6(7)，s.51B(1AAAB)(c)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) Section 51B(1AAAB)(c)(ii), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(8)，s.51B(1AAAB)(c)(ii)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "唔包括：搜查權力只限 RFI",
+    "包括：s.6(5)–(8) 喺 (1AAAB) 加入 the HKRCASP or a service provider of the HKRCASP (if any)",
+    "要另外申請 s.51BB 檢查通知先可以"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.6(5)–(8) 已將 HKRCASP 加入 (1AAAB)。",
+    "s.6(5)：Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”；s.6(6)–(8) 同類。",
+    "s.51BB 係 assessor 檢查 HKRCASP 業務處所嘅另一權力；本題問嘅係搜查令下嘅 (1AAAB)。"
+   ],
+   "explain": "(1) 「海港數碼」同時係 reporting financial institution（CRS）同 HKRCASP（CARF）。(2) s.51B(1AAAB) 係列出搜查令下權力嘅條文。(3) Ord. No. 8 s.6(5)–(8) 喺 (1AAAB)(a)、(a)(i)、(c)(i)、(c)(ii) 加入「the HKRCASP or a service provider of the HKRCASP (if any)」。所以搜查令下嘅權力亦涵蓋 HKRCASP 或其 service provider，唔限於 RFI 部分。\n✗ A：s.6(5)–(8) 已將 HKRCASP 加入 (1AAAB)。\n✓ B：s.6(5)：Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”；s.6(6)–(8) 同類。\n✗ C：s.51BB 係 assessor 檢查 HKRCASP 業務處所嘅另一權力；本題問嘅係搜查令下嘅 (1AAAB)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
   }
  ]
 }

@@ -5305,6 +5305,161 @@
    "source_id": "O8",
    "batch": "integ/batch_011",
    "updated": "2026-12-07"
+  },
+  {
+   "id": "FIB-031",
+   "track": "INTEG",
+   "title": "s.51B(1AAAB) 搜查令權力經 Ord. No. 8 修訂後，仲涵蓋邊類？",
+   "short": "HKRCASP 或其 service provider（s.6(5)–(8)）。",
+   "detail": "HKRCASP 或其 service provider（s.6(5)–(8)）。",
+   "quotes": [
+    {
+     "text": "(5) Section 51B(1AAAB)(a), after “financial institution or its service provider (if any),”— Add “or of the HKRCASP or a service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(5)，s.51B(1AAAB)(a)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 51B(1AAAB)(a)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(6)，s.51B(1AAAB)(a)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(7) Section 51B(1AAAB)(c)(i), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.6(7)，s.51B(1AAAB)(c)(i)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) Section 51B(1AAAB)(c)(ii), after “(if any)”— Add “, or the HKRCASP or the service provider of the HKRCASP (if any),”.",
+     "pin": "Ord. No. 8 of 2026，s.6(8)，s.51B(1AAAB)(c)(ii)（PDF p.75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.51B(1AAAB) 搜查令權力經 Ord. No. 8 修訂後，仲涵蓋邊類？",
+   "back": "HKRCASP 或其 service provider（s.6(5)–(8)）。",
+   "source_id": "O8",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "FIB-032",
+   "track": "INTEG",
+   "title": "s.51B(1AAA) 搜查令理由經 Ord. No. 8 新加邊兩段（HKRCASP）？",
+   "short": "(ab) 唔遵守法庭命令；(c) 合理懷疑失責（s.6(2)、(4)）。",
+   "detail": "(ab) 唔遵守法庭命令；(c) 合理懷疑失責（s.6(2)、(4)）。",
+   "quotes": [
+    {
+     "text": "(2) After section 51B(1AAA)(a)— Add “(ab) that an HKRCASP or a service provider of an HKRCASP (if any) has failed to comply with an order of a court made under section 80R(3)(a) or 80V(10)(a) directing the HKRCASP or the service provider (if any) to comply with a requirement under section 50Q(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.6(2)，s.51B(1AAA) 新 (ab)（PDF p.74）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) After section 51B(1AAA)(b)— Add “(c) that there are reasonable grounds for suspecting that an HKRCASP or a service provider of an HKRCASP (if any) has failed to comply with section 50P(1) or (2) or 50Q(1) and has done so without reasonable excuse and not through an innocent oversight or omission,”.",
+     "pin": "Ord. No. 8 of 2026，s.6(4)，s.51B(1AAA) 新 (c)（PDF pp.74–75）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.51B(1AAA) 搜查令理由經 Ord. No. 8 新加邊兩段（HKRCASP）？",
+   "back": "(ab) 唔遵守法庭命令；(c) 合理懷疑失責（s.6(2)、(4)）。",
+   "source_id": "O8",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
+  },
+  {
+   "id": "FIB-033",
+   "track": "INTEG",
+   "title": "Ord. No. 8 s.30(3)、(4) 點改 assessor 嘅 s.50D(11) 資料要求？",
+   "short": "兩者都加入 designated officer (if any)。",
+   "detail": "兩者都加入 designated officer (if any)。",
+   "quotes": [
+    {
+     "text": "(3) Section 6(3), new section 50D(11)— Repeal “reporting financial institution or a specified officer requiring the institution, the entity or the officer” Substitute “reporting financial institution, a specified officer or a designated officer (if any) requiring the reporting financial institution, the entity or the officer concerned”.",
+     "pin": "Ord. No. 8 of 2026，s.30(3)，Ord. No. 4 新 s.50D(11)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) Section 6(3), new section 50D(12)— Repeal “entity or specified officer” Substitute “entity, specified officer or designated officer (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.30(4)，Ord. No. 4 新 s.50D(12)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-08",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Ord. No. 8 s.30(3)、(4) 點改 assessor 嘅 s.50D(11) 資料要求？",
+   "back": "兩者都加入 designated officer (if any)。",
+   "source_id": "O8",
+   "batch": "integ/batch_012",
+   "updated": "2026-12-08"
   }
  ]
 }

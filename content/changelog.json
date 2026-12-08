@@ -16004,6 +16004,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-08",
+   "item_id": "Q2B-1525",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "Q2B-1526",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "Q2B-1527",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "Q2B-1528",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "QIB-045",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "QIB-046",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "QIB-047",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "QIB-048",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "FIB-031",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "FIB-032",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "FIB-033",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -16382,6 +16470,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_026",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "batch-crs2-027",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-08）：s.50A(13)(b) 加入 relevant crypto-assets、s.50D(11)/(12) 加入 designated officer、s.50H 加入 s.50AB(1) 登記 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-08）：s.50A(13)(b) 加入 relevant crypto-assets、s.50D(11)/(12) 加入 designated officer、s.50H 加入 s.50AB(1) 登記 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_027",
    "counts": {
     "quiz": 4
    }
@@ -16811,6 +16913,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_011",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "item_id": "batch-integ-012",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-08）：s.51B 搜查令權力同理由擴展至 HKRCASP 4 題、3 張卡（搜查令權力、搜查令理由、s.50D(11) designated officer）",
+   "note": "INTEG 每日加題（2026-12-08）：s.51B 搜查令權力同理由擴展至 HKRCASP 4 題、3 張卡（搜查令權力、搜查令理由、s.50D(11) designated officer）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_012",
    "counts": {
     "quiz": 4,
     "flashcards": 3
