@@ -5460,6 +5460,121 @@
    "source_id": "O8",
    "batch": "integ/batch_012",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "FIB-034",
+   "track": "INTEG",
+   "title": "經 Ord. No. 8 s.9 修訂後，s.61C(b) 列出邊幾條 AEOI 責任？",
+   "short": "s.50C(1)、50P(1) 或 (2)、50Q(1)（CRS＋CARF）。",
+   "detail": "s.50C(1)、50P(1) 或 (2)、50Q(1)（CRS＋CARF）。",
+   "quotes": [
+    {
+     "text": "9. Section 61C amended (avoidance arrangement of no effect) Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.9，修訂 s.61C(b)（PDF p.79）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "經 Ord. No. 8 s.9 修訂後，s.61C(b) 列出邊幾條 AEOI 責任？",
+   "back": "s.50C(1)、50P(1) 或 (2)、50Q(1)（CRS＋CARF）。",
+   "source_id": "O8",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "FIB-035",
+   "track": "INTEG",
+   "title": "s.50L(4) 嘅 Common Reporting Standard 定義而家跟邊條？",
+   "short": "s.50M(1)（Part 8B）：2017 CRS＋2023 修訂（Ord.…",
+   "detail": "s.50M(1)（Part 8B）：2017 CRS＋2023 修訂（Ord. No. 8 s.22(2)）。",
+   "quotes": [
+    {
+     "text": "(2) Section 50L(4)— Repeal the definition of Common Reporting Standard Substitute “Common Reporting Standard (《共同匯報標準》) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.22(2)，修訂 s.50L(4)（PDF p.119）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Common Reporting Standard (《共同匯報標準》) means— (a) the 2017 Common Reporting Standard; and (b) the amendments to the 2017 Common Reporting Standard, consisting of the Rules and the Commentaries, that are set out in Part II of the document entitled International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard, published by the Organisation for Economic Co-operation and Development on 8 June 2023;",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50M(1)，Common Reporting Standard 定義（PDF pp.14–15）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.50L(4) 嘅 Common Reporting Standard 定義而家跟邊條？",
+   "back": "s.50M(1)（Part 8B）：2017 CRS＋2023 修訂（Ord. No. 8 s.22(2)）。",
+   "source_id": "O8",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "FIB-036",
+   "track": "INTEG",
+   "title": "s.50M(1) 嘅「2017 Common Reporting Standard」指邊份文件？",
+   "short": "OECD 2017-03-27 出版嘅 AEOI Standard（Secon…",
+   "detail": "OECD 2017-03-27 出版嘅 AEOI Standard（Second Edition），連 Commentaries。",
+   "quotes": [
+    {
+     "text": "2017 Common Reporting Standard (《2017年共同匯報標 準》) means the Common Reporting Standard, including the Commentaries, contained in the document entitled Standard for Automatic Exchange of Financial Account Information in Tax Matters (Second Edition), published by the Organisation for Economic Co-operation and Development on 27 March 2017;",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50M(1)，2017 Common Reporting Standard 定義（PDF p.9）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "s.50M(1) 嘅「2017 Common Reporting Standard」指邊份文件？",
+   "back": "OECD 2017-03-27 出版嘅 AEOI Standard（Second Edition），連 Commentaries。",
+   "source_id": "O8",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
   }
  ]
 }

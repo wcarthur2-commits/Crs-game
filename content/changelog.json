@@ -16092,6 +16092,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-09",
+   "item_id": "Q2B-1529",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "Q2B-1530",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "Q2B-1531",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "Q2B-1532",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "QIB-049",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "QIB-050",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "QIB-051",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "QIB-052",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "FIB-034",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "FIB-035",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "FIB-036",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -16484,6 +16572,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_027",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "batch-crs2-028",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-09）：Ord. No. 4 s.12 修訂 s.80B（新 (1)(ab) 唔遵從 s.50D(12)、(1)(a)(iii) 加 50D(3)/(5)、(1)(a)(i)/(ia) 重整）4 題",
+   "note": "CRS 2.0 每日加題（2026-12-09）：Ord. No. 4 s.12 修訂 s.80B（新 (1)(ab) 唔遵從 s.50D(12)、(1)(a)(iii) 加 50D(3)/(5)、(1)(a)(i)/(ia) 重整）4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_028",
    "counts": {
     "quiz": 4
    }
@@ -16928,6 +17030,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_012",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-09",
+   "item_id": "batch-integ-013",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-09）：s.61C(b) 反避稅擴展至 CARF 3 題、s.50L(4) CRS 定義跟 s.50M(1) 1 題、3 張卡（61C、50L(4)、2017 CRS 定義）",
+   "note": "INTEG 每日加題（2026-12-09）：s.61C(b) 反避稅擴展至 CARF 3 題、s.50L(4) CRS 定義跟 s.50M(1) 1 題、3 張卡（61C、50L(4)、2017 CRS 定義）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_013",
    "counts": {
     "quiz": 4,
     "flashcards": 3

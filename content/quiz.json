@@ -85,7 +85,8 @@
     "Q2B-1508",
     "Q2B-1510",
     "Q2B-1516",
-    "Q2B-1528"
+    "Q2B-1528",
+    "Q2B-1532"
    ]
   },
   {
@@ -47758,6 +47759,275 @@
    "updated": "2026-12-08"
   },
   {
+   "id": "Q2B-1529",
+   "track": "CRS2",
+   "title": "邊條適用？Ord. No. 4 of 2026 s.12 喺 s.80B(1) 新加入邊一段，處理唔遵從 s.50D(12)（assessor 資料要求通知）？",
+   "short": "s.80B(1)(ab)",
+   "detail": "Ord. No. 4 of 2026 s.12(4)：After section 80B(1)(a)— Add “(ab) fails to comply with section 50D(12);”。s.12(6) 亦喺 s.80B(3)(a) 嘅「(1)(a)」之後加入「, (ab)」。即係 s.80B（penalties for offences relating to reporting financial institutions）新增 (1)(ab)，針對唔遵從 s.50D(12)（遵從 assessor 按 s.50D(11) 發出嘅資料要求通知）；s.80B(3)(a) 嘅提述亦涵蓋 (ab)。",
+   "quotes": [
+    {
+     "text": "(4) After section 80B(1)(a)— Add “(ab) fails to comply with section 50D(12);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(4)，s.80B(1) 新 (ab)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 80B(3)(a), after “(1)(a)”— Add “, (ab)”.",
+     "pin": "Ord. No. 4 of 2026 s.12(6)，修訂 s.80B(3)(a)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.80B(1)(a)(ia)",
+    "s.80B(1)(ab)",
+    "s.80B(3A)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.12(1) 只係將原 (1)(a)(i) 重新編號為 (ia)，唔係處理 s.50D(12)。",
+    "s.12(4)：After section 80B(1)(a)— Add “(ab) fails to comply with section 50D(12);”；s.12(6) 亦喺 s.80B(3)(a) 加入「, (ab)」。",
+    "s.80B(3A) 係 s.12(7) 加入、針對 (1)(a)(ia) 罪行嘅罰款，唔係 s.50D(12)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.12(4)：After section 80B(1)(a)— Add “(ab) fails to comply with section 50D(12);”。s.12(6) 亦喺 s.80B(3)(a) 嘅「(1)(a)」之後加入「, (ab)」。即係 s.80B（penalties for offences relating to reporting financial institutions）新增 (1)(ab)，針對唔遵從 s.50D(12)（遵從 assessor 按 s.50D(11) 發出嘅資料要求通知）；s.80B(3)(a) 嘅提述亦涵蓋 (ab)。\n✗ A：s.12(1) 只係將原 (1)(a)(i) 重新編號為 (ia)，唔係處理 s.50D(12)。\n✓ B：s.12(4)：After section 80B(1)(a)— Add “(ab) fails to comply with section 50D(12);”；s.12(6) 亦喺 s.80B(3)(a) 加入「, (ab)」。\n✗ C：s.80B(3A) 係 s.12(7) 加入、針對 (1)(a)(ia) 罪行嘅罰款，唔係 s.50D(12)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；s.80B(1) 開首字眼同其他罪行元素以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_028",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "Q2B-1530",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord. No. 4 of 2026 s.12(3) 修訂 s.80B(1)(a)(iii) 之後，嗰段喺 s.50D 方面仍然只提述 s.50D(1)。」",
+   "short": "錯：(iii) 改為 50D(1), (3) or (5)",
+   "detail": "Ord. No. 4 of 2026 s.12(3)：Section 80B(1)(a)(iii)— Repeal everything after “50D(1),” Substitute “(3) or (5);”。即係修訂後 s.80B(1)(a)(iii) 嘅尾段讀作「50D(1), (3) or (5);」：除 s.50D(1) 外，亦提述 s.50D(3) 同 (5)。",
+   "quotes": [
+    {
+     "text": "(3) Section 80B(1)(a)(iii)— Repeal everything after “50D(1),” Substitute “(3) or (5);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(3)，修訂 s.80B(1)(a)(iii)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：(iii) 只係改標點",
+    "錯：s.12(3) 將「50D(1),」之後嘅字眼改為「(3) or (5);」，即提述 s.50D(1)、(3) 同 (5)",
+    "錯：(iii) 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.12(3) 係實質加入 s.50D(3) 同 (5)，唔只標點。",
+    "s.12(3)：Repeal everything after “50D(1),” Substitute “(3) or (5);”。",
+    "s.12(3) 係取代 (iii) 部分字眼，唔係廢除 (iii)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.12(3)：Section 80B(1)(a)(iii)— Repeal everything after “50D(1),” Substitute “(3) or (5);”。即係修訂後 s.80B(1)(a)(iii) 嘅尾段讀作「50D(1), (3) or (5);」：除 s.50D(1) 外，亦提述 s.50D(3) 同 (5)。\n✗ A：s.12(3) 係實質加入 s.50D(3) 同 (5)，唔只標點。\n✓ B：s.12(3)：Repeal everything after “50D(1),” Substitute “(3) or (5);”。\n✗ C：s.12(3) 係取代 (iii) 部分字眼，唔係廢除 (iii)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；s.80B(1) 開首字眼同其他罪行元素以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_028",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "Q2B-1531",
+   "track": "CRS2",
+   "title": "Ord. No. 4 of 2026 s.12(1)、(2)、(5) 點樣重整 s.80B(1)(a) 同 s.80B(2) 嘅提述？",
+   "short": "原 (i) 改 (ia)；新 (i) 係 s.50AB(1)",
+   "detail": "Ord. No. 4 of 2026 s.12(1)：Section 80B(1)(a)— Renumber subparagraph (i) as subparagraph (ia)。s.12(2)：Before section 80B(1)(a)(ia)— Add “(i) section 50AB(1);”。s.12(5) 亦將 s.80B(2) 嘅「(1)(a)(i)」改為「(1)(a)(i), (ia)」。即係原本嘅 (i) 變成 (ia)，新 (i) 提述 s.50AB(1)（RFI 登記）；s.80B(2) 嘅提述同時涵蓋新 (i) 同 (ia)。",
+   "quotes": [
+    {
+     "text": "(1) Section 80B(1)(a)— Renumber subparagraph (i) as subparagraph (ia). (2) Before section 80B(1)(a)(ia)— Add “(i) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(1)–(2)，修訂 s.80B(1)(a)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Section 80B(2)— Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”.",
+     "pin": "Ord. No. 4 of 2026 s.12(5)，修訂 s.80B(2)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "廢除原 (i)，以 s.50AB(1) 取代",
+    "原 (i) 重新編號為 (ia)，前面加入新 (i)「section 50AB(1);」；s.80B(2) 改為提述 (1)(a)(i), (ia)",
+    "只喺 s.80B(2) 加入 s.50AB(1)，s.80B(1) 冇改"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "原 (i) 冇被廢除，只係重新編號為 (ia)。",
+    "s.12(1)：Renumber subparagraph (i) as subparagraph (ia)；s.12(2)：Add “(i) section 50AB(1);”；s.12(5)：Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”。",
+    "s.12(1)–(2) 直接修訂 s.80B(1)(a)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.12(1)：Section 80B(1)(a)— Renumber subparagraph (i) as subparagraph (ia)。s.12(2)：Before section 80B(1)(a)(ia)— Add “(i) section 50AB(1);”。s.12(5) 亦將 s.80B(2) 嘅「(1)(a)(i)」改為「(1)(a)(i), (ia)」。即係原本嘅 (i) 變成 (ia)，新 (i) 提述 s.50AB(1)（RFI 登記）；s.80B(2) 嘅提述同時涵蓋新 (i) 同 (ia)。\n✗ A：原 (i) 冇被廢除，只係重新編號為 (ia)。\n✓ B：s.12(1)：Renumber subparagraph (i) as subparagraph (ia)；s.12(2)：Add “(i) section 50AB(1);”；s.12(5)：Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”。\n✗ C：s.12(1)–(2) 直接修訂 s.80B(1)(a)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；s.80B(1) 開首字眼同其他罪行元素以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_028",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "Q2B-1532",
+   "track": "CRS2",
+   "title": "虛構例子：「海港基金」（RFI）收到 assessor 按 s.50D(11) 發出嘅資料要求通知，但冇喺限期內遵從。按 Ord. No. 4 s.12 同 Ord. No. 8 s.30(4)，涉及 s.80B 邊一段？",
+   "short": "s.80B(1)(ab)：唔遵從 s.50D(12)",
+   "detail": "(1) 「海港基金」係 RFI，收到 assessor 按 s.50D(11) 發出、核實報表資料嘅通知，但冇理。(2) 經 Ord. No. 8 s.30(4) 修訂嘅 s.50D(12)：reporting financial institution、entity、specified officer 或 designated officer (if any) 須遵從該通知。(3) Ord. No. 4 s.12(4) 喺 s.80B(1) 加入 (ab)「fails to comply with section 50D(12);」，s.12(6) 亦喺 s.80B(3)(a) 加入「, (ab)」。所以唔遵從通知可以落入 s.80B(1)(ab) 所列嘅情況；其他罪行元素（例如 s.80B(1) 開首字眼）要睇 Cap. 112 綜合本。",
+   "quotes": [
+    {
+     "text": "(4) Section 6(3), new section 50D(12)— Repeal “entity or specified officer” Substitute “entity, specified officer or designated officer (if any)”.",
+     "pin": "Ord. No. 8 of 2026，s.30(4)，Ord. No. 4 新 s.50D(12)（PDF p.135）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) After section 80B(1)(a)— Add “(ab) fails to comply with section 50D(12);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(4)，s.80B(1) 新 (ab)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 80B(3)(a), after “(1)(a)”— Add “, (ab)”.",
+     "pin": "Ord. No. 4 of 2026 s.12(6)，修訂 s.80B(3)(a)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "冇罪行條文，只可以再發通知",
+    "s.50D(12) 要求遵從通知；s.12(4) 加入 s.80B(1)(ab)「fails to comply with section 50D(12)」",
+    "只涉及 s.80B(1)(a)(i)（唔登記）"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.12(4) 已明文加入 s.80B(1)(ab)。",
+    "s.30(4)：s.50D(12) 改為 The reporting financial institution, entity, specified officer or designated officer (if any) must comply…；s.12(4)：Add “(ab) fails to comply with section 50D(12);”。",
+    "s.80B(1)(a)(i) 經 s.12(2) 後提述 s.50AB(1)（登記），同資料要求通知無關。"
+   ],
+   "explain": "(1) 「海港基金」係 RFI，收到 assessor 按 s.50D(11) 發出、核實報表資料嘅通知，但冇理。(2) 經 Ord. No. 8 s.30(4) 修訂嘅 s.50D(12)：reporting financial institution、entity、specified officer 或 designated officer (if any) 須遵從該通知。(3) Ord. No. 4 s.12(4) 喺 s.80B(1) 加入 (ab)「fails to comply with section 50D(12);」，s.12(6) 亦喺 s.80B(3)(a) 加入「, (ab)」。所以唔遵從通知可以落入 s.80B(1)(ab) 所列嘅情況；其他罪行元素（例如 s.80B(1) 開首字眼）要睇 Cap. 112 綜合本。\n✗ A：s.12(4) 已明文加入 s.80B(1)(ab)。\n✓ B：s.30(4)：s.50D(12) 改為 The reporting financial institution, entity, specified officer or designated officer (if any) must comply…；s.12(4)：Add “(ab) fails to comply with section 50D(12);”。\n✗ C：s.80B(1)(a)(i) 經 s.12(2) 後提述 s.50AB(1)（登記），同資料要求通知無關。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；s.80B(1) 開首字眼同其他罪行元素以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_028",
+   "updated": "2026-12-09"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -73887,6 +74157,254 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_012",
    "updated": "2026-12-08"
+  },
+  {
+   "id": "QIB-049",
+   "track": "INTEG",
+   "title": "邊條適用？經 Ord. No. 8 of 2026 s.9 修訂後，s.61C(b)（avoidance arrangement of no effect）列出嘅 Part 8A／8B 條文係邊幾條？",
+   "short": "50C(1)、50P(1) 或 (2)、50Q(1)",
+   "detail": "Ord. No. 8 of 2026 s.9：Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。即係 s.61C（avoidance arrangement of no effect）(b) 原本列到 s.50C(1)（CRS 報表）為止；修訂後再加入 s.50P(1) 或 (2)（CARF 盡職審查）同 s.50Q(1)（CARF 報表）。",
+   "quotes": [
+    {
+     "text": "9. Section 61C amended (avoidance arrangement of no effect) Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.9，修訂 s.61C(b)（PDF p.79）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "只有 s.50C(1)",
+    "s.50C(1)、50P(1) 或 (2) 或 50Q(1)",
+    "只有 s.50P(1) 同 50Q(1)，刪除咗 s.50C(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.9 喺 s.50C(1) 之外加入 CARF 條文。",
+    "s.9：Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。",
+    "s.50C(1) 仍然保留喺取代字眼入面。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.9：Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。即係 s.61C（avoidance arrangement of no effect）(b) 原本列到 s.50C(1)（CRS 報表）為止；修訂後再加入 s.50P(1) 或 (2)（CARF 盡職審查）同 s.50Q(1)（CARF 報表）。\n✗ A：s.9 喺 s.50C(1) 之外加入 CARF 條文。\n✓ B：s.9：Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。\n✗ C：s.50C(1) 仍然保留喺取代字眼入面。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "QIB-050",
+   "track": "INTEG",
+   "title": "揾錯處：「s.61C(b)（avoidance arrangement of no effect）只提述 CRS 嘅 s.50C(1)；Ord. No. 8 of 2026 冇將 CARF 嘅責任加入呢段。」",
+   "short": "錯：s.9 加入 50P(1)/(2) 同 50Q(1)",
+   "detail": "Ord. No. 8 of 2026 s.9 將 s.61C(b) 嘅「or 50C(1)」改為「, 50C(1), 50P(1) or (2) or 50Q(1)」。所以 s.61C(b) 而家同時提述 CRS 嘅 s.50C(1) 同 CARF 嘅 s.50P(1)、(2) 同 s.50Q(1)，唔再只係 CRS。",
+   "quotes": [
+    {
+     "text": "9. Section 61C amended (avoidance arrangement of no effect) Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.9，修訂 s.61C(b)（PDF p.79）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：CARF 另有獨立反避稅條文",
+    "錯：Ord. No. 8 s.9 將 s.61C(b) 改為「, 50C(1), 50P(1) or (2) or 50Q(1)」",
+    "錯：s.61C(b) 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.9 係直接修訂 s.61C(b) 加入 CARF 條文；本題唔涉及其他條文。",
+    "s.9：Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。",
+    "s.9 只係取代字眼，冇廢除 s.61C(b)。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.9 將 s.61C(b) 嘅「or 50C(1)」改為「, 50C(1), 50P(1) or (2) or 50Q(1)」。所以 s.61C(b) 而家同時提述 CRS 嘅 s.50C(1) 同 CARF 嘅 s.50P(1)、(2) 同 s.50Q(1)，唔再只係 CRS。\n✗ A：s.9 係直接修訂 s.61C(b) 加入 CARF 條文；本題唔涉及其他條文。\n✓ B：s.9：Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。\n✗ C：s.9 只係取代字眼，冇廢除 s.61C(b)。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "QIB-051",
+   "track": "INTEG",
+   "title": "虛構例子：「海港數碼」（RFI 兼 HKRCASP）設計安排，想同時避開 CRS 報表（s.50C(1)）同 CARF 盡職審查／報表（s.50P、50Q）。經 Ord. No. 8 s.9 修訂嘅 s.61C(b) 涵蓋邊部分？",
+   "short": "兩制都涵蓋：50C(1)、50P、50Q(1)",
+   "detail": "(1) 「海港數碼」同時係 RFI（CRS）同 HKRCASP（CARF）。(2) 佢設計咗一個安排，想避開 CRS 嘅 s.50C(1) 報表責任，同 CARF 嘅 s.50P(1)/(2) 盡職審查及 s.50Q(1) 報表責任。(3) Ord. No. 8 s.9 將 s.61C(b) 改為「, 50C(1), 50P(1) or (2) or 50Q(1)」。所以 s.61C（avoidance arrangement of no effect）(b) 同時提述兩制呢幾條責任；s.61C 其餘字眼同適用條件以 Cap. 112 綜合本為準。",
+   "quotes": [
+    {
+     "text": "9. Section 61C amended (avoidance arrangement of no effect) Section 61C(b)— Repeal “or 50C(1)” Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”.",
+     "pin": "Ord. No. 8 of 2026，s.9，修訂 s.61C(b)（PDF p.79）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只涵蓋 CRS 嘅 s.50C(1)",
+    "s.61C(b) 同時列出 s.50C(1)、50P(1) 或 (2) 同 50Q(1)",
+    "只涵蓋 CARF 嘅 s.50Q(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.9 已將 CARF 條文加入 s.61C(b)。",
+    "s.9：Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。",
+    "s.50C(1) 仍然保留，而且 s.50P(1)/(2) 亦有列出。"
+   ],
+   "explain": "(1) 「海港數碼」同時係 RFI（CRS）同 HKRCASP（CARF）。(2) 佢設計咗一個安排，想避開 CRS 嘅 s.50C(1) 報表責任，同 CARF 嘅 s.50P(1)/(2) 盡職審查及 s.50Q(1) 報表責任。(3) Ord. No. 8 s.9 將 s.61C(b) 改為「, 50C(1), 50P(1) or (2) or 50Q(1)」。所以 s.61C（avoidance arrangement of no effect）(b) 同時提述兩制呢幾條責任；s.61C 其餘字眼同適用條件以 Cap. 112 綜合本為準。\n✗ A：s.9 已將 CARF 條文加入 s.61C(b)。\n✓ B：s.9：Substitute “, 50C(1), 50P(1) or (2) or 50Q(1)”。\n✗ C：s.50C(1) 仍然保留，而且 s.50P(1)/(2) 亦有列出。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
+  },
+  {
+   "id": "QIB-052",
+   "track": "INTEG",
+   "title": "經 Ord. No. 8 of 2026 s.22(2) 修訂後，s.50L(4)（Commissioner 指引）入面「Common Reporting Standard」嘅定義跟邊度？",
+   "short": "跟 Part 8B 嘅 s.50M(1)",
+   "detail": "Ord. No. 8 of 2026 s.22(2)：Section 50L(4)— Repeal the definition of Common Reporting Standard Substitute “Common Reporting Standard (《共同匯報標準》) has the meaning given by section 50M(1);”。s.50M 係新 Part 8B（Returns by Reporting Crypto-Asset Service Providers）嘅 Interpretation 條文，s.50M(1) 將 Common Reporting Standard 定義為 (a) 2017 Common Reporting Standard；及 (b) OECD 2023 年 6 月 8 日文件 Part II 所載對 2017 CRS 嘅修訂（Rules 同 Commentaries）。所以 Part 8A s.50L（Commissioner 指引）用嘅 CRS 定義，而家跟 Part 8B 嘅 s.50M(1)。",
+   "quotes": [
+    {
+     "text": "(2) Section 50L(4)— Repeal the definition of Common Reporting Standard Substitute “Common Reporting Standard (《共同匯報標準》) has the meaning given by section 50M(1);”.",
+     "pin": "Ord. No. 8 of 2026，s.22(2)，修訂 s.50L(4)（PDF p.119）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "“Part 8B Returns by Reporting Crypto-Asset Service Providers 50M. Interpretation (1) In this Part—",
+     "pin": "Ord. No. 8 of 2026，s.3，新 Part 8B，s.50M(1)（PDF p.9）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Common Reporting Standard (《共同匯報標準》) means— (a) the 2017 Common Reporting Standard; and (b) the amendments to the 2017 Common Reporting Standard, consisting of the Rules and the Commentaries, that are set out in Part II of the document entitled International Standards for Automatic Exchange of Information in Tax Matters: Crypto-Asset Reporting Framework and 2023 update to the Common Reporting Standard, published by the Organisation for Economic Co-operation and Development on 8 June 2023;",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50M(1)，Common Reporting Standard 定義（PDF pp.14–15）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-09",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "仍然係 s.50L(4) 自己嘅獨立定義",
+    "跟 s.50M(1)（Part 8B）：2017 CRS 加 OECD 2023 年 6 月 8 日文件 Part II 嘅修訂",
+    "跟 s.2(1)，只指 2017 CRS"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.22(2) 已廢除 s.50L(4) 原有定義。",
+    "s.22(2)：Substitute “Common Reporting Standard (《共同匯報標準》) has the meaning given by section 50M(1);”；s.50M(1)：means— (a) the 2017 Common Reporting Standard; and (b) the amendments…published…on 8 June 2023。",
+    "s.22(2) 指向 s.50M(1)，而 s.50M(1) 定義包括 2023 修訂，唔只 2017 CRS。"
+   ],
+   "explain": "Ord. No. 8 of 2026 s.22(2)：Section 50L(4)— Repeal the definition of Common Reporting Standard Substitute “Common Reporting Standard (《共同匯報標準》) has the meaning given by section 50M(1);”。s.50M 係新 Part 8B（Returns by Reporting Crypto-Asset Service Providers）嘅 Interpretation 條文，s.50M(1) 將 Common Reporting Standard 定義為 (a) 2017 Common Reporting Standard；及 (b) OECD 2023 年 6 月 8 日文件 Part II 所載對 2017 CRS 嘅修訂（Rules 同 Commentaries）。所以 Part 8A s.50L（Commissioner 指引）用嘅 CRS 定義，而家跟 Part 8B 嘅 s.50M(1)。\n✗ A：s.22(2) 已廢除 s.50L(4) 原有定義。\n✓ B：s.22(2)：Substitute “Common Reporting Standard (《共同匯報標準》) has the meaning given by section 50M(1);”；s.50M(1)：means— (a) the 2017 Common Reporting Standard; and (b) the amendments…published…on 8 June 2023。\n✗ C：s.22(2) 指向 s.50M(1)，而 s.50M(1) 定義包括 2023 修訂，唔只 2017 CRS。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_013",
+   "updated": "2026-12-09"
   }
  ]
 }
