@@ -86,7 +86,8 @@
     "Q2B-1510",
     "Q2B-1516",
     "Q2B-1528",
-    "Q2B-1532"
+    "Q2B-1532",
+    "Q2B-1536"
    ]
   },
   {
@@ -48028,6 +48029,264 @@
    "updated": "2026-12-09"
   },
   {
+   "id": "Q2B-1533",
+   "track": "CRS2",
+   "title": "揾錯處：「經 Ord. No. 4 of 2026 s.12(12) 修訂後，s.80B(8) 嘅意圖詐騙罪只涵蓋 s.50C(1) 報表入面嘅資料；報表以外嘅陳述唔包括在內。」",
+   "short": "錯：(b) 涵蓋報表以外關乎 Part 8A 嘅資料／陳述",
+   "detail": "Ord. No. 4 of 2026 s.12(12)：Section 80B(8)— Repeal everything after “intent to” Substitute “defraud— (a) provides any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”。即係修訂後 s.80B(8)（意圖詐騙）有兩條腿：(a) s.50C(1) 報表入面嘅資料；(b) 報表以外、關乎 Part 8A 責任嘅其他資料或陳述。",
+   "quotes": [
+    {
+     "text": "(12) Section 80B(8)— Repeal everything after “intent to” Substitute “defraud— (a) provides any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”.",
+     "pin": "Ord. No. 4 of 2026 s.12(12)，修訂 s.80B(8)（PDF p.16）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：只限 s.50C(1) 報表",
+    "錯：新 (b) 亦涵蓋「otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A」",
+    "錯：s.80B(8) 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(a) 只係其中一條腿；仲有 (b)。",
+    "s.12(12) 取代嘅 s.80B(8)(b)：otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular。",
+    "s.12(12) 只係取代「intent to」之後嘅字眼，冇廢除 s.80B(8)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.12(12)：Section 80B(8)— Repeal everything after “intent to” Substitute “defraud— (a) provides any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”。即係修訂後 s.80B(8)（意圖詐騙）有兩條腿：(a) s.50C(1) 報表入面嘅資料；(b) 報表以外、關乎 Part 8A 責任嘅其他資料或陳述。\n✗ A：(a) 只係其中一條腿；仲有 (b)。\n✓ B：s.12(12) 取代嘅 s.80B(8)(b)：otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular。\n✗ C：s.12(12) 只係取代「intent to」之後嘅字眼，冇廢除 s.80B(8)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額同其他罪行元素以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_029",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "Q2B-1534",
+   "track": "CRS2",
+   "title": "經 Ord. No. 4 of 2026 s.13(1) 取代嘅 s.80C(1)，s.80C(1A) 意圖詐騙罪適用於邊幾類人？",
+   "short": "僱員、非 service provider 受聘者、參與管理者",
+   "detail": "Ord. No. 4 of 2026 s.13(1) 取代嘅 s.80C(1)：Subsection (1A) applies to a person who— (a) is an employee of a reporting financial institution or, as the case requires, an individual employed as an employee in respect of a reporting financial institution that is not a corporation; (b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution。即係 s.80C(1A)（意圖詐騙）適用三類人：(a) 僱員（包括非法團 RFI 嘅僱員）；(b) 以 service provider 以外身份受聘為 RFI 工作嘅人；(c) 參與管理 RFI 嘅人。",
+   "quotes": [
+    {
+     "text": "(1) Section 80C— Repeal subsection (1) Substitute “(1) Subsection (1A) applies to a person who— (a) is an employee of a reporting financial institution or, as the case requires, an individual employed as an employee in respect of a reporting financial institution that is not a corporation; (b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1)（PDF p.17）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1A) A person commits an offence if the person, with intent to defraud, causes or allows the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1A)（PDF pp.17–18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "只係 RFI 嘅董事",
+    "(a) 僱員；(b) 以 service provider 以外身份受聘為 RFI 工作；(c) concerned in the management",
+    "只係 RFI 委聘嘅 service provider"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80C(1) 冇限於董事；(c) 係 concerned in the management。",
+    "s.13(1)：(a) is an employee…；(b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution。",
+    "(b) 明文寫 otherwise than as a service provider；service provider 嘅罪行喺 s.80D。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.13(1) 取代嘅 s.80C(1)：Subsection (1A) applies to a person who— (a) is an employee of a reporting financial institution or, as the case requires, an individual employed as an employee in respect of a reporting financial institution that is not a corporation; (b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution。即係 s.80C(1A)（意圖詐騙）適用三類人：(a) 僱員（包括非法團 RFI 嘅僱員）；(b) 以 service provider 以外身份受聘為 RFI 工作嘅人；(c) 參與管理 RFI 嘅人。\n✗ A：s.80C(1) 冇限於董事；(c) 係 concerned in the management。\n✓ B：s.13(1)：(a) is an employee…；(b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution。\n✗ C：(b) 明文寫 otherwise than as a service provider；service provider 嘅罪行喺 s.80D。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額同其他罪行元素以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_029",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "Q2B-1535",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：RFI「港灣財富」嘅獨立顧問（唔係 service provider）意圖詐騙，令 RFI 喺 s.50C(1) 報表提供虛假資料。適用邊條？",
+   "short": "s.80C(1)(b) 同 s.80C(1A)",
+   "detail": "(1) 「港灣財富」係 RFI，委聘咗一位獨立顧問幫手整理 AEOI 資料，但佢唔係 RFI 委聘嚟履行 Part 8A 責任嘅 service provider。(2) 經 Ord. No. 4 s.13(1) 取代嘅 s.80C(1)(b)：is engaged to work for a reporting financial institution otherwise than as a service provider。(3) s.80C(1A)：with intent to defraud, causes or allows the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1)…。所以呢位顧問屬 s.80C(1)(b)，適用 s.80C(1A)；s.13(2) 亦將 s.80C(2) 嘅提述改為 subsection (1A)。",
+   "quotes": [
+    {
+     "text": "(1) Section 80C— Repeal subsection (1) Substitute “(1) Subsection (1A) applies to a person who— (a) is an employee of a reporting financial institution or, as the case requires, an individual employed as an employee in respect of a reporting financial institution that is not a corporation; (b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1)（PDF p.17）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1A) A person commits an offence if the person, with intent to defraud, causes or allows the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1A)（PDF pp.17–18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) Section 80C(2)— Repeal “subsection (1)” Substitute “subsection (1A)”.",
+     "pin": "Ord. No. 4 of 2026 s.13(2)，修訂 s.80C(2)（PDF p.18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.80D（service provider 罪行）",
+    "s.80C(1)(b) 加 s.80C(1A)(a)",
+    "冇條文適用，因為佢唔係僱員"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "題目講明佢唔係 service provider。",
+    "s.80C(1)(b)：engaged to work for a reporting financial institution otherwise than as a service provider；s.80C(1A)(a)：causes or allows the institution to provide any information that is misleading… in a return furnished under section 50C(1)。",
+    "s.80C(1) 唔只限僱員，(b) 涵蓋以其他身份受聘嘅人。"
+   ],
+   "explain": "(1) 「港灣財富」係 RFI，委聘咗一位獨立顧問幫手整理 AEOI 資料，但佢唔係 RFI 委聘嚟履行 Part 8A 責任嘅 service provider。(2) 經 Ord. No. 4 s.13(1) 取代嘅 s.80C(1)(b)：is engaged to work for a reporting financial institution otherwise than as a service provider。(3) s.80C(1A)：with intent to defraud, causes or allows the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1)…。所以呢位顧問屬 s.80C(1)(b)，適用 s.80C(1A)；s.13(2) 亦將 s.80C(2) 嘅提述改為 subsection (1A)。\n✗ A：題目講明佢唔係 service provider。\n✓ B：s.80C(1)(b)：engaged to work for a reporting financial institution otherwise than as a service provider；s.80C(1A)(a)：causes or allows the institution to provide any information that is misleading… in a return furnished under section 50C(1)。\n✗ C：s.80C(1) 唔只限僱員，(b) 涵蓋以其他身份受聘嘅人。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額同其他罪行元素以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_029",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "Q2B-1536",
+   "track": "CRS2",
+   "title": "虛構例子：前 RFI「海灣信託」冇合理辯解，冇遵從 assessor 嘅 s.50D(12) 資料要求。按 Ord. No. 4 加入嘅 s.80CA，後果係？",
+   "short": "s.80CA(1) 罪行；level 3 罰款＋法庭可命令遵從",
+   "detail": "(1) 「海灣信託」以前係 RFI，已經停止做 RFI。assessor 按 s.50D(11) 發通知要求佢提供資料，佢冇合理辯解冇遵從。(2) Ord. No. 4 s.14 加入嘅 s.80CA(1)：An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with section 50D(4) or (6) or a requirement under section 50D(12)。(3) s.80CA(2)：liable on conviction to a fine at level 3, and the court may order the entity to do the act within the time specified in the order。所以：s.80CA(1) 罪行；定罪後 level 3 罰款，法庭亦可以命令佢喺指定時間內遵從。",
+   "quotes": [
+    {
+     "text": "80CA. Offences of entities that were reporting financial institutions (1) An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with section 50D(4) or (6) or a requirement under section 50D(12). (2) An entity that commits an offence under subsection (1) for failing to do an act is liable on conviction to a fine at level 3, and the court may order the entity to do the act within the time specified in the order.",
+     "pin": "Ord. No. 4 of 2026 s.14，新 s.80CA(1)–(2)（PDF p.18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "已停止做 RFI，所以冇責任",
+    "s.80CA(1) 罪行；s.80CA(2)：level 3 罰款，法庭可以命令佢喺指定時間內做該行為",
+    "只可以由 IRD 評定 s.82C 金錢罰則，唔可以檢控"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80CA(1) 明文針對 An entity that was a reporting financial institution。",
+    "s.80CA(1)：fails to comply with section 50D(4) or (6) or a requirement under section 50D(12)；s.80CA(2)：a fine at level 3, and the court may order the entity to do the act…。",
+    "s.80CA 係刑事罪行條文；題目冇涉及 s.82C。"
+   ],
+   "explain": "(1) 「海灣信託」以前係 RFI，已經停止做 RFI。assessor 按 s.50D(11) 發通知要求佢提供資料，佢冇合理辯解冇遵從。(2) Ord. No. 4 s.14 加入嘅 s.80CA(1)：An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with section 50D(4) or (6) or a requirement under section 50D(12)。(3) s.80CA(2)：liable on conviction to a fine at level 3, and the court may order the entity to do the act within the time specified in the order。所以：s.80CA(1) 罪行；定罪後 level 3 罰款，法庭亦可以命令佢喺指定時間內遵從。\n✗ A：s.80CA(1) 明文針對 An entity that was a reporting financial institution。\n✓ B：s.80CA(1)：fails to comply with section 50D(4) or (6) or a requirement under section 50D(12)；s.80CA(2)：a fine at level 3, and the court may order the entity to do the act…。\n✗ C：s.80CA 係刑事罪行條文；題目冇涉及 s.82C。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額同其他罪行元素以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_029",
+   "updated": "2026-12-10"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -74405,6 +74664,298 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_013",
    "updated": "2026-12-09"
+  },
+  {
+   "id": "QIB-053",
+   "track": "INTEG",
+   "title": "CRS s.80B(9)(a)(i) 同 CARF s.80R(14)(a)(i) 嘅 $10,000 乘數罰款，分別按咩數目計？",
+   "short": "CRS 按帳戶數；CARF 按用戶＋控權人數",
+   "detail": "CRS：Ord. No. 4 s.12(13) 取代嘅 s.80B(9)(a)(i)：(A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher。CARF：Ord. No. 8 s.11 加入嘅 s.80R(14)(a)(i)（on summary conviction）：(A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the crypto-asset users and the controlling persons of the users who are the subjects of the offence, whichever is the higher。兩邊都係 $10,000 乘數，但計算單位唔同：CRS 數 financial accounts；CARF 數 crypto-asset users 同佢哋嘅 controlling persons。",
+   "quotes": [
+    {
+     "text": "(13) Section 80B(9)(a)— Repeal subparagraph (i) Substitute “(i) the following fine— (A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher; and”.",
+     "pin": "Ord. No. 4 of 2026 s.12(13)，取代 s.80B(9)(a)(i)（PDF p.16）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(13) An HKRCASP commits an offence if the HKRCASP, with the intent to defraud— (a) provides any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50Q(1); or (b) otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B and that is misleading, false or inaccurate in a material particular. (14) An HKRCASP that commits an offence under subsection (13) is liable— (a) on summary conviction— (i) to the following fine— (A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the crypto-asset users and the controlling persons of the users who are the subjects of the offence, whichever is the higher; and (ii) to imprisonment for 6 months; or (b) on conviction on indictment— (i) to the following fine— (A) a fine at level 6; or (B) a fine of $20,000 multiplied by the number of the crypto-asset users and the controlling persons of the users who are the subjects of the offence, whichever is the higher; and (ii) to imprisonment for 3 years.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(13)–(14)（PDF pp.83–84）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "兩邊都係按 financial accounts 數目",
+    "CRS 按 financial accounts；CARF 按 crypto-asset users 同 controlling persons of the users",
+    "兩邊都係按 crypto-asset users 數目"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CARF s.80R(14) 冇用 financial accounts 做單位。",
+    "s.80B(9)(a)(i)(B)：$10,000 multiplied by the number of the financial accounts…；s.80R(14)(a)(i)(B)：$10,000 multiplied by the number of the crypto-asset users and the controlling persons of the users…。",
+    "CRS s.80B(9)(a)(i)(B) 用 financial accounts 做單位。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.12(13) 取代嘅 s.80B(9)(a)(i)：(A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher。CARF：Ord. No. 8 s.11 加入嘅 s.80R(14)(a)(i)（on summary conviction）：(A) a fine at level 5; or (B) a fine of $10,000 multiplied by the number of the crypto-asset users and the controlling persons of the users who are the subjects of the offence, whichever is the higher。兩邊都係 $10,000 乘數，但計算單位唔同：CRS 數 financial accounts；CARF 數 crypto-asset users 同佢哋嘅 controlling persons。\n✗ A：CARF s.80R(14) 冇用 financial accounts 做單位。\n✓ B：s.80B(9)(a)(i)(B)：$10,000 multiplied by the number of the financial accounts…；s.80R(14)(a)(i)(B)：$10,000 multiplied by the number of the crypto-asset users and the controlling persons of the users…。\n✗ C：CRS s.80B(9)(a)(i)(B) 用 financial accounts 做單位。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_014",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "QIB-054",
+   "track": "INTEG",
+   "title": "揾錯處：「CRS s.80C(1)(b) 涵蓋以 service provider 以外身份受聘為 RFI 工作嘅人，但 CARF s.80S 只適用於 HKRCASP 嘅僱員。」",
+   "short": "錯：s.80S(1)(b) 都涵蓋呢類人",
+   "detail": "Ord. No. 8 s.11 加入嘅 s.80S(1)：Subsection (2) applies to a person who— (a) is an employee of an HKRCASP…; (b) is engaged to work for an HKRCASP otherwise than as a service provider; or (c) is concerned in the management of an HKRCASP。呢個結構同 Ord. No. 4 s.13(1) 取代嘅 CRS s.80C(1)(a)–(c) 一樣：CARF 都有涵蓋以 service provider 以外身份受聘嘅人。",
+   "quotes": [
+    {
+     "text": "80S. Offences of HKRCASP’s employees etc. (1) Subsection (2) applies to a person who— (a) is an employee of an HKRCASP or, as the case requires, an individual employed as an employee in respect of an HKRCASP that is not a corporation; (b) is engaged to work for an HKRCASP otherwise than as a service provider; or (c) is concerned in the management of an HKRCASP.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80S(1)（PDF p.85）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Section 80C— Repeal subsection (1) Substitute “(1) Subsection (1A) applies to a person who— (a) is an employee of a reporting financial institution or, as the case requires, an individual employed as an employee in respect of a reporting financial institution that is not a corporation; (b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1)（PDF p.17）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：CARF 只限僱員",
+    "錯：s.80S(1)(b)：is engaged to work for an HKRCASP otherwise than as a service provider；(c) 亦涵蓋參與管理嘅人",
+    "錯：CRS s.80C 都只限僱員"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80S(1) 有 (a)、(b)、(c) 三類人。",
+    "s.80S(1)：(b) is engaged to work for an HKRCASP otherwise than as a service provider; or (c) is concerned in the management of an HKRCASP。",
+    "s.80C(1)(b)、(c) 亦唔限於僱員。"
+   ],
+   "explain": "Ord. No. 8 s.11 加入嘅 s.80S(1)：Subsection (2) applies to a person who— (a) is an employee of an HKRCASP…; (b) is engaged to work for an HKRCASP otherwise than as a service provider; or (c) is concerned in the management of an HKRCASP。呢個結構同 Ord. No. 4 s.13(1) 取代嘅 CRS s.80C(1)(a)–(c) 一樣：CARF 都有涵蓋以 service provider 以外身份受聘嘅人。\n✗ A：s.80S(1) 有 (a)、(b)、(c) 三類人。\n✓ B：s.80S(1)：(b) is engaged to work for an HKRCASP otherwise than as a service provider; or (c) is concerned in the management of an HKRCASP。\n✗ C：s.80C(1)(b)、(c) 亦唔限於僱員。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_014",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "QIB-055",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：「海港數碼」（RFI 兼 HKRCASP）嘅營運經理意圖詐騙，令 CRS 同 CARF 報表都有虛假資料。適用邊啲條文？",
+   "short": "CRS s.80C(1A)；CARF s.80S(2)",
+   "detail": "(1) 「海港數碼」同時係 RFI（CRS）同 HKRCASP（CARF）。營運經理意圖詐騙，令佢同時喺 CRS 報表（s.50C(1)）同 CARF 報表（s.50Q(1)）提供虛假資料。(2) CRS：s.80C(1)(c) concerned in the management of a reporting financial institution；s.80C(1A)(a)。(3) CARF：s.80S(1)(c) concerned in the management of an HKRCASP；s.80S(2)(a)：causes or allows the HKRCASP to provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50Q(1)。所以兩制各有條文：CRS 用 s.80C(1A)，CARF 用 s.80S(2)。",
+   "quotes": [
+    {
+     "text": "(1) Section 80C— Repeal subsection (1) Substitute “(1) Subsection (1A) applies to a person who— (a) is an employee of a reporting financial institution or, as the case requires, an individual employed as an employee in respect of a reporting financial institution that is not a corporation; (b) is engaged to work for a reporting financial institution otherwise than as a service provider; or (c) is concerned in the management of a reporting financial institution.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1)（PDF p.17）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1A) A person commits an offence if the person, with intent to defraud, causes or allows the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”.",
+     "pin": "Ord. No. 4 of 2026 s.13(1)，新 s.80C(1A)（PDF pp.17–18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "80S. Offences of HKRCASP’s employees etc. (1) Subsection (2) applies to a person who— (a) is an employee of an HKRCASP or, as the case requires, an individual employed as an employee in respect of an HKRCASP that is not a corporation; (b) is engaged to work for an HKRCASP otherwise than as a service provider; or (c) is concerned in the management of an HKRCASP.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80S(1)（PDF p.85）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) A person commits an offence if the person, with the intent to defraud, causes or allows the HKRCASP to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50Q(1); or (b) otherwise provide any information, or make any statement, that relates to the HKRCASP’s obligations under Part 8B and that is misleading, false or inaccurate in a material particular.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80S(2)（PDF p.85）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "只適用 CRS s.80C(1A)，CARF 冇對應條文",
+    "CRS：s.80C(1)(c)＋(1A)(a)；CARF：s.80S(1)(c)＋(2)(a)",
+    "兩邊都只適用 s.80B(8)（RFI 本身罪行）"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CARF 有 s.80S（Offences of HKRCASP’s employees etc.）。",
+    "s.80C(1A)(a)：…in a return furnished under section 50C(1)；s.80S(2)(a)：…in a return furnished under section 50Q(1)。",
+    "s.80B(8) 係 RFI 本身嘅罪行；營運經理個人適用 s.80C／s.80S。"
+   ],
+   "explain": "(1) 「海港數碼」同時係 RFI（CRS）同 HKRCASP（CARF）。營運經理意圖詐騙，令佢同時喺 CRS 報表（s.50C(1)）同 CARF 報表（s.50Q(1)）提供虛假資料。(2) CRS：s.80C(1)(c) concerned in the management of a reporting financial institution；s.80C(1A)(a)。(3) CARF：s.80S(1)(c) concerned in the management of an HKRCASP；s.80S(2)(a)：causes or allows the HKRCASP to provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50Q(1)。所以兩制各有條文：CRS 用 s.80C(1A)，CARF 用 s.80S(2)。\n✗ A：CARF 有 s.80S（Offences of HKRCASP’s employees etc.）。\n✓ B：s.80C(1A)(a)：…in a return furnished under section 50C(1)；s.80S(2)(a)：…in a return furnished under section 50Q(1)。\n✗ C：s.80B(8) 係 RFI 本身嘅罪行；營運經理個人適用 s.80C／s.80S。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_014",
+   "updated": "2026-12-10"
+  },
+  {
+   "id": "QIB-056",
+   "track": "INTEG",
+   "title": "虛構例子：前 RFI 兼前 HKRCASP「海港數碼」冇合理辯解，冇遵從 CRS s.50D(12) 同 CARF s.50S(12) 嘅資料要求。後果係？",
+   "short": "CRS s.80CA(1)＋CARF s.80T(1)，都係 level 3",
+   "detail": "(1) 「海港數碼」以前同時係 RFI 同 HKRCASP，已停止做兩者。assessor 分別發出 CRS（s.50D(11)）同 CARF（s.50S(11)）資料要求通知，佢冇合理辯解冇遵從。(2) CRS：Ord. No. 4 加入嘅 s.80CA(1)：An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with… a requirement under section 50D(12)；(2) fine at level 3，court may order。(3) CARF：Ord. No. 8 加入嘅 s.80T(1)：An individual or entity that was an HKRCASP commits an offence if…, without reasonable excuse, fails to comply with section 50S(4) or (6) or a requirement under section 50S(12)；(2) liable on conviction to a fine at level 3。所以兩制各自有罪行，定罪罰款都係 level 3。",
+   "quotes": [
+    {
+     "text": "80CA. Offences of entities that were reporting financial institutions (1) An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with section 50D(4) or (6) or a requirement under section 50D(12). (2) An entity that commits an offence under subsection (1) for failing to do an act is liable on conviction to a fine at level 3, and the court may order the entity to do the act within the time specified in the order.",
+     "pin": "Ord. No. 4 of 2026 s.14，新 s.80CA(1)–(2)（PDF p.18）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "80T. Offences of individuals or entities that were HKRCASPs (1) An individual or entity that was an HKRCASP commits an offence if the individual or entity, without reasonable excuse, fails to comply with section 50S(4) or (6) or a requirement under section 50S(12). (2) An individual or entity that commits an offence under subsection (1) for failing to do an act is liable on conviction to a fine at level 3",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80T(1)–(2)（PDF p.86）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-10",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "已停止做 RFI／HKRCASP，所以兩邊都冇責任",
+    "CRS：s.80CA(1)；CARF：s.80T(1)；兩者定罪罰款都係 level 3",
+    "只有 CRS s.80CA 適用，CARF 冇前 HKRCASP 罪行"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80CA(1) 同 s.80T(1) 都明文針對「was」RFI／HKRCASP 嘅人。",
+    "s.80CA(1)–(2)：…a requirement under section 50D(12)…fine at level 3；s.80T(1)–(2)：…a requirement under section 50S(12)…fine at level 3。",
+    "s.80T（Offences of individuals or entities that were HKRCASPs）係 CARF 對應條文。"
+   ],
+   "explain": "(1) 「海港數碼」以前同時係 RFI 同 HKRCASP，已停止做兩者。assessor 分別發出 CRS（s.50D(11)）同 CARF（s.50S(11)）資料要求通知，佢冇合理辯解冇遵從。(2) CRS：Ord. No. 4 加入嘅 s.80CA(1)：An entity that was a reporting financial institution commits an offence if the entity, without reasonable excuse, fails to comply with… a requirement under section 50D(12)；(2) fine at level 3，court may order。(3) CARF：Ord. No. 8 加入嘅 s.80T(1)：An individual or entity that was an HKRCASP commits an offence if…, without reasonable excuse, fails to comply with section 50S(4) or (6) or a requirement under section 50S(12)；(2) liable on conviction to a fine at level 3。所以兩制各自有罪行，定罪罰款都係 level 3。\n✗ A：s.80CA(1) 同 s.80T(1) 都明文針對「was」RFI／HKRCASP 嘅人。\n✓ B：s.80CA(1)–(2)：…a requirement under section 50D(12)…fine at level 3；s.80T(1)–(2)：…a requirement under section 50S(12)…fine at level 3。\n✗ C：s.80T（Offences of individuals or entities that were HKRCASPs）係 CARF 對應條文。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_014",
+   "updated": "2026-12-10"
   }
  ]
 }
