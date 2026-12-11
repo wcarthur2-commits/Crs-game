@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0.0",
- "content_version": "2026.12.10-2",
- "generated_at": "2026-12-10T20:26:38+08:00",
+ "content_version": "2026.12.11-2",
+ "generated_at": "2026-12-11T20:30:27+08:00",
  "last_checked": "2026-12-10T07:55:00+08:00",
  "last_checked_note": "2026-12-10 每日檢查（07:55 HKT）：IRD What's New（中英文）、新聞稿、CARF／AEOI 頁、FAQ、AEOI 子頁，HKICPA TaxB 索引，OECD CRS／CARF FAQ、CRS MCAA Addendum、CARF MCAA、CARF commitments 名單均無 AEOI／CRS／CARF 新項目（IRD 12 月 9 日新項目為基金／FIHV 優惠稅制，與 AEOI 無關）。同日將 meta 時區由 America/Toronto 改為 Asia/Hong_Kong，last_checked 改用 +08:00。",
  "tracks": {

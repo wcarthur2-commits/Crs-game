@@ -87,7 +87,8 @@
     "Q2B-1516",
     "Q2B-1528",
     "Q2B-1532",
-    "Q2B-1536"
+    "Q2B-1536",
+    "Q2B-1540"
    ]
   },
   {
@@ -48287,6 +48288,288 @@
    "updated": "2026-12-10"
   },
   {
+   "id": "Q2B-1537",
+   "track": "CRS2",
+   "title": "經 Ord. No. 4 s.15(2) 取代嘅 s.80D(4)(a)，service provider 喺報表提供誤導資料，以下邊種情況唔屬 (i)–(iii) 嘅心態？",
+   "short": "有合理理由相信資料真確",
+   "detail": "Ord. No. 4 of 2026 s.15(2) 取代嘅 s.80D(4)(a)：service provider causes or allows the institution to provide, or… provides any information in a return that is misleading, false or inaccurate in a material particular, and the person— (i) knows…; (ii) is reckless as to whether…; or (iii) has no reasonable ground to believe that the information is true or accurate in the material particular。三種心態：明知、罔顧（reckless）、冇合理理由相信資料真確。如果 service provider 有合理理由相信資料真確，就唔符合 (i)–(iii) 任何一項。",
+   "quotes": [
+    {
+     "text": "(4) A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1), 50B(1) or (2) or 50C(1) commits an offence if— (a) for an obligation under section 50C(1)—the person causes or allows the institution to provide, or, in purported compliance with section 50C(1), provides any information in a return that is misleading, false or inaccurate in a material particular, and the person— (i) knows the information is misleading, false or inaccurate in the material particular; (ii) is reckless as to whether the information is misleading, false or inaccurate in the material particular; or (iii) has no reasonable ground to believe that the information is true or accurate in the material particular;",
+     "pin": "Ord. No. 4 of 2026 s.15(2)，取代 s.80D(4)(a)（PDF p.20）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "明知資料誤導（knows）",
+    "罔顧資料係咪誤導（reckless）",
+    "冇合理理由相信資料真確",
+    "有合理理由相信資料真確，並且確實相信"
+   ],
+   "answer": 3,
+   "option_explains": [
+    "(i) knows the information is misleading, false or inaccurate…",
+    "(ii) is reckless as to whether the information is misleading…",
+    "(iii) has no reasonable ground to believe that the information is true or accurate…",
+    "(iii) 針對嘅係「冇」合理理由；有合理理由相信資料真確就唔屬 (i)–(iii)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.15(2) 取代嘅 s.80D(4)(a)：service provider causes or allows the institution to provide, or… provides any information in a return that is misleading, false or inaccurate in a material particular, and the person— (i) knows…; (ii) is reckless as to whether…; or (iii) has no reasonable ground to believe that the information is true or accurate in the material particular。三種心態：明知、罔顧（reckless）、冇合理理由相信資料真確。如果 service provider 有合理理由相信資料真確，就唔符合 (i)–(iii) 任何一項。\n✗ A：(i) knows the information is misleading, false or inaccurate…\n✗ B：(ii) is reckless as to whether the information is misleading…\n✗ C：(iii) has no reasonable ground to believe that the information is true or accurate…\n✓ D：(iii) 針對嘅係「冇」合理理由；有合理理由相信資料真確就唔屬 (i)–(iii)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_030",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "Q2B-1538",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord. No. 4 修訂 s.80D(7) 之後，佢只涵蓋 s.50C(1) 報表入面嘅資料，亦唔包括受聘處理 s.50AB(1) 登記嘅 service provider。」",
+   "short": "兩樣都錯：加入 50AB(1)，(b) 涵蓋報表以外陳述",
+   "detail": "Ord. No. 4 of 2026 s.15(4)：Section 80D(7), after “obligations under section”— Add “50AB(1),”。s.15(5)：Section 80D(7)— Repeal everything after “or allows” Substitute “the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”。即係修訂後 s.80D(7) 涵蓋受聘處理 s.50AB(1)（登記）責任嘅 service provider，而且 (b) 涵蓋報表以外關乎 Part 8A 嘅資料或陳述。",
+   "quotes": [
+    {
+     "text": "(4) Section 80D(7), after “obligations under section”— Add “50AB(1),”. (5) Section 80D(7)— Repeal everything after “or allows” Substitute “the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”.",
+     "pin": "Ord. No. 4 of 2026 s.15(4)–(5)，修訂 s.80D(7)（PDF pp.21–22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.15(4) 加入「50AB(1)」；s.15(5) 新 (b) 涵蓋 otherwise provide any information, or make any statement… under Part 8A",
+    "只錯一半：加咗 50AB(1)，但仍然只限報表"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.15(4)–(5) 兩處修訂都擴闊咗 s.80D(7)。",
+    "s.15(4)：after “obligations under section”— Add “50AB(1),”；s.15(5)：(b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A…。",
+    "s.15(5) 新 (b) 已涵蓋報表以外嘅資料同陳述。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.15(4)：Section 80D(7), after “obligations under section”— Add “50AB(1),”。s.15(5)：Section 80D(7)— Repeal everything after “or allows” Substitute “the institution to— (a) provide any information that is misleading, false or inaccurate in a material particular in a return furnished under section 50C(1); or (b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A and that is misleading, false or inaccurate in a material particular.”。即係修訂後 s.80D(7) 涵蓋受聘處理 s.50AB(1)（登記）責任嘅 service provider，而且 (b) 涵蓋報表以外關乎 Part 8A 嘅資料或陳述。\n✗ A：s.15(4)–(5) 兩處修訂都擴闊咗 s.80D(7)。\n✓ B：s.15(4)：after “obligations under section”— Add “50AB(1),”；s.15(5)：(b) otherwise provide any information, or make any statement, that relates to the institution’s obligations under Part 8A…。\n✗ C：s.15(5) 新 (b) 已涵蓋報表以外嘅資料同陳述。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_030",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "Q2B-1539",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：RFI「維港資本」（法團）經董事同意犯咗 s.80B(7A) 罪行。董事本人適用邊條？",
+   "short": "s.80E（經 Ord. No. 4 s.16(1) 加入 (7A)）",
+   "detail": "(1) RFI「維港資本」（法團）犯咗新 s.80B(7A) 嘅罪行，而罪行係經董事同意（consent）而犯。(2) Ord. No. 4 s.16(1)：Section 80E(a)(i) and (ii)— Repeal “(6)” Substitute “(5A), (6), (7A)”，即係 s.80E(a)(i) 嘅 RFI 罪行清單加入 s.80B(5A) 同 (7A)。(3) s.80E(b)（Ord. No. 22 of 2016 制定本）：the offence was committed with the consent or connivance of a director, or other officer concerned in the management, of the corporation…，the director or officer… also commits the offence and is liable on conviction to the penalty provided for that offence。所以董事都適用 s.80E。",
+   "quotes": [
+    {
+     "text": "16. Section 80E amended (offences of directors, etc. of corporations) (1) Section 80E(a)(i) and (ii)— Repeal “(6)” Substitute “(5A), (6), (7A)”. (2) Section 80E(a)(iii), after “(2),”— Add “(2A),”.",
+     "pin": "Ord. No. 4 of 2026 s.16(1)–(2)，修訂 s.80E(a)（PDF p.22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) the offence was committed with the consent or connivance of a director, or other officer concerned in the management, of the corporation, or any person purporting to act as such director or officer (that person), the director or officer or that person, as the case requires, also commits the offence and is liable on conviction to the penalty provided for that offence.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80E(b)（PDF p.59）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.80C（僱員等嘅詐騙罪）",
+    "s.80E：s.16(1) 將 (5A)、(7A) 加入 s.80E(a)(i)，加上 s.80E(b) consent or connivance",
+    "冇條文適用：只有 RFI 本身有責任"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "題目係董事同意下法團犯罪，唔係僱員意圖詐騙。",
+    "s.16(1)：Repeal “(6)” Substitute “(5A), (6), (7A)”；s.80E(b)：…consent or connivance of a director…also commits the offence。",
+    "s.80E 明文令董事都犯同一罪行。"
+   ],
+   "explain": "(1) RFI「維港資本」（法團）犯咗新 s.80B(7A) 嘅罪行，而罪行係經董事同意（consent）而犯。(2) Ord. No. 4 s.16(1)：Section 80E(a)(i) and (ii)— Repeal “(6)” Substitute “(5A), (6), (7A)”，即係 s.80E(a)(i) 嘅 RFI 罪行清單加入 s.80B(5A) 同 (7A)。(3) s.80E(b)（Ord. No. 22 of 2016 制定本）：the offence was committed with the consent or connivance of a director, or other officer concerned in the management, of the corporation…，the director or officer… also commits the offence and is liable on conviction to the penalty provided for that offence。所以董事都適用 s.80E。\n✗ A：題目係董事同意下法團犯罪，唔係僱員意圖詐騙。\n✓ B：s.16(1)：Repeal “(6)” Substitute “(5A), (6), (7A)”；s.80E(b)：…consent or connivance of a director…also commits the offence。\n✗ C：s.80E 明文令董事都犯同一罪行。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文同 Ord. No. 22 of 2016 制定本（制定本之後或有其他修訂；2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_030",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "Q2B-1540",
+   "track": "CRS2",
+   "title": "虛構例子：service provider 冇合理辯解，冇幫 RFI 完成 s.50AB(1) 登記。按 Ord. No. 4 s.15 修訂後嘅 s.80D，定罪後果係？",
+   "short": "s.80D(2A) 罪行；level 3 罰款＋法庭可命令登記",
+   "detail": "(1) RFI「維港資本」委聘 service provider 處理 s.50AB(1) 登記，service provider 冇合理辯解冇幫 RFI 登記。(2) Ord. No. 4 s.15(1) 新 s.80D(2A)：…fails to cause the institution to be registered as required by that section → 罪行。(3) s.15(3)：Section 80D(6), after “(2),”— Add “(2A),”；Ord. No. 22 of 2016 制定本 s.80D(6)：…is liable on conviction to a fine at level 3。(4) s.15(6)：Section 80D(9)— Repeal “(1), (2)”… Substitute “(1), (2), (2A)”；s.80D(9)：The court may order a service provider… to do the act that the service provider has failed to do。所以：level 3 罰款，法庭亦可以命令佢喺指定時間內完成登記。",
+   "quotes": [
+    {
+     "text": "(1) After section 80D(2)— Add “(2A) A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1) commits an offence if the person, without reasonable excuse, fails to cause the institution to be registered as required by that section.”.",
+     "pin": "Ord. No. 4 of 2026 s.15(1)，新 s.80D(2A)（PDF p.19）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) Section 80D(6), after “(2),”— Add “(2A),”.",
+     "pin": "Ord. No. 4 of 2026 s.15(3)，修訂 s.80D(6)（PDF p.21）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) A person who commits an offence under subsection (1), (2), (3), (4) or (5) is liable on conviction to a fine at level 3.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80D(6)（PDF p.58）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) Section 80D(9)— Repeal “(1), (2)” (wherever appearing) Substitute “(1), (2), (2A)”.",
+     "pin": "Ord. No. 4 of 2026 s.15(6)，修訂 s.80D(9)（PDF p.22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(9) The court may order a service provider that commits an offence under subsection (1), (2), (3) or (5), within the time specified in the order— (a) (for subsection (1), (2), (3) or (5)(a)) to do the act that the service provider has failed to do;",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80D(9)（PDF p.58）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只有 RFI 有責任，service provider 冇",
+    "s.80D(2A) 罪行；s.80D(6) level 3 罰款；s.80D(9) 法庭可命令佢做返未做嘅行為",
+    "即時監禁 3 年"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80D(2A) 明文針對 service provider。",
+    "s.15(1) 新 (2A)；s.15(3) 將 (2A) 加入 s.80D(6)（level 3）；s.15(6) 將 (2A) 加入 s.80D(9)（法庭命令）。",
+    "監禁 3 年屬 s.80D(7) 意圖詐騙公訴程序（制定本 s.80D(8)），唔係 (2A)。"
+   ],
+   "explain": "(1) RFI「維港資本」委聘 service provider 處理 s.50AB(1) 登記，service provider 冇合理辯解冇幫 RFI 登記。(2) Ord. No. 4 s.15(1) 新 s.80D(2A)：…fails to cause the institution to be registered as required by that section → 罪行。(3) s.15(3)：Section 80D(6), after “(2),”— Add “(2A),”；Ord. No. 22 of 2016 制定本 s.80D(6)：…is liable on conviction to a fine at level 3。(4) s.15(6)：Section 80D(9)— Repeal “(1), (2)”… Substitute “(1), (2), (2A)”；s.80D(9)：The court may order a service provider… to do the act that the service provider has failed to do。所以：level 3 罰款，法庭亦可以命令佢喺指定時間內完成登記。\n✗ A：s.80D(2A) 明文針對 service provider。\n✓ B：s.15(1) 新 (2A)；s.15(3) 將 (2A) 加入 s.80D(6)（level 3）；s.15(6) 將 (2A) 加入 s.80D(9)（法庭命令）。\n✗ C：監禁 3 年屬 s.80D(7) 意圖詐騙公訴程序（制定本 s.80D(8)），唔係 (2A)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文同 Ord. No. 22 of 2016 制定本（制定本之後或有其他修訂；2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_030",
+   "updated": "2026-12-11"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -74956,6 +75239,280 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_014",
    "updated": "2026-12-10"
+  },
+  {
+   "id": "QIB-057",
+   "track": "INTEG",
+   "title": "CRS s.80D(4)(b) 同 CARF s.80V(5)(b) 對 service provider 代機構作出嘅陳述，共通嘅關鍵元素係？",
+   "short": "冇按機構指示而代佢作出嘅資料或陳述",
+   "detail": "CRS：Ord. No. 4 s.15(2) 取代嘅 s.80D(4)(b)：the person otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A on behalf of the institution not in accordance with the instruction given by the institution to the person…。CARF：Ord. No. 8 s.11 加入嘅 s.80V(5)(b)：the person otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B on behalf of the HKRCASP not in accordance with the instruction given by the HKRCASP to the person…。兩制結構一樣：(b) 針對 service provider「冇按指示」代機構作出嘅資料或陳述（加上明知／罔顧／冇合理理由相信真確）。",
+   "quotes": [
+    {
+     "text": "(b) the person otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A on behalf of the institution not in accordance with the instruction given by the institution to the person (or causes or allows the institution to otherwise provide or make such information or statement)",
+     "pin": "Ord. No. 4 of 2026 s.15(2)，取代 s.80D(4)(b)（PDF p.20）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) the person otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B on behalf of the HKRCASP not in accordance with the instruction given by the HKRCASP to the person (or causes or allows the HKRCASP to otherwise provide or make such information or statement)",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80V(5)(b)（PDF p.89）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "只限喺報表入面嘅資料",
+    "陳述係「not in accordance with the instruction given by」機構",
+    "只有 CARF 有呢條，CRS 冇"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(b) 係「otherwise provides」，即報表以外。",
+    "s.80D(4)(b)／s.80V(5)(b)：…on behalf of the institution／HKRCASP not in accordance with the instruction given by…。",
+    "CRS 經 Ord. No. 4 s.15(2) 都有 s.80D(4)(b)。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.15(2) 取代嘅 s.80D(4)(b)：the person otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A on behalf of the institution not in accordance with the instruction given by the institution to the person…。CARF：Ord. No. 8 s.11 加入嘅 s.80V(5)(b)：the person otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B on behalf of the HKRCASP not in accordance with the instruction given by the HKRCASP to the person…。兩制結構一樣：(b) 針對 service provider「冇按指示」代機構作出嘅資料或陳述（加上明知／罔顧／冇合理理由相信真確）。\n✗ A：(b) 係「otherwise provides」，即報表以外。\n✓ B：s.80D(4)(b)／s.80V(5)(b)：…on behalf of the institution／HKRCASP not in accordance with the instruction given by…。\n✗ C：CRS 經 Ord. No. 4 s.15(2) 都有 s.80D(4)(b)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "QIB-058",
+   "track": "INTEG",
+   "title": "揾錯處：「CARF s.80V(1) 有 service provider 冇促使 HKRCASP 登記嘅罪行，但 CRS 冇對應條文。」",
+   "short": "錯：CRS 有 s.80D(2A)（Ord. No. 4 s.15(1)）",
+   "detail": "CARF：Ord. No. 8 s.11 加入嘅 s.80V(1)：A person who is a service provider engaged to carry out an HKRCASP’s obligations under section 50O(1) commits an offence if the person, without reasonable excuse, fails to cause the HKRCASP to be registered as required by that section。CRS：Ord. No. 4 s.15(1) 加入嘅 s.80D(2A)：A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1) commits an offence if the person, without reasonable excuse, fails to cause the institution to be registered as required by that section。兩制都有 service provider 未有促使登記嘅罪行。",
+   "quotes": [
+    {
+     "text": "80V. Offences of service provider engaged by HKRCASP (1) A person who is a service provider engaged to carry out an HKRCASP’s obligations under section 50O(1) commits an offence if the person, without reasonable excuse, fails to cause the HKRCASP to be registered as required by that section.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80V(1)（PDF p.87）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) After section 80D(2)— Add “(2A) A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1) commits an offence if the person, without reasonable excuse, fails to cause the institution to be registered as required by that section.”.",
+     "pin": "Ord. No. 4 of 2026 s.15(1)，新 s.80D(2A)（PDF p.19）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：Ord. No. 4 s.15(1) 加入 s.80D(2A)，針對未有促使 RFI 按 s.50AB(1) 登記",
+    "錯：CARF 都冇呢類罪行"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CRS 經 Ord. No. 4 已加入 s.80D(2A)。",
+    "s.80D(2A)：…fails to cause the institution to be registered as required by that section。",
+    "s.80V(1)：…fails to cause the HKRCASP to be registered as required by that section。"
+   ],
+   "explain": "CARF：Ord. No. 8 s.11 加入嘅 s.80V(1)：A person who is a service provider engaged to carry out an HKRCASP’s obligations under section 50O(1) commits an offence if the person, without reasonable excuse, fails to cause the HKRCASP to be registered as required by that section。CRS：Ord. No. 4 s.15(1) 加入嘅 s.80D(2A)：A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1) commits an offence if the person, without reasonable excuse, fails to cause the institution to be registered as required by that section。兩制都有 service provider 未有促使登記嘅罪行。\n✗ A：CRS 經 Ord. No. 4 已加入 s.80D(2A)。\n✓ B：s.80D(2A)：…fails to cause the institution to be registered as required by that section。\n✗ C：s.80V(1)：…fails to cause the HKRCASP to be registered as required by that section。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "QIB-059",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：service provider 冇合理辯解，冇將 CRS 同 CARF 嘅盡職審查要求納入程序。適用邊兩條？",
+   "short": "CRS s.80D(1)(b)；CARF s.80V(2)(b)",
+   "detail": "(1) Service provider「港灣合規」同時受聘處理一間機構嘅 CRS（s.50B(1)）同 CARF（s.50P(1)）盡職審查程序，但冇合理辯解，冇將法定盡職審查要求納入程序。(2) CRS：s.80D(1)（Ord. No. 22 of 2016 制定本）：…fails to— (a) establish the procedures described in section 50B(1)(a); or (b) incorporate into those procedures the due diligence requirements in Schedule 17D。(3) CARF：Ord. No. 8 s.11 加入嘅 s.80V(2)：…fails to— (a) establish the procedures described in section 50P(1)(a); or (b) incorporate into those procedures the due diligence requirements in Schedule 17EA。所以 CRS 適用 s.80D(1)(b)（Sch 17D），CARF 適用 s.80V(2)(b)（Sch 17EA）。",
+   "quotes": [
+    {
+     "text": "(1) A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50B(1) commits an offence if the person, without reasonable excuse, fails to— (a) establish the procedures described in section 50B(1)(a); or (b) incorporate into those procedures the due diligence requirements in Schedule 17D.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80D(1)（PDF p.56）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) A person who is a service provider engaged to carry out an HKRCASP’s obligations under section 50P(1) commits an offence if the person, without reasonable excuse, fails to— (a) establish the procedures described in section 50P(1)(a); or (b) incorporate into those procedures the due diligence requirements in Schedule 17EA.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80V(2)（PDF pp.87–88）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "兩邊都係 s.80D(1)(b)，因為 Sch 17D 同時涵蓋 CARF",
+    "CRS：s.80D(1)(b)（Sch 17D）；CARF：s.80V(2)(b)（Sch 17EA）",
+    "CRS s.80D(2A)；CARF s.80V(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CARF 盡職審查要求喺 Schedule 17EA，罪行喺 s.80V(2)。",
+    "s.80D(1)(b)：…due diligence requirements in Schedule 17D；s.80V(2)(b)：…due diligence requirements in Schedule 17EA。",
+    "s.80D(2A)／s.80V(1) 係登記罪行，唔係盡職審查。"
+   ],
+   "explain": "(1) Service provider「港灣合規」同時受聘處理一間機構嘅 CRS（s.50B(1)）同 CARF（s.50P(1)）盡職審查程序，但冇合理辯解，冇將法定盡職審查要求納入程序。(2) CRS：s.80D(1)（Ord. No. 22 of 2016 制定本）：…fails to— (a) establish the procedures described in section 50B(1)(a); or (b) incorporate into those procedures the due diligence requirements in Schedule 17D。(3) CARF：Ord. No. 8 s.11 加入嘅 s.80V(2)：…fails to— (a) establish the procedures described in section 50P(1)(a); or (b) incorporate into those procedures the due diligence requirements in Schedule 17EA。所以 CRS 適用 s.80D(1)(b)（Sch 17D），CARF 適用 s.80V(2)(b)（Sch 17EA）。\n✗ A：CARF 盡職審查要求喺 Schedule 17EA，罪行喺 s.80V(2)。\n✓ B：s.80D(1)(b)：…due diligence requirements in Schedule 17D；s.80V(2)(b)：…due diligence requirements in Schedule 17EA。\n✗ C：s.80D(2A)／s.80V(1) 係登記罪行，唔係盡職審查。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 22 of 2016 制定本、Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "QIB-060",
+   "track": "INTEG",
+   "title": "虛構例子：service provider 交咗 CRS 同 CARF 報表後發現有錯，冇合理辯解冇喺合理時間內通知 Commissioner。後果？",
+   "short": "CRS s.80D(4)(c)＋CARF s.80V(5)(c) 罪行",
+   "detail": "(1) Service provider「港灣合規」代一間 RFI 兼 HKRCASP 交咗 CRS（s.50C(1)）同 CARF（s.50Q(1)）報表，之後發現兩份報表都有錯，但冇合理辯解冇通知 Commissioner。(2) CRS：Ord. No. 4 s.15(2) 取代嘅 s.80D(4)(c)：the person, after furnishing a return in purported compliance with section 50C(1)… (i) discovers that the return, information or statement is misleading, false or inaccurate; and (ii) without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time。(3) CARF：s.80V(5)(c)：同樣結構，針對 section 50Q(1) 報表同 Part 8B 責任。所以兩邊都屬罪行：CRS s.80D(4)(c)，CARF s.80V(5)(c)。",
+   "quotes": [
+    {
+     "text": "(c) the person, after furnishing a return in purported compliance with section 50C(1), or otherwise providing any information, or making any statement, that relates to the institution’s obligations under Part 8A— (i) discovers that the return, information or statement is misleading, false or inaccurate; and (ii) without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time.”.",
+     "pin": "Ord. No. 4 of 2026 s.15(2)，取代 s.80D(4)(c)（PDF p.21）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(c) the person, after furnishing a return in purported compliance with section 50Q(1), or otherwise providing any information, or making any statement, that relates to the HKRCASP’s obligations under Part 8B— (i) discovers that the return, information or statement is misleading, false or inaccurate; and (ii) without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80V(5)(c)（PDF pp.89–90）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "交咗表就完成責任，冇罪",
+    "CRS s.80D(4)(c) 同 CARF s.80V(5)(c) 都屬罪行",
+    "只有 RFI／HKRCASP 本身有通知責任"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "(c) 明文規管交表之後發現錯誤嘅情況。",
+    "s.80D(4)(c)／s.80V(5)(c)：…discovers… and without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time。",
+    "(c) 係 service provider 本身嘅罪行。"
+   ],
+   "explain": "(1) Service provider「港灣合規」代一間 RFI 兼 HKRCASP 交咗 CRS（s.50C(1)）同 CARF（s.50Q(1)）報表，之後發現兩份報表都有錯，但冇合理辯解冇通知 Commissioner。(2) CRS：Ord. No. 4 s.15(2) 取代嘅 s.80D(4)(c)：the person, after furnishing a return in purported compliance with section 50C(1)… (i) discovers that the return, information or statement is misleading, false or inaccurate; and (ii) without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time。(3) CARF：s.80V(5)(c)：同樣結構，針對 section 50Q(1) 報表同 Part 8B 責任。所以兩邊都屬罪行：CRS s.80D(4)(c)，CARF s.80V(5)(c)。\n✗ A：(c) 明文規管交表之後發現錯誤嘅情況。\n✓ B：s.80D(4)(c)／s.80V(5)(c)：…discovers… and without reasonable excuse, fails to notify the Commissioner of the discovery within a reasonable time。\n✗ C：(c) 係 service provider 本身嘅罪行。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
   }
  ]
 }

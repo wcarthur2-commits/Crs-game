@@ -5680,6 +5680,122 @@
    "source_id": "O8",
    "batch": "integ/batch_014",
    "updated": "2026-12-10"
+  },
+  {
+   "id": "FIB-040",
+   "track": "INTEG",
+   "title": "CRS s.80D(4)(a)：service provider 報表誤導，三種心態？",
+   "short": "明知（knows）；罔顧（reckless）；冇合理理由相信資料真確。",
+   "detail": "明知（knows）；罔顧（reckless）；冇合理理由相信資料真確。",
+   "quotes": [
+    {
+     "text": "(4) A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1), 50B(1) or (2) or 50C(1) commits an offence if— (a) for an obligation under section 50C(1)—the person causes or allows the institution to provide, or, in purported compliance with section 50C(1), provides any information in a return that is misleading, false or inaccurate in a material particular, and the person— (i) knows the information is misleading, false or inaccurate in the material particular; (ii) is reckless as to whether the information is misleading, false or inaccurate in the material particular; or (iii) has no reasonable ground to believe that the information is true or accurate in the material particular;",
+     "pin": "Ord. No. 4 of 2026 s.15(2)，取代 s.80D(4)(a)（PDF p.20）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.80D(4)(a)：service provider 報表誤導，三種心態？",
+   "back": "明知（knows）；罔顧（reckless）；冇合理理由相信資料真確。",
+   "source_id": "O4",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "FIB-041",
+   "track": "INTEG",
+   "title": "CARF s.80V(3)(a)：service provider 要維持／應用嘅程序要識別乜？",
+   "short": "Crypto-asset user 係咪 reportable user、co…",
+   "detail": "Crypto-asset user 係咪 reportable user、controlling person 係咪 reportable person，並收集 s.50Q(4) 所需資料。",
+   "quotes": [
+    {
+     "text": "(3) A person who is a service provider engaged to carry out an HKRCASP’s obligations under section 50P(2) commits an offence if the person, without reasonable excuse, fails to maintain or apply the procedures established in compliance with section 50P(1)(a) and (b)— (a) to identify whether a crypto-asset user is a reportable user and whether a controlling person is a reportable person and to identify and collect the required information within the meaning of section 50Q(4);",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80V(3)(a)（PDF p.88）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CARF s.80V(3)(a)：service provider 要維持／應用嘅程序要識別乜？",
+   "back": "Crypto-asset user 係咪 reportable user、controlling person 係咪 reportable person，並收集 s.50Q(4) 所需資料。",
+   "source_id": "O8",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
+  },
+  {
+   "id": "FIB-042",
+   "track": "INTEG",
+   "title": "Service provider 冇促使登記：CRS 同 CARF 條文？",
+   "short": "CRS：s.80D(2A)（s.50AB(1)）；CARF：s.80V(1)（…",
+   "detail": "CRS：s.80D(2A)（s.50AB(1)）；CARF：s.80V(1)（s.50O(1)）。",
+   "quotes": [
+    {
+     "text": "(1) After section 80D(2)— Add “(2A) A person who is a service provider engaged to carry out a reporting financial institution’s obligations under section 50AB(1) commits an offence if the person, without reasonable excuse, fails to cause the institution to be registered as required by that section.”.",
+     "pin": "Ord. No. 4 of 2026 s.15(1)，新 s.80D(2A)（PDF p.19）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "80V. Offences of service provider engaged by HKRCASP (1) A person who is a service provider engaged to carry out an HKRCASP’s obligations under section 50O(1) commits an offence if the person, without reasonable excuse, fails to cause the HKRCASP to be registered as required by that section.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80V(1)（PDF p.87）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-11",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Service provider 冇促使登記：CRS 同 CARF 條文？",
+   "back": "CRS：s.80D(2A)（s.50AB(1)）；CARF：s.80V(1)（s.50O(1)）。",
+   "source_id": "O4",
+   "batch": "integ/batch_015",
+   "updated": "2026-12-11"
   }
  ]
 }
