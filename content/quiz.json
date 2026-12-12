@@ -88,7 +88,8 @@
     "Q2B-1528",
     "Q2B-1532",
     "Q2B-1536",
-    "Q2B-1540"
+    "Q2B-1540",
+    "Q2B-1544"
    ]
   },
   {
@@ -48570,6 +48571,272 @@
    "updated": "2026-12-11"
   },
   {
+   "id": "Q2B-1541",
+   "track": "CRS2",
+   "title": "s.82C(1)(a)(iv)：RFI 報表資料出現咩情況，可以被評定金錢罰則？",
+   "short": "要項上 incorrect or incomplete，且無合理辯解",
+   "detail": "Ord. No. 4 of 2026 s.18 新 s.82C(1)(a)(iv)：RFI without reasonable excuse provides, in purported compliance with section 50C(1), any information in a return that is incorrect or incomplete in a material particular → 可被評定金錢罰則（前提：s.82C(1)(b) 冇就同一事實提出 s.80B 檢控）。金錢罰則觸發點係報表資料喺要項上「incorrect or incomplete」（唔正確或唔完整），唔需要證明 RFI 明知或罔顧。",
+   "quotes": [
+    {
+     "text": "(iv) provides, in purported compliance with section 50C(1), any information in a return that is incorrect or incomplete in a material particular;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(iv)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "只限 RFI 明知資料虛假",
+    "報表資料喺要項上 incorrect or incomplete，而且冇合理辯解",
+    "任何細微錯字都會自動罰款，冇得講合理辯解"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(1)(a)(iv) 用嘅字眼係 incorrect or incomplete，冇要求「明知」。",
+    "s.82C(1)(a)：without reasonable excuse— (iv) provides… any information in a return that is incorrect or incomplete in a material particular。",
+    "條文限於 material particular（要項），亦有 without reasonable excuse 嘅前提。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.18 新 s.82C(1)(a)(iv)：RFI without reasonable excuse provides, in purported compliance with section 50C(1), any information in a return that is incorrect or incomplete in a material particular → 可被評定金錢罰則（前提：s.82C(1)(b) 冇就同一事實提出 s.80B 檢控）。金錢罰則觸發點係報表資料喺要項上「incorrect or incomplete」（唔正確或唔完整），唔需要證明 RFI 明知或罔顧。\n✗ A：s.82C(1)(a)(iv) 用嘅字眼係 incorrect or incomplete，冇要求「明知」。\n✓ B：s.82C(1)(a)：without reasonable excuse— (iv) provides… any information in a return that is incorrect or incomplete in a material particular。\n✗ C：條文限於 material particular（要項），亦有 without reasonable excuse 嘅前提。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_031",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "Q2B-1542",
+   "track": "CRS2",
+   "title": "揾錯處：「s.82C 金錢罰則只限 s.50C(1) 報表；RFI 喺報表以外向 IRD 作出嘅陳述就算唔正確，都唔會被罰。」",
+   "short": "錯：s.82C(1)(a)(v) 涵蓋報表以外陳述",
+   "detail": "Ord. No. 4 of 2026 s.18 新 s.82C(1)(a)(v)：RFI without reasonable excuse otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular → 都屬金錢罰則情況。所以金錢罰則唔只限 s.50C(1) 報表，報表以外向 IRD 提供、關乎 Part 8A 責任嘅資料或陳述都涵蓋。",
+   "quotes": [
+    {
+     "text": "(v) otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(v)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.82C(1)(a)(v) 涵蓋 otherwise provides any information, or makes any statement… under Part 8A",
+    "錯：但只涵蓋口頭陳述"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(1)(a)(v) 明文涵蓋報表以外。",
+    "s.82C(1)(a)(v)：otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular。",
+    "條文冇區分口頭定書面，只講 information 或 statement。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.18 新 s.82C(1)(a)(v)：RFI without reasonable excuse otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular → 都屬金錢罰則情況。所以金錢罰則唔只限 s.50C(1) 報表，報表以外向 IRD 提供、關乎 Part 8A 責任嘅資料或陳述都涵蓋。\n✗ A：s.82C(1)(a)(v) 明文涵蓋報表以外。\n✓ B：s.82C(1)(a)(v)：otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular。\n✗ C：條文冇區分口頭定書面，只講 information 或 statement。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_031",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "Q2B-1543",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：RFI 交表後發現報表有錯，冇合理辯解冇喺合理時間內通知 Commissioner。IRD 想用金錢罰則代替檢控，係邊一項？",
+   "short": "s.82C(1)(a)(vi)",
+   "detail": "虛構例子：RFI「維港資本」交咗 s.50C(1) 報表之後發現有資料錯誤，但冇合理辯解，冇喺合理時間內通知 Commissioner，亦冇就同一事實被提出 s.80B 檢控。Ord. No. 4 s.18 新 s.82C(1)(a)(vi)：fails to notify the Commissioner of discovery of misleading, false or inaccurate information in a return furnished under section 50C(1)… within a reasonable time → 可被評定金錢罰則。",
+   "quotes": [
+    {
+     "text": "(vi) fails to notify the Commissioner of discovery of misleading, false or inaccurate information in a return furnished under section 50C(1), or in any information otherwise provided, or any statement made, that relates to the institution’s obligations under Part 8A, within a reasonable time;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(vi)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) no prosecution for an offence under section 80B has been instituted in respect of the same facts in relation to paragraph (a)(i), (ii), (iii), (iv), (v) or (vi), as the case may be, the institution is liable to be subjected to a financial penalty assessed under this section not exceeding the amount that the institution would have been liable to pay as a fine on conviction under section 80B.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(b)（PDF p.24）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82C(1)(a)(i)（冇登記）",
+    "s.82C(1)(a)(iii)（冇交表）",
+    "s.82C(1)(a)(vi)（發現錯誤後冇喺合理時間內通知）"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "(a)(i) 係冇遵守 s.50AB(1) 登記。",
+    "(a)(iii) 係冇遵守 s.50C(1)，但呢度已經交咗表。",
+    "s.82C(1)(a)(vi)：fails to notify the Commissioner of discovery of misleading, false or inaccurate information in a return… within a reasonable time；加上 (1)(b) 冇就同一事實檢控。"
+   ],
+   "explain": "虛構例子：RFI「維港資本」交咗 s.50C(1) 報表之後發現有資料錯誤，但冇合理辯解，冇喺合理時間內通知 Commissioner，亦冇就同一事實被提出 s.80B 檢控。Ord. No. 4 s.18 新 s.82C(1)(a)(vi)：fails to notify the Commissioner of discovery of misleading, false or inaccurate information in a return furnished under section 50C(1)… within a reasonable time → 可被評定金錢罰則。\n✗ A：(a)(i) 係冇遵守 s.50AB(1) 登記。\n✗ B：(a)(iii) 係冇遵守 s.50C(1)，但呢度已經交咗表。\n✓ C：s.82C(1)(a)(vi)：fails to notify the Commissioner of discovery of misleading, false or inaccurate information in a return… within a reasonable time；加上 (1)(b) 冇就同一事實檢控。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_031",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "Q2B-1544",
+   "track": "CRS2",
+   "title": "虛構例子：RFI 外判盡職審查俾 service provider，但冇遵守 s.50B(1)，亦冇其他合理辯解，未被檢控。按 s.82C，以下邊個講法正確？",
+   "short": "可罰；上限＝s.80B 罰款；申述期 ≥21 日",
+   "detail": "虛構例子：RFI「海港信託」委聘 service provider 做盡職審查，但冇按 s.50B(1) 執行，亦冇其他合理辯解；IRD 未就同一事實提出 s.80B 檢控。步驟：(1) s.82C(1)(a)(ii)：fails to comply with section 50B(1) or (2) → 屬金錢罰則情況。(2) s.82C(2)：engaging a service provider under section 50H does not in itself constitute a reasonable excuse → 聘咗 service provider 本身唔係合理辯解。(3) s.82C(1)(b)：罰則 not exceeding the amount that the institution would have been liable to pay as a fine on conviction under section 80B。(4) s.82C(4)(a)(iii)：意向通知要指明提交申述嘅日期，must not be within 21 days after the notice is given。",
+   "quotes": [
+    {
+     "text": "(ii) fails to comply with section 50B(1) or (2);",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(ii)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) For the purposes of subsection (1)(a), engaging a service provider under section 50H does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(2)（PDF p.24）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) no prosecution for an offence under section 80B has been instituted in respect of the same facts in relation to paragraph (a)(i), (ii), (iii), (iv), (v) or (vi), as the case may be, the institution is liable to be subjected to a financial penalty assessed under this section not exceeding the amount that the institution would have been liable to pay as a fine on conviction under section 80B.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(b)（PDF p.24）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(iii) specify the date, which must not be within 21 days after the notice is given, by which the representation and evidence that the institution wishes to submit under subparagraph (ii) must be received by the specified authority;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(4)(a)(iii)（PDF p.25）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "已外判，所以屬合理辯解，唔可以罰",
+    "可評定金錢罰則，上限係 s.80B 定罪罰款額；意向通知嘅申述限期唔可以喺通知後 21 日內",
+    "可以罰，但上限係 s.80B 罰款嘅兩倍，而且唔使俾 RFI 申述"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(2)：engaging a service provider under section 50H does not in itself constitute a reasonable excuse。",
+    "s.82C(1)(a)(ii)＋(1)(b) 上限 not exceeding… fine on conviction under section 80B；s.82C(4)(a)(iii) must not be within 21 days after the notice is given。",
+    "上限係 s.80B 罰款額，唔係兩倍；s.82C(4) 亦規定要俾申述。"
+   ],
+   "explain": "虛構例子：RFI「海港信託」委聘 service provider 做盡職審查，但冇按 s.50B(1) 執行，亦冇其他合理辯解；IRD 未就同一事實提出 s.80B 檢控。步驟：(1) s.82C(1)(a)(ii)：fails to comply with section 50B(1) or (2) → 屬金錢罰則情況。(2) s.82C(2)：engaging a service provider under section 50H does not in itself constitute a reasonable excuse → 聘咗 service provider 本身唔係合理辯解。(3) s.82C(1)(b)：罰則 not exceeding the amount that the institution would have been liable to pay as a fine on conviction under section 80B。(4) s.82C(4)(a)(iii)：意向通知要指明提交申述嘅日期，must not be within 21 days after the notice is given。\n✗ A：s.82C(2)：engaging a service provider under section 50H does not in itself constitute a reasonable excuse。\n✓ B：s.82C(1)(a)(ii)＋(1)(b) 上限 not exceeding… fine on conviction under section 80B；s.82C(4)(a)(iii) must not be within 21 days after the notice is given。\n✗ C：上限係 s.80B 罰款額，唔係兩倍；s.82C(4) 亦規定要俾申述。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_031",
+   "updated": "2026-12-12"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -75513,6 +75780,320 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_015",
    "updated": "2026-12-11"
+  },
+  {
+   "id": "QIB-061",
+   "track": "INTEG",
+   "title": "CRS s.80F(1) 同 CARF s.80X(1)：非公訴（non-indictable）罪行嘅檢控時限係幾耐？",
+   "short": "兩制都係犯罪日期後 6 年內",
+   "detail": "CRS：Ord. No. 22 of 2016 制定本 s.80F(1)：Despite section 26 of the Magistrates Ordinance (Cap. 227), proceedings in respect of an offence under section 80B, 80C, 80D or 80E, other than an indictable offence, may be brought within 6 years after the date on which the offence was committed；Ord. No. 4 of 2026 s.17 再喺「80C,」之後加入「80CA, 80CB,」。CARF：Ord. No. 8 of 2026 s.11 新 s.80X(1)：同樣係 6 年，適用於 s.80R、80S、80T、80U、80V 或 80W 嘅非公訴罪行。兩制一致：非公訴罪行可喺犯罪日期後 6 年內提出法律程序。",
+   "quotes": [
+    {
+     "text": "(1) Despite section 26 of the Magistrates Ordinance (Cap. 227), proceedings in respect of an offence under section 80B, 80C, 80D or 80E, other than an indictable offence, may be brought within 6 years after the date on which the offence was committed.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80F(1)（PDF p.60）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Section 80F(1) and (2), after “80C,”— Add “80CA, 80CB,”.",
+     "pin": "Ord. No. 4 of 2026 s.17，修訂 s.80F(1)、(2)（PDF p.22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Despite section 26 of the Magistrates Ordinance (Cap. 227), proceedings in respect of an offence under section 80R, 80S, 80T, 80U, 80V or 80W, other than an indictable offence, may be brought within 6 years after the date on which the offence was committed.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80X(1)（PDF p.92）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "CRS 1 年，CARF 6 年",
+    "兩制都係犯罪日期後 6 年內",
+    "兩制都冇時限"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80F(1)、s.80X(1) 都以 Despite section 26 of the Magistrates Ordinance 開頭，排除咗一般時限。",
+    "s.80F(1)／s.80X(1)：…may be brought within 6 years after the date on which the offence was committed。",
+    "條文明文訂明 6 年。"
+   ],
+   "explain": "CRS：Ord. No. 22 of 2016 制定本 s.80F(1)：Despite section 26 of the Magistrates Ordinance (Cap. 227), proceedings in respect of an offence under section 80B, 80C, 80D or 80E, other than an indictable offence, may be brought within 6 years after the date on which the offence was committed；Ord. No. 4 of 2026 s.17 再喺「80C,」之後加入「80CA, 80CB,」。CARF：Ord. No. 8 of 2026 s.11 新 s.80X(1)：同樣係 6 年，適用於 s.80R、80S、80T、80U、80V 或 80W 嘅非公訴罪行。兩制一致：非公訴罪行可喺犯罪日期後 6 年內提出法律程序。\n✗ A：s.80F(1)、s.80X(1) 都以 Despite section 26 of the Magistrates Ordinance 開頭，排除咗一般時限。\n✓ B：s.80F(1)／s.80X(1)：…may be brought within 6 years after the date on which the offence was committed。\n✗ C：條文明文訂明 6 年。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 22 of 2016 制定本、Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "QIB-062",
+   "track": "INTEG",
+   "title": "揾錯處：「Commissioner 只可以 compound（和解）CARF 罪行（s.80X(2)）；CRS 罪行冇相應權力，一定要上庭。」",
+   "short": "錯：CRS s.80F(2) 都有 compound 權力",
+   "detail": "CRS：Ord. No. 22 of 2016 制定本 s.80F(2)：The Commissioner may compound an offence under section 80B, 80C, 80D or 80E, and may before judgment stay or compound any proceedings instituted for the offence（Ord. No. 4 s.17 加入 80CA、80CB）。CARF：Ord. No. 8 s.11 新 s.80X(2)：The Commissioner may compound an offence under section 80R, 80S, 80T, 80U, 80V or 80W…。兩制 Commissioner 都有 compound（和解）罪行同喺判決前擱置或和解法律程序嘅權力。",
+   "quotes": [
+    {
+     "text": "(2) The Commissioner may compound an offence under section 80B, 80C, 80D or 80E, and may before judgment stay or compound any proceedings instituted for the offence.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80F(2)（PDF p.60）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Section 80F(1) and (2), after “80C,”— Add “80CA, 80CB,”.",
+     "pin": "Ord. No. 4 of 2026 s.17，修訂 s.80F(1)、(2)（PDF p.22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) The Commissioner may compound an offence under section 80R, 80S, 80T, 80U, 80V or 80W, and may before judgment stay or compound any proceedings instituted for the offence.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80X(2)（PDF pp.92–93）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：CRS s.80F(2) 同樣容許 Commissioner compound 罪行，並可喺判決前擱置或和解程序",
+    "錯：但 CRS 只可以喺判決後先和解"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80F(2) 係 CRS 嘅對應條文。",
+    "s.80F(2)：The Commissioner may compound an offence under section 80B, 80C, 80D or 80E, and may before judgment stay or compound any proceedings…；s.80X(2) 對 CARF 罪行一樣。",
+    "條文講明係 before judgment。"
+   ],
+   "explain": "CRS：Ord. No. 22 of 2016 制定本 s.80F(2)：The Commissioner may compound an offence under section 80B, 80C, 80D or 80E, and may before judgment stay or compound any proceedings instituted for the offence（Ord. No. 4 s.17 加入 80CA、80CB）。CARF：Ord. No. 8 s.11 新 s.80X(2)：The Commissioner may compound an offence under section 80R, 80S, 80T, 80U, 80V or 80W…。兩制 Commissioner 都有 compound（和解）罪行同喺判決前擱置或和解法律程序嘅權力。\n✗ A：s.80F(2) 係 CRS 嘅對應條文。\n✓ B：s.80F(2)：The Commissioner may compound an offence under section 80B, 80C, 80D or 80E, and may before judgment stay or compound any proceedings…；s.80X(2) 對 CARF 罪行一樣。\n✗ C：條文講明係 before judgment。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 22 of 2016 制定本、Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "QIB-063",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：HKRCASP 喺報表以外向 IRD 作出關乎 Part 8B、要項上唔正確嘅陳述，冇合理辯解，未被檢控。金錢罰則條文係？",
+   "short": "s.82E(1)(a)(v)",
+   "detail": "虛構例子：HKRCASP「海港數碼」喺報表以外向 IRD 作出一項關乎 Part 8B 責任、喺要項上唔正確嘅陳述，冇合理辯解，未被 s.80R 檢控。CARF：Ord. No. 8 s.12 新 s.82E(1)(a)(v)：otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B and that is incorrect or incomplete in a material particular。CRS 對應條文係 Ord. No. 4 s.18 新 s.82C(1)(a)(v)（Part 8A）。",
+   "quotes": [
+    {
+     "text": "(v) otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B and that is incorrect or incomplete in a material particular;",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82E(1)(a)(v)（PDF p.93）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(v) otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(v)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82C(1)(a)(v)",
+    "s.82E(1)(a)(v)",
+    "s.80V(5)(b)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C 針對 RFI 同 Part 8A（CRS），唔係 HKRCASP。",
+    "s.82E(1)(a)(v)：otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B and that is incorrect or incomplete in a material particular。",
+    "s.80V 係 service provider 罪行，唔係 HKRCASP 金錢罰則。"
+   ],
+   "explain": "虛構例子：HKRCASP「海港數碼」喺報表以外向 IRD 作出一項關乎 Part 8B 責任、喺要項上唔正確嘅陳述，冇合理辯解，未被 s.80R 檢控。CARF：Ord. No. 8 s.12 新 s.82E(1)(a)(v)：otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B and that is incorrect or incomplete in a material particular。CRS 對應條文係 Ord. No. 4 s.18 新 s.82C(1)(a)(v)（Part 8A）。\n✗ A：s.82C 針對 RFI 同 Part 8A（CRS），唔係 HKRCASP。\n✓ B：s.82E(1)(a)(v)：otherwise provides any information, or makes any statement, that relates to the HKRCASP’s obligations under Part 8B and that is incorrect or incomplete in a material particular。\n✗ C：s.80V 係 service provider 罪行，唔係 HKRCASP 金錢罰則。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "QIB-064",
+   "track": "INTEG",
+   "title": "虛構例子：RFI 兼 HKRCASP 冇按 CRS 同 CARF 登記，未被檢控。金錢罰則點處理？",
+   "short": "兩制各自可罰；上限分別參照 s.80B／s.80R",
+   "detail": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，冇合理辯解冇按 CRS s.50AB(1) 同 CARF s.50O(1) 登記，兩邊都未被檢控。(1) CRS：s.82C(1)(a)(i) fails to comply with section 50AB(1)；上限 s.82C(1)(b)：not exceeding… fine on conviction under section 80B。(2) CARF：s.82E(1)(a)(i) fails to comply with section 50O(1)；上限 s.82E(1)(b)：not exceeding… fine on conviction under section 80R。所以兩制各自可評定金錢罰則，上限分別參照 s.80B 同 s.80R。",
+   "quotes": [
+    {
+     "text": "(i) fails to comply with section 50AB(1);",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(i)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) no prosecution for an offence under section 80B has been instituted in respect of the same facts in relation to paragraph (a)(i), (ii), (iii), (iv), (v) or (vi), as the case may be, the institution is liable to be subjected to a financial penalty assessed under this section not exceeding the amount that the institution would have been liable to pay as a fine on conviction under section 80B.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(b)（PDF p.24）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(i) fails to comply with section 50O(1);",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82E(1)(a)(i)（PDF p.93）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) no prosecution for an offence under section 80R has been instituted in respect of the same facts in relation to paragraph (a)(i), (ii), (iii), (iv), (v) or (vi) (as may be appropriate), the HKRCASP is liable to be subjected to a financial penalty assessed under this section not exceeding the amount that the HKRCASP would have been liable to pay as a fine on conviction under section 80R.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82E(1)(b)（PDF p.94）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只可以用 CARF s.82E，因為 CARF 較新",
+    "CRS s.82C(1)(a)(i) 同 CARF s.82E(1)(a)(i) 各自適用；上限分別係 s.80B 同 s.80R 定罪罰款額",
+    "兩邊合併計一個罰則，上限係 s.80B 罰款"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "兩制有各自嘅登記責任同罰則。",
+    "s.82C(1)(a)(i)／(1)(b)：…fine on conviction under section 80B；s.82E(1)(a)(i)／(1)(b)：…fine on conviction under section 80R。",
+    "兩制各有獨立條文；CARF 嘅上限參照 s.80R，唔係 s.80B。"
+   ],
+   "explain": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，冇合理辯解冇按 CRS s.50AB(1) 同 CARF s.50O(1) 登記，兩邊都未被檢控。(1) CRS：s.82C(1)(a)(i) fails to comply with section 50AB(1)；上限 s.82C(1)(b)：not exceeding… fine on conviction under section 80B。(2) CARF：s.82E(1)(a)(i) fails to comply with section 50O(1)；上限 s.82E(1)(b)：not exceeding… fine on conviction under section 80R。所以兩制各自可評定金錢罰則，上限分別參照 s.80B 同 s.80R。\n✗ A：兩制有各自嘅登記責任同罰則。\n✓ B：s.82C(1)(a)(i)／(1)(b)：…fine on conviction under section 80B；s.82E(1)(a)(i)／(1)(b)：…fine on conviction under section 80R。\n✗ C：兩制各有獨立條文；CARF 嘅上限參照 s.80R，唔係 s.80B。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
   }
  ]
 }

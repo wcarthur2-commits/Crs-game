@@ -5796,6 +5796,184 @@
    "source_id": "O4",
    "batch": "integ/batch_015",
    "updated": "2026-12-11"
+  },
+  {
+   "id": "FIB-043",
+   "track": "INTEG",
+   "title": "CRS s.82C(1)(a)：金錢罰則六種失責？",
+   "short": "(i) 冇登記 50AB(1)；(ii) 盡職審查 50B；(iii) 冇交表…",
+   "detail": "(i) 冇登記 50AB(1)；(ii) 盡職審查 50B；(iii) 冇交表 50C(1)；(iv) 報表唔正確／唔完整；(v) 其他資料或陳述唔正確／唔完整；(vi) 發現錯誤冇及時通知。",
+   "quotes": [
+    {
+     "text": "(i) fails to comply with section 50AB(1);",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(i)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(ii) fails to comply with section 50B(1) or (2);",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(ii)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(iv) provides, in purported compliance with section 50C(1), any information in a return that is incorrect or incomplete in a material particular;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(iv)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(v) otherwise provides any information, or makes any statement, that relates to the institution’s obligations under Part 8A and that is incorrect or incomplete in a material particular;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(v)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(vi) fails to notify the Commissioner of discovery of misleading, false or inaccurate information in a return furnished under section 50C(1), or in any information otherwise provided, or any statement made, that relates to the institution’s obligations under Part 8A, within a reasonable time;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(1)(a)(vi)（PDF p.23）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.82C(1)(a)：金錢罰則六種失責？",
+   "back": "(i) 冇登記 50AB(1)；(ii) 盡職審查 50B；(iii) 冇交表 50C(1)；(iv) 報表唔正確／唔完整；(v) 其他資料或陳述唔正確／唔完整；(vi) 發現錯誤冇及時通知。",
+   "source_id": "O4",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "FIB-044",
+   "track": "INTEG",
+   "title": "CRS s.80F(1) 同 CARF s.80X(1)：非公訴罪行檢控時限？",
+   "short": "兩制都係犯罪日期後 6 年內（排除 Magistrates Ordinance…",
+   "detail": "兩制都係犯罪日期後 6 年內（排除 Magistrates Ordinance s.26）。",
+   "quotes": [
+    {
+     "text": "(1) Despite section 26 of the Magistrates Ordinance (Cap. 227), proceedings in respect of an offence under section 80B, 80C, 80D or 80E, other than an indictable offence, may be brought within 6 years after the date on which the offence was committed.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80F(1)（PDF p.60）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Despite section 26 of the Magistrates Ordinance (Cap. 227), proceedings in respect of an offence under section 80R, 80S, 80T, 80U, 80V or 80W, other than an indictable offence, may be brought within 6 years after the date on which the offence was committed.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80X(1)（PDF p.92）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.80F(1) 同 CARF s.80X(1)：非公訴罪行檢控時限？",
+   "back": "兩制都係犯罪日期後 6 年內（排除 Magistrates Ordinance s.26）。",
+   "source_id": "O16",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
+  },
+  {
+   "id": "FIB-045",
+   "track": "INTEG",
+   "title": "Commissioner 可唔可以 compound CRS／CARF 罪行？",
+   "short": "可以：CRS s.80F(2)（80B–80E，Ord 4 加 80CA、80…",
+   "detail": "可以：CRS s.80F(2)（80B–80E，Ord 4 加 80CA、80CB）；CARF s.80X(2)（80R–80W）；判決前可擱置或和解程序。",
+   "quotes": [
+    {
+     "text": "(2) The Commissioner may compound an offence under section 80B, 80C, 80D or 80E, and may before judgment stay or compound any proceedings instituted for the offence.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80F(2)（PDF p.60）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Section 80F(1) and (2), after “80C,”— Add “80CA, 80CB,”.",
+     "pin": "Ord. No. 4 of 2026 s.17，修訂 s.80F(1)、(2)（PDF p.22）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) The Commissioner may compound an offence under section 80R, 80S, 80T, 80U, 80V or 80W, and may before judgment stay or compound any proceedings instituted for the offence.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80X(2)（PDF pp.92–93）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-12",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Commissioner 可唔可以 compound CRS／CARF 罪行？",
+   "back": "可以：CRS s.80F(2)（80B–80E，Ord 4 加 80CA、80CB）；CARF s.80X(2)（80R–80W）；判決前可擱置或和解程序。",
+   "source_id": "O16",
+   "batch": "integ/batch_016",
+   "updated": "2026-12-12"
   }
  ]
 }
