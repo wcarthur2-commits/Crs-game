@@ -89,7 +89,8 @@
     "Q2B-1532",
     "Q2B-1536",
     "Q2B-1540",
-    "Q2B-1544"
+    "Q2B-1544",
+    "Q2B-1548"
    ]
   },
   {
@@ -48837,6 +48838,270 @@
    "updated": "2026-12-12"
   },
   {
+   "id": "Q2B-1545",
+   "track": "CRS2",
+   "title": "s.82C(10)–(11)：CRS 金錢罰則嘅繳付同追收，係點樣處理？",
+   "short": "當稅款咁追收；以曆年代替課稅年度",
+   "detail": "Ord. No. 4 of 2026 s.18 新 s.82C(10)：For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax。s.82C(11)(a)：section 54 applies… as if a reference to “year of assessment”… were a reference to “calendar year”；(11)(b)：sections 77A and 79(3), (3A), (4) and (5) do not apply in relation to a financial penalty。即係金錢罰則當稅款咁追收，但以「曆年」代替「課稅年度」，部分條文唔適用。",
+   "quotes": [
+    {
+     "text": "(10) For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(10)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(a) section 54 applies in relation to a financial penalty as if a reference to “year of assessment” in that section were a reference to “calendar year”;",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(11)(a)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(b) sections 77A and 79(3), (3A), (4) and (5) do not apply in relation to a financial penalty; and",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(11)(b)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "要另外入稟民事法庭追討，同稅款無關",
+    "當作稅款處理（s.54、Part 12、13），但 s.54 以 calendar year 代替 year of assessment，s.77A 同 s.79(3)–(5) 唔適用",
+    "完全照稅款處理，所有條文包括 s.77A 都適用"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(10) 明文 as if the financial penalty were a tax，唔使另外民事訴訟。",
+    "s.82C(10)＋(11)(a)、(b)：section 54 and Parts 12 and 13 have effect… as if the financial penalty were a tax；sections 77A and 79(3), (3A), (4) and (5) do not apply。",
+    "s.82C(11)(b) 排除咗 s.77A 同 s.79(3)、(3A)、(4)、(5)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.18 新 s.82C(10)：For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax。s.82C(11)(a)：section 54 applies… as if a reference to “year of assessment”… were a reference to “calendar year”；(11)(b)：sections 77A and 79(3), (3A), (4) and (5) do not apply in relation to a financial penalty。即係金錢罰則當稅款咁追收，但以「曆年」代替「課稅年度」，部分條文唔適用。\n✗ A：s.82C(10) 明文 as if the financial penalty were a tax，唔使另外民事訴訟。\n✓ B：s.82C(10)＋(11)(a)、(b)：section 54 and Parts 12 and 13 have effect… as if the financial penalty were a tax；sections 77A and 79(3), (3A), (4) and (5) do not apply。\n✗ C：s.82C(11)(b) 排除咗 s.77A 同 s.79(3)、(3A)、(4)、(5)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_032",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "Q2B-1546",
+   "track": "CRS2",
+   "title": "揾錯處：「RFI 就 s.82C 金錢罰則上訴去 Board of Review，只可以爭罰款金額太高，唔可以爭自己根本唔應該被罰。」",
+   "short": "錯：s.82D(4)(a) 可爭 not liable",
+   "detail": "Ord. No. 4 of 2026 s.18 新 s.82D(4)：On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount… exceeds the amount for which the appellant would be liable under section 82C; (c) the amount…, although not in excess…, is excessive in the circumstances of the case。所以上訴人唔只可以爭罰款太重，亦可以爭根本唔應該罰。",
+   "quotes": [
+    {
+     "text": "(4) On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount of financial penalty assessed in respect of the appellant exceeds the amount for which the appellant would be liable under section 82C; (c) the amount of financial penalty, although not in excess of that for which the appellant would be liable under section 82C, is excessive in the circumstances of the case.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(4)（PDF pp.27–28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.82D(4)(a) 容許上訴人爭 not liable to financial penalty，(b)、(c) 先係金額",
+    "錯：但只可以爭唔應該罰，唔可以爭金額"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82D(4) 列明三個可爭論點，包括責任本身。",
+    "s.82D(4)：(a) the appellant is not liable to financial penalty; (b) …exceeds the amount…; (c) …is excessive in the circumstances of the case。",
+    "s.82D(4)(b)、(c) 明文容許爭金額。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.18 新 s.82D(4)：On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount… exceeds the amount for which the appellant would be liable under section 82C; (c) the amount…, although not in excess…, is excessive in the circumstances of the case。所以上訴人唔只可以爭罰款太重，亦可以爭根本唔應該罰。\n✗ A：s.82D(4) 列明三個可爭論點，包括責任本身。\n✓ B：s.82D(4)：(a) the appellant is not liable to financial penalty; (b) …exceeds the amount…; (c) …is excessive in the circumstances of the case。\n✗ C：s.82D(4)(b)、(c) 明文容許爭金額。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_032",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "Q2B-1547",
+   "track": "CRS2",
+   "title": "邊條適用？RFI 想知 Board of Review 審理 CRS 金錢罰則上訴時，係咪借用 IRO s.68 等一般稅務上訴程序。邊條訂明？",
+   "short": "s.82D(5)",
+   "detail": "Ord. No. 4 of 2026 s.18 新 s.82D(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty。即係 Board of Review 審理 CRS 金錢罰則上訴，借用 IRO 一般稅務上訴程序條文（盡量適用）。",
+   "quotes": [
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(5)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82C(6)",
+    "s.82D(3)",
+    "s.82D(5)"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "s.82C(6) 講意向通知同評定通知點樣發出（跟 s.58(2)），唔係上訴程序。",
+    "s.82D(3) 講 Board 因病、離港等合理因由延長上訴期限。",
+    "s.82D(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70… have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.18 新 s.82D(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty。即係 Board of Review 審理 CRS 金錢罰則上訴，借用 IRO 一般稅務上訴程序條文（盡量適用）。\n✗ A：s.82C(6) 講意向通知同評定通知點樣發出（跟 s.58(2)），唔係上訴程序。\n✗ B：s.82D(3) 講 Board 因病、離港等合理因由延長上訴期限。\n✓ C：s.82D(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70… have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_032",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "Q2B-1548",
+   "track": "CRS2",
+   "title": "虛構例子：RFI 因負責人病倒，喺評定通知發出後 1 個月內未能上訴。按 s.82D，以下邊個講法正確？",
+   "short": "Board 可因病延長期限；通知要附 4 類文件",
+   "detail": "虛構例子：RFI「維港資本」收到 s.82C 金錢罰則評定通知，負責同事因病住院，錯過咗上訴期限。步驟：(1) s.82D(1)(a)：上訴期限係 1 month after the notice of assessment is given。(2) s.82D(3)：如 Board 信納 appellant was prevented by illness or absence from Hong Kong or other reasonable cause，可延長期限。(3) s.82D(2)：上訴通知要書面交 clerk to the Board，附評定通知、上訴理由陳述、s.82C(4) 意向通知副本，同已提交嘅書面申述及證據副本（如有）。",
+   "quotes": [
+    {
+     "text": "(1) A reporting financial institution that has an assessment of financial penalty made in respect of it under section 82C may within— (a) 1 month after the notice of assessment is given to the institution; or (b) the period as extended under subsection (3), lodge, either by itself or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(1)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend for such period as it thinks fit the time within which a notice of appeal may be given under subsection (1).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(3)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82C(4); and (d) a copy of any written representation and evidence (if any) submitted under section 82C(4) in respect of the assessment.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(2)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "過咗 1 個月就一定唔可以再上訴",
+    "Board 信納因病等合理因由，可延長上訴期限；上訴通知要書面交 clerk，附評定通知、理由、s.82C(4) 意向通知同申述證據副本",
+    "可以口頭向 Commissioner 上訴，唔使經 Board of Review"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82D(1)(b)、(3) 容許 Board 延長期限。",
+    "s.82D(3)：prevented by illness or absence from Hong Kong or other reasonable cause… the Board may extend…；s.82D(2)(a)–(d) 列明附件。",
+    "s.82D(1)、(2)：上訴係向 Board of Review 書面提出（given in writing to the clerk to the Board）。"
+   ],
+   "explain": "虛構例子：RFI「維港資本」收到 s.82C 金錢罰則評定通知，負責同事因病住院，錯過咗上訴期限。步驟：(1) s.82D(1)(a)：上訴期限係 1 month after the notice of assessment is given。(2) s.82D(3)：如 Board 信納 appellant was prevented by illness or absence from Hong Kong or other reasonable cause，可延長期限。(3) s.82D(2)：上訴通知要書面交 clerk to the Board，附評定通知、上訴理由陳述、s.82C(4) 意向通知副本，同已提交嘅書面申述及證據副本（如有）。\n✗ A：s.82D(1)(b)、(3) 容許 Board 延長期限。\n✓ B：s.82D(3)：prevented by illness or absence from Hong Kong or other reasonable cause… the Board may extend…；s.82D(2)(a)–(d) 列明附件。\n✗ C：s.82D(1)、(2)：上訴係向 Board of Review 書面提出（given in writing to the clerk to the Board）。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_032",
+   "updated": "2026-12-13"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -76094,6 +76359,318 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_016",
    "updated": "2026-12-12"
+  },
+  {
+   "id": "QIB-065",
+   "track": "INTEG",
+   "title": "CRS s.82D(1) 同 CARF s.82F(1)：金錢罰則評定嘅上訴期限係幾耐？",
+   "short": "兩制都係評定通知發出後 1 個月",
+   "detail": "CRS：Ord. No. 4 s.18 新 s.82D(1)(a)：RFI 可喺 1 month after the notice of assessment is given to the institution 內向 Board of Review 上訴。CARF：Ord. No. 8 s.12 新 s.82F(1)(a)：HKRCASP 可喺 1 month after the notice of assessment is given to the HKRCASP 內上訴。兩制都可由本身或 authorized representative 提出，兩制期限都可按 (3) 延長。",
+   "quotes": [
+    {
+     "text": "(1) A reporting financial institution that has an assessment of financial penalty made in respect of it under section 82C may within— (a) 1 month after the notice of assessment is given to the institution; or (b) the period as extended under subsection (3), lodge, either by itself or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(1)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may within— (a) 1 month after the notice of assessment is given to the HKRCASP; or (b) the period as extended under subsection (3), lodge, either by the HKRCASP or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(1)（PDF p.97）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "CRS 1 個月，CARF 21 日",
+    "兩制都係評定通知發出後 1 個月內（可按 (3) 延長）",
+    "兩制都係 6 年"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "21 日係意向通知申述期（s.82C(4)／s.82E(4)），唔係上訴期。",
+    "s.82D(1)(a)／s.82F(1)(a)：1 month after the notice of assessment is given…。",
+    "6 年係非公訴罪行嘅檢控時限（s.80F／s.80X），唔係上訴期。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.18 新 s.82D(1)(a)：RFI 可喺 1 month after the notice of assessment is given to the institution 內向 Board of Review 上訴。CARF：Ord. No. 8 s.12 新 s.82F(1)(a)：HKRCASP 可喺 1 month after the notice of assessment is given to the HKRCASP 內上訴。兩制都可由本身或 authorized representative 提出，兩制期限都可按 (3) 延長。\n✗ A：21 日係意向通知申述期（s.82C(4)／s.82E(4)），唔係上訴期。\n✓ B：s.82D(1)(a)／s.82F(1)(a)：1 month after the notice of assessment is given…。\n✗ C：6 年係非公訴罪行嘅檢控時限（s.80F／s.80X），唔係上訴期。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "QIB-066",
+   "track": "INTEG",
+   "title": "揾錯處：「CARF s.82F(2)：HKRCASP 上訴通知只需附評定通知同上訴理由；唔似 CRS s.82D(2)，唔使附意向通知副本。」",
+   "short": "錯：s.82F(2)(c) 同樣要附意向通知",
+   "detail": "CARF：Ord. No. 8 s.12 新 s.82F(2)：A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82E(4)(a); and (d) a copy of any written representation and evidence (if any)…。CRS s.82D(2) 嘅要求一樣（參照 s.82C(4)）。",
+   "quotes": [
+    {
+     "text": "(2) A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82E(4)(a); and (d) a copy of any written representation and evidence (if any) submitted under section 82E(4) in respect of the assessment.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(2)（PDF p.97）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82C(4); and (d) a copy of any written representation and evidence (if any) submitted under section 82C(4) in respect of the assessment.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(2)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.82F(2)(c) 都要附 s.82E(4)(a) 意向通知副本，同 CRS s.82D(2)(c) 一致",
+    "錯：CARF 反而唔使附評定通知"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "兩制附件要求一致。",
+    "s.82F(2)(c)：a copy of the notice of intention to assess financial penalty given under section 82E(4)(a)；s.82D(2)(c) 對 CRS 一樣。",
+    "s.82F(2)(a) 明文要附 a copy of the notice of assessment。"
+   ],
+   "explain": "CARF：Ord. No. 8 s.12 新 s.82F(2)：A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82E(4)(a); and (d) a copy of any written representation and evidence (if any)…。CRS s.82D(2) 嘅要求一樣（參照 s.82C(4)）。\n✗ A：兩制附件要求一致。\n✓ B：s.82F(2)(c)：a copy of the notice of intention to assess financial penalty given under section 82E(4)(a)；s.82D(2)(c) 對 CRS 一樣。\n✗ C：s.82F(2)(a) 明文要附 a copy of the notice of assessment。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "QIB-067",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：HKRCASP 被根據 s.82E 評定金錢罰則，想向 Board of Review 上訴。上訴條文係？",
+   "short": "s.82F",
+   "detail": "虛構例子：HKRCASP「海港數碼」被 Commissioner 根據 s.82E 評定金錢罰則，想向 Board of Review 上訴。CARF：Ord. No. 8 s.12 新 s.82F(1)：If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may… lodge… an appeal…。CRS 對應條文係 s.82D（針對 s.82C 評定）。",
+   "quotes": [
+    {
+     "text": "(1) If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may within— (a) 1 month after the notice of assessment is given to the HKRCASP; or (b) the period as extended under subsection (3), lodge, either by the HKRCASP or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(1)（PDF p.97）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) A reporting financial institution that has an assessment of financial penalty made in respect of it under section 82C may within— (a) 1 month after the notice of assessment is given to the institution; or (b) the period as extended under subsection (3), lodge, either by itself or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(1)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82D",
+    "s.82F",
+    "s.82G"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82D 係 RFI 就 s.82C（CRS）評定嘅上訴。",
+    "s.82F(1)：If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may… lodge… an appeal…。",
+    "s.82G 係 specified officer／designated officer 嘅金錢罰則（s.80U），唔係上訴條文。"
+   ],
+   "explain": "虛構例子：HKRCASP「海港數碼」被 Commissioner 根據 s.82E 評定金錢罰則，想向 Board of Review 上訴。CARF：Ord. No. 8 s.12 新 s.82F(1)：If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may… lodge… an appeal…。CRS 對應條文係 s.82D（針對 s.82C 評定）。\n✗ A：s.82D 係 RFI 就 s.82C（CRS）評定嘅上訴。\n✓ B：s.82F(1)：If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may… lodge… an appeal…。\n✗ C：s.82G 係 specified officer／designated officer 嘅金錢罰則（s.80U），唔係上訴條文。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "QIB-068",
+   "track": "INTEG",
+   "title": "虛構例子：RFI 兼 HKRCASP 同時被評定 CRS 同 CARF 金錢罰則。以下邊個講法正確？",
+   "short": "同一行為唔再檢控；當稅追收；分別上訴",
+   "detail": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，CRS 方面被評定 s.82C 金錢罰則，CARF 方面被評定 s.82E 金錢罰則。(1) CRS s.82C(9)：not liable to be charged with an offence under section 80B for the same act or omission；CARF s.82E(9)：not liable to be charged with an offence under section 80R for the same act or omission。(2) 兩制 s.82C(10)／s.82E(10)：section 54 and Parts 12 and 13 have effect… as if the financial penalty were a tax。(3) 上訴：CRS 走 s.82D，CARF 走 s.82F，兩邊上訴人都可以按 (4) 爭唔應被罰、金額超出上限或過重。",
+   "quotes": [
+    {
+     "text": "(9) A reporting financial institution in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80B for the same act or omission.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(9)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(9) An HKRCASP in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80R for the same act or omission.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82E(9)（PDF p.96）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(10) For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(10)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(10) For payment, recovery and repayment of a financial penalty, section 54 and Parts 12 and 13 have effect subject to subsection (11) as if the financial penalty were a tax.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82E(10)（PDF p.96）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount of financial penalty assessed in respect of the appellant exceeds the amount for which the appellant would be liable under section 82C; (c) the amount of financial penalty, although not in excess of that for which the appellant would be liable under section 82C, is excessive in the circumstances of the case.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(4)（PDF pp.27–28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount of financial penalty assessed in respect of the appellant exceeds the amount for which the appellant would be liable under section 82E; and (c) the amount of financial penalty, although not in excess of that for which the appellant would be liable under section 82E, is excessive in the circumstances of the case.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(4)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "評定罰則後 IRD 仍可就同一行為檢控 s.80B／s.80R",
+    "同一行為唔會再被檢控；罰則當稅款追收；CRS 經 s.82D、CARF 經 s.82F 各自上訴，可爭責任或金額",
+    "兩個罰則要合併成一個上訴，只可以爭金額"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82C(9)／s.82E(9) 排除就同一行為再檢控。",
+    "s.82C(9)、s.82E(9)：not liable to be charged with an offence… for the same act or omission；(10) as if the financial penalty were a tax；s.82D(4)／s.82F(4) (a)–(c)。",
+    "兩制上訴條文各自獨立，(4)(a) 亦容許爭責任。"
+   ],
+   "explain": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，CRS 方面被評定 s.82C 金錢罰則，CARF 方面被評定 s.82E 金錢罰則。(1) CRS s.82C(9)：not liable to be charged with an offence under section 80B for the same act or omission；CARF s.82E(9)：not liable to be charged with an offence under section 80R for the same act or omission。(2) 兩制 s.82C(10)／s.82E(10)：section 54 and Parts 12 and 13 have effect… as if the financial penalty were a tax。(3) 上訴：CRS 走 s.82D，CARF 走 s.82F，兩邊上訴人都可以按 (4) 爭唔應被罰、金額超出上限或過重。\n✗ A：s.82C(9)／s.82E(9) 排除就同一行為再檢控。\n✓ B：s.82C(9)、s.82E(9)：not liable to be charged with an offence… for the same act or omission；(10) as if the financial penalty were a tax；s.82D(4)／s.82F(4) (a)–(c)。\n✗ C：兩制上訴條文各自獨立，(4)(a) 亦容許爭責任。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
   }
  ]
 }

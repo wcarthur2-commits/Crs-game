@@ -5974,6 +5974,144 @@
    "source_id": "O16",
    "batch": "integ/batch_016",
    "updated": "2026-12-12"
+  },
+  {
+   "id": "FIB-046",
+   "track": "INTEG",
+   "title": "CRS s.82D(4)／CARF s.82F(4)：金錢罰則上訴可以爭咩？",
+   "short": "(a) 唔應被罰（not liable）；(b) 金額超出條文上限；(c) 冇…",
+   "detail": "(a) 唔應被罰（not liable）；(b) 金額超出條文上限；(c) 冇超上限但喺個案情況下過重（excessive）。",
+   "quotes": [
+    {
+     "text": "(4) On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount of financial penalty assessed in respect of the appellant exceeds the amount for which the appellant would be liable under section 82C; (c) the amount of financial penalty, although not in excess of that for which the appellant would be liable under section 82C, is excessive in the circumstances of the case.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(4)（PDF pp.27–28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) On an appeal against an assessment of financial penalty, it is open to the appellant to argue that— (a) the appellant is not liable to financial penalty; (b) the amount of financial penalty assessed in respect of the appellant exceeds the amount for which the appellant would be liable under section 82E; and (c) the amount of financial penalty, although not in excess of that for which the appellant would be liable under section 82E, is excessive in the circumstances of the case.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(4)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.82D(4)／CARF s.82F(4)：金錢罰則上訴可以爭咩？",
+   "back": "(a) 唔應被罰（not liable）；(b) 金額超出條文上限；(c) 冇超上限但喺個案情況下過重（excessive）。",
+   "source_id": "O4",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "FIB-047",
+   "track": "INTEG",
+   "title": "CARF s.82F(2)：上訴通知要附咩文件？",
+   "short": "書面交 clerk to the Board，附：(a) 評定通知；(b) 上…",
+   "detail": "書面交 clerk to the Board，附：(a) 評定通知；(b) 上訴理由陳述；(c) s.82E(4)(a) 意向通知；(d) 已提交嘅書面申述同證據（如有）。CRS s.82D(2) 一樣。",
+   "quotes": [
+    {
+     "text": "(2) A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82E(4)(a); and (d) a copy of any written representation and evidence (if any) submitted under section 82E(4) in respect of the assessment.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(2)（PDF p.97）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) A notice of appeal must be given in writing to the clerk to the Board and be accompanied by— (a) a copy of the notice of assessment; (b) a statement setting out the grounds of appeal; (c) a copy of the notice of intention to assess financial penalty given under section 82C(4); and (d) a copy of any written representation and evidence (if any) submitted under section 82C(4) in respect of the assessment.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(2)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CARF s.82F(2)：上訴通知要附咩文件？",
+   "back": "書面交 clerk to the Board，附：(a) 評定通知；(b) 上訴理由陳述；(c) s.82E(4)(a) 意向通知；(d) 已提交嘅書面申述同證據（如有）。CRS s.82D(2) 一樣。",
+   "source_id": "O8",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
+  },
+  {
+   "id": "FIB-048",
+   "track": "INTEG",
+   "title": "CRS s.82C(9)／CARF s.82E(9)：評定咗金錢罰則仲會唔會被檢控？",
+   "short": "唔會：同一作為或不作為唔可以再被控 s.80B（CRS）／s.80R（CARF…",
+   "detail": "唔會：同一作為或不作為唔可以再被控 s.80B（CRS）／s.80R（CARF）罪行。",
+   "quotes": [
+    {
+     "text": "(9) A reporting financial institution in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80B for the same act or omission.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82C(9)（PDF p.26）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(9) An HKRCASP in respect of which an assessment is made under this section for an act or omission is not liable to be charged with an offence under section 80R for the same act or omission.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82E(9)（PDF p.96）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-13",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.82C(9)／CARF s.82E(9)：評定咗金錢罰則仲會唔會被檢控？",
+   "back": "唔會：同一作為或不作為唔可以再被控 s.80B（CRS）／s.80R（CARF）罪行。",
+   "source_id": "O4",
+   "batch": "integ/batch_017",
+   "updated": "2026-12-13"
   }
  ]
 }
