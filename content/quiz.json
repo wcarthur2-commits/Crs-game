@@ -90,7 +90,8 @@
     "Q2B-1536",
     "Q2B-1540",
     "Q2B-1544",
-    "Q2B-1548"
+    "Q2B-1548",
+    "Q2B-1552"
    ]
   },
   {
@@ -49102,6 +49103,268 @@
    "updated": "2026-12-13"
   },
   {
+   "id": "Q2B-1549",
+   "track": "CRS2",
+   "title": "s.82D(6)：CRS 金錢罰則上訴借用 s.68(1D)、s.70 時，「year of assessment」要點讀？",
+   "short": "讀成 calendar year（曆年）",
+   "detail": "Ord. No. 4 of 2026 s.18 新 s.82D(6)：For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies… as if the reference to “year of assessment”… were a reference to “calendar year”。即係借用一般稅務上訴條文（s.82D(5)）時，s.68(1D) 同 s.70 入面嘅「課稅年度」要讀成「曆年」。",
+   "quotes": [
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(6)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(5)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "照讀 year of assessment（4 月 1 日至翌年 3 月 31 日）",
+    "讀成 calendar year（曆年）",
+    "讀成 reporting period（申報期）"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82D(6) 明文改讀，唔係照讀課稅年度。",
+    "s.82D(6)(a)、(b)：section 68(1D)… and section 70 apply… as if the reference to “year of assessment”… were a reference to “calendar year”。",
+    "條文用嘅字眼係 calendar year，唔係 reporting period。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.18 新 s.82D(6)：For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies… as if the reference to “year of assessment”… were a reference to “calendar year”。即係借用一般稅務上訴條文（s.82D(5)）時，s.68(1D) 同 s.70 入面嘅「課稅年度」要讀成「曆年」。\n✗ A：s.82D(6) 明文改讀，唔係照讀課稅年度。\n✓ B：s.82D(6)(a)、(b)：section 68(1D)… and section 70 apply… as if the reference to “year of assessment”… were a reference to “calendar year”。\n✗ C：條文用嘅字眼係 calendar year，唔係 reporting period。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_033",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "Q2B-1550",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord. No. 4 新加嘅 s.50AB 只係針對法團 RFI；s.50E（非法團 RFI 適用條文）冇改，所以唔涵蓋 s.50AB。」",
+   "short": "錯：Ord. No. 4 s.7 將 50AB 加入 s.50E",
+   "detail": "Ord. No. 4 of 2026 s.7：Section 50E amended (application of due diligence and other obligations to non-corporate reporting financial institutions) Section 50E, after “, sections”— Add “50AB,”。即係 s.50E（將盡職審查同其他責任套用落非法團 RFI 嘅條文）所列條文清單加入咗新 s.50AB，所以 s.50AB 嘅責任一樣經 s.50E 套用落非法團 RFI。",
+   "quotes": [
+    {
+     "text": "7. Section 50E amended (application of due diligence and other obligations to non-corporate reporting financial institutions) Section 50E, after “, sections”— Add “50AB,”.",
+     "pin": "Ord. No. 4 of 2026 s.7，修訂 s.50E（PDF p.9）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：Ord. No. 4 s.7 修訂 s.50E，喺 “, sections” 後加入 “50AB,”",
+    "錯：s.50E 已被廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50E 有被修訂。",
+    "Ord. No. 4 s.7：Section 50E, after “, sections”— Add “50AB,”。",
+    "Ord. No. 4 s.7 係修訂（amended）s.50E，唔係廢除。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.7：Section 50E amended (application of due diligence and other obligations to non-corporate reporting financial institutions) Section 50E, after “, sections”— Add “50AB,”。即係 s.50E（將盡職審查同其他責任套用落非法團 RFI 嘅條文）所列條文清單加入咗新 s.50AB，所以 s.50AB 嘅責任一樣經 s.50E 套用落非法團 RFI。\n✗ A：s.50E 有被修訂。\n✓ B：Ord. No. 4 s.7：Section 50E, after “, sections”— Add “50AB,”。\n✗ C：Ord. No. 4 s.7 係修訂（amended）s.50E，唔係廢除。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_033",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "Q2B-1551",
+   "track": "CRS2",
+   "title": "邊條適用？已解散嘅前 RFI 有 3 位前董事，其中一位已向 Commissioner 交解散通知。邊條令其餘兩位都當已通知？",
+   "short": "s.50D(10)",
+   "detail": "Ord. No. 4 of 2026 s.6(3) 新 s.50D(10)：For the purposes of subsection (8)(a), a notice given by any specified officer of a dissolved entity is to be regarded as being given by every specified officer of the entity。s.50D(8)(a) 要求每位 specified officer 喺解散後 1 個月內通知 Commissioner；(10) 令任何一位 specified officer 交咗通知，就當全部人都交咗。",
+   "quotes": [
+    {
+     "text": "(10) For the purposes of subsection (8)(a), a notice given by any specified officer of a dissolved entity is to be regarded as being given by every specified officer of the entity.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(10)（PDF p.8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) If an entity is dissolved and, at any time during the 6 years before the dissolution, it was a reporting financial institution, every person who was a director of (or, if there was no director, every person who was a trustee of, or who was responsible for the management of) the entity immediately before the dissolution (specified officer) must— (a) give a notice of the dissolution to the Commissioner within 1 month after the dissolution; and (b) ensure that the requirement under subsection (1) is complied with despite the dissolution.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(8)（PDF p.8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r3"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50D(4)",
+    "s.50D(9)",
+    "s.50D(10)"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "s.50D(4) 係實體停止做 RFI 時嘅停止通知，唔係解散通知。",
+    "s.50D(9) 係 specified officer 聯絡資料變更要通知。",
+    "s.50D(10)：a notice given by any specified officer of a dissolved entity is to be regarded as being given by every specified officer of the entity。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.6(3) 新 s.50D(10)：For the purposes of subsection (8)(a), a notice given by any specified officer of a dissolved entity is to be regarded as being given by every specified officer of the entity。s.50D(8)(a) 要求每位 specified officer 喺解散後 1 個月內通知 Commissioner；(10) 令任何一位 specified officer 交咗通知，就當全部人都交咗。\n✗ A：s.50D(4) 係實體停止做 RFI 時嘅停止通知，唔係解散通知。\n✗ B：s.50D(9) 係 specified officer 聯絡資料變更要通知。\n✓ C：s.50D(10)：a notice given by any specified officer of a dissolved entity is to be regarded as being given by every specified officer of the entity。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_033",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "Q2B-1552",
+   "track": "CRS2",
+   "title": "虛構例子：基金已交 s.50D(4) 停止 RFI 通知，之後搬址。按 s.50D，佢仲有咩責任？",
+   "short": "1 個月內報新址；照樣保存紀錄 6 年",
+   "detail": "虛構例子：基金「維港增長」2027 年停止做 RFI，按 s.50D(4) 喺 1 個月內交咗停止通知；之後佢搬寫字樓，亦未再成為 RFI。步驟：(1) s.50D(6)(a)：交咗 (4) 停止通知後、未交 (5) 通知前，if the entity changes its address—the entity must notify the Commissioner of its new address within 1 month after the change。(2) s.50D(6)(b)：the entity must ensure that the requirement under subsection (1) is complied with despite the cessation，即係仍要保存紀錄。(3) s.50D(2)：specified record keeping period is a period of 6 years immediately after the date by which the return is required to be furnished under section 50C(1)。",
+   "quotes": [
+    {
+     "text": "(4) If an entity ceases to be a reporting financial institution, it must give a notice of the cessation to the Commissioner within 1 month after the cessation.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(4)（PDF p.7）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) After an entity has given a notice under subsection (4) that it ceases to be a reporting financial institution but before a notice is given under subsection (5)— (a) if the entity changes its address—the entity must notify the Commissioner of its new address within 1 month after the change; and (b) the entity must ensure that the requirement under subsection (1) is complied with despite the cessation.",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(6)（PDF pp.7–8）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) For the purposes of subsection (1), the specified record keeping period is a period of 6 years immediately after the date by which the return is required to be furnished under section 50C(1).",
+     "pin": "Ord. No. 4 of 2026 s.6(3)，新 s.50D(2)（PDF p.7）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r3"
+   ],
+   "industries": [
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "已唔係 RFI，乜嘢都唔使做",
+    "搬址後 1 個月內通知 Commissioner 新地址，並照樣遵守 s.50D(1) 紀錄保存（申報表到期日後 6 年）",
+    "只需要喺下次再成為 RFI 時一併報新地址"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50D(6) 明文喺停止後仍有責任。",
+    "s.50D(6)(a)、(b)＋s.50D(2)：新址 within 1 month after the change；requirement under subsection (1) is complied with despite the cessation；6 years immediately after the date by which the return is required to be furnished。",
+    "s.50D(6)(a) 要求搬址後 1 個月內通知，唔可以等。"
+   ],
+   "explain": "虛構例子：基金「維港增長」2027 年停止做 RFI，按 s.50D(4) 喺 1 個月內交咗停止通知；之後佢搬寫字樓，亦未再成為 RFI。步驟：(1) s.50D(6)(a)：交咗 (4) 停止通知後、未交 (5) 通知前，if the entity changes its address—the entity must notify the Commissioner of its new address within 1 month after the change。(2) s.50D(6)(b)：the entity must ensure that the requirement under subsection (1) is complied with despite the cessation，即係仍要保存紀錄。(3) s.50D(2)：specified record keeping period is a period of 6 years immediately after the date by which the return is required to be furnished under section 50C(1)。\n✗ A：s.50D(6) 明文喺停止後仍有責任。\n✓ B：s.50D(6)(a)、(b)＋s.50D(2)：新址 within 1 month after the change；requirement under subsection (1) is complied with despite the cessation；6 years immediately after the date by which the return is required to be furnished。\n✗ C：s.50D(6)(a) 要求搬址後 1 個月內通知，唔可以等。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 of 2026 條文（2027 年 1 月 1 日起生效；未同 e-Legislation Cap. 112 綜合本核對；罰則水平（level）數額以綜合本為準）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_033",
+   "updated": "2026-12-14"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -76671,6 +76934,318 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_017",
    "updated": "2026-12-13"
+  },
+  {
+   "id": "QIB-069",
+   "track": "INTEG",
+   "title": "CRS s.82D(6) 同 CARF s.82F(6)：上訴借用 s.68(1D)、s.70 時，兩制對「year of assessment」嘅處理有冇分別？",
+   "short": "冇分別：兩制都讀成 calendar year",
+   "detail": "CRS：Ord. No. 4 s.18 新 s.82D(6)；CARF：Ord. No. 8 s.12 新 s.82F(6)。兩條字眼一樣：For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies… as if the reference to “year of assessment”… were a reference to “calendar year”。",
+   "quotes": [
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(6)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(6)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "CRS 讀成 calendar year，CARF 照讀 year of assessment",
+    "兩制都讀成 calendar year",
+    "兩制都照讀 year of assessment"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82F(6) 同樣改讀 calendar year。",
+    "s.82D(6)、s.82F(6)：as if the reference to “year of assessment” in that section were a reference to “calendar year”。",
+    "兩條都明文改讀。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.18 新 s.82D(6)；CARF：Ord. No. 8 s.12 新 s.82F(6)。兩條字眼一樣：For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies… as if the reference to “year of assessment”… were a reference to “calendar year”。\n✗ A：s.82F(6) 同樣改讀 calendar year。\n✓ B：s.82D(6)、s.82F(6)：as if the reference to “year of assessment” in that section were a reference to “calendar year”。\n✗ C：兩條都明文改讀。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "QIB-070",
+   "track": "INTEG",
+   "title": "揾錯處：「CRS s.82D(5) 借用 s.68 等一般稅務上訴條文；CARF s.82F 上訴就冇咁嘅借用條文，由 Board 自訂程序。」",
+   "short": "錯：s.82F(5) 借用同一批條文",
+   "detail": "CARF：Ord. No. 8 s.12 新 s.82F(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment to tax other than financial penalty。CRS s.82D(5) 列嘅條文一樣。",
+   "quotes": [
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment to tax other than financial penalty.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(5)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(5)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.82F(5) 同樣借用 s.66(2)、(3)、68、68AA、68AAB、68A、69、70",
+    "錯：兩制都冇借用條文"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82F(5) 有借用條文。",
+    "s.82F(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70… have effect in relation to an appeal under this section…。",
+    "s.82D(5) 同 s.82F(5) 都有借用條文。"
+   ],
+   "explain": "CARF：Ord. No. 8 s.12 新 s.82F(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment to tax other than financial penalty。CRS s.82D(5) 列嘅條文一樣。\n✗ A：s.82F(5) 有借用條文。\n✓ B：s.82F(5)：Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70… have effect in relation to an appeal under this section…。\n✗ C：s.82D(5) 同 s.82F(5) 都有借用條文。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "QIB-071",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：HKRCASP 因離港錯過 CARF 金錢罰則上訴期，想申請延期。條文係？",
+   "short": "s.82F(3)",
+   "detail": "虛構例子：HKRCASP「海港數碼」嘅合規主管喺評定通知發出後一直離港，錯過咗 1 個月上訴期。CARF：Ord. No. 8 s.12 新 s.82F(3)：If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend… the time…。CRS 對應條文係 s.82D(3)。",
+   "quotes": [
+    {
+     "text": "(3) If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend for such period as it thinks fit the time within which a notice of appeal may be given under subsection (1).",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(3)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend for such period as it thinks fit the time within which a notice of appeal may be given under subsection (1).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(3)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.82D(3)",
+    "s.82F(3)",
+    "s.82E(4)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82D(3) 係 CRS（RFI 就 s.82C 評定）嘅延期條文。",
+    "s.82F(3)：prevented by illness or absence from Hong Kong or other reasonable cause… the Board may extend…。",
+    "s.82E(4) 講評定前嘅意向通知同申述，唔係上訴延期。"
+   ],
+   "explain": "虛構例子：HKRCASP「海港數碼」嘅合規主管喺評定通知發出後一直離港，錯過咗 1 個月上訴期。CARF：Ord. No. 8 s.12 新 s.82F(3)：If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend… the time…。CRS 對應條文係 s.82D(3)。\n✗ A：s.82D(3) 係 CRS（RFI 就 s.82C 評定）嘅延期條文。\n✓ B：s.82F(3)：prevented by illness or absence from Hong Kong or other reasonable cause… the Board may extend…。\n✗ C：s.82E(4) 講評定前嘅意向通知同申述，唔係上訴延期。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "QIB-072",
+   "track": "INTEG",
+   "title": "虛構例子：RFI 兼 HKRCASP 同時收到 CRS 同 CARF 罰則評定。關於上訴，以下邊個講法正確？",
+   "short": "兩邊各自 1 個月內上訴；程序同讀法一致",
+   "detail": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，同日收到 CRS（s.82C）同 CARF（s.82E）金錢罰則評定通知。(1) 期限：s.82D(1)(a)／s.82F(1)(a) 都係 1 month after the notice of assessment is given。(2) 程序：s.82D(5)／s.82F(5) 借用 Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70。(3) 讀法：s.82D(6)／s.82F(6) 將 s.68(1D) 同 s.70 嘅 “year of assessment” 讀成 “calendar year”。",
+   "quotes": [
+    {
+     "text": "(1) A reporting financial institution that has an assessment of financial penalty made in respect of it under section 82C may within— (a) 1 month after the notice of assessment is given to the institution; or (b) the period as extended under subsection (3), lodge, either by itself or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(1)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) If an assessment of financial penalty is made in respect of an HKRCASP under section 82E, the HKRCASP may within— (a) 1 month after the notice of assessment is given to the HKRCASP; or (b) the period as extended under subsection (3), lodge, either by the HKRCASP or by an authorized representative, an appeal against the assessment by giving a notice of appeal to the Board of Review in accordance with subsection (2).",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(1)（PDF p.97）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(5)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment to tax other than financial penalty.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(5)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(6)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(6)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "CRS 1 個月、CARF 3 個月；CARF 唔借用 s.68",
+    "兩邊都係評定通知後 1 個月內上訴；都借用 s.66(2)、(3)、68 等條文；s.68(1D)、s.70 都讀成 calendar year",
+    "兩個評定要一齊向 Commissioner 提出反對，唔使經 Board of Review"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.82F(1)(a) 同樣係 1 個月，s.82F(5) 亦借用 s.68。",
+    "s.82D(1)/(5)/(6) 同 s.82F(1)/(5)/(6) 對應一致。",
+    "s.82D(1)／s.82F(1)：appeal… by giving a notice of appeal to the Board of Review。"
+   ],
+   "explain": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，同日收到 CRS（s.82C）同 CARF（s.82E）金錢罰則評定通知。(1) 期限：s.82D(1)(a)／s.82F(1)(a) 都係 1 month after the notice of assessment is given。(2) 程序：s.82D(5)／s.82F(5) 借用 Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70。(3) 讀法：s.82D(6)／s.82F(6) 將 s.68(1D) 同 s.70 嘅 “year of assessment” 讀成 “calendar year”。\n✗ A：s.82F(1)(a) 同樣係 1 個月，s.82F(5) 亦借用 s.68。\n✓ B：s.82D(1)/(5)/(6) 同 s.82F(1)/(5)/(6) 對應一致。\n✗ C：s.82D(1)／s.82F(1)：appeal… by giving a notice of appeal to the Board of Review。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
   }
  ]
 }

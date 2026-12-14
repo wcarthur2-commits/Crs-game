@@ -6112,6 +6112,144 @@
    "source_id": "O4",
    "batch": "integ/batch_017",
    "updated": "2026-12-13"
+  },
+  {
+   "id": "FIB-049",
+   "track": "INTEG",
+   "title": "CRS s.82D(6)／CARF s.82F(6)：上訴時 s.68(1D) 同 s.70 嘅「year of assessment」點讀？",
+   "short": "兩制都讀成 “calendar year”（曆年）。",
+   "detail": "兩制都讀成 “calendar year”（曆年）。",
+   "quotes": [
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(6)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(6) For the purposes of subsection (5)— (a) section 68(1D) applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”; and (b) section 70 applies in relation to a financial penalty as if the reference to “year of assessment” in that section were a reference to “calendar year”.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(6)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.82D(6)／CARF s.82F(6)：上訴時 s.68(1D) 同 s.70 嘅「year of assessment」點讀？",
+   "back": "兩制都讀成 “calendar year”（曆年）。",
+   "source_id": "O4",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "FIB-050",
+   "track": "INTEG",
+   "title": "CRS s.82D(3)／CARF s.82F(3)：錯過 1 個月上訴期點算？",
+   "short": "如 Board 信納因病、離港或其他合理因由未能上訴，可酌情延長上訴期限。",
+   "detail": "如 Board 信納因病、離港或其他合理因由未能上訴，可酌情延長上訴期限。",
+   "quotes": [
+    {
+     "text": "(3) If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend for such period as it thinks fit the time within which a notice of appeal may be given under subsection (1).",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(3)（PDF p.27）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) If the Board is satisfied that an appellant was prevented by illness or absence from Hong Kong or other reasonable cause from giving a notice of appeal in accordance with subsection (1)(a), the Board may extend for such period as it thinks fit the time within which a notice of appeal may be given under subsection (1).",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(3)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.82D(3)／CARF s.82F(3)：錯過 1 個月上訴期點算？",
+   "back": "如 Board 信納因病、離港或其他合理因由未能上訴，可酌情延長上訴期限。",
+   "source_id": "O4",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
+  },
+  {
+   "id": "FIB-051",
+   "track": "INTEG",
+   "title": "CRS s.82D(5)／CARF s.82F(5)：上訴借用邊啲一般稅務上訴條文？",
+   "short": "s.66(2)、(3)、68、68AA、68AAB、68A、69 同 70（以…",
+   "detail": "s.66(2)、(3)、68、68AA、68AAB、68A、69 同 70（以適用者為限），當作非罰則嘅稅務評定上訴處理。",
+   "quotes": [
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment of tax other than financial penalty.",
+     "pin": "Ord. No. 4 of 2026 s.18，新 s.82D(5)（PDF p.28）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Sections 66(2) and (3), 68, 68AA, 68AAB, 68A, 69 and 70, to the extent that they are applicable, have effect in relation to an appeal under this section as if the appeal were against an assessment to tax other than financial penalty.",
+     "pin": "Ord. No. 8 of 2026，s.12，新 s.82F(5)（PDF p.98）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-14",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS s.82D(5)／CARF s.82F(5)：上訴借用邊啲一般稅務上訴條文？",
+   "back": "s.66(2)、(3)、68、68AA、68AAB、68A、69 同 70（以適用者為限），當作非罰則嘅稅務評定上訴處理。",
+   "source_id": "O4",
+   "batch": "integ/batch_018",
+   "updated": "2026-12-14"
   }
  ]
 }
