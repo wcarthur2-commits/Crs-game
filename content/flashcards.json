@@ -6250,6 +6250,143 @@
    "source_id": "O4",
    "batch": "integ/batch_018",
    "updated": "2026-12-14"
+  },
+  {
+   "id": "FIB-052",
+   "track": "INTEG",
+   "title": "Commissioner 批准密碼／指定系統：CRS 同 CARF 各用邊條？",
+   "short": "CRS：s.50I(1)（for s.50AB、50C、50D）；CARF：s…",
+   "detail": "CRS：s.50I(1)（for s.50AB、50C、50D）；CARF：s.50V(4)（for s.50V(1)–(3)）。",
+   "quotes": [
+    {
+     "text": "(2) Section 50I— Repeal subsection (1) Substitute “(1) The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of section 50AB, 50C or 50D.”.",
+     "pin": "Ord. No. 4 of 2026 s.9(2)，取代 s.50I(1)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of subsections (1), (2) and (3).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50V(4)（PDF p.54）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Commissioner 批准密碼／指定系統：CRS 同 CARF 各用邊條？",
+   "back": "CRS：s.50I(1)（for s.50AB、50C、50D）；CARF：s.50V(4)（for s.50V(1)–(3)）。",
+   "source_id": "O4",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "FIB-053",
+   "track": "INTEG",
+   "title": "CARF s.50O(1)：受 s.50N(4)–(9) 免盡職審查嘅 HKRCASP 使唔使登記？",
+   "short": "要。s.50O(1)：Despite section 50N(4)… (9),…",
+   "detail": "要。s.50O(1)：Despite section 50N(4)… (9), an HKRCASP must register。",
+   "quotes": [
+    {
+     "text": "(1) Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register with the Commissioner in accordance with subsection (2) and section 50V(1).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50O(1)（PDF p.35）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) An HKRCASP that is an entity is not required to comply with the due diligence requirements under section 50P it is otherwise subject to by virtue of subsection (1)(b), (c) or (d) if—",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50N(4)（PDF p.32）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CARF s.50O(1)：受 s.50N(4)–(9) 免盡職審查嘅 HKRCASP 使唔使登記？",
+   "back": "要。s.50O(1)：Despite section 50N(4)… (9), an HKRCASP must register。",
+   "source_id": "O8",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "FIB-054",
+   "track": "INTEG",
+   "title": "可外判嘅責任：CRS s.50H(1) 同 CARF s.50U(1) 各列咩？",
+   "short": "CRS：s.50AB(1)、50B(1)、50B(2)、50C(1)；CARF…",
+   "detail": "CRS：s.50AB(1)、50B(1)、50B(2)、50C(1)；CARF：s.50O(1)、50P(1)、50P(2)、50Q(1)。",
+   "quotes": [
+    {
+     "text": "(1) Section 50H(1)— Renumber paragraph (a) as paragraph (ab). (2) Before section 50H(1)(ab)— Add “(a) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.8(1)–(2)，修訂 s.50H(1)（PDF p.9）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) A service provider may be engaged to carry out, for or on behalf of an HKRCASP, the HKRCASP’s obligations under any or all of the following provisions— (a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50U(1)（PDF p.53）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "可外判嘅責任：CRS s.50H(1) 同 CARF s.50U(1) 各列咩？",
+   "back": "CRS：s.50AB(1)、50B(1)、50B(2)、50C(1)；CARF：s.50O(1)、50P(1)、50P(2)、50Q(1)。",
+   "source_id": "O4",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
   }
  ]
 }

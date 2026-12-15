@@ -3,6 +3,38 @@
  "order": "newest first; prepend new cards",
  "items": [
   {
+   "id": "N-2026-12-15-01",
+   "track": "CARF",
+   "date": "2026-12-15",
+   "title": "OECD CARF commitments 名單更新（Last update 14 December 2026）：亞美尼亞加入 2029 組，香港仍喺 2028 組",
+   "short": "OECD CARF commitments 名單頁顯示「Last update…",
+   "detail": "OECD CARF commitments 名單頁顯示「Last update: 14 December 2026」，2029 組由 4 個變 5 個，新增 Armenia。同 2026-12-02 版比較：2027 組 46 個、2028 組 28 個冇變；未承諾仍然係 El Salvador、Georgia、India 三個；香港（Hong Kong (China)）仍然列喺 2028 組。呢個係 OECD／Global Forum 嘅承諾名單，唔等於簽 MCAA，亦唔改香港法例或香港嘅交換安排；香港仍然唔喺 OECD CARF MCAA 簽署名單（2026-10-30 版）。名單 PDF 檔案建立時間係 2026-12-14（美東），但頁面只寫 Last update。唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "Jurisdictions undertaking first exchanges by 2029 (5) Argentina, Armenia, Azerbaijan, Mexico, United States.",
+     "pin": null,
+     "source_id": "OECDC",
+     "url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECDC"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+   "status": "planned",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "mcaa"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-15"
+  },
+  {
    "id": "N-2026-12-04-01",
    "track": "CRS2",
    "date": "2026-12-04",

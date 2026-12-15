@@ -1,9 +1,9 @@
 {
  "schema_version": "1.0.0",
- "content_version": "2026.12.14-1",
- "generated_at": "2026-12-14T20:29:11+08:00",
- "last_checked": "2026-12-10T07:55:00+08:00",
- "last_checked_note": "2026-12-10 每日檢查（07:55 HKT）：IRD What's New（中英文）、新聞稿、CARF／AEOI 頁、FAQ、AEOI 子頁，HKICPA TaxB 索引，OECD CRS／CARF FAQ、CRS MCAA Addendum、CARF MCAA、CARF commitments 名單均無 AEOI／CRS／CARF 新項目（IRD 12 月 9 日新項目為基金／FIHV 優惠稅制，與 AEOI 無關）。同日將 meta 時區由 America/Toronto 改為 Asia/Hong_Kong，last_checked 改用 +08:00。",
+ "content_version": "2026.12.15-2",
+ "generated_at": "2026-12-15T20:25:29+08:00",
+ "last_checked": "2026-12-15T08:03:53+08:00",
+ "last_checked_note": "2026-12-15 每日檢查（08:03 HKT）：IRD 頁面、HKICPA TaxB 索引、OECD CRS／CARF FAQ、CRS MCAA Addendum、CARF MCAA 名單均無變；OECD CARF commitments 名單更新為 Last update 14 December 2026，亞美尼亞加入 2029 組，香港仍喺 2028 組。新增卡 N-2026-12-15-01。",
  "tracks": {
   "CRS2": "CRS 2.0（amended CRS）",
   "CARF": "CARF",

@@ -91,7 +91,8 @@
     "Q2B-1540",
     "Q2B-1544",
     "Q2B-1548",
-    "Q2B-1552"
+    "Q2B-1552",
+    "Q2B-1556"
    ]
   },
   {
@@ -49365,6 +49366,292 @@
    "updated": "2026-12-14"
   },
   {
+   "id": "Q2B-1553",
+   "track": "CRS2",
+   "title": "Ord. No. 4 of 2026 s.9(2) 取代 s.50I(1) 之後，Commissioner 嘅權力比 2016 年原文多咗咩？",
+   "short": "可批准密碼；適用範圍加入 s.50AB 登記",
+   "detail": "Ord. No. 22 of 2016 原本 s.50I(1)：The Commissioner may designate any system in respect of any communication with the Commissioner for the purposes of section 50C or 50D。Ord. No. 4 of 2026 s.9(2) 取代為：The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of section 50AB, 50C or 50D。即係加咗「approve a password」，亦將 s.50AB（登記）納入。",
+   "quotes": [
+    {
+     "text": "(2) Section 50I— Repeal subsection (1) Substitute “(1) The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of section 50AB, 50C or 50D.”.",
+     "pin": "Ord. No. 4 of 2026 s.9(2)，取代 s.50I(1)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) The Commissioner may designate any system in respect of any communication with the Commissioner for the purposes of section 50C or 50D.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.50I(1)（PDF p.44）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "冇變，只係改標題",
+    "可以 approve a password，而且適用範圍由 s.50C、50D 擴至 s.50AB、50C、50D",
+    "可以用憲報公告豁免 RFI 登記"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.9(1) 改標題之外，s.9(2) 亦取代咗 s.50I(1) 本身。",
+    "新 s.50I(1)：may approve a password and designate any system… for the purposes of section 50AB, 50C or 50D。",
+    "s.50I(1) 講批准密碼同指定系統，唔係豁免登記。"
+   ],
+   "explain": "Ord. No. 22 of 2016 原本 s.50I(1)：The Commissioner may designate any system in respect of any communication with the Commissioner for the purposes of section 50C or 50D。Ord. No. 4 of 2026 s.9(2) 取代為：The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of section 50AB, 50C or 50D。即係加咗「approve a password」，亦將 s.50AB（登記）納入。\n✗ A：s.9(1) 改標題之外，s.9(2) 亦取代咗 s.50I(1) 本身。\n✓ B：新 s.50I(1)：may approve a password and designate any system… for the purposes of section 50AB, 50C or 50D。\n✗ C：s.50I(1) 講批准密碼同指定系統，唔係豁免登記。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；s.50H(2)、s.50I(1) 原文引自 Ord. No. 22 of 2016 制定本，修訂字眼按 Ord. No. 4 of 2026；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_034",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "Q2B-1554",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：RFI 委託 service provider 做 AEOI Portal 登記，對方漏咗做。RFI 話「責任已經轉咗俾 SP」。邊條話 RFI 冇因此免責？",
+   "short": "s.50H(2)（經 Ord. No. 4 s.8(3) 加入 50AB(1)）",
+   "detail": "Ord. No. 22 of 2016 s.50H(2)：To avoid doubt, even if a service provider has been engaged under subsection (1), the reporting financial institution is not relieved from its obligation under section 50B(1) or (2) or 50C(1)…。Ord. No. 4 of 2026 s.8(3)：Section 50H(2), after “section”— Add “50AB(1),”。所以修訂後，外判唔會免除 RFI 嘅 s.50AB(1) 登記責任。",
+   "quotes": [
+    {
+     "text": "(2) To avoid doubt, even if a service provider has been engaged under subsection (1), the reporting financial institution is not relieved from its obligation under section 50B(1) or (2) or 50C(1), as the case requires.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.50H(2)（PDF p.44）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) Section 50H(2), after “section”— Add “50AB(1),”.",
+     "pin": "Ord. No. 4 of 2026 s.8(3)，修訂 s.50H(2)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Section 50H(1)— Renumber paragraph (a) as paragraph (ab). (2) Before section 50H(1)(ab)— Add “(a) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.8(1)–(2)，修訂 s.50H(1)（PDF p.9）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.50H(1)(a)",
+    "s.50H(2)（經 Ord. No. 4 s.8(3) 修訂）",
+    "s.50IA(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50H(1)(a) 係容許外判登記嘅條文，唔係講免責。",
+    "s.50H(2)：the reporting financial institution is not relieved from its obligation under section 50AB(1)…（s.8(3) 加入 50AB(1)）。",
+    "s.50IA(1) 係 Commissioner 照收唔合要求嘅登記，唔關外判責任。"
+   ],
+   "explain": "Ord. No. 22 of 2016 s.50H(2)：To avoid doubt, even if a service provider has been engaged under subsection (1), the reporting financial institution is not relieved from its obligation under section 50B(1) or (2) or 50C(1)…。Ord. No. 4 of 2026 s.8(3)：Section 50H(2), after “section”— Add “50AB(1),”。所以修訂後，外判唔會免除 RFI 嘅 s.50AB(1) 登記責任。\n✗ A：s.50H(1)(a) 係容許外判登記嘅條文，唔係講免責。\n✓ B：s.50H(2)：the reporting financial institution is not relieved from its obligation under section 50AB(1)…（s.8(3) 加入 50AB(1)）。\n✗ C：s.50IA(1) 係 Commissioner 照收唔合要求嘅登記，唔關外判責任。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_034",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "Q2B-1555",
+   "track": "CRS2",
+   "title": "揾錯處：「s.50IA(2) 只容許 Commissioner 逐個個案照收唔合 s.50C(4) 要求嘅報表，唔可以一般性（generally）咁做。」",
+   "short": "錯：generally 或個別個案都得",
+   "detail": "Ord. No. 4 of 2026 s.10 新 s.50IA(2)：The Commissioner may, either generally or in a particular case, accept a return for the purposes of section 50C, despite a requirement under section 50C(4) or 50I(2) not being complied with in relation to the return。關鍵字眼係「either generally or in a particular case」。",
+   "quotes": [
+    {
+     "text": "(2) The Commissioner may, either generally or in a particular case, accept a return for the purposes of section 50C, despite a requirement under section 50C(4) or 50I(2) not being complied with in relation to the return.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(2)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) The Commissioner may, either generally or in a particular case, accept a registration for the purposes of section 50AB, despite a requirement under section 50AB(2) or 50I(2) not being complied with in relation to the registration.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(1)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.50IA(2) 寫明 either generally or in a particular case",
+    "錯：s.50IA(2) 只適用於登記，唔適用於報表"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "條文明文容許一般性照收。",
+    "s.50IA(2)：may, either generally or in a particular case, accept a return… despite a requirement under section 50C(4) or 50I(2) not being complied with…。",
+    "s.50IA(2) 講報表（s.50C）；登記係 s.50IA(1)。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.10 新 s.50IA(2)：The Commissioner may, either generally or in a particular case, accept a return for the purposes of section 50C, despite a requirement under section 50C(4) or 50I(2) not being complied with in relation to the return。關鍵字眼係「either generally or in a particular case」。\n✗ A：條文明文容許一般性照收。\n✓ B：s.50IA(2)：may, either generally or in a particular case, accept a return… despite a requirement under section 50C(4) or 50I(2) not being complied with…。\n✗ C：s.50IA(2) 講報表（s.50C）；登記係 s.50IA(1)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_034",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "Q2B-1556",
+   "track": "CRS2",
+   "title": "虛構例子：基金外判 AEOI Portal 登記，交上去嘅登記有少少唔合 s.50I(2) 要求。以下邊個講法正確？",
+   "short": "可外判；Commissioner 可酌情照收",
+   "detail": "虛構例子：「海港基金」(RFI) 委託基金行政管理人代辦 AEOI Portal 登記。(1) 外判：Ord. No. 4 s.8(2) 喺 s.50H(1) 加入「(a) section 50AB(1);」，所以登記可以外判。(2) 系統同密碼：新 s.50I(1)：The Commissioner may approve a password and designate any system… for the purposes of section 50AB, 50C or 50D。(3) 形式唔完全合規：新 s.50IA(1)：The Commissioner may, either generally or in a particular case, accept a registration… despite a requirement under section 50AB(2) or 50I(2) not being complied with…。",
+   "quotes": [
+    {
+     "text": "(1) Section 50H(1)— Renumber paragraph (a) as paragraph (ab). (2) Before section 50H(1)(ab)— Add “(a) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.8(1)–(2)，修訂 s.50H(1)（PDF p.9）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) Section 50I— Repeal subsection (1) Substitute “(1) The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of section 50AB, 50C or 50D.”.",
+     "pin": "Ord. No. 4 of 2026 s.9(2)，取代 s.50I(1)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) The Commissioner may, either generally or in a particular case, accept a registration for the purposes of section 50AB, despite a requirement under section 50AB(2) or 50I(2) not being complied with in relation to the registration.",
+     "pin": "Ord. No. 4 of 2026 s.10，新 s.50IA(1)（PDF p.11）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "登記唔可以外判，一定要 RFI 自己做",
+    "登記可以按 s.50H(1)(a) 外判；系統同密碼由 Commissioner 按 s.50I(1) 指定／批准；唔合 s.50I(2) 嘅登記，Commissioner 可按 s.50IA(1) 照收",
+    "唔合 s.50I(2) 嘅登記一律無效，要重新登記"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "Ord. No. 4 s.8(2) 將 s.50AB(1) 加入 s.50H(1)，可以外判。",
+    "s.50H(1)(a)、s.50I(1)、s.50IA(1) 三步對應。",
+    "s.50IA(1) 容許 Commissioner 照收；唔係一律無效（但照唔照收係 Commissioner 酌情）。"
+   ],
+   "explain": "虛構例子：「海港基金」(RFI) 委託基金行政管理人代辦 AEOI Portal 登記。(1) 外判：Ord. No. 4 s.8(2) 喺 s.50H(1) 加入「(a) section 50AB(1);」，所以登記可以外判。(2) 系統同密碼：新 s.50I(1)：The Commissioner may approve a password and designate any system… for the purposes of section 50AB, 50C or 50D。(3) 形式唔完全合規：新 s.50IA(1)：The Commissioner may, either generally or in a particular case, accept a registration… despite a requirement under section 50AB(2) or 50I(2) not being complied with…。\n✗ A：Ord. No. 4 s.8(2) 將 s.50AB(1) 加入 s.50H(1)，可以外判。\n✓ B：s.50H(1)(a)、s.50I(1)、s.50IA(1) 三步對應。\n✗ C：s.50IA(1) 容許 Commissioner 照收；唔係一律無效（但照唔照收係 Commissioner 酌情）。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_034",
+   "updated": "2026-12-15"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -77246,6 +77533,314 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_018",
    "updated": "2026-12-14"
+  },
+  {
+   "id": "QIB-073",
+   "track": "INTEG",
+   "title": "CRS 同 CARF：Commissioner「approve a password and designate any system」嘅權力，分別寫喺邊條？",
+   "short": "CRS s.50I(1)；CARF s.50V(4)",
+   "detail": "CRS：Ord. No. 4 s.9(2) 新 s.50I(1)：The Commissioner may approve a password and designate any system… for the purposes of section 50AB, 50C or 50D。CARF：Ord. No. 8 新 s.50V(4)：The Commissioner may approve a password and designate any system… for the purposes of subsections (1), (2) and (3)（即 s.50V 入面嘅登記、報表、通知）。",
+   "quotes": [
+    {
+     "text": "(2) Section 50I— Repeal subsection (1) Substitute “(1) The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of section 50AB, 50C or 50D.”.",
+     "pin": "Ord. No. 4 of 2026 s.9(2)，取代 s.50I(1)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) The Commissioner may approve a password and designate any system in respect of any communication with the Commissioner for the purposes of subsections (1), (2) and (3).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50V(4)（PDF p.54）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sys",
+    "reg",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "兩制都係 s.50I(1)",
+    "CRS 係 s.50I(1)；CARF 係 s.50V(4)",
+    "CARF 冇呢個權力"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50I 屬 Part 8A（CRS），CARF 喺 Part 8B 另有條文。",
+    "s.50I(1)（for the purposes of section 50AB, 50C or 50D）；s.50V(4)（for the purposes of subsections (1), (2) and (3)）。",
+    "s.50V(4) 明文有呢個權力。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.9(2) 新 s.50I(1)：The Commissioner may approve a password and designate any system… for the purposes of section 50AB, 50C or 50D。CARF：Ord. No. 8 新 s.50V(4)：The Commissioner may approve a password and designate any system… for the purposes of subsections (1), (2) and (3)（即 s.50V 入面嘅登記、報表、通知）。\n✗ A：s.50I 屬 Part 8A（CRS），CARF 喺 Part 8B 另有條文。\n✓ B：s.50I(1)（for the purposes of section 50AB, 50C or 50D）；s.50V(4)（for the purposes of subsections (1), (2) and (3)）。\n✗ C：s.50V(4) 明文有呢個權力。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "QIB-074",
+   "track": "INTEG",
+   "title": "揾錯處：「CRS 登記（s.50AB(1)）可以外判俾 service provider，但 CARF 登記（s.50O(1)）唔包括喺 s.50U 可外判嘅責任之內。」",
+   "short": "錯：s.50U(1)(a) 就係 s.50O(1)",
+   "detail": "CARF：Ord. No. 8 s.3 新 s.50U(1)：A service provider may be engaged to carry out… the HKRCASP’s obligations under any or all of the following provisions— (a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1)。CRS：Ord. No. 4 s.8(2) 喺 s.50H(1) 加入「(a) section 50AB(1);」。兩制登記都可以外判。",
+   "quotes": [
+    {
+     "text": "(1) A service provider may be engaged to carry out, for or on behalf of an HKRCASP, the HKRCASP’s obligations under any or all of the following provisions— (a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50U(1)（PDF p.53）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Section 50H(1)— Renumber paragraph (a) as paragraph (ab). (2) Before section 50H(1)(ab)— Add “(a) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.8(1)–(2)，修訂 s.50H(1)（PDF p.9）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sp",
+    "reg",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.50U(1)(a) 明文列出 s.50O(1)",
+    "錯：兩制登記都唔可以外判"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50U(1) 第一項就係 s.50O(1)。",
+    "s.50U(1)：(a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1)。",
+    "CRS s.50H(1)(a)（s.50AB(1)）同 CARF s.50U(1)(a) 都可以外判。"
+   ],
+   "explain": "CARF：Ord. No. 8 s.3 新 s.50U(1)：A service provider may be engaged to carry out… the HKRCASP’s obligations under any or all of the following provisions— (a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1)。CRS：Ord. No. 4 s.8(2) 喺 s.50H(1) 加入「(a) section 50AB(1);」。兩制登記都可以外判。\n✗ A：s.50U(1) 第一項就係 s.50O(1)。\n✓ B：s.50U(1)：(a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1)。\n✗ C：CRS s.50H(1)(a)（s.50AB(1)）同 CARF s.50U(1)(a) 都可以外判。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "QIB-075",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：HKRCASP 喺伙伴管轄區已遵守指明要求，按 s.50N(4) 唔使做 s.50P 盡職審查。佢仲要唔要喺香港登記？邊條決定？",
+   "short": "要；s.50O(1)「Despite section 50N(4)…」",
+   "detail": "CARF：Ord. No. 8 新 s.50O(1)：Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register with the Commissioner…。s.50N(4) 等只係免除 due diligence requirements under section 50P（例如 s.50N(4)：…is not required to comply with the due diligence requirements under section 50P… if—）。所以就算受 nexus 規則免做盡職審查，HKRCASP 仍然要登記。",
+   "quotes": [
+    {
+     "text": "(1) Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register with the Commissioner in accordance with subsection (2) and section 50V(1).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50O(1)（PDF p.35）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) An HKRCASP that is an entity is not required to comply with the due diligence requirements under section 50P it is otherwise subject to by virtue of subsection (1)(b), (c) or (d) if—",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50N(4)（PDF p.32）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "rcasp",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "Nexus 同登記",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "唔使；s.50N(4)",
+    "要；s.50O(1)",
+    "唔使；s.50U(2)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50N(4) 只免除 s.50P 嘅 due diligence requirements，唔係免登記。",
+    "s.50O(1)：Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register…。",
+    "s.50U(2) 講外判後唔免責，唔關 nexus。"
+   ],
+   "explain": "CARF：Ord. No. 8 新 s.50O(1)：Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register with the Commissioner…。s.50N(4) 等只係免除 due diligence requirements under section 50P（例如 s.50N(4)：…is not required to comply with the due diligence requirements under section 50P… if—）。所以就算受 nexus 規則免做盡職審查，HKRCASP 仍然要登記。\n✗ A：s.50N(4) 只免除 s.50P 嘅 due diligence requirements，唔係免登記。\n✓ B：s.50O(1)：Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register…。\n✗ C：s.50U(2) 講外判後唔免責，唔關 nexus。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
+  },
+  {
+   "id": "QIB-076",
+   "track": "INTEG",
+   "title": "虛構例子：RFI 兼 HKRCASP 將 CRS 同 CARF 登記一齊外判。以下邊個講法正確？",
+   "short": "兩制都可外判但唔免責；CARF 登記用電子紀錄",
+   "detail": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，外判兩制登記俾同一間 service provider。(1) 可外判：CRS s.50H(1)(a)（Ord. No. 4 s.8(2) 加入 section 50AB(1)）；CARF s.50U(1)(a) section 50O(1)。(2) 責任：CARF s.50U(2)：the HKRCASP is not relieved from the HKRCASP’s obligation under section 50O(1)…；CRS s.50H(2) 經 Ord. No. 4 s.8(3) 加入 50AB(1)。(3) 形式：CARF s.50V(1)：A registration under section 50O(1) must be made— (a) in the form of an electronic record that is sent by using a system designated by the Commissioner…。",
+   "quotes": [
+    {
+     "text": "(1) Section 50H(1)— Renumber paragraph (a) as paragraph (ab). (2) Before section 50H(1)(ab)— Add “(a) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.8(1)–(2)，修訂 s.50H(1)（PDF p.9）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) Section 50H(2), after “section”— Add “50AB(1),”.",
+     "pin": "Ord. No. 4 of 2026 s.8(3)，修訂 s.50H(2)（PDF p.10）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) A service provider may be engaged to carry out, for or on behalf of an HKRCASP, the HKRCASP’s obligations under any or all of the following provisions— (a) section 50O(1); (b) section 50P(1); (c) section 50P(2); (d) section 50Q(1).",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50U(1)（PDF p.53）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) To avoid doubt, even if a service provider has been engaged, the HKRCASP is not relieved from the HKRCASP’s obligation under section 50O(1), 50P(1) or (2) or 50Q(1), as the case requires.",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50U(2)（PDF p.53）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) A registration under section 50O(1) must be made— (a) in the form of an electronic record that is sent by using a system designated by the Commissioner; and (b) in the manner specified by the Commissioner.",
+     "pin": "Ord. No. 8 of 2026，s.3，新 s.50V(1)（PDF p.53）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-15",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "sp",
+    "reg",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "Nexus 同登記",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只有 CRS 登記可以外判",
+    "兩制登記都可以外判，但機構唔會因此免責；CARF 登記按 s.50V(1) 要用 Commissioner 指定系統嘅電子紀錄",
+    "外判之後，責任轉由 service provider 承擔"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50U(1)(a) 容許外判 CARF 登記。",
+    "s.50H(1)(a)/(2) 同 s.50U(1)(a)/(2) 對應；s.50V(1)(a) 規定電子紀錄。",
+    "s.50U(2)、s.50H(2) 都講明唔免責。"
+   ],
+   "explain": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，外判兩制登記俾同一間 service provider。(1) 可外判：CRS s.50H(1)(a)（Ord. No. 4 s.8(2) 加入 section 50AB(1)）；CARF s.50U(1)(a) section 50O(1)。(2) 責任：CARF s.50U(2)：the HKRCASP is not relieved from the HKRCASP’s obligation under section 50O(1)…；CRS s.50H(2) 經 Ord. No. 4 s.8(3) 加入 50AB(1)。(3) 形式：CARF s.50V(1)：A registration under section 50O(1) must be made— (a) in the form of an electronic record that is sent by using a system designated by the Commissioner…。\n✗ A：s.50U(1)(a) 容許外判 CARF 登記。\n✓ B：s.50H(1)(a)/(2) 同 s.50U(1)(a)/(2) 對應；s.50V(1)(a) 規定電子紀錄。\n✗ C：s.50U(2)、s.50H(2) 都講明唔免責。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_019",
+   "updated": "2026-12-15"
   }
  ]
 }
