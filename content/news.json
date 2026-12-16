@@ -3,6 +3,38 @@
  "order": "newest first; prepend new cards",
  "items": [
   {
+   "id": "N-2026-12-16-01",
+   "track": "CARF",
+   "date": "2026-12-16",
+   "title": "OECD CARF commitments 名單更新（Last update 15 December 2026）：巴拿馬由 2028 組轉入 2029 組，香港仍喺 2028 組",
+   "short": "OECD CARF commitments 名單頁顯示「Last update…",
+   "detail": "OECD CARF commitments 名單頁顯示「Last update: 15 December 2026」。同 2026-12-14 版比較：巴拿馬（Panama）由 2028 組轉入 2029 組，即首次交換時間由 2028 年延至 2029 年；2028 組由 28 個變 27 個，2029 組由 5 個變 6 個；2027 組 46 個冇變；未承諾仍然係 El Salvador、Georgia、India 三個；香港（Hong Kong (China)）仍然列喺 2028 組。呢個係 OECD／Global Forum 嘅承諾名單，唔等於簽 MCAA，亦唔改香港法例或香港嘅交換安排；香港仍然唔喺 OECD CARF MCAA 簽署名單（2026-10-30 版）。名單 PDF 檔案建立時間係 2026-12-15（美東），但頁面只寫 Last update。唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "Jurisdictions undertaking first exchanges by 2029 (6) Argentina, Armenia, Azerbaijan, Mexico, Panama, United States.",
+     "pin": null,
+     "source_id": "OECDC",
+     "url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECDC"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf",
+   "status": "planned",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "mcaa"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-16"
+  },
+  {
    "id": "N-2026-12-15-01",
    "track": "CARF",
    "date": "2026-12-15",

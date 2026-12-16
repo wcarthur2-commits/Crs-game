@@ -92,7 +92,8 @@
     "Q2B-1544",
     "Q2B-1548",
     "Q2B-1552",
-    "Q2B-1556"
+    "Q2B-1556",
+    "Q2B-1560"
    ]
   },
   {
@@ -49652,6 +49653,315 @@
    "updated": "2026-12-15"
   },
   {
+   "id": "Q2B-1557",
+   "track": "CRS2",
+   "title": "Ord. No. 4 of 2026 s.3 點樣修訂 s.50A(1) 入面 reporting financial institution 嘅定義？",
+   "short": "(a) 段加 subsection (15) 字眼；刪 Note",
+   "detail": "Ord. No. 4 of 2026 s.3 對 s.50A(1) 嘅 reporting financial institution 定義做兩件事：(1) 喺 (a) 段「(excluding」之前加入「within the meaning of subsection (15)」；(2) 「Repeal the Note」，即刪除定義下面嗰段 Note。",
+   "quotes": [
+    {
+     "text": "(1) Section 50A(1), definition of reporting financial institution, paragraph (a), before “(excluding”— Add “within the meaning of subsection (15)”.",
+     "pin": "Ord. No. 4 of 2026 s.3(1)，修訂 s.50A(1) reporting financial institution 定義 (a) 段（PDF p.5）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) Section 50A(1), definition of reporting financial institution— Repeal the Note.",
+     "pin": "Ord. No. 4 of 2026 s.3(2)，修訂 s.50A(1) reporting financial institution 定義（PDF p.5）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "冇改定義，只係加咗一段新 Note",
+    "喺 (a) 段「(excluding」之前加「within the meaning of subsection (15)」，並廢除定義嘅 Note",
+    "成個定義廢除，改由 s.50AB 界定"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.3(2) 係 Repeal the Note，唔係加 Note。",
+    "s.3(1)：before “(excluding”— Add “within the meaning of subsection (15)”；s.3(2)：Repeal the Note。",
+    "s.50AB（Ord. No. 4 s.4）講 RFI 必須登記，唔係定義 RFI。"
+   ],
+   "explain": "Ord. No. 4 of 2026 s.3 對 s.50A(1) 嘅 reporting financial institution 定義做兩件事：(1) 喺 (a) 段「(excluding」之前加入「within the meaning of subsection (15)」；(2) 「Repeal the Note」，即刪除定義下面嗰段 Note。\n✗ A：s.3(2) 係 Repeal the Note，唔係加 Note。\n✓ B：s.3(1)：before “(excluding”— Add “within the meaning of subsection (15)”；s.3(2)：Repeal the Note。\n✗ C：s.50AB（Ord. No. 4 s.4）講 RFI 必須登記，唔係定義 RFI。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_035",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "Q2B-1558",
+   "track": "CRS2",
+   "title": "揾錯處：「Ord. No. 4 of 2026 生效後，s.80B(1)(a)(iii) 仍然係指 s.50D(1)、(2)、(3) 或 (4)。」",
+   "short": "錯：s.12(3) 改為 s.50D(1)、(3) 或 (5)",
+   "detail": "Ord. No. 22 of 2016 原本 s.80B(1)(a)(iii)：section 50D(1), (2), (3) or (4);。Ord. No. 4 of 2026 s.12(3)：Section 80B(1)(a)(iii)— Repeal everything after “50D(1),” Substitute “(3) or (5);”。所以修訂後 (iii) 變成 section 50D(1), (3) or (5)。",
+   "quotes": [
+    {
+     "text": "(3) Section 80B(1)(a)(iii)— Repeal everything after “50D(1),” Substitute “(3) or (5);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(3)，修訂 s.80B(1)(a)(iii)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(a) fails to comply with a requirement under— (i) section 50B(1) or (2); (ii) section 50C(1); or (iii) section 50D(1), (2), (3) or (4);",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(1)(a)（PDF p.52）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "冇錯，s.12 冇改 (iii)",
+    "錯：s.12(3) 將「50D(1),」之後嘅字眼改為「(3) or (5);」",
+    "錯：(iii) 已經成段廢除"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.12(3) 明文修訂 s.80B(1)(a)(iii)。",
+    "Repeal everything after “50D(1),” Substitute “(3) or (5);” → section 50D(1), (3) or (5)。",
+    "s.12(3) 係取代部分字眼，唔係廢除成段。"
+   ],
+   "explain": "Ord. No. 22 of 2016 原本 s.80B(1)(a)(iii)：section 50D(1), (2), (3) or (4);。Ord. No. 4 of 2026 s.12(3)：Section 80B(1)(a)(iii)— Repeal everything after “50D(1),” Substitute “(3) or (5);”。所以修訂後 (iii) 變成 section 50D(1), (3) or (5)。\n✗ A：s.12(3) 明文修訂 s.80B(1)(a)(iii)。\n✓ B：Repeal everything after “50D(1),” Substitute “(3) or (5);” → section 50D(1), (3) or (5)。\n✗ C：s.12(3) 係取代部分字眼，唔係廢除成段。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；Ord. No. 22 of 2016 制定本 s.80B 原文配合 Ord. No. 4 of 2026 s.12 修訂字眼推出修訂後版本；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_035",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "Q2B-1559",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：RFI 冇按 s.50AB(1) 登記，被定罪之後仍然冇登記。每日 $500 持續罰款出自邊條？",
+   "short": "s.80B(4)(a)（Ord. No. 4 s.12(9) 新加）",
+   "detail": "Ord. No. 22 of 2016 s.80B(4) 原本只為 (a) subsection (1)(a)(ii)（s.50C(1) 報表）同 (b) subsection (1)(b)（通知）設 further fine of $500 for every day…。Ord. No. 4 of 2026 s.12(8) 將 (a) 改為 (ab)，s.12(9) 加入新 (a)：subsection (1)(a)(i) for failing to comply with section 50AB(1);。所以唔登記而定罪後仍持續，都有每日 $500 持續罰款。",
+   "quotes": [
+    {
+     "text": "(9) Before section 80B(4)(ab)— Add “(a) subsection (1)(a)(i) for failing to comply with section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(9)，s.80B(4) 新 (a)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(8) Section 80B(4)— Renumber paragraph (a) as paragraph (ab).",
+     "pin": "Ord. No. 4 of 2026 s.12(8)，修訂 s.80B(4)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) In the case of an offence under— (a) subsection (1)(a)(ii) for contravening section 50C(1); or (b) subsection (1)(b) for contravening section 51B(1AAAD) or 51BA(6), the reporting financial institution is liable to a further fine of $500 for every day or part of a day during which the offence continues after conviction.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(4)（PDF p.53）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "pen2",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "s.80B(3A)",
+    "s.80B(4)(a)（經 Ord. No. 4 s.12(9) 加入）",
+    "s.80B(5)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80B(3A) 係 (1)(a)(ia) 盡職審查罪行按帳戶數目計嘅罰款，唔係持續罰款。",
+    "新 (a)：subsection (1)(a)(i) for failing to comply with section 50AB(1); → liable to a further fine of $500 for every day or part of a day…。",
+    "s.80B(5) 係唔遵從法庭命令嘅罪行（level 4）。"
+   ],
+   "explain": "Ord. No. 22 of 2016 s.80B(4) 原本只為 (a) subsection (1)(a)(ii)（s.50C(1) 報表）同 (b) subsection (1)(b)（通知）設 further fine of $500 for every day…。Ord. No. 4 of 2026 s.12(8) 將 (a) 改為 (ab)，s.12(9) 加入新 (a)：subsection (1)(a)(i) for failing to comply with section 50AB(1);。所以唔登記而定罪後仍持續，都有每日 $500 持續罰款。\n✗ A：s.80B(3A) 係 (1)(a)(ia) 盡職審查罪行按帳戶數目計嘅罰款，唔係持續罰款。\n✓ B：新 (a)：subsection (1)(a)(i) for failing to comply with section 50AB(1); → liable to a further fine of $500 for every day or part of a day…。\n✗ C：s.80B(5) 係唔遵從法庭命令嘅罪行（level 4）。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；Ord. No. 22 of 2016 制定本 s.80B 原文配合 Ord. No. 4 of 2026 s.12 修訂字眼推出修訂後版本；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_035",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "Q2B-1560",
+   "track": "CRS2",
+   "title": "虛構例子：RFI 冇按 s.50AB(1) 登記，話「已經外判俾 service provider」當合理辯解。以下邊個分析正確？",
+   "short": "屬 s.80B(1)(a)(i) 罪；外判唔係合理辯解",
+   "detail": "虛構例子：「海港銀行」(RFI) 冇合理辯解冇按 s.50AB(1) 登記，辯稱已委託 service provider。(1) 罪行：Ord. No. 4 s.12(1)–(2) 將舊 (i) 改為 (ia)，再加入「(i) section 50AB(1);」，所以係 s.80B(1)(a)(i)。(2) 合理辯解：s.12(5) 將 s.80B(2) 嘅「(1)(a)(i)」改為「(1)(a)(i), (ia)」；s.80B(2)：engaging a service provider under section 50H does not in itself constitute a reasonable excuse。(3) 罰則：s.80B(3)：liable on conviction to a fine at level 3, and the court may order the institution… to do the act that the institution has failed to do。",
+   "quotes": [
+    {
+     "text": "(2) Before section 80B(1)(a)(ia)— Add “(i) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(2)，s.80B(1)(a) 新 (i)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(1) Section 80B(1)(a)— Renumber subparagraph (i) as subparagraph (ia).",
+     "pin": "Ord. No. 4 of 2026 s.12(1)，修訂 s.80B(1)(a)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Section 80B(2)— Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”.",
+     "pin": "Ord. No. 4 of 2026 s.12(5)，修訂 s.80B(2)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) For subsection (1)(a)(i) and (ii), engaging a service provider under section 50H does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(2)（PDF p.53）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(3) A reporting financial institution that commits an offence under subsection (1) is liable on conviction to a fine at level 3, and the court may order the institution, within the time specified in the order— (a) (for subsection (1)(a) or (b)) to do the act that the institution has failed to do;",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(3)（PDF p.53）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "pen2",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "外判咗就係合理辯解，唔構成罪行",
+    "屬 s.80B(1)(a)(i) 罪行；按經修訂 s.80B(2)，外判本身唔構成合理辯解；定罪罰 level 3，法庭可命令佢完成登記",
+    "只會按 s.80B(3A) 以帳戶數目計罰款"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80B(2)（經 s.12(5) 修訂涵蓋 (1)(a)(i)）講明外判本身唔係合理辯解。",
+    "s.12(2) 新 (i) section 50AB(1)；s.80B(2)、(3) 原文如上。",
+    "s.80B(3A) 只適用於 (1)(a)(ia)（s.50B 盡職審查），唔係登記。"
+   ],
+   "explain": "虛構例子：「海港銀行」(RFI) 冇合理辯解冇按 s.50AB(1) 登記，辯稱已委託 service provider。(1) 罪行：Ord. No. 4 s.12(1)–(2) 將舊 (i) 改為 (ia)，再加入「(i) section 50AB(1);」，所以係 s.80B(1)(a)(i)。(2) 合理辯解：s.12(5) 將 s.80B(2) 嘅「(1)(a)(i)」改為「(1)(a)(i), (ia)」；s.80B(2)：engaging a service provider under section 50H does not in itself constitute a reasonable excuse。(3) 罰則：s.80B(3)：liable on conviction to a fine at level 3, and the court may order the institution… to do the act that the institution has failed to do。\n✗ A：s.80B(2)（經 s.12(5) 修訂涵蓋 (1)(a)(i)）講明外判本身唔係合理辯解。\n✓ B：s.12(2) 新 (i) section 50AB(1)；s.80B(2)、(3) 原文如上。\n✗ C：s.80B(3A) 只適用於 (1)(a)(ia)（s.50B 盡職審查），唔係登記。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；Ord. No. 22 of 2016 制定本 s.80B 原文配合 Ord. No. 4 of 2026 s.12 修訂字眼推出修訂後版本；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_035",
+   "updated": "2026-12-16"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -77841,6 +78151,318 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_019",
    "updated": "2026-12-15"
+  },
+  {
+   "id": "QIB-077",
+   "track": "INTEG",
+   "title": "Ord. No. 4 重新編號後，CRS s.80B(1)(a)(i) 同 CARF s.80R(1)(a)(i) 各自指乜責任？",
+   "short": "兩者都係登記：s.50AB(1)／s.50O(1)",
+   "detail": "CRS：Ord. No. 4 s.12(1)–(2) 之後，s.80B(1)(a)(i) 係 section 50AB(1)（登記），舊 (i) s.50B(1)/(2) 變 (ia)。CARF：s.80R(1)(a)：fails to comply with a requirement under— (i) section 50O(1); (ii) section 50P(1) or (2); (iii) section 50Q(1); or (iv) section 50S(1), (3) or (5);。兩制嘅 (i) 都係登記責任。",
+   "quotes": [
+    {
+     "text": "(1) Section 80B(1)(a)— Renumber subparagraph (i) as subparagraph (ia).",
+     "pin": "Ord. No. 4 of 2026 s.12(1)，修訂 s.80B(1)(a)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) Before section 80B(1)(a)(ia)— Add “(i) section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(2)，s.80B(1)(a) 新 (i)（PDF p.12）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(a) fails to comply with a requirement under— (i) section 50O(1); (ii) section 50P(1) or (2); (iii) section 50Q(1); or (iv) section 50S(1), (3) or (5);",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(1)(a)（PDF p.80）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "CRS 係盡職審查 s.50B，CARF 係登記 s.50O(1)",
+    "兩者都係登記：CRS s.50AB(1)；CARF s.50O(1)",
+    "兩者都係報表：s.50C(1)／s.50Q(1)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.50B(1)/(2) 已經被 s.12(1) 改編為 (ia)。",
+    "s.12(2)：Add “(i) section 50AB(1);”；s.80R(1)(a)(i)：section 50O(1)。",
+    "報表係 CRS (ii) s.50C(1)、CARF (iii) s.50Q(1)。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.12(1)–(2) 之後，s.80B(1)(a)(i) 係 section 50AB(1)（登記），舊 (i) s.50B(1)/(2) 變 (ia)。CARF：s.80R(1)(a)：fails to comply with a requirement under— (i) section 50O(1); (ii) section 50P(1) or (2); (iii) section 50Q(1); or (iv) section 50S(1), (3) or (5);。兩制嘅 (i) 都係登記責任。\n✗ A：s.50B(1)/(2) 已經被 s.12(1) 改編為 (ia)。\n✓ B：s.12(2)：Add “(i) section 50AB(1);”；s.80R(1)(a)(i)：section 50O(1)。\n✗ C：報表係 CRS (ii) s.50C(1)、CARF (iii) s.50Q(1)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_020",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "QIB-078",
+   "track": "INTEG",
+   "title": "揾錯處：「CARF s.80R(2)『外判唔構成合理辯解』只適用於 s.50O(1) 登記；CRS s.80B(2) 就連登記都唔包。」",
+   "short": "錯：兩制都包登記、盡職審查同報表",
+   "detail": "CARF s.80R(2)：For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse，即登記 (50O(1))、盡職審查 (50P)、報表 (50Q(1))。CRS：s.80B(2) 原文「For subsection (1)(a)(i) and (ii)…under section 50H…」，經 Ord. No. 4 s.12(5) 改為「(1)(a)(i), (ia)」，即登記 (50AB(1))、盡職審查 (50B)、報表 (50C(1))。",
+   "quotes": [
+    {
+     "text": "(2) For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(2)（PDF p.80）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) For subsection (1)(a)(i) and (ii), engaging a service provider under section 50H does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(2)（PDF p.53）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Section 80B(2)— Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”.",
+     "pin": "Ord. No. 4 of 2026 s.12(5)，修訂 s.80B(2)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O8",
+    "O16",
+    "O4"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "sp",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "冇錯",
+    "錯：s.80R(2) 包 (1)(a)(i)、(ii)、(iii)；CRS s.80B(2) 經 s.12(5) 修訂後包 (1)(a)(i)、(ia)、(ii)",
+    "錯：兩條都只包報表"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "兩句都唔啱。",
+    "s.80R(2)：For subsection (1)(a)(i), (ii) and (iii)…；s.12(5)：Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”。",
+    "兩條都唔止報表。"
+   ],
+   "explain": "CARF s.80R(2)：For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse，即登記 (50O(1))、盡職審查 (50P)、報表 (50Q(1))。CRS：s.80B(2) 原文「For subsection (1)(a)(i) and (ii)…under section 50H…」，經 Ord. No. 4 s.12(5) 改為「(1)(a)(i), (ia)」，即登記 (50AB(1))、盡職審查 (50B)、報表 (50C(1))。\n✗ A：兩句都唔啱。\n✓ B：s.80R(2)：For subsection (1)(a)(i), (ii) and (iii)…；s.12(5)：Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”。\n✗ C：兩條都唔止報表。",
+   "source_id": "O8",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；Ord. No. 22 of 2016 制定本 s.80B 原文配合 Ord. No. 4 of 2026 s.12 修訂字眼推出修訂後版本；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_020",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "QIB-079",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：RFI 兼 HKRCASP 冇合理辯解冇做 CRS 同 CARF 盡職審查。按數目計嘅 $1,000 罰款，兩制各出自邊條？",
+   "short": "CRS s.80B(3A)；CARF s.80R(5)",
+   "detail": "CRS：Ord. No. 4 s.12(7) 新 s.80B(3A)：In the case of an offence under subsection (1)(a)(ia)…a fine of $1,000 multiplied by the number of the financial accounts…。CARF：s.80R(5)：In the case of an offence under subsection (1)(a)(ii)…a fine of $1,000 multiplied by the number of the crypto-asset users and the controlling persons of the users…。兩者都係盡職審查罪行，取 level 3 或按數目計（whichever is the higher）。",
+   "quotes": [
+    {
+     "text": "(3A) In the case of an offence under subsection (1)(a)(ia), despite the fine mentioned in subsection (3), a reporting financial institution is liable on conviction to— (a) a fine at level 3; or (b) a fine of $1,000 multiplied by the number of the financial accounts that are the subjects of the offence, whichever is the higher.",
+     "pin": "Ord. No. 4 of 2026 s.12(7)，新 s.80B(3A)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) In the case of an offence under subsection (1)(a)(ii), despite the fine prescribed in subsection (3), the HKRCASP is liable on conviction to— (a) a fine at level 3; or (b) a fine of $1,000 multiplied by the number of the crypto-asset users and the controlling persons of the users who are the subjects of the offence, whichever is the higher.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(5)（PDF p.81）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dual",
+    "ddshare",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS s.80B(4)；CARF s.80R(4)",
+    "CRS s.80B(3A)；CARF s.80R(5)",
+    "CRS s.80B(7)；CARF s.80R(8)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80B(4)、s.80R(4) 係定罪後每日 $500 持續罰款。",
+    "s.80B(3A)（(1)(a)(ia)）按 financial accounts 數目；s.80R(5)（(1)(a)(ii)）按 crypto-asset users 同 controlling persons 數目。",
+    "s.80B(7)、s.80R(8) 唔係盡職審查罪行嘅罰則。"
+   ],
+   "explain": "CRS：Ord. No. 4 s.12(7) 新 s.80B(3A)：In the case of an offence under subsection (1)(a)(ia)…a fine of $1,000 multiplied by the number of the financial accounts…。CARF：s.80R(5)：In the case of an offence under subsection (1)(a)(ii)…a fine of $1,000 multiplied by the number of the crypto-asset users and the controlling persons of the users…。兩者都係盡職審查罪行，取 level 3 或按數目計（whichever is the higher）。\n✗ A：s.80B(4)、s.80R(4) 係定罪後每日 $500 持續罰款。\n✓ B：s.80B(3A)（(1)(a)(ia)）按 financial accounts 數目；s.80R(5)（(1)(a)(ii)）按 crypto-asset users 同 controlling persons 數目。\n✗ C：s.80B(7)、s.80R(8) 唔係盡職審查罪行嘅罰則。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_020",
+   "updated": "2026-12-16"
+  },
+  {
+   "id": "QIB-080",
+   "track": "INTEG",
+   "title": "虛構例子：RFI 兼 HKRCASP 兩制都冇登記，定罪後繼續唔登記。持續罰款點計？",
+   "short": "兩制各自每日 $500：s.80B(4)(a)、s.80R(4)(a)",
+   "detail": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，兩制都冇登記，被定罪後仍然未登記。CRS：Ord. No. 4 s.12(9) 喺 s.80B(4) 加入「(a) subsection (1)(a)(i) for failing to comply with section 50AB(1);」，配合 s.80B(4) 尾句 further fine of $500 for every day…。CARF：s.80R(4)(a) subsection (1)(a)(i) for failing to comply with section 50O(1)…the HKRCASP is liable to a further fine of $500 for every day or part of a day during which the offence continues after conviction。",
+   "quotes": [
+    {
+     "text": "(9) Before section 80B(4)(ab)— Add “(a) subsection (1)(a)(i) for failing to comply with section 50AB(1);”.",
+     "pin": "Ord. No. 4 of 2026 s.12(9)，s.80B(4) 新 (a)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) In the case of an offence under— (a) subsection (1)(a)(ii) for contravening section 50C(1); or (b) subsection (1)(b) for contravening section 51B(1AAAD) or 51BA(6), the reporting financial institution is liable to a further fine of $500 for every day or part of a day during which the offence continues after conviction.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(4)（PDF p.53）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(4) In the case of an offence under— (a) subsection (1)(a)(i) for failing to comply with section 50O(1); (b) subsection (1)(a)(iii) for contravening section 50Q(1); or (c) subsection (1)(c) for failing to comply with a notice given under section 51B(1AAAD) or 51BB(6), the HKRCASP is liable to a further fine of $500 for every day or part of a day during which the offence continues after conviction.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(4)（PDF pp.80–81）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-16",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O4",
+    "O16",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "reg",
+    "reg2",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "冇持續罰款，只有一次過 level 3 罰款",
+    "CRS s.80B(4)(a) 同 CARF s.80R(4)(a) 各自有定罪後每日（或不足一日）$500 嘅 further fine",
+    "只有 CARF 有持續罰款，CRS 冇"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "兩制都有定罪後持續罰款。",
+    "s.12(9) 新 s.80B(4)(a)；s.80R(4)(a)：…further fine of $500 for every day or part of a day…。",
+    "Ord. No. 4 s.12(9) 已將 s.50AB(1) 登記納入 CRS s.80B(4)。"
+   ],
+   "explain": "虛構例子：「海港數碼」同時係 RFI 同 HKRCASP，兩制都冇登記，被定罪後仍然未登記。CRS：Ord. No. 4 s.12(9) 喺 s.80B(4) 加入「(a) subsection (1)(a)(i) for failing to comply with section 50AB(1);」，配合 s.80B(4) 尾句 further fine of $500 for every day…。CARF：s.80R(4)(a) subsection (1)(a)(i) for failing to comply with section 50O(1)…the HKRCASP is liable to a further fine of $500 for every day or part of a day during which the offence continues after conviction。\n✗ A：兩制都有定罪後持續罰款。\n✓ B：s.12(9) 新 s.80B(4)(a)；s.80R(4)(a)：…further fine of $500 for every day or part of a day…。\n✗ C：Ord. No. 4 s.12(9) 已將 s.50AB(1) 登記納入 CRS s.80B(4)。",
+   "source_id": "O4",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；Ord. No. 22 of 2016 制定本 s.80B 原文配合 Ord. No. 4 of 2026 s.12 修訂字眼推出修訂後版本；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_020",
+   "updated": "2026-12-16"
   }
  ]
 }
