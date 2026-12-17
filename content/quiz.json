@@ -156,7 +156,8 @@
     "Q2B-1319",
     "Q2B-1324",
     "Q2B-1494",
-    "Q2B-1524"
+    "Q2B-1524",
+    "Q2B-1561"
    ]
   },
   {
@@ -49962,6 +49963,242 @@
    "updated": "2026-12-16"
   },
   {
+   "id": "Q2B-1561",
+   "track": "CRS2",
+   "title": "虛構例子：RFI 對 pre-existing 帳戶改用 new account 程序並攞咗 self-cert，但 RM 知道客戶其實長住 A 國，同 self-cert 唔符。點處理？",
+   "short": "唔使 RM inquiry，但 RM 知情就唔可以依賴",
+   "detail": "OECD CRS FAQ Section II–VII Q24：如果司法管轄區按 Section II(E) 容許 RFI 對 pre-existing account 都用 new account 程序，就唔使做 Section III 嘅 relationship manager inquiry；但如果帳戶有 RM，RM（即 RFI）可能有 reason to know self-certification 唔可靠或唔正確。按 Section VII(A)，有 reason to know 就唔可以依賴該 self-certification。（香港有冇採用 Section II(E) 選項，本題冇核對，只講 OECD FAQ。）",
+   "quotes": [
+    {
+     "text": "A relationship manager inquiry as provided in Section III is not applicable, since New Account due diligence procedures are applied, but if a relationship manager is assigned to the account, the relationship manager and thus the Reporting Financial Institution may have reason to know that a self-certification is unreliable or incorrect.",
+     "pin": "OECD CRS FAQ，Section II–VII Q24",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In accordance with Section VII(A), a Reporting Financial Institution may not rely on a self-certification if the Reporting Financial Institution has reason to know that the self-certification is incorrect or unreliable.",
+     "pin": "OECD CRS FAQ，Section II–VII Q24",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "用咗 new account 程序就唔使理 RM 知道乜，照信 self-cert",
+    "唔使做 Section III RM inquiry，但 RM 嘅知識令 RFI 有 reason to know，按 Section VII(A) 唔可以依賴",
+    "一定要先補做 Section III RM inquiry，做完就可以照信"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ 講明 RM（同 RFI）可能因此有 reason to know self-cert 唔可靠。",
+    "FAQ Q24：RM inquiry is not applicable…but…may have reason to know；Section VII(A) 有 reason to know 就 may not rely。",
+    "FAQ 講明用 new account 程序時 RM inquiry 唔適用；問題唔係補做 inquiry，而係 RM 已經知情。"
+   ],
+   "explain": "OECD CRS FAQ Section II–VII Q24：如果司法管轄區按 Section II(E) 容許 RFI 對 pre-existing account 都用 new account 程序，就唔使做 Section III 嘅 relationship manager inquiry；但如果帳戶有 RM，RM（即 RFI）可能有 reason to know self-certification 唔可靠或唔正確。按 Section VII(A)，有 reason to know 就唔可以依賴該 self-certification。（香港有冇採用 Section II(E) 選項，本題冇核對，只講 OECD FAQ。）\n✗ A：FAQ 講明 RM（同 RFI）可能因此有 reason to know self-cert 唔可靠。\n✓ B：FAQ Q24：RM inquiry is not applicable…but…may have reason to know；Section VII(A) 有 reason to know 就 may not rely。\n✗ C：FAQ 講明用 new account 程序時 RM inquiry 唔適用；問題唔係補做 inquiry，而係 RM 已經知情。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_036",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "Q2B-1562",
+   "track": "CRS2",
+   "title": "揾錯處：「實體帳戶持有人喺 FATCA FFI list 上，單憑呢點已經可以按 Section V(D)(1)(b) 判斷佢係 CRS FI。」",
+   "short": "錯：FAQ 話單憑 FFI list 唔足夠合理判斷",
+   "detail": "OECD CRS FAQ Section II–VII Q27：Section V(D)(1)(b) 同 Section VI(A)(1)(b) 用公開資料嘅前提係資料可以用嚟「reasonably determine」實體身份。FATCA FFI list 雖然係 Commentary on Section V 第 12 段嘅例子，但單係喺 FFI list 上「is not sufficient on its own」去合理判斷佢係 CRS 嘅 Financial Institution。",
+   "quotes": [
+    {
+     "text": "No. Section V(D)(1)(b) and Section VI(A)(1)(b) specify that the use of publicly available information is subject to the condition that such information can be relied upon to “reasonably determine” the status of the Entity. While the FATCA FFI list is included as an example in paragraph 12 of Section V of the Commentary, the mere inclusion of an Account Holder on the FATCA FFI list is not sufficient on its own to reasonably determine that such Account Holder is a Financial Institution for CRS purposes.",
+     "pin": "OECD CRS FAQ，Section II–VII Q27",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯，FFI list 係 Commentary 列明嘅例子",
+    "錯：FAQ Q27 話單係喺 FFI list 上唔足夠 reasonably determine 佢係 CRS FI",
+    "錯：CRS 完全唔可以參考 FFI list"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FFI list 只係例子；FAQ 答案係「No」。",
+    "the mere inclusion…on the FATCA FFI list is not sufficient on its own to reasonably determine…。",
+    "FAQ 冇話唔可以參考，Commentary 第 12 段仲列佢做例子，只係單靠佢唔夠。"
+   ],
+   "explain": "OECD CRS FAQ Section II–VII Q27：Section V(D)(1)(b) 同 Section VI(A)(1)(b) 用公開資料嘅前提係資料可以用嚟「reasonably determine」實體身份。FATCA FFI list 雖然係 Commentary on Section V 第 12 段嘅例子，但單係喺 FFI list 上「is not sufficient on its own」去合理判斷佢係 CRS 嘅 Financial Institution。\n✗ A：FFI list 只係例子；FAQ 答案係「No」。\n✓ B：the mere inclusion…on the FATCA FFI list is not sufficient on its own to reasonably determine…。\n✗ C：FAQ 冇話唔可以參考，Commentary 第 12 段仲列佢做例子，只係單靠佢唔夠。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_036",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "Q2B-1563",
+   "track": "CRS2",
+   "title": "純粹因提供投資意見／管理投資組合而成為 Investment Entity 嘅實體，佢嘅 Equity／Debt Interest 幾時先屬 Financial Account？",
+   "short": "只有該類權益係為避開 CRS 申報而設",
+   "detail": "OECD CRS FAQ Section VIII-C Q9：Section VIII(C)(1)(b) 適用於「solely because」提供投資意見或管理投資組合（而客戶資產存放喺其他 FI）而成為 Investment Entity 嘅實體；呢類實體嘅 Debt／Equity Interest 只有喺「the class of such interests was established with a purpose of avoiding reporting under the CRS」先屬 Financial Account。",
+   "quotes": [
+    {
+     "text": "Section VIII(C)(1)(b) applies to Debt and Equity Interests held in an Entity that is an Investment Entity solely because it (i) renders investment advice to, and acts on behalf of, or (ii) manages portfolios for, and acts on behalf of, a customer for the purpose of investing, managing, or administering Financial Assets deposited in the name of the customer with a Financial Institution other than such Investment Entity, if the class of such interests was established with a purpose of avoiding reporting under the CRS.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q9",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "概念題",
+   "options": [
+    "任何時候都係，因為佢係 Investment Entity",
+    "只有喺該類權益（class of interests）係為咗避開 CRS 申報而設立先係",
+    "任何時候都唔係，Section VIII(C)(1)(b) 唔適用"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ 指出呢類實體適用 Section VIII(C)(1)(b)，唔係自動屬 Financial Account。",
+    "…if the class of such interests was established with a purpose of avoiding reporting under the CRS。",
+    "FAQ 講明 Section VIII(C)(1)(b) applies to 呢類權益。"
+   ],
+   "explain": "OECD CRS FAQ Section VIII-C Q9：Section VIII(C)(1)(b) 適用於「solely because」提供投資意見或管理投資組合（而客戶資產存放喺其他 FI）而成為 Investment Entity 嘅實體；呢類實體嘅 Debt／Equity Interest 只有喺「the class of such interests was established with a purpose of avoiding reporting under the CRS」先屬 Financial Account。\n✗ A：FAQ 指出呢類實體適用 Section VIII(C)(1)(b)，唔係自動屬 Financial Account。\n✓ B：…if the class of such interests was established with a purpose of avoiding reporting under the CRS。\n✗ C：FAQ 講明 Section VIII(C)(1)(b) applies to 呢類權益。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_036",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "Q2B-1564",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：CFD 交易商（FI）為 CFD 交易持有客戶資金。呢啲帳戶可以屬邊類 Financial Account？",
+   "short": "唔係 Custodial；符合條件可屬 Depository",
+   "detail": "OECD CRS FAQ Section VIII-C Q13：Custodial Account 係為他人持有 Financial Assets 嘅帳戶，而「the term Financial Assets does not include money」，所以 FI 為 CFD 交易持有客戶資金嘅帳戶唔係 Custodial Account；如果 FI 係喺 ordinary course of a banking or similar business 維持呢啲帳戶，就可以屬 Depository Account。",
+   "quotes": [
+    {
+     "text": "As a Custodial Account is an account that holds one or more Financial Assets for the benefit of another person and the term Financial Assets does not include money, the accounts in which the Financial Institution holds the client funds do not constitute Custodial Accounts. Such accounts can constitute Depository Accounts to the extent the Financial Institution maintains the accounts in the ordinary course of a banking or similar business.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q13",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "Custodial Account，因為係代客戶持有資產",
+    "唔係 Custodial Account（money 唔屬 Financial Assets）；如喺 ordinary course of a banking or similar business 維持，可屬 Depository Account",
+    "一定唔係 Financial Account"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ：Financial Assets does not include money，所以唔係 Custodial Account。",
+    "FAQ Q13 原文如上。",
+    "FAQ 話可以構成 Depository Account。"
+   ],
+   "explain": "OECD CRS FAQ Section VIII-C Q13：Custodial Account 係為他人持有 Financial Assets 嘅帳戶，而「the term Financial Assets does not include money」，所以 FI 為 CFD 交易持有客戶資金嘅帳戶唔係 Custodial Account；如果 FI 係喺 ordinary course of a banking or similar business 維持呢啲帳戶，就可以屬 Depository Account。\n✗ A：FAQ：Financial Assets does not include money，所以唔係 Custodial Account。\n✓ B：FAQ Q13 原文如上。\n✗ C：FAQ 話可以構成 Depository Account。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_036",
+   "updated": "2026-12-17"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -78463,6 +78700,294 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；虛構例子只作教學；Ord. No. 22 of 2016 制定本 s.80B 原文配合 Ord. No. 4 of 2026 s.12 修訂字眼推出修訂後版本；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_020",
    "updated": "2026-12-16"
+  },
+  {
+   "id": "QIB-081",
+   "track": "INTEG",
+   "title": "RFI 兼 RCASP 已按公開資料判斷某實體係 CRS FI。可唔可以靠同一資料判斷佢係 CARF Excluded Person？",
+   "short": "可以，但要 conclusively 判斷唔係 IV(E)(5)(b) IE",
+   "detail": "OECD CARF FAQ（2026 年 12 月版）Section IV Q4：同時係 RFI 嘅 RCASP，如果已經用公開資料或自己持有嘅資料判斷某實體係 CRS FI，可以靠同一資料判斷佢係 CARF 嘅 Excluded Person——「provided that such information allows…to conclusively determine that the Entity is a Financial Institution other than an Investment Entity described in Section IV(E)(5)(b) of the CARF」。",
+   "quotes": [
+    {
+     "text": "If a Reporting Crypto-Asset Service Provider that is also a Reporting Financial Institution has determined that an Entity is a Financial Institution for CRS purposes based on publicly available information or information in its possession, can it rely on such information to determine that the same Entity is an Excluded Person for CARF purposes?",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q4，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes, provided that such information allows the Reporting Crypto-Asset Service Provider to conclusively determine that the Entity is a Financial Institution other than an Investment Entity described in Section IV(E)(5)(b) of the CARF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q4，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "dual",
+    "dd"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "概念題",
+   "options": [
+    "唔可以，CARF 一定要另外重新收集資料",
+    "可以，前提係資料足以 conclusively 判斷佢係 FI，而唔係 CARF Section IV(E)(5)(b) 嘅 Investment Entity",
+    "可以，任何 CRS FI（包括所有 Investment Entity）都自動係 Excluded Person"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ 答案係「Yes」，有條件可以沿用。",
+    "FAQ Q4：Yes, provided that…conclusively determine…other than an Investment Entity described in Section IV(E)(5)(b)。",
+    "FAQ 明文排除 Section IV(E)(5)(b) 嘅 Investment Entity，而且要 conclusively 判斷。"
+   ],
+   "explain": "OECD CARF FAQ（2026 年 12 月版）Section IV Q4：同時係 RFI 嘅 RCASP，如果已經用公開資料或自己持有嘅資料判斷某實體係 CRS FI，可以靠同一資料判斷佢係 CARF 嘅 Excluded Person——「provided that such information allows…to conclusively determine that the Entity is a Financial Institution other than an Investment Entity described in Section IV(E)(5)(b) of the CARF」。\n✗ A：FAQ 答案係「Yes」，有條件可以沿用。\n✓ B：FAQ Q4：Yes, provided that…conclusively determine…other than an Investment Entity described in Section IV(E)(5)(b)。\n✗ C：FAQ 明文排除 Section IV(E)(5)(b) 嘅 Investment Entity，而且要 conclusively 判斷。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "QIB-082",
+   "track": "INTEG",
+   "title": "虛構例子：RFI 兼 RCASP 嘅實體客戶，唯一資料係佢喺 FATCA FFI list 上。CRS 同 CARF 可唔可以據此當佢係 FI／Excluded Person？",
+   "short": "兩制都唔夠：要其他資料",
+   "detail": "虛構例子：「海港數碼」（RFI 兼 RCASP）有一個實體客戶，唯一資料係佢喺 FATCA FFI list 上。(1) CRS：OECD CRS FAQ Section II–VII Q27 講明單係喺 FFI list 上「is not sufficient on its own to reasonably determine」佢係 CRS FI。(2) CARF：OECD CARF FAQ Section IV Q4 只容許沿用 CRS 資料，條件係資料「allows…to conclusively determine」佢係 FI（而唔係 IV(E)(5)(b) Investment Entity）。由兩條 FAQ 字眼推論：連 CRS 嘅 reasonably determine 都達唔到，就更加唔可以 conclusively 判斷佢係 CARF Excluded Person，要攞其他資料。",
+   "quotes": [
+    {
+     "text": "No. Section V(D)(1)(b) and Section VI(A)(1)(b) specify that the use of publicly available information is subject to the condition that such information can be relied upon to “reasonably determine” the status of the Entity. While the FATCA FFI list is included as an example in paragraph 12 of Section V of the Commentary, the mere inclusion of an Account Holder on the FATCA FFI list is not sufficient on its own to reasonably determine that such Account Holder is a Financial Institution for CRS purposes.",
+     "pin": "OECD CRS FAQ，Section II–VII Q27",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes, provided that such information allows the Reporting Crypto-Asset Service Provider to conclusively determine that the Entity is a Financial Institution other than an Investment Entity described in Section IV(E)(5)(b) of the CARF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q4，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "dual",
+    "fi",
+    "dd"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "兩制都可以，FFI list 係公開資料",
+    "兩制都唔夠：CRS FAQ 話單憑 FFI list 唔足夠 reasonably determine；CARF FAQ 要 conclusively determine，所以要攞其他資料",
+    "CRS 唔夠，但 CARF 可以直接當 Excluded Person"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "CRS FAQ Q27 已經話單憑 FFI list 唔夠。",
+    "CRS FAQ Q27 + CARF FAQ Q4 字眼（第二步係按兩條 FAQ 推論）。",
+    "CARF 標準（conclusively）只會更嚴，唔會更鬆。"
+   ],
+   "explain": "虛構例子：「海港數碼」（RFI 兼 RCASP）有一個實體客戶，唯一資料係佢喺 FATCA FFI list 上。(1) CRS：OECD CRS FAQ Section II–VII Q27 講明單係喺 FFI list 上「is not sufficient on its own to reasonably determine」佢係 CRS FI。(2) CARF：OECD CARF FAQ Section IV Q4 只容許沿用 CRS 資料，條件係資料「allows…to conclusively determine」佢係 FI（而唔係 IV(E)(5)(b) Investment Entity）。由兩條 FAQ 字眼推論：連 CRS 嘅 reasonably determine 都達唔到，就更加唔可以 conclusively 判斷佢係 CARF Excluded Person，要攞其他資料。\n✗ A：CRS FAQ Q27 已經話單憑 FFI list 唔夠。\n✓ B：CRS FAQ Q27 + CARF FAQ Q4 字眼（第二步係按兩條 FAQ 推論）。\n✗ C：CARF 標準（conclusively）只會更嚴，唔會更鬆。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。第二步 CARF 結論係按兩條 FAQ 字眼推論，FAQ 冇直接講 FFI list。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "QIB-083",
+   "track": "INTEG",
+   "title": "OECD CARF FAQ：RCASP 依賴第三方做 CARF 申報，應該用邊個名義申報？責任喺邊？",
+   "short": "用 RCASP 名義；責任仍然係 RCASP",
+   "detail": "OECD CARF FAQ（2026 年 12 月版）Section II Q3：司法管轄區「may consider」喺本地法例容許 RCASP 依賴第三方履行 Section II 申報責任；如果咁做，「the reporting should be done in the name of the Reporting Crypto-Asset Service Provider and the reporting obligations remain the responsibility of the Reporting Crypto-Asset Service Provider」。香港 CARF s.80R(2) 亦講明：engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse。",
+   "quotes": [
+    {
+     "text": "A jurisdiction may consider including a rule in its domestic implementing legislation for the CARF that allows a Reporting Crypto-Asset Service Provider to rely on a third party to fulfil its reporting obligations pursuant to Section II. Where a Reporting Crypto-Asset Service Provider relies on a third party to fulfil the reporting obligations pursuant to Section II, the reporting should be done in the name of the Reporting Crypto-Asset Service Provider and the reporting obligations remain the responsibility of the Reporting Crypto-Asset Service Provider.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q3，p.2",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(2)（PDF p.80）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "O8"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sp",
+    "dual",
+    "ret"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "用第三方名義申報，責任轉移俾第三方",
+    "用 RCASP 名義申報，申報責任仍然係 RCASP 嘅",
+    "CARF 禁止任何第三方代為申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ：in the name of the RCASP，責任 remain the responsibility of the RCASP。",
+    "FAQ Q3 原文如上；香港 s.80R(2) 亦講明外判本身唔係合理辯解。",
+    "FAQ 話司法管轄區 may consider 容許依賴第三方，唔係禁止。"
+   ],
+   "explain": "OECD CARF FAQ（2026 年 12 月版）Section II Q3：司法管轄區「may consider」喺本地法例容許 RCASP 依賴第三方履行 Section II 申報責任；如果咁做，「the reporting should be done in the name of the Reporting Crypto-Asset Service Provider and the reporting obligations remain the responsibility of the Reporting Crypto-Asset Service Provider」。香港 CARF s.80R(2) 亦講明：engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse。\n✗ A：FAQ：in the name of the RCASP，責任 remain the responsibility of the RCASP。\n✓ B：FAQ Q3 原文如上；香港 s.80R(2) 亦講明外判本身唔係合理辯解。\n✗ C：FAQ 話司法管轄區 may consider 容許依賴第三方，唔係禁止。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "QIB-084",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：RFI 兼 HKRCASP 將 CRS 同 CARF 申報都外判，兩份都遲交，想以「已外判」做合理辯解。兩制各自邊條話唔得？",
+   "short": "CRS s.80B(2)；CARF s.80R(2)",
+   "detail": "虛構例子：「海港數碼」（RFI 兼 HKRCASP）將 CRS 同 CARF 申報表都外判俾同一服務商，兩份都冇按時交，公司想以「已外判」做合理辯解。CRS：s.80B(2)（Ord. No. 22 of 2016）For subsection (1)(a)(i) and (ii), engaging a service provider under section 50H does not in itself constitute a reasonable excuse；Ord. No. 4 of 2026 s.12(5) 將「(1)(a)(i)」改為「(1)(a)(i), (ia)」，報表 s.50C(1) 屬 (1)(a)(ii)。CARF：s.80R(2) For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse，報表 s.50Q(1) 屬 (1)(a)(iii)。",
+   "quotes": [
+    {
+     "text": "(2) For subsection (1)(a)(i) and (ii), engaging a service provider under section 50H does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 22 of 2016（制定本） s.80B(2)（PDF p.53）",
+     "source_id": "O16",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(5) Section 80B(2)— Repeal “(1)(a)(i)” Substitute “(1)(a)(i), (ia)”.",
+     "pin": "Ord. No. 4 of 2026 s.12(5)，修訂 s.80B(2)（PDF p.13）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(2) For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse.",
+     "pin": "Ord. No. 8 of 2026，s.11，新 s.80R(2)（PDF p.80）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "O16",
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(No.%203)%20Ordinance%202016_Eng.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sp",
+    "dual",
+    "pen2",
+    "pen"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS s.80D(4)；CARF s.80V(5)",
+    "CRS s.80B(2)；CARF s.80R(2)",
+    "CRS s.80B(3A)；CARF s.80R(5)"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "s.80D、s.80V 係服務商本身嘅罪行，唔係 RFI／HKRCASP 嘅合理辯解規定。",
+    "s.80B(2)（經 s.12(5) 修訂）同 s.80R(2)：engaging a service provider…does not in itself constitute a reasonable excuse。",
+    "s.80B(3A)、s.80R(5) 係盡職審查罪行按數目計嘅罰款。"
+   ],
+   "explain": "虛構例子：「海港數碼」（RFI 兼 HKRCASP）將 CRS 同 CARF 申報表都外判俾同一服務商，兩份都冇按時交，公司想以「已外判」做合理辯解。CRS：s.80B(2)（Ord. No. 22 of 2016）For subsection (1)(a)(i) and (ii), engaging a service provider under section 50H does not in itself constitute a reasonable excuse；Ord. No. 4 of 2026 s.12(5) 將「(1)(a)(i)」改為「(1)(a)(i), (ia)」，報表 s.50C(1) 屬 (1)(a)(ii)。CARF：s.80R(2) For subsection (1)(a)(i), (ii) and (iii), engaging a service provider under section 50U(1) does not in itself constitute a reasonable excuse，報表 s.50Q(1) 屬 (1)(a)(iii)。\n✗ A：s.80D、s.80V 係服務商本身嘅罪行，唔係 RFI／HKRCASP 嘅合理辯解規定。\n✓ B：s.80B(2)（經 s.12(5) 修訂）同 s.80R(2)：engaging a service provider…does not in itself constitute a reasonable excuse。\n✗ C：s.80B(3A)、s.80R(5) 係盡職審查罪行按數目計嘅罰款。",
+   "source_id": "O16",
+   "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；Ord. No. 22 of 2016 制定本 s.80B(2) 原文配合 Ord. No. 4 of 2026 s.12(5) 修訂；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
   }
  ]
 }

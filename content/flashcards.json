@@ -6558,6 +6558,125 @@
    "source_id": "O4",
    "batch": "integ/batch_020",
    "updated": "2026-12-16"
+  },
+  {
+   "id": "FIB-058",
+   "track": "INTEG",
+   "title": "RFI 兼 RCASP：CRS 判斷咗係 FI，CARF 可唔可以沿用當 Excluded Person？",
+   "short": "可以，但資料要 conclusively 判斷係 FI，而唔係 CARF IV…",
+   "detail": "可以，但資料要 conclusively 判斷係 FI，而唔係 CARF IV(E)(5)(b) Investment Entity。",
+   "quotes": [
+    {
+     "text": "Yes, provided that such information allows the Reporting Crypto-Asset Service Provider to conclusively determine that the Entity is a Financial Institution other than an Investment Entity described in Section IV(E)(5)(b) of the CARF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q4，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "RFI 兼 RCASP：CRS 判斷咗係 FI，CARF 可唔可以沿用當 Excluded Person？",
+   "back": "可以，但資料要 conclusively 判斷係 FI，而唔係 CARF IV(E)(5)(b) Investment Entity。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "FIB-059",
+   "track": "INTEG",
+   "title": "OECD CARF FAQ II Q3：RCASP 依賴第三方申報，用邊個名義？責任喺邊？",
+   "short": "用 RCASP 名義申報；申報責任仍然係 RCASP 嘅。",
+   "detail": "用 RCASP 名義申報；申報責任仍然係 RCASP 嘅。",
+   "quotes": [
+    {
+     "text": "A jurisdiction may consider including a rule in its domestic implementing legislation for the CARF that allows a Reporting Crypto-Asset Service Provider to rely on a third party to fulfil its reporting obligations pursuant to Section II. Where a Reporting Crypto-Asset Service Provider relies on a third party to fulfil the reporting obligations pursuant to Section II, the reporting should be done in the name of the Reporting Crypto-Asset Service Provider and the reporting obligations remain the responsibility of the Reporting Crypto-Asset Service Provider.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q3，p.2",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sp",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "OECD CARF FAQ II Q3：RCASP 依賴第三方申報，用邊個名義？責任喺邊？",
+   "back": "用 RCASP 名義申報；申報責任仍然係 RCASP 嘅。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "FIB-060",
+   "track": "INTEG",
+   "title": "單憑 FATCA FFI list，CRS 同 CARF 可唔可以當對方係 FI／Excluded Person？",
+   "short": "唔夠：CRS FAQ II–VII Q27 話單憑 FFI list 唔足夠；…",
+   "detail": "唔夠：CRS FAQ II–VII Q27 話單憑 FFI list 唔足夠；CARF 要 conclusively 判斷（按兩條 FAQ 推論）。",
+   "quotes": [
+    {
+     "text": "No. Section V(D)(1)(b) and Section VI(A)(1)(b) specify that the use of publicly available information is subject to the condition that such information can be relied upon to “reasonably determine” the status of the Entity. While the FATCA FFI list is included as an example in paragraph 12 of Section V of the Commentary, the mere inclusion of an Account Holder on the FATCA FFI list is not sufficient on its own to reasonably determine that such Account Holder is a Financial Institution for CRS purposes.",
+     "pin": "OECD CRS FAQ，Section II–VII Q27",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes, provided that such information allows the Reporting Crypto-Asset Service Provider to conclusively determine that the Entity is a Financial Institution other than an Investment Entity described in Section IV(E)(5)(b) of the CARF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q4，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-17",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "單憑 FATCA FFI list，CRS 同 CARF 可唔可以當對方係 FI／Excluded Person？",
+   "back": "唔夠：CRS FAQ II–VII Q27 話單憑 FFI list 唔足夠；CARF 要 conclusively 判斷（按兩條 FAQ 推論）。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_021",
+   "updated": "2026-12-17"
   }
  ]
 }
