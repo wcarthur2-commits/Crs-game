@@ -6677,6 +6677,137 @@
    "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_021",
    "updated": "2026-12-17"
+  },
+  {
+   "id": "FIB-061",
+   "track": "INTEG",
+   "title": "MCAA 數據保障：司法管轄區係咪必須取得 ISO-27000 認證？",
+   "short": "唔係硬性認證；可用 ISO-27000、同等標準或合理理據",
+   "detail": "唔係硬性認證。OECD CRS FAQ Data Safeguards Q1：ISO-27000 屬最佳實務風險管理建議而非硬性規定，期望司法管轄區採用 ISO-27000 系列、同等保護標準（equivalent standard），或就特定稅務機關情況提供合理偏離理據。",
+   "quotes": [
+    {
+     "text": "Rather than being prescriptive, the ISO-27000 series provide an approach to managing risk through best practice recommendations on information security management, risks and controls.",
+     "pin": "OECD CRS FAQ，Data Safeguards Q1，p.20",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "There is therefore an expectation that jurisdictions either apply the ISO 27000-series, an equivalent standard or have a reasonable justification of why it is reasonable to depart from it in the context of a particular tax administration.",
+     "pin": "OECD CRS FAQ，Data Safeguards Q1，p.20",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "mcaa",
+    "sys",
+    "prog"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "MCAA 數據保障：司法管轄區係咪必須取得 ISO-27000 認證？",
+   "back": "唔係硬性認證。OECD 期望採用 ISO-27000 系列、同等標準，或就稅務機關情況提出合理偏離理據（CRS FAQ Data Safeguards Q1）。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "FIB-062",
+   "track": "INTEG",
+   "title": "Relevant Crypto-Asset 年中變成 SEMP，CARF 同 amended CRS 點交接？",
+   "short": "生效前照報 CARF 唔追溯重分；生效日起歸 CRS 報結餘",
+   "detail": "符合 SEMP 定義當日之前（唔包當日）繼續按 CARF 申報交易，唔追溯重分類；該日起排除出 CARF（兌換當法幣兌換），由持有實體按 CRS Depository Institution 申報年底結餘及利息（CARF FAQ IV Q8／CRS FAQ VIII-A Q13）。",
+   "quotes": [
+    {
+     "text": "Until the date on which the definitional requirements for a Specified Electronic Money Product pursuant to Section IV(A)(4) of the CARF and Section VIII(A)(9) of the amended CRS are met, the product remains a Relevant Crypto-Asset. Accordingly, Reporting Crypto-Asset Service Providers should continue to apply the CARF and include transactional reporting for all Relevant Transactions involving the product up to (but not including) such date. No retroactive reclassification should be undertaken for Relevant Transactions executed prior to that date.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q8，p.8",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "From the date on which the definitional requirements for a Specified Electronic Money Product pursuant to Section IV(A)(4) of the CARF and Section VIII(A)(9) of the amended CRS are met, the product is excluded from the CARF. As a result, Exchange Transactions involving the product are to be treated as Exchanges with Fiat Currency for CARF purposes. Any Entity that holds the product for the benefit of customers, is a Depository Institution for CRS purposes and must comply with year-end account balance reporting (and, if any, gross interest payments).",
+     "pin": "OECD CRS FAQ，Section VIII-A Q13（amended CRS），p.12",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "sys",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Relevant Crypto-Asset 年中變成 SEMP，CARF 同 amended CRS 點交接？",
+   "back": "生效前照報 CARF、唔追溯重分類；生效當日起排除出 CARF（兌換當法幣兌換），改由持有實體按 CRS 報年底結餘及利息。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "FIB-063",
+   "track": "INTEG",
+   "title": "多幣種電子錢包內嘅單一法幣餘額，喺 CARF 同 amended CRS 點分類同申報？",
+   "short": "各單一法幣餘額屬 SEMP；CRS 合併當單一存款帳戶申報",
+   "detail": "各單一法幣餘額均符合 CARF IV(A)(4)(a) 及 amended CRS VIII(A)(9)(a) 嘅 SEMP 定義；CRS 申報時，同一帳戶持有人所有 SEMP 視為單一（名義）Depository Account 合計申報，並適用一般合計及貨幣折算規則（CARF FAQ IV Q9）。",
+   "quotes": [
+    {
+     "text": "Yes. Each of these balances represent e-money products denominated in a single Fiat Currency that meet the definition of Section IV(A)(4)(a) of the CARF and Section VIII(A)(9)(a) of the amended CRS, respectively. For CRS reporting purposes, all Specified Electronic Money Products maintained for an Account Holder represent a single (notional) Depository Account. Therefore, the overall account balance and overall interest income received should be reported as a single Depository Account. The general aggregation and currency translation rules of the CRS are to be applied in these instances, including to determine whether such Depository Account is an Excluded Account.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q9，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "多幣種電子錢包內嘅單一法幣餘額，喺 CARF 同 amended CRS 點分類同申報？",
+   "back": "各單一法幣餘額都屬 SEMP；CRS 申報時，為同一帳戶持有人維持嘅所有 SEMP 合併當單一（名義）Depository Account，並適用一般合計同折算規則（含 Excluded Account 門檻）。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
   }
  ]
 }

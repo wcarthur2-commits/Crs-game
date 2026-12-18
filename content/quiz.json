@@ -299,7 +299,8 @@
     "Q2B-1476",
     "Q2B-1478",
     "Q2B-1479",
-    "Q2B-1482"
+    "Q2B-1482",
+    "Q2B-1568"
    ]
   },
   {
@@ -50199,6 +50200,270 @@
    "updated": "2026-12-17"
   },
   {
+   "id": "Q2B-1565",
+   "track": "CRS2",
+   "title": "按 OECD CRS FAQ（Section II–VII Q7），開立新帳戶時，RFI 有冇義務向客戶提供稅務意見或做法律分析，以確立客戶嘅稅務居民地？",
+   "short": "冇需要；按開戶及 AML/KYC 資料做合理性測試",
+   "detail": "OECD CRS FAQ Section II–VII Q7 明確講：FI 唔需要向客戶提供稅務意見，亦唔需要做法律分析去判斷 self-certification 係咪合理。對新帳戶而言，FI 可以依賴客戶嘅 self-certification，除非知情或有理由知道佢唔正確或唔可靠（reasonableness test，以開戶收集嘅資料包括 AML/KYC 文件為基礎）。FI 亦可引導客戶查閱 OECD Automatic Exchange Portal 嘅稅務居民規則資料。",
+   "quotes": [
+    {
+     "text": "A Financial Institution is not required to provide customers with tax advice or to perform a legal analysis to determine the reasonableness of self-certification. Instead, as provided in the Standard, for New Accounts the Financial Institution may rely on a self-certification made by the customer unless it knows or has reason to know that the self-certification is incorrect or unreliable, (the “reasonableness” test), which will be based on the information obtained in connection with the opening of the account, including any documentation obtained pursuant to AML/KYC procedures.",
+     "pin": "OECD CRS FAQ，Section II–VII Q7，p.4",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The OECD is facilitating this process through a centralised dissemination of the information (on the Automatic Exchange Portal). Financial Institutions could also direct customers towards this information.",
+     "pin": "OECD CRS FAQ，Section II–VII Q7，p.4",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "tb",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "要，RFI 必須先做獨立法律分析，再向客戶發出書面稅務居民意見",
+    "唔需要提供稅務意見或做法律分析；按開戶及 AML/KYC 資料做 reasonableness test，冇 reason to know 即可依賴 self-cert",
+    "只要客戶簽咗 self-cert，即使同 AML/KYC 文件明顯矛盾都唔使理，因為 FI 唔使做任何合理性檢查"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ 講明 FI「is not required to provide customers with tax advice or to perform a legal analysis」。",
+    "FAQ Q7：按開戶收集資料（包括 AML/KYC 文件）做 reasonableness test，除非知情或有理由知道唔正確／唔可靠，否則可依賴 self-cert；亦可引導客戶睇 OECD Automatic Exchange Portal。",
+    "錯在「唔使做任何合理性檢查」：如果開戶或 AML/KYC 資料令 FI 知情或有理由知道 self-cert 唔正確或唔可靠，就唔可以依賴。"
+   ],
+   "explain": "OECD CRS FAQ Section II–VII Q7 明確講：FI 唔需要向客戶提供稅務意見，亦唔需要做法律分析去判斷 self-certification 係咪合理。對新帳戶而言，FI 可以依賴客戶嘅 self-certification，除非知情或有理由知道佢唔正確或唔可靠（reasonableness test，以開戶收集嘅資料包括 AML/KYC 文件為基礎）。FI 亦可引導客戶查閱 OECD Automatic Exchange Portal 嘅稅務居民規則資料。\n✗ A：FAQ 講明 FI「is not required to provide customers with tax advice or to perform a legal analysis」。\n✓ B：FAQ Q7：按開戶收集資料（包括 AML/KYC 文件）做 reasonableness test，除非知情或有理由知道唔正確／唔可靠，否則可依賴 self-cert；亦可引導客戶睇 OECD Automatic Exchange Portal。\n✗ C：錯在「唔使做任何合理性檢查」：如果開戶或 AML/KYC 資料令 FI 知情或有理由知道 self-cert 唔正確或唔可靠，就唔可以依賴。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_037",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "Q2B-1566",
+   "track": "CRS2",
+   "title": "邊條適用？某司法管轄區想將「提早提取要交高稅率罰款」嘅年金合約列入本地低風險 Excluded Account 清單，作為唔設供款上限嘅替代要求。按 OECD CRS FAQ（Section VIII-C Q5），對非居民帳戶持有人最關鍵嘅要求係咩？",
+   "short": "發單地必須確保罰則可有效徵收，唔受 DTC 阻礙",
+   "detail": "OECD CRS FAQ Section VIII-C Q5 講解 Section VIII(C)(17)(g) 同 Commentary para 103：如果以提早提取罰則作為年金合約列入低風險 Excluded Account 嘅替代要求，發單金融機構所在司法管轄區必須確保該罰則對非居民帳戶持有人都可以有效徵收（effectively levied），尤其要確保適用嘅國際稅法（包括雙重徵稅協定 Double Tax Conventions）唔會阻礙有效徵收該等罰款。",
+   "quotes": [
+    {
+     "text": "The penalty regime on early withdrawals of the jurisdiction of the Financial Institution that has issued the Annuity Contract to a non-resident must ensure that such penalties can be effectively levied by the jurisdiction of the Financial Institution.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q5，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In particular, the jurisdiction of the Financial Institution should ensure that applicable international tax law, including its Double Tax Conventions, do not prevent the effective levying of such penalties.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q5，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "ins",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "只要本地稅法字面上寫咗提早提取罰則就夠，唔使理雙重徵稅協定（DTC）有冇限制徵收",
+    "發單金融機構所在司法管轄區必須確保對非居民可有效徵收罰款，尤其係適用國際稅法（包括 DTC）唔會阻礙徵收",
+    "只限向本地稅務居民發出嘅年金合約先可以列入低風險 Excluded Account，非居民一律唔得"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ Q5 講明唔可以只看本地法例字面，必須確保罰則可「effectively levied」，而且國際稅法同 DTC 唔會阻礙徵收。",
+    "正確：符合 Section VIII-C Q5 對 Section VIII(C)(17)(g) 及 Commentary para 103 嘅詮釋。",
+    "FAQ 冇話非居民一律唔得，而係要求發單地確保針對非居民嘅提早提取罰則可以有效徵收。"
+   ],
+   "explain": "OECD CRS FAQ Section VIII-C Q5 講解 Section VIII(C)(17)(g) 同 Commentary para 103：如果以提早提取罰則作為年金合約列入低風險 Excluded Account 嘅替代要求，發單金融機構所在司法管轄區必須確保該罰則對非居民帳戶持有人都可以有效徵收（effectively levied），尤其要確保適用嘅國際稅法（包括雙重徵稅協定 Double Tax Conventions）唔會阻礙有效徵收該等罰款。\n✗ A：FAQ Q5 講明唔可以只看本地法例字面，必須確保罰則可「effectively levied」，而且國際稅法同 DTC 唔會阻礙徵收。\n✓ B：正確：符合 Section VIII-C Q5 對 Section VIII(C)(17)(g) 及 Commentary para 103 嘅詮釋。\n✗ C：FAQ 冇話非居民一律唔得，而係要求發單地確保針對非居民嘅提早提取罰則可以有效徵收。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_037",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "Q2B-1567",
+   "track": "CRS2",
+   "title": "揾錯處：「因修訂 CRS 擴闊範圍而新變成 Financial Account 嘅帳戶，無論幾時開立，都一律要由 2017 年原本 CRS 生效日起計，當作 New Account 做盡職審查。」",
+   "short": "截數日係擴闊範圍法例修訂生效日，非舊生效日",
+   "detail": "OECD CRS FAQ Section II–VII Q28（amended CRS）：如果某實體因為擴闊 CRS 範圍嘅法例修訂而新成為 RFI，或者某帳戶因為修訂而新成為 Financial Account，區分 Pre-existing Account 同 New Account 嘅截數日係「該擴闊範圍法例修訂嘅生效日期」（date of entry into force of the legislative changes）——修訂生效前已開立嘅按 Pre-existing Account 程序，生效當日或之後開立嘅按 New Account 程序。",
+   "quotes": [
+    {
+     "text": "In case an Entity becomes a Reporting Financial Institution, or an account becomes a Financial Account, due to legislative changes expanding the scope of the CRS, the relevant cut-off date is the date of entry into force of the legislative changes.",
+     "pin": "OECD CRS FAQ，Section II–VII Q28（amended CRS），p.9",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dfp",
+    "coc2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯，只要係 2017 年後開立嘅帳戶，一律要按 New Account 程序處理",
+    "錯：因修訂擴闊範圍而新納入嘅帳戶，截數日係該法例修訂生效日，生效前開立屬 Pre-existing Account，生效當日或之後開立先屬 New Account",
+    "錯：新納入嘅帳戶全部永遠當 Pre-existing Account，冇 New Account 程序"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯，套用原本舊 CRS 生效日會把修訂前早已存在嘅帳戶錯誤當成 New Account。",
+    "正確：FAQ Section II–VII Q28 講明 relevant cut-off date 係 date of entry into force of the legislative changes。",
+    "錯，修訂生效當日或之後開立嘅新帳戶仍須按 New Account 程序處理。"
+   ],
+   "explain": "OECD CRS FAQ Section II–VII Q28（amended CRS）：如果某實體因為擴闊 CRS 範圍嘅法例修訂而新成為 RFI，或者某帳戶因為修訂而新成為 Financial Account，區分 Pre-existing Account 同 New Account 嘅截數日係「該擴闊範圍法例修訂嘅生效日期」（date of entry into force of the legislative changes）——修訂生效前已開立嘅按 Pre-existing Account 程序，生效當日或之後開立嘅按 New Account 程序。\n✗ A：錯，套用原本舊 CRS 生效日會把修訂前早已存在嘅帳戶錯誤當成 New Account。\n✓ B：正確：FAQ Section II–VII Q28 講明 relevant cut-off date 係 date of entry into force of the legislative changes。\n✗ C：錯，修訂生效當日或之後開立嘅新帳戶仍須按 New Account 程序處理。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_037",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "Q2B-1568",
+   "track": "CRS2",
+   "title": "虛構例子：amended CRS 下 RFI 要申報有冇就 Reportable Person 取得有效 self-cert。客戶 2028 年 6 月開戶時未交齊，2029 年 2 月（報表截止前）補交有效 self-cert，而客戶 2028 年底仍係 A 國居民。按 OECD CRS FAQ Section I Q12，RFI 點判斷 2028 年度有冇有效 self-cert？",
+   "short": "睇所報資料有冇趕及申報前取得有效 self-cert",
+   "detail": "OECD CRS FAQ Section I Q12（amended CRS）：就 Section I(A)(1)(a)–(b) 申報有冇提供有效 self-certification，RFI 應判斷該曆年（或其他適當申報期）所報資料，係咪基於「in time for reporting」（趕及申報前）就該 Reportable Person 取得嘅有效 self-certification；同時須注意，該曆年嘅 CRS 申報要求對應嘅係帳戶持有人喺該曆年底（或如更早，銷戶當刻）嘅狀態。",
+   "quotes": [
+    {
+     "text": "Reporting Financial Institutions should determine whether the information reported for the calendar year or other appropriate reporting period, in line with the requirements of the CRS, is based on a valid self-certification obtained, in time for reporting, regarding the Reportable Person.",
+     "pin": "OECD CRS FAQ，Section I Q12（amended CRS），p.3",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In this regard, it should be noted that the reporting requirements under the CRS for a given calendar year, or other appropriate reporting period, relate to the status of the Account Holder at the end of such calendar year, or other appropriate period or the moment of closing the account, if earlier.",
+     "pin": "OECD CRS FAQ，Section I Q12（amended CRS），p.3",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "coc2",
+    "sc",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "只可以計開戶當日（2028 年 6 月）有冇交，之後補交一律計「冇有效 self-cert」",
+    "判斷該年度所報資料係咪基於「趕及申報前（in time for reporting）」取得嘅有效 self-cert，並對應帳戶持有人喺該年底（或更早銷戶當刻）嘅狀態",
+    "只要 2028 年底仍未收到，即使 2029 年報表提交前已收到有效 self-cert，都必須報「冇有效 self-cert」"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ Q12 唔係只鎖死開戶當日，而係睇所報資料係咪基於「in time for reporting」取得嘅有效 self-certification。",
+    "正確：符合 Section I Q12 兩點——(1) in time for reporting 取得有效 self-cert；(2) 申報對應年底（或更早銷戶時）嘅帳戶持有人狀態。",
+    "FAQ Q12 用字係「obtained, in time for reporting」，唔係硬性要求必須喺曆年最後一日或之前收到。"
+   ],
+   "explain": "OECD CRS FAQ Section I Q12（amended CRS）：就 Section I(A)(1)(a)–(b) 申報有冇提供有效 self-certification，RFI 應判斷該曆年（或其他適當申報期）所報資料，係咪基於「in time for reporting」（趕及申報前）就該 Reportable Person 取得嘅有效 self-certification；同時須注意，該曆年嘅 CRS 申報要求對應嘅係帳戶持有人喺該曆年底（或如更早，銷戶當刻）嘅狀態。\n✗ A：FAQ Q12 唔係只鎖死開戶當日，而係睇所報資料係咪基於「in time for reporting」取得嘅有效 self-certification。\n✓ B：正確：符合 Section I Q12 兩點——(1) in time for reporting 取得有效 self-cert；(2) 申報對應年底（或更早銷戶時）嘅帳戶持有人狀態。\n✗ C：FAQ Q12 用字係「obtained, in time for reporting」，唔係硬性要求必須喺曆年最後一日或之前收到。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_037",
+   "updated": "2026-12-18"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -78988,6 +79253,280 @@
    "caveat": "Ord. No. 4 及 No. 8 of 2026 條文（amended CRS／CARF 部分按條例訂明嘅日期生效；未同 e-Legislation 綜合本核對）；Ord. No. 22 of 2016 制定本 s.80B(2) 原文配合 Ord. No. 4 of 2026 s.12(5) 修訂；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_021",
    "updated": "2026-12-17"
+  },
+  {
+   "id": "QIB-085",
+   "track": "INTEG",
+   "title": "Model Competent Authority Agreement（MCAA）Commentary 引用 ISO-27000 系列作數據保障。按 OECD CRS FAQ（Data Safeguards Q1），司法管轄區係咪必須取得 ISO-27000 認證？",
+   "short": "唔係硬性認證；可採用 ISO-27000、同等標準或合理理據",
+   "detail": "OECD CRS FAQ Data Safeguards Q1：ISO-27000 系列唔係硬性指令（not prescriptive），而係透過資訊安全管理、風險同控制嘅最佳實務建議去管理風險，而且其他做法亦可提供同等保護。OECD 期望司法管轄區採用 ISO-27000 系列、同等標準（equivalent standard），或者就特定稅務機關情況提出合理理據解釋為何偏離（引述 MCAA Section 3 Commentary para 13 及 Section 5 Commentary para 12）。",
+   "quotes": [
+    {
+     "text": "Rather than being prescriptive, the ISO-27000 series provide an approach to managing risk through best practice recommendations on information security management, risks and controls.",
+     "pin": "OECD CRS FAQ，Data Safeguards Q1，p.20",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "There is therefore an expectation that jurisdictions either apply the ISO 27000-series, an equivalent standard or have a reasonable justification of why it is reasonable to depart from it in the context of a particular tax administration.",
+     "pin": "OECD CRS FAQ，Data Safeguards Q1，p.20",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "mcaa",
+    "sys",
+    "prog"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "係，所有簽署 MCAA 嘅司法管轄區都必須先取得第三方 ISO-27000 認證先可以交換資料",
+    "唔係硬性規定必須認證；期望採用 ISO-27000 系列、同等標準，或就稅務機關情況提供合理偏離理據",
+    "ISO-27000 只適用於金融機構內部系統，MCAA Commentary 並冇對稅務機關提出任何數據保障期望"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ 講明 ISO-27000「Rather than being prescriptive」，並非必須取得認證。",
+    "正確：符合 Data Safeguards Q1 原文三大選項（ISO-27000 系列、equivalent standard、reasonable justification）。",
+    "MCAA Section 3 Commentary para 13 同 Section 5 Commentary para 12 正正係對稅務機關資訊安全管理系統嘅期望。"
+   ],
+   "explain": "OECD CRS FAQ Data Safeguards Q1：ISO-27000 系列唔係硬性指令（not prescriptive），而係透過資訊安全管理、風險同控制嘅最佳實務建議去管理風險，而且其他做法亦可提供同等保護。OECD 期望司法管轄區採用 ISO-27000 系列、同等標準（equivalent standard），或者就特定稅務機關情況提出合理理據解釋為何偏離（引述 MCAA Section 3 Commentary para 13 及 Section 5 Commentary para 12）。\n✗ A：FAQ 講明 ISO-27000「Rather than being prescriptive」，並非必須取得認證。\n✓ B：正確：符合 Data Safeguards Q1 原文三大選項（ISO-27000 系列、equivalent standard、reasonable justification）。\n✗ C：MCAA Section 3 Commentary para 13 同 Section 5 Commentary para 12 正正係對稅務機關資訊安全管理系統嘅期望。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "QIB-086",
+   "track": "INTEG",
+   "title": "虛構例子：某原本屬 CARF Relevant Crypto-Asset 嘅穩定幣，喺年中 7 月 1 日因新監管生效而符合 SEMP 定義。同時係 RCASP 同 RFI 嘅機構，按 OECD FAQ，對 7 月 1 日前後應該點處理？",
+   "short": "7 月 1 日前照報 CARF 唔追溯重分；該日起歸 CRS 報結餘",
+   "detail": "OECD CARF FAQ（2026 年 12 月版）Section IV Q8 同 OECD CRS FAQ Section VIII-A Q13 一致指出：喺符合 CARF Section IV(A)(4) 同 amended CRS Section VIII(A)(9) SEMP 定義當日之前（up to, but not including, such date），產品仍屬 Relevant Crypto-Asset，RCASP 須繼續按 CARF 申報交易，唔應該追溯重分類之前嘅交易；由符合定義當日起，產品排除出 CARF（涉及佢嘅兌換喺 CARF 當 Exchanges with Fiat Currency），代客持有佢嘅實體屬 CRS Depository Institution，須做年底結餘（同利息，如有）申報。",
+   "quotes": [
+    {
+     "text": "Until the date on which the definitional requirements for a Specified Electronic Money Product pursuant to Section IV(A)(4) of the CARF and Section VIII(A)(9) of the amended CRS are met, the product remains a Relevant Crypto-Asset. Accordingly, Reporting Crypto-Asset Service Providers should continue to apply the CARF and include transactional reporting for all Relevant Transactions involving the product up to (but not including) such date. No retroactive reclassification should be undertaken for Relevant Transactions executed prior to that date.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q8，p.8",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "From the date on which the definitional requirements for a Specified Electronic Money Product pursuant to Section IV(A)(4) of the CARF and Section VIII(A)(9) of the amended CRS are met, the product is excluded from the CARF. As a result, Exchange Transactions involving the product are to be treated as Exchanges with Fiat Currency for CARF purposes. Any Entity that holds the product for the benefit of customers, is a Depository Institution for CRS purposes and must comply with year-end account balance reporting (and, if any, gross interest payments).",
+     "pin": "OECD CRS FAQ，Section VIII-A Q13（amended CRS），p.12",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cmp",
+    "sys",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "一符合 SEMP 定義，就要追溯重分類 1 月 1 日起全部 CARF 交易，刪走 CARF 申報改由 CRS 補報",
+    "7 月 1 日前仍按 CARF 報交易、唔追溯重分類；7 月 1 日起排除出 CARF（兌換當法幣兌換），由持有實體按 CRS 報年底結餘（及利息）",
+    "全年兩制同時申報——既要喺 CARF 報全年逐筆交易，又要喺 CRS 報全年結餘"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "FAQ 明確講「No retroactive reclassification should be undertaken for Relevant Transactions executed prior to that date」。",
+    "正確：精準反映 CARF FAQ IV Q8 同 CRS FAQ VIII-A Q13 嘅分界點規則（司法管轄區亦可另外訂明簡化選項）。",
+    "由成為 SEMP 當日起，該產品已 excluded from the CARF，唔係全年兩制重疊申報。"
+   ],
+   "explain": "OECD CARF FAQ（2026 年 12 月版）Section IV Q8 同 OECD CRS FAQ Section VIII-A Q13 一致指出：喺符合 CARF Section IV(A)(4) 同 amended CRS Section VIII(A)(9) SEMP 定義當日之前（up to, but not including, such date），產品仍屬 Relevant Crypto-Asset，RCASP 須繼續按 CARF 申報交易，唔應該追溯重分類之前嘅交易；由符合定義當日起，產品排除出 CARF（涉及佢嘅兌換喺 CARF 當 Exchanges with Fiat Currency），代客持有佢嘅實體屬 CRS Depository Institution，須做年底結餘（同利息，如有）申報。\n✗ A：FAQ 明確講「No retroactive reclassification should be undertaken for Relevant Transactions executed prior to that date」。\n✓ B：正確：精準反映 CARF FAQ IV Q8 同 CRS FAQ VIII-A Q13 嘅分界點規則（司法管轄區亦可另外訂明簡化選項）。\n✗ C：由成為 SEMP 當日起，該產品已 excluded from the CARF，唔係全年兩制重疊申報。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "QIB-087",
+   "track": "INTEG",
+   "title": "揾錯處：「多幣種電子錢包入面，每個單一法定貨幣嘅餘額都唔算 SEMP；就算算，CRS 申報時都要將每隻貨幣分開當獨立 Depository Account 各自計 excluded account 門檻。」",
+   "short": "單一法幣餘額屬 SEMP，CRS 當單一名義存款帳戶合計申報",
+   "detail": "OECD CARF FAQ（2026 年 12 月版）Section IV Q9 明確指出：多幣種電子錢包內每個以單一法定貨幣計價嘅餘額，都符合 CARF Section IV(A)(4)(a) 同 amended CRS Section VIII(A)(9)(a) 嘅 SEMP 定義。而且就 CRS 申報而言，為同一帳戶持有人維持嘅所有 SEMP 代表單一個（名義）Depository Account，總結餘同總利息收入應合併作單一 Depository Account 申報，並適用 CRS 一般合計（aggregation）同貨幣折算規則（包括判斷係咪 Excluded Account）。",
+   "quotes": [
+    {
+     "text": "Yes. Each of these balances represent e-money products denominated in a single Fiat Currency that meet the definition of Section IV(A)(4)(a) of the CARF and Section VIII(A)(9)(a) of the amended CRS, respectively. For CRS reporting purposes, all Specified Electronic Money Products maintained for an Account Holder represent a single (notional) Depository Account. Therefore, the overall account balance and overall interest income received should be reported as a single Depository Account. The general aggregation and currency translation rules of the CRS are to be applied in these instances, including to determine whether such Depository Account is an Excluded Account.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q9，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cmp",
+    "sys",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "bank",
+    "vasp",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "申報資料",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "前半句啱、後半句錯：多幣種錢包唔算 SEMP，但 CRS 仍要合併申報",
+    "兩句都錯：各單一法幣餘額都符合 SEMP 定義；而且 CRS 申報時為同一帳戶持有人維持嘅所有 SEMP 當單一（名義）Depository Account 合計申報及計門檻",
+    "前半句錯、後半句啱：各單一法幣餘額算 SEMP，而每隻貨幣要分開做獨立 Depository Account 各自計門檻"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "前半句已錯：FAQ Q9 答「Yes. Each of these balances represent e-money products denominated in a single Fiat Currency that meet the definition…」。",
+    "正確：兩處都同 CARF FAQ IV Q9 原文相反——屬 SEMP，且 CRS 當 single (notional) Depository Account 並適用一般 aggregation 同貨幣折算規則。",
+    "後半句亦錯：FAQ 講明所有 SEMP 代表 single (notional) Depository Account，總結餘同總利息作單一帳戶申報。"
+   ],
+   "explain": "OECD CARF FAQ（2026 年 12 月版）Section IV Q9 明確指出：多幣種電子錢包內每個以單一法定貨幣計價嘅餘額，都符合 CARF Section IV(A)(4)(a) 同 amended CRS Section VIII(A)(9)(a) 嘅 SEMP 定義。而且就 CRS 申報而言，為同一帳戶持有人維持嘅所有 SEMP 代表單一個（名義）Depository Account，總結餘同總利息收入應合併作單一 Depository Account 申報，並適用 CRS 一般合計（aggregation）同貨幣折算規則（包括判斷係咪 Excluded Account）。\n✗ A：前半句已錯：FAQ Q9 答「Yes. Each of these balances represent e-money products denominated in a single Fiat Currency that meet the definition…」。\n✓ B：正確：兩處都同 CARF FAQ IV Q9 原文相反——屬 SEMP，且 CRS 當 single (notional) Depository Account 並適用一般 aggregation 同貨幣折算規則。\n✗ C：後半句亦錯：FAQ 講明所有 SEMP 代表 single (notional) Depository Account，總結餘同總利息作單一帳戶申報。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "QIB-088",
+   "track": "INTEG",
+   "title": "邊條適用？某代幣化金融資產因監管／法律原因，只可經 Depository 或 Custodial Institution 嘅託管帳戶持有同轉讓（唔可以去中介化）。按 OECD FAQ，佢屬唔屬 CARF／amended CRS 嘅 Crypto-Asset，而 amended CRS Section I(G)（gross proceeds switch-off）適唔適用？",
+   "short": "唔屬 Crypto-Asset；CRS Section I(G) 唔適用",
+   "detail": "OECD CARF FAQ（2026 年 12 月版）Section IV Q6 同 OECD CRS FAQ Section VIII-A Q11（amended CRS）指出：Crypto-Asset 定義針對可以去中介化／去中心化持有同轉讓嘅資產。如果代幣化金融資產因監管或其他法律原因，只可經 Depository／Custodial Institution 嘅 Custodial Account 持有同轉讓（或屬受規管 Investment Entity 嘅股權權益，只可經該實體或其受控 DLT 登記及轉讓），佢就唔屬於 CARF Section IV(A)(1) 同 amended CRS Section VIII(A)(12) 下嘅 Crypto-Asset——喺呢類情況下，amended CRS Section I(G) 嘅選擇性條文（gross proceeds switch-off）並唔適用。",
+   "quotes": [
+    {
+     "text": "Therefore, a digitally issued or tokenised Financial Asset does not fall within the definition of Crypto-Asset under Section IV(A)(1) of the CARF and Section VIII(A)(12) of the amended CRS where such disintermediation is not possible since the asset can, for regulatory or other legal reasons, only be held by and transferred through Custodial Accounts maintained with one or more Depository or Custodial Institutions, or where the asset is an Equity Interest in a regulated Investment Entity that, for regulatory or other legal reasons, can only be registered and transferred through the Investment Entity by traditional means or a distributed ledger controlled by the issuing Investment Entity or its agent or both.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q6，p.7",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In such cases, the optional provision under Section I(G) of the amended CRS is not applicable.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q11（amended CRS），p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-18",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "dual",
+    "cmp",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "sec",
+    "fund",
+    "vasp"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "屬 CARF Section IV(A)(1) Crypto-Asset，所以要同時用 amended CRS Section I(G) 關閉 CRS 總收益申報",
+    "唔屬 CARF Section IV(A)(1) 或 amended CRS Section VIII(A)(12) 下嘅 Crypto-Asset；amended CRS Section I(G) 選擇性條文亦唔適用",
+    "唔屬 CARF Crypto-Asset，但仍可自由選擇啟用 amended CRS Section I(G) 免報 CRS 總收益"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "無法去中介化（只可經託管帳戶或發行投資實體受控方式持有轉讓）嘅代幣化金融資產唔落入 Crypto-Asset 定義。",
+    "正確：完全符合 CARF FAQ IV Q6 同 CRS FAQ VIII-A Q11——唔屬 Crypto-Asset，且「In such cases, the optional provision under Section I(G) of the amended CRS is not applicable」。",
+    "既然唔屬 CARF 範圍內嘅 Crypto-Asset，CRS Section I(G) 嘅 switch-off 就唔適用，唔可以藉此免報 CRS 總收益。"
+   ],
+   "explain": "OECD CARF FAQ（2026 年 12 月版）Section IV Q6 同 OECD CRS FAQ Section VIII-A Q11（amended CRS）指出：Crypto-Asset 定義針對可以去中介化／去中心化持有同轉讓嘅資產。如果代幣化金融資產因監管或其他法律原因，只可經 Depository／Custodial Institution 嘅 Custodial Account 持有同轉讓（或屬受規管 Investment Entity 嘅股權權益，只可經該實體或其受控 DLT 登記及轉讓），佢就唔屬於 CARF Section IV(A)(1) 同 amended CRS Section VIII(A)(12) 下嘅 Crypto-Asset——喺呢類情況下，amended CRS Section I(G) 嘅選擇性條文（gross proceeds switch-off）並唔適用。\n✗ A：無法去中介化（只可經託管帳戶或發行投資實體受控方式持有轉讓）嘅代幣化金融資產唔落入 Crypto-Asset 定義。\n✓ B：正確：完全符合 CARF FAQ IV Q6 同 CRS FAQ VIII-A Q11——唔屬 Crypto-Asset，且「In such cases, the optional provision under Section I(G) of the amended CRS is not applicable」。\n✗ C：既然唔屬 CARF 範圍內嘅 Crypto-Asset，CRS Section I(G) 嘅 switch-off 就唔適用，唔可以藉此免報 CRS 總收益。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_022",
+   "updated": "2026-12-18"
   }
  ]
 }

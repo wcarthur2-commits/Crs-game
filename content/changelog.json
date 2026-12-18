@@ -16909,6 +16909,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-18",
+   "item_id": "Q2B-1565",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "Q2B-1566",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "Q2B-1567",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "Q2B-1568",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "QIB-085",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "QIB-086",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "QIB-087",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "QIB-088",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "FIB-061",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "FIB-062",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "FIB-063",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -17427,6 +17515,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_036",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "batch-crs2-037",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-18 HKT）：OECD CRS FAQ I Q12、II–VII Q7、Q28、VIII-C Q5 共 4 題",
+   "note": "CRS 2.0 每日加題（2026-12-18 HKT）：OECD CRS FAQ I Q12、II–VII Q7、Q28、VIII-C Q5 共 4 題",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_037",
    "counts": {
     "quiz": 4
    }
@@ -18006,6 +18108,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_021",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-18",
+   "item_id": "batch-integ-022",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "INTEG 每日加題（2026-12-18 HKT）：MCAA ISO-27000 數據保障、SEMP 年中轉換、多幣種電子錢包、不可去中介化代幣化金融資產（Section I(G) 唔適用）4 題、3 張卡",
+   "note": "INTEG 每日加題（2026-12-18 HKT）：MCAA ISO-27000 數據保障、SEMP 年中轉換、多幣種電子錢包、不可去中介化代幣化金融資產（Section I(G) 唔適用）4 題、3 張卡",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_022",
    "counts": {
     "quiz": 4,
     "flashcards": 3
