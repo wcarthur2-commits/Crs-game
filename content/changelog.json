@@ -16997,6 +16997,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-19",
+   "item_id": "Q2B-1569",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "Q2B-1570",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "Q2B-1571",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "Q2B-1572",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "QIB-089",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "QIB-090",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "QIB-091",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "QIB-092",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "FIB-064",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "FIB-065",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "FIB-066",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -17529,6 +17617,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_037",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "batch-crs2-038",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-19）：新增 4 題（OECD CRS FAQ：Excluded Accounts 結餘合併、Reason to Know 更新條款、是非題／PoA 自證、Qualified Credit Card Issuer 後續申報期）",
+   "note": "CRS 2.0 每日加題（2026-12-19）：新增 4 題（OECD CRS FAQ：Excluded Accounts 結餘合併、Reason to Know 更新條款、是非題／PoA 自證、Qualified Credit Card Issuer 後續申報期）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_038",
    "counts": {
     "quiz": 4
    }
@@ -18123,6 +18225,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_022",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "item_id": "batch-integ-023",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-19）：新增 4 題＋3 張閃卡（CRS MCAA Addendum s.1–2 vs CARF MCAA s.7、Service Provider 跨境外判與歸責、CARF Section V 風險為本合規策略）",
+   "note": "跨框架整合每日加題（2026-12-19）：新增 4 題＋3 張閃卡（CRS MCAA Addendum s.1–2 vs CARF MCAA s.7、Service Provider 跨境外判與歸責、CARF Section V 風險為本合規策略）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_023",
    "counts": {
     "quiz": 4,
     "flashcards": 3

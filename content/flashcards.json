@@ -6808,6 +6808,113 @@
    "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_022",
    "updated": "2026-12-18"
+  },
+  {
+   "id": "FIB-064",
+   "track": "INTEG",
+   "title": "CRS MCAA Addendum（2023）同原 CRS MCAA 嘅法律關係",
+   "short": "Addendum 屬 CRS MCAA 組成部分，交 s.7(1)(a) 通知",
+   "detail": "Addendum Section 2(1)–(2)(a)(i) 訂明，Addendum 喺同為簽署方嘅主管當局之間生效，成為原 CRS MCAA 嘅組成部分（integral part），原 CRS MCAA 條文 mutatis mutandis 適用；簽署方須喺簽署時或之後盡快向 Co-ordinating Body Secretariat 提交 s.7(1)(a) 更新通知，確認本地立法及生效日。",
+   "quotes": [
+    {
+     "text": "1. This Addendum will be in effect with respect to Competent Authorities that are also signatories to the Addendum. It will be an integral part of the CRS MCAA and the provisions of the CRS MCAA will be applied mutatis mutandis to this Addendum. 2. A Competent Authority must provide to the Co-ordinating Body Secretariat at the time of signature of this Addendum or as soon as possible thereafter: a) an updated notification pursuant to subparagraph 1(a) of Section 7 of the CRS MCAA: i) confirming that its Jurisdiction has the necessary laws in place to implement the 2023 update to the Common Reporting Standard and specifying the relevant effective dates with respect to Section 1 of this Addendum and the application or completion of the enhanced reporting and due diligence procedures",
+     "pin": "OECD 2023 CARF & Amended CRS，Addendum to the CRS MCAA Section 2(1)–(2)(a)(i)，p.133",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS MCAA Addendum（2023）係咪取代原 CRS MCAA？點樣向 OECD 秘書處通知生效？",
+   "back": "唔係取代，而係成為原 CRS MCAA 嘅組成部分（integral part），原條文 mutatis mutandis 適用（Section 2(1)）。簽署方須於簽署時或之後盡快向 Co-ordinating Body Secretariat 提交 CRS MCAA s.7(1)(a) 更新通知，確認本地已訂立所需法例並註明 Section 1 同加強申報／盡職審查嘅生效日期。",
+   "source_id": "OECD",
+   "caveat": "OECD 2023 標準同評註屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "FIB-065",
+   "track": "INTEG",
+   "title": "CARF MCAA Section 7(1)：向 Co-ordinating Body Secretariat 交邊 7 類通知？",
+   "short": "CARF MCAA s.7(1)(a)–(g)：7 類通知涵蓋法例至夥伴名單",
+   "detail": "CARF MCAA Section 7(1) 列出主管當局簽署時或之後盡快須向 Co-ordinating Body Secretariat 提交嘅七項通知：(a) 本地法例及生效日／臨時適用期；(b) 是否列為非互惠稅區；(c) 如就公約第 30(1)(a) 條有保留，請求他方同意用於相關稅種；(d) 數據傳輸及加密替代方法；(e) 個人資料保護措施；(f) 確認具備足夠保密及數據保障措施；(g) 擬生效夥伴司法管轄區名單。",
+   "quotes": [
+    {
+     "text": "1. A Competent Authority must provide, at the time of signature of this Agreement or as soon as possible thereafter, notifications to the Co-ordinating Body Secretariat: a) confirming that its Jurisdiction has the necessary laws in place to give effect to the Crypto-Asset Reporting Framework and specifying the relevant effective dates, or any period of provisional application of the Agreement due to pending national legislative procedures (if any); b) confirming whether the Jurisdiction is to be listed as a non-reciprocal Jurisdiction; c) requesting consent from the other Competent Authorities to use the information received for the assessment, collection or recovery of, the enforcement or prosecution in respect of, or the determination of appeals in relation to taxes with respect to which its Jurisdiction made a reservation pursuant to subparagraph 1(a) of Article 30 of the Convention and, if so, specifying these taxes and confirming that the use will be in line with the terms of the Convention; d) specifying one or more alternative methods, if any, for data transmission including encryption; e) specifying safeguards, if any, for the protection of personal data; f) confirming that it has in place adequate measures to ensure the required confidentiality and data safeguards standards are met; and g) a list of the Jurisdictions of the Competent Authorities with respect to which it intends to have this Agreement in effect, following national legislative procedures for entry into force (if any).",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF MCAA Section 7(1)(a)–(g)，p.74",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "mcaa",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "簽署 CARF MCAA 後，主管當局按 Section 7(1) 要向 Co-ordinating Body Secretariat 提交邊 7 類通知？",
+   "back": "(a) 本地實施法例及生效日（或臨時適用期）；(b) 是否屬非互惠稅區；(c) 就公約保留稅種請求使用同意；(d) 數據傳輸及加密替代方法；(e) 個人資料保障要求；(f) 確認已具備保密及數據保障措施；(g) 擬令協議生效嘅夥伴司法管轄區名單。",
+   "source_id": "OECD",
+   "caveat": "OECD 2023 標準同評註屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "FIB-066",
+   "track": "INTEG",
+   "title": "CRS 外判商（Service Provider）：跨境、批核、責任同紀錄查閱",
+   "short": "CRS 唔禁跨境外判，但責任歸責 RFI 且當局須可查閱紀錄",
+   "detail": "OECD CRS FAQ（Section II–VII Q16）釐清：(1) 標準唔要求外判商位於 RFI 同一司法管轄區，亦唔要求獲當局批准；(2) RFI 須符合本地法例並繼續負全責（外判商行為歸責於 RFI，imputed to the RFI）；(3) 司法管轄區必須能夠查閱 RFI 同外判商依賴嘅相關紀錄同證據。",
+   "quotes": [
+    {
+     "text": "The Standard does not require, for instance, that the service provider be within the same jurisdiction as the Reporting Financial Institution or obtain approval from the relevant jurisdiction to act as a service provider. The Commentary does provide that the Reporting Financial Institution must satisfy the requirements contained in domestic law and will remain responsible for its reporting and due diligence obligations (i.e., the actions of the service provider are imputed to the Reporting Financial Institution). To facilitate effective implementation, the jurisdiction must have access to the relevant records and evidence relied upon by the Reporting Financial Institution and service provider for the performance of the reporting and/or due diligence procedures set out in the CRS.",
+     "pin": "OECD CRS FAQ，Section II–VII Q16，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "prog",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "按 OECD CRS FAQ（Section II–VII Q16），RFI 可唔可以用境外未獲稅務局批核嘅 service provider？責任同紀錄點處理？",
+   "back": "CRS 標準本身冇規定外判商須同區或先獲當局批准，但 RFI 仍須遵守本地法例並承擔全部申報同盡職審查責任（外判商行為歸責於 RFI），而且司法管轄區必須能夠查閱 RFI 同外判商依賴嘅相關紀錄同證據。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
   }
  ]
 }

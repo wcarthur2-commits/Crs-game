@@ -199,7 +199,8 @@
     "Q2B-1208",
     "Q2B-1226",
     "Q2B-1492",
-    "Q2B-1520"
+    "Q2B-1520",
+    "Q2B-1572"
    ]
   },
   {
@@ -50464,6 +50465,280 @@
    "updated": "2026-12-18"
   },
   {
+   "id": "Q2B-1569",
+   "track": "CRS2",
+   "title": "按 OECD CRS FAQ（Section I Q2），套用帳戶結餘合併規則（aggregation rules）時，Excluded Accounts 要唔要計埋入去？",
+   "short": "帳戶結餘合併唔使計 Excluded Accounts",
+   "detail": "OECD CRS FAQ（Section I Q2）明確指出，帳戶結餘合併規則（Section VII, C）只係針對 Financial Accounts 嘅合併計算；而 Section VIII, C(1) 對 Financial Account 嘅定義已經明確將 Excluded Accounts 剔除。因此計算高值帳戶或實體帳戶門檻時，唔使將 Excluded Accounts 嘅結餘合併計算。",
+   "quotes": [
+    {
+     "text": "No. The aggregation rules refer to the aggregation of Financial Accounts (Section VII, C). The definition of Financial Accounts specifically excludes Excluded Accounts (Section VIII, C(1)).",
+     "pin": "OECD CRS FAQ，Section I Q2，p.1",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "ins",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 1,
+   "format": "概念題",
+   "options": [
+    "唔使；合併規則只適用於 Financial Accounts，而 Financial Account 定義明確撇除 Excluded Accounts",
+    "要；所有由同一 RFI 維持嘅帳戶（包括 Excluded Accounts）都要先合併計總額，再決定邊個要申報",
+    "只係針對高值個人帳戶先要將 Excluded Accounts 計埋入去，低值同實體帳戶就唔使",
+    "視乎該 Excluded Account 係咪休眠帳戶；只有休眠帳戶唔使計，其他 Excluded Accounts 都要合併"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。Section VII, C 嘅合併規則只涵蓋 Financial Accounts，而 Section VIII, C(1) 明確將 Excluded Accounts 排除喺 Financial Accounts 之外。",
+    "錯。Excluded Accounts 唔屬 Financial Accounts，所以唔納入 Section VII, C 合併計算。",
+    "錯。OECD CRS FAQ Section I Q2 並無按高值、低值或實體帳戶作區分，一律唔納入合併計算。",
+    "錯。撇除理由係所有 Excluded Accounts 皆唔屬 Financial Accounts，唔係只限休眠帳戶。"
+   ],
+   "explain": "OECD CRS FAQ（Section I Q2）明確指出，帳戶結餘合併規則（Section VII, C）只係針對 Financial Accounts 嘅合併計算；而 Section VIII, C(1) 對 Financial Account 嘅定義已經明確將 Excluded Accounts 剔除。因此計算高值帳戶或實體帳戶門檻時，唔使將 Excluded Accounts 嘅結餘合併計算。\n✓ A：正確。Section VII, C 嘅合併規則只涵蓋 Financial Accounts，而 Section VIII, C(1) 明確將 Excluded Accounts 排除喺 Financial Accounts 之外。\n✗ B：錯。Excluded Accounts 唔屬 Financial Accounts，所以唔納入 Section VII, C 合併計算。\n✗ C：錯。OECD CRS FAQ Section I Q2 並無按高值、低值或實體帳戶作區分，一律唔納入合併計算。\n✗ D：錯。撇除理由係所有 Excluded Accounts 皆唔屬 Financial Accounts，唔係只限休眠帳戶。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_038",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "Q2B-1570",
+   "track": "CRS2",
+   "title": "揾錯處：「OECD CRS 標準強制規定每份 self-certification 都要寫明『如有情況改變必須通知 RFI』嘅條款；冇寫呢句，份 self-cert 喺標準下即屬無效。」",
+   "short": "標準冇強制要求更新條款，但加入可減輕合理性測試負擔",
+   "detail": "OECD CRS FAQ（Section II–VII Q13）指出，CRS 標準本身並冇強制要求 self-certification 必須包含「帳戶持有人於情況改變時須通知 RFI」嘅條款。不過，RFI 可以選擇（或按所屬司法管轄區嘅本地法例可能必須）加入呢類字眼，因為咁樣可以減輕 RFI 執行 reasonableness test 嘅負擔；司法管轄區亦可考慮喺本地法例訂明客戶提供 self-cert 及通知情況改變嘅責任。",
+   "quotes": [
+    {
+     "text": "Although this is not a requirement under the Standard, a Reporting Financial Institution may want (or may be required to under a particular jurisdiction’s domestic law) to include such language in self-certifications collected from its Account Holders as it may reduce the onus on the Reporting Financial Institution in applying the reasonableness test.",
+     "pin": "OECD CRS FAQ，Section II–VII Q13，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Jurisdictions may also consider including in their domestic law implementing the CRS a requirement on Account Holders to provide a self-certification to the Reporting Financial Institution and to inform the Reporting Financial Institution if there is a change to information contained in the self-certification that affects their status under CRS.",
+     "pin": "OECD CRS FAQ，Section II–VII Q13，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "coc2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "錯在話 CRS 標準強制要求該條款並令冇寫嘅 self-cert 無效；其實標準本身冇呢項要求，但 RFI 可（或按本地法例須）加入以減輕合理性測試負擔",
+    "錯在話本地法例唔可以要求帳戶持有人通知情況改變；其實所有司法管轄區都一律禁止本地法例加設額外通知義務",
+    "錯在話呢條款關 reasonableness test 事；其實 reasonableness test 只適用於舊帳戶，新帳戶 self-cert 唔使做合理性測試",
+    "冇錯；OECD CRS 標準規定欠缺更新通知條款嘅 self-cert 一律無效"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。CRSFAQ Section II–VII Q13 講明標準本身冇強制要求該字眼，但 RFI 加入可減輕 reasonableness test 負擔，本地法例亦可作出規定。",
+    "錯。Q13 明確指出司法管轄區可考慮喺本地法例加入要求帳戶持有人提供 self-cert 及通知影響 CRS 身分嘅情況改變。",
+    "錯。Reasonableness test 正正適用於新帳戶 self-cert，RFI 知道或有理由知道資料不可靠或不正確時唔可以依賴。",
+    "錯。原文開首即指明「Although this is not a requirement under the Standard」。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q13）指出，CRS 標準本身並冇強制要求 self-certification 必須包含「帳戶持有人於情況改變時須通知 RFI」嘅條款。不過，RFI 可以選擇（或按所屬司法管轄區嘅本地法例可能必須）加入呢類字眼，因為咁樣可以減輕 RFI 執行 reasonableness test 嘅負擔；司法管轄區亦可考慮喺本地法例訂明客戶提供 self-cert 及通知情況改變嘅責任。\n✓ A：正確。CRSFAQ Section II–VII Q13 講明標準本身冇強制要求該字眼，但 RFI 加入可減輕 reasonableness test 負擔，本地法例亦可作出規定。\n✗ B：錯。Q13 明確指出司法管轄區可考慮喺本地法例加入要求帳戶持有人提供 self-cert 及通知影響 CRS 身分嘅情況改變。\n✗ C：錯。Reasonableness test 正正適用於新帳戶 self-cert，RFI 知道或有理由知道資料不可靠或不正確時唔可以依賴。\n✗ D：錯。原文開首即指明「Although this is not a requirement under the Standard」。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_038",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "Q2B-1571",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：某銀行想將新開戶 self-cert 嘅稅務居民地問題改做「是非題」並預先剔選「是」；另一位客戶就由持授權書（PoA）嘅代理人代交 self-cert。按 OECD CRS FAQ，兩項點算？",
+   "short": "是非題得但唔准預填；持合法授權 PoA 可代交 self-cert",
+   "detail": "按 OECD CRS FAQ Section II–VII Q11，self-cert 可以用「是非題」（yes/no response）記錄客戶嘅稅務居民地（例如問開戶地係咪唯一稅務居民地，答「否」先追問），但稅務居民地資料絕對唔可以預先填寫（cannot be prepopulated）。另外，按 Section II–VII Q12，如果帳戶持有人已授予另一人合法權力代表自己及代作決定（例如透過 power of attorney），該代理人可以代交 self-cert。",
+   "quotes": [
+    {
+     "text": "Yes. A self-certification can be completed based on a yes/no response to record the customer’s jurisdiction(s) of tax residence, instead of requiring the completion of a blank field. The Standard does not prescribe how information on jurisdiction(s) of tax residence must be collected but provides that the information with respect to tax residence cannot be prepopulated (see paragraphs 7 and 8 to the Commentary on Section IV).",
+     "pin": "OECD CRS FAQ，Section II–VII Q11，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If an Account Holder has provided that another person has legal authority to represent the Account Holder and make decisions on their behalf, such as through a power of attorney, then that other person may also provide a self-certification.",
+     "pin": "OECD CRS FAQ，Section II–VII Q12，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "tb",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "是非題本身容許（Q11），但預先剔選「是」違反「唔可以 prepopulated」規則；持合法代表及決策授權嘅 PoA 代理人代交 self-cert 則容許（Q12）",
+    "是非題同預先剔選都唔容許（必須由客戶手寫空白欄位）；而 PoA 代理人亦一律唔可以代簽 self-cert",
+    "是非題加預先剔選「是」只要客戶最後簽名確認就完全合規；但 PoA 代理人只可處理舊帳戶，唔可代交新帳戶 self-cert",
+    "是非題容許且可預填開戶地作預設值；但 PoA 代理人必須先獲稅務局書面批准先可代交 self-cert"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。Q11 准用 yes/no 但嚴禁 prepopulated 稅務居民地；Q12 容許獲合法代表及決策授權（如 PoA）嘅第三方代交 self-cert。",
+    "錯。Q11 明確容許 yes/no 而非強制空白欄位；Q12 亦容許 PoA 代理人代交。",
+    "錯。稅務居民地資料唔可以 prepopulated；Q12 亦冇將 PoA 限制於舊帳戶。",
+    "錯。稅務居民地唔可以預填預設值，而 Q12 亦冇要求 PoA 獲稅務局預先書面批准。"
+   ],
+   "explain": "按 OECD CRS FAQ Section II–VII Q11，self-cert 可以用「是非題」（yes/no response）記錄客戶嘅稅務居民地（例如問開戶地係咪唯一稅務居民地，答「否」先追問），但稅務居民地資料絕對唔可以預先填寫（cannot be prepopulated）。另外，按 Section II–VII Q12，如果帳戶持有人已授予另一人合法權力代表自己及代作決定（例如透過 power of attorney），該代理人可以代交 self-cert。\n✓ A：正確。Q11 准用 yes/no 但嚴禁 prepopulated 稅務居民地；Q12 容許獲合法代表及決策授權（如 PoA）嘅第三方代交 self-cert。\n✗ B：錯。Q11 明確容許 yes/no 而非強制空白欄位；Q12 亦容許 PoA 代理人代交。\n✗ C：錯。稅務居民地資料唔可以 prepopulated；Q12 亦冇將 PoA 限制於舊帳戶。\n✗ D：錯。稅務居民地唔可以預填預設值，而 Q12 亦冇要求 PoA 獲稅務局預先書面批准。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_038",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "Q2B-1572",
+   "track": "CRS2",
+   "title": "虛構例子：某信用卡發卡機構只喺客戶多繳卡數未即時退還時收存款，因此成為 FI。佢喺原定 New Account 生效日未及落實 Section VIII(B)(8) 嘅超額繳款政策同程序，但喺下一個申報期開始前全面落實並貫徹全年。按 OECD CRS FAQ，佢喺該後續申報期可否屬 Qualified Credit Card Issuer？",
+   "short": "後續申報期開始前落實並貫徹全年，可屬合資格信用卡發卡機構",
+   "detail": "Section VIII(B)(8) 原文要求 Qualified Credit Card Issuer 喺該司法管轄區適用「New Account」嘅日期前落實相關政策同程序。OECD CRS FAQ（Section VIII-B Q5）釐清：如果一間 FI 符合 Section VIII(B)(8) 嘅實質條件，即使喺較後日期先落實所需政策同程序，只要喺後續申報期開始時及整個該申報期內都已全面落實並維持運作，司法管轄區仍可將佢納入 Qualified Credit Card Issuer（即 NRFI）定義。",
+   "quotes": [
+    {
+     "text": "Can a jurisdiction include a Financial Institution in the definition of “Qualified Credit Card Issuer” if the Financial Institution meets the requirements set out in Section VIII(B)(8) and implements the required policies and procedures at a later date but before the start of a subsequent reportable period?",
+     "pin": "OECD CRS FAQ，Section VIII-B Q5，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes, provided all required policies and procedures are in place at the start of and throughout such subsequent reportable period.",
+     "pin": "OECD CRS FAQ，Section VIII-B Q5，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "可以；只要符合 Section VIII(B)(8) 條件，並喺該後續申報期開始時及整個申報期內全面落實規定嘅政策同程序，司法管轄區可將佢納入 Qualified Credit Card Issuer",
+    "唔可以；一旦錯過原定 New Account 生效日，該機構永久喪失 Qualified Credit Card Issuer 資格，所有後續年度都要當 RFI 申報",
+    "可以，而且仲可以追溯豁免佢未落實政策同程序嘅上一個申報期",
+    "唔可以，除非佢同時將所有信用卡客戶結餘上限降至 USD 1,000 以下並獲 OECD 特別批准"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。CRSFAQ Section VIII-B Q5 明確回答「Yes, provided all required policies and procedures are in place at the start of and throughout such subsequent reportable period.」。",
+    "錯。Q5 正正澄清咗遲於原定 New Account 日期但於後續申報期開始前落實，仍可就該後續申報期納入定義。",
+    "錯。Q5 只涵蓋「such subsequent reportable period」，並無容許追溯豁免未落實政策嘅較早申報期。",
+    "錯。Q5 並無此額外條件或 OECD 特別批准要求。"
+   ],
+   "explain": "Section VIII(B)(8) 原文要求 Qualified Credit Card Issuer 喺該司法管轄區適用「New Account」嘅日期前落實相關政策同程序。OECD CRS FAQ（Section VIII-B Q5）釐清：如果一間 FI 符合 Section VIII(B)(8) 嘅實質條件，即使喺較後日期先落實所需政策同程序，只要喺後續申報期開始時及整個該申報期內都已全面落實並維持運作，司法管轄區仍可將佢納入 Qualified Credit Card Issuer（即 NRFI）定義。\n✓ A：正確。CRSFAQ Section VIII-B Q5 明確回答「Yes, provided all required policies and procedures are in place at the start of and throughout such subsequent reportable period.」。\n✗ B：錯。Q5 正正澄清咗遲於原定 New Account 日期但於後續申報期開始前落實，仍可就該後續申報期納入定義。\n✗ C：錯。Q5 只涵蓋「such subsequent reportable period」，並無容許追溯豁免未落實政策嘅較早申報期。\n✗ D：錯。Q5 並無此額外條件或 OECD 特別批准要求。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_038",
+   "updated": "2026-12-19"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -79527,6 +79802,251 @@
    "caveat": "OECD FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_022",
    "updated": "2026-12-18"
+  },
+  {
+   "id": "QIB-089",
+   "track": "INTEG",
+   "title": "按 OECD 2023 年標準文件，透過 CRS MCAA Addendum 實施修訂 CRS 交換，同簽署全新嘅 CARF MCAA 相比，兩者喺向 Co-ordinating Body Secretariat 提交嘅通知程序上有咩共通點同分別？",
+   "short": "兩者都要交立法生效通知；CRS 係原協議組成部分，CARF 係獨立 7 項通知",
+   "detail": "兩者都要求主管當局喺簽署時或之後盡快向 Co-ordinating Body Secretariat 提交通知，確認本地已具備實施所需法例並註明相關生效日期。分別在於：CRS MCAA Addendum 係原 CRS MCAA 嘅組成部分（integral part，原條文 mutatis mutandis 適用），簽署方只需按 CRS MCAA Section 7(1)(a) 交更新通知；而 CARF MCAA 係獨立新協議，Section 7(1) 規定交齊 (a)–(g) 七類通知（包括非互惠名單、稅種同意、傳輸加密、個人資料保障、保密標準及擬生效夥伴名單）。",
+   "quotes": [
+    {
+     "text": "1. This Addendum will be in effect with respect to Competent Authorities that are also signatories to the Addendum. It will be an integral part of the CRS MCAA and the provisions of the CRS MCAA will be applied mutatis mutandis to this Addendum. 2. A Competent Authority must provide to the Co-ordinating Body Secretariat at the time of signature of this Addendum or as soon as possible thereafter: a) an updated notification pursuant to subparagraph 1(a) of Section 7 of the CRS MCAA: i) confirming that its Jurisdiction has the necessary laws in place to implement the 2023 update to the Common Reporting Standard and specifying the relevant effective dates with respect to Section 1 of this Addendum and the application or completion of the enhanced reporting and due diligence procedures",
+     "pin": "OECD 2023 CARF & Amended CRS，Addendum to the CRS MCAA Section 2(1)–(2)(a)(i)，p.133",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "1. A Competent Authority must provide, at the time of signature of this Agreement or as soon as possible thereafter, notifications to the Co-ordinating Body Secretariat: a) confirming that its Jurisdiction has the necessary laws in place to give effect to the Crypto-Asset Reporting Framework and specifying the relevant effective dates, or any period of provisional application of the Agreement due to pending national legislative procedures (if any); b) confirming whether the Jurisdiction is to be listed as a non-reciprocal Jurisdiction; c) requesting consent from the other Competent Authorities to use the information received for the assessment, collection or recovery of, the enforcement or prosecution in respect of, or the determination of appeals in relation to taxes with respect to which its Jurisdiction made a reservation pursuant to subparagraph 1(a) of Article 30 of the Convention and, if so, specifying these taxes and confirming that the use will be in line with the terms of the Convention; d) specifying one or more alternative methods, if any, for data transmission including encryption; e) specifying safeguards, if any, for the protection of personal data; f) confirming that it has in place adequate measures to ensure the required confidentiality and data safeguards standards are met; and g) a list of the Jurisdictions of the Competent Authorities with respect to which it intends to have this Agreement in effect, following national legislative procedures for entry into force (if any).",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF MCAA Section 7(1)(a)–(g)，p.74",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "紀錄同行政",
+   "difficulty": 3,
+   "format": "概念題",
+   "options": [
+    "兩者都要向 Co-ordinating Body Secretariat 交立法及生效日通知；但 CRS Addendum 屬原 CRS MCAA 組成部分只交 s.7(1)(a) 更新通知，CARF MCAA 屬獨立協議須交 s.7(1)(a)–(g) 七項通知",
+    "兩者都唔使再交任何通知；只要本地通過法例，現有 CRS 交換關係就會自動擴展至修訂 CRS 同 CARF",
+    "CRS MCAA Addendum 會廢除並全面取代原 CRS MCAA，所以同 CARF MCAA 一樣都要重新提交全部夥伴名單同加密方法",
+    "只有 CARF MCAA 係向 Co-ordinating Body Secretariat 提交通知；CRS MCAA Addendum 係逐一雙邊寄去各個稅區嘅稅務局"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。Addendum Section 2(1)–(2)(a)(i) 表明其為 CRS MCAA 嘅 integral part 並交 s.7(1)(a) 更新通知；CARF MCAA Section 7(1) 則列明 (a)–(g) 七項通知。",
+    "錯。兩份協議都明文要求向 Co-ordinating Body Secretariat 提交正式通知。",
+    "錯。Addendum Section 2(1) 寫明「It will be an integral part of the CRS MCAA and the provisions of the CRS MCAA will be applied mutatis mutandis」，並非廢除原協議。",
+    "錯。Addendum Section 2(2) 同樣明文規定向 Co-ordinating Body Secretariat 提交通知。"
+   ],
+   "explain": "兩者都要求主管當局喺簽署時或之後盡快向 Co-ordinating Body Secretariat 提交通知，確認本地已具備實施所需法例並註明相關生效日期。分別在於：CRS MCAA Addendum 係原 CRS MCAA 嘅組成部分（integral part，原條文 mutatis mutandis 適用），簽署方只需按 CRS MCAA Section 7(1)(a) 交更新通知；而 CARF MCAA 係獨立新協議，Section 7(1) 規定交齊 (a)–(g) 七類通知（包括非互惠名單、稅種同意、傳輸加密、個人資料保障、保密標準及擬生效夥伴名單）。\n✓ A：正確。Addendum Section 2(1)–(2)(a)(i) 表明其為 CRS MCAA 嘅 integral part 並交 s.7(1)(a) 更新通知；CARF MCAA Section 7(1) 則列明 (a)–(g) 七項通知。\n✗ B：錯。兩份協議都明文要求向 Co-ordinating Body Secretariat 提交正式通知。\n✗ C：錯。Addendum Section 2(1) 寫明「It will be an integral part of the CRS MCAA and the provisions of the CRS MCAA will be applied mutatis mutandis」，並非廢除原協議。\n✗ D：錯。Addendum Section 2(2) 同樣明文規定向 Co-ordinating Body Secretariat 提交通知。",
+   "source_id": "OECD",
+   "caveat": "OECD 2023 標準同評註屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "QIB-090",
+   "track": "INTEG",
+   "title": "邊條適用？跨框架系統團隊要核對：CRS MCAA Addendum Section 1 訂明，簽署方就每個 Reportable Account 新增交換嘅 4 類資料（須待 s.2(2)(a)(i) 通知生效）包括邊四項？",
+   "short": "Addendum s.1 四大新增交換欄：自證、CP角色、帳戶屬性、權益角色",
+   "detail": "CRS MCAA Addendum Section 1 列出四項新增交換資料：(1) 有冇為每個 Account Holder 提供有效 self-cert；(2) 每個屬 Controlling Person 嘅 Reportable Person 嘅控權人角色，以及有冇為每個該等控權人提供有效 self-cert；(3) 帳戶類別、屬 Preexisting 定 New Account、以及係咪聯名帳戶連同聯名持有人人數；(4) 如屬法律安排形式嘅 Investment Entity 嘅 Equity Interest，該 Reportable Person 作為權益持有人嘅角色。",
+   "quotes": [
+    {
+     "text": "Subject to the notification pursuant to subparagraph 2(a)(i) of Section 2 of this Addendum, the additional information to be exchanged pursuant to subparagraph 2 of Section 2 of the CRS MCAA, with respect to each Reportable Account of another Jurisdiction, is: 1. whether a valid self-certification has been provided for each Account Holder; 2. the role(s) by virtue of which each Reportable Person that is a Controlling Person of an Entity Account Holder is a Controlling Person of the Entity and whether a valid self-certification has been provided for each such Reportable Person; 3. the type of account, whether the account is a Preexisting Account or a New Account and whether the account is a joint account, including the number of joint Account Holders; and 4. in the case of any Equity Interest held in an Investment Entity that is a legal arrangement, the role(s) by virtue of which the Reportable Person is an Equity Interest holder.",
+     "pin": "OECD 2023 CARF & Amended CRS，Addendum to the CRS MCAA Section 1，p.132",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "mcaa",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "(1) Account Holder 有效 self-cert 標記；(2) CP 角色及有效 self-cert 標記；(3) 帳戶類別、新舊帳戶、係咪聯名及人數；(4) 法律安排形式 Investment Entity 權益持有人角色",
+    "(1) 加密資產錢包私鑰；(2) 零售支付交易商戶名稱；(3) 客戶護照影印本；(4) 銀行內部合規評分",
+    "只係新增「有冇有效 self-cert」一項，其餘帳戶類別、新舊帳戶、聯名人數同 CP 角色都係純本地參考欄位，唔會透過 MCAA 交換",
+    "只係新增 SEMP 同 CBDC 嘅逐筆轉帳明細，並無要求交換聯名帳戶人數或 CP 角色"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。四項完全對應 CRS MCAA Addendum Section 1(1)–(4) 嘅法定交換清單。",
+    "錯。四項全部並非 Addendum Section 1 嘅交換項目。",
+    "錯。Addendum Section 1(1)–(4) 明確將四類資料全部列為「additional information to be exchanged」。",
+    "錯。Addendum Section 1 涵蓋上述四類帳戶及角色元資料，並無要求交換 SEMP/CBDC 逐筆轉帳明細。"
+   ],
+   "explain": "CRS MCAA Addendum Section 1 列出四項新增交換資料：(1) 有冇為每個 Account Holder 提供有效 self-cert；(2) 每個屬 Controlling Person 嘅 Reportable Person 嘅控權人角色，以及有冇為每個該等控權人提供有效 self-cert；(3) 帳戶類別、屬 Preexisting 定 New Account、以及係咪聯名帳戶連同聯名持有人人數；(4) 如屬法律安排形式嘅 Investment Entity 嘅 Equity Interest，該 Reportable Person 作為權益持有人嘅角色。\n✓ A：正確。四項完全對應 CRS MCAA Addendum Section 1(1)–(4) 嘅法定交換清單。\n✗ B：錯。四項全部並非 Addendum Section 1 嘅交換項目。\n✗ C：錯。Addendum Section 1(1)–(4) 明確將四類資料全部列為「additional information to be exchanged」。\n✗ D：錯。Addendum Section 1 涵蓋上述四類帳戶及角色元資料，並無要求交換 SEMP/CBDC 逐筆轉帳明細。",
+   "source_id": "OECD",
+   "caveat": "OECD 2023 標準同評註屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "QIB-091",
+   "track": "INTEG",
+   "title": "揾錯處：「按 OECD CRS FAQ，RFI 將盡職審查或申報外判俾 service provider 時，外判商必須位於同一司法管轄區並獲當地稅務局批准；外判後外判商嘅失誤唔會歸責於 RFI。」",
+   "short": "CRS 唔禁跨境外判或無須預批，但責任歸責 RFI 且當局須可查紀錄",
+   "detail": "OECD CRS FAQ（Section II–VII Q16）指出，CRS 標準本身並冇規定 service provider 必須位於 RFI 同一司法管轄區，亦冇規定外判商須獲相關司法管轄區批准先可擔任 service provider。不過，RFI 必須符合本地法例並繼續承擔其申報同盡職審查責任（外判商嘅行為會歸責於 RFI，即 imputed to the RFI）；而為促進有效實施，司法管轄區亦必須能夠查閱 RFI 同外判商依賴嘅相關紀錄同證據。",
+   "quotes": [
+    {
+     "text": "The Standard does not require, for instance, that the service provider be within the same jurisdiction as the Reporting Financial Institution or obtain approval from the relevant jurisdiction to act as a service provider. The Commentary does provide that the Reporting Financial Institution must satisfy the requirements contained in domestic law and will remain responsible for its reporting and due diligence obligations (i.e., the actions of the service provider are imputed to the Reporting Financial Institution). To facilitate effective implementation, the jurisdiction must have access to the relevant records and evidence relied upon by the Reporting Financial Institution and service provider for the performance of the reporting and/or due diligence procedures set out in the CRS.",
+     "pin": "OECD CRS FAQ，Section II–VII Q16，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "prog",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "三處都錯：CRS 標準冇規定外判商須同區或先獲當局批准；RFI 仍負全責（外判商行為歸責於 RFI），且當局必須能夠查閱相關紀錄同證據",
+    "只有「唔會歸責於 RFI」嗰句錯；CRS 標準的確硬性規定外判商必須設於同一司法管轄區並先獲批准",
+    "只有「須同區」嗰句錯；只要外判商獲稅務局批准，RFI 就可以免除盡職審查責任",
+    "冇錯；跨境外判喺 CRS 標準下被明文禁止，外判商亦獨立承擔全部法定責任"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。CRSFAQ Section II–VII Q16 逐一反駁咗「須同區」、「須獲批准」同「唔歸責 RFI」三點，並強調當局須可查閱紀錄及證據。",
+    "錯。原文明言「The Standard does not require, for instance, that the service provider be within the same jurisdiction as the Reporting Financial Institution or obtain approval from the relevant jurisdiction」。",
+    "錯。RFI 始終承擔申報同盡職審查責任，外判商行為歸責於 RFI。",
+    "錯。標準並無禁止跨境外判，亦唔容許 RFI 藉外判轉移責任。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q16）指出，CRS 標準本身並冇規定 service provider 必須位於 RFI 同一司法管轄區，亦冇規定外判商須獲相關司法管轄區批准先可擔任 service provider。不過，RFI 必須符合本地法例並繼續承擔其申報同盡職審查責任（外判商嘅行為會歸責於 RFI，即 imputed to the RFI）；而為促進有效實施，司法管轄區亦必須能夠查閱 RFI 同外判商依賴嘅相關紀錄同證據。\n✓ A：正確。CRSFAQ Section II–VII Q16 逐一反駁咗「須同區」、「須獲批准」同「唔歸責 RFI」三點，並強調當局須可查閱紀錄及證據。\n✗ B：錯。原文明言「The Standard does not require, for instance, that the service provider be within the same jurisdiction as the Reporting Financial Institution or obtain approval from the relevant jurisdiction」。\n✗ C：錯。RFI 始終承擔申報同盡職審查責任，外判商行為歸責於 RFI。\n✗ D：錯。標準並無禁止跨境外判，亦唔容許 RFI 藉外判轉移責任。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
+  },
+  {
+   "id": "QIB-092",
+   "track": "INTEG",
+   "title": "虛構例子：某司法管轄區同步落實 CARF 同修訂 CRS，其稅務局嘅合規方案只做「事後抽查已交報表」，既冇機制識別未登記嘅本地 RCASP，亦冇罰則框架同針對高風險新做法嘅合規核查策略。按 OECD CARF Section V 評註第 3 段，漏咗咩核心重點？",
+   "short": "OECD 風險為本合規策略三重點：識別 RCASP、準確合規、推廣執法",
+   "detail": "OECD 2023 年 CARF Section V 評註第 3 段指出，司法管轄區應因地制宜建立合乎比例、以風險為本嘅全面合規策略（proportionate and risk-based comprehensive compliance strategy），涵蓋三大重點：(1) 確保識別所有按活動及本地連結（nexus）屬 RCASP 嘅實體同個人；(2) 確保 RCASP 準確遵從 CARF 申報同盡職審查程序；(3) 提高合規意識、促進及執行合規，當中包括處理違規嘅罰則框架、主動推動合規措施，以及識別潛在高風險新做法嘅合規核查策略。",
+   "quotes": [
+    {
+     "text": "A jurisdiction should have in place a proportionate and risk-based comprehensive compliance strategy to ensure the effective implementation of the due diligence and reporting obligations in such jurisdiction, taking into account the jurisdiction’s particular domestic context. This compliance strategy should address the following three main areas of focus. Firstly, a jurisdiction implementing the CARF should ensure the identification of all Entities and individuals that, by virtue of their activities, are Reporting Crypto-Asset Service Providers and have a nexus with such jurisdiction. Secondly, a jurisdiction should ensure that Reporting Crypto-Asset Service Providers accurately follow the reporting and due diligence procedures of the CARF. Finally, a jurisdiction should raise awareness of, and promote and enforce compliance with, the CARF. This should include a penalty framework to address instances of non-compliance, efforts to proactively promote and encourage compliance, as well as a compliance verification strategy to identify new practices that potentially pose high risks to the functioning of the CARF.",
+     "pin": "OECD 2023 CARF & Amended CRS，Commentary on Section V（Effective implementation）¶3，p.64",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-19",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "prog",
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "integ",
+   "topic": "罰則同執法",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "漏咗三大重點入面嘅第一同第三項：識別所有具本地 nexus 嘅 RCASP，以及包含罰則框架、主動推廣同識別高風險新做法核查策略嘅合規執行機制",
+    "完全冇漏；OECD Section V 只要求司法管轄區核對已提交嘅 XML 報表，識別未登記機構屬行業自律範圍",
+    "只係漏咗「對所有 RCASP 每年強制實地審計一次」嘅硬性規定，唔關風險為本策略事",
+    "只係漏咗向 OECD 提交季度罰款收入報告，其餘事後抽查已完全符合 Section V 評註"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。CARF Section V 評註第 3 段列明三大重點：識別所有具 nexus 嘅 RCASP、確保準確遵循程序，以及結合罰則、主動推廣與高風險新做法核查嘅執法推廣。",
+    "錯。識別所有具 nexus 嘅 RCASP 正係評註第 3 段列明嘅首要重點（Firstly）。",
+    "錯。評註強調「proportionate and risk-based」策略，並無規定每年強制全體實地審計。",
+    "錯。評註並無「向 OECD 交季度罰款報告」嘅要求，事後抽查亦遠不足以涵蓋三大重點。"
+   ],
+   "explain": "OECD 2023 年 CARF Section V 評註第 3 段指出，司法管轄區應因地制宜建立合乎比例、以風險為本嘅全面合規策略（proportionate and risk-based comprehensive compliance strategy），涵蓋三大重點：(1) 確保識別所有按活動及本地連結（nexus）屬 RCASP 嘅實體同個人；(2) 確保 RCASP 準確遵從 CARF 申報同盡職審查程序；(3) 提高合規意識、促進及執行合規，當中包括處理違規嘅罰則框架、主動推動合規措施，以及識別潛在高風險新做法嘅合規核查策略。\n✓ A：正確。CARF Section V 評註第 3 段列明三大重點：識別所有具 nexus 嘅 RCASP、確保準確遵循程序，以及結合罰則、主動推廣與高風險新做法核查嘅執法推廣。\n✗ B：錯。識別所有具 nexus 嘅 RCASP 正係評註第 3 段列明嘅首要重點（Firstly）。\n✗ C：錯。評註強調「proportionate and risk-based」策略，並無規定每年強制全體實地審計。\n✗ D：錯。評註並無「向 OECD 交季度罰款報告」嘅要求，事後抽查亦遠不足以涵蓋三大重點。",
+   "source_id": "OECD",
+   "caveat": "OECD 2023 標準同評註屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_023",
+   "updated": "2026-12-19"
   }
  ]
 }
