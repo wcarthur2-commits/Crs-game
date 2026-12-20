@@ -17085,6 +17085,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-20",
+   "item_id": "Q2B-1573",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "Q2B-1574",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "Q2B-1575",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "Q2B-1576",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "QIB-093",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "QIB-094",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "QIB-095",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "QIB-096",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "FIB-067",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "FIB-068",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "FIB-069",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -17631,6 +17719,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_038",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "batch-crs2-039",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-20）：新增 4 題（OECD CRS FAQ：毋須取得 TIN 毋須要求申請、residence address test 唔須人手翻查紙本、控權人 USD 100 萬門檻時點、擁有鏈中間 RFI 不影響控權人識別）",
+   "note": "CRS 2.0 每日加題（2026-12-20）：新增 4 題（OECD CRS FAQ：毋須取得 TIN 毋須要求申請、residence address test 唔須人手翻查紙本、控權人 USD 100 萬門檻時點、擁有鏈中間 RFI 不影響控權人識別）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_039",
    "counts": {
     "quiz": 4
    }
@@ -18240,6 +18342,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_023",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "item_id": "batch-integ-024",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-20）：新增 4 題＋3 張閃卡（CRS 聯名持有人全部結餘 vs CARF 多位 Crypto-Asset User 全部資料；CRS 既有實體 indicia 全面審閱 vs CARF 主要辦事處地址）",
+   "note": "跨框架整合每日加題（2026-12-20）：新增 4 題＋3 張閃卡（CRS 聯名持有人全部結餘 vs CARF 多位 Crypto-Asset User 全部資料；CRS 既有實體 indicia 全面審閱 vs CARF 主要辦事處地址）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_024",
    "counts": {
     "quiz": 4,
     "flashcards": 3

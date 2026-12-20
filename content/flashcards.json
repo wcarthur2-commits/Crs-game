@@ -6915,6 +6915,135 @@
    "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_023",
    "updated": "2026-12-19"
+  },
+  {
+   "id": "FIB-067",
+   "track": "INTEG",
+   "title": "CRS 聯名持有人 vs CARF 同一客戶關係多位 Crypto-Asset User：資料點歸屬？",
+   "short": "兩制都係每位歸屬全部，唔按人數分攤",
+   "detail": "CRS 評註 Section VIII 第 140 段：多過一位 Reportable Person 係聯名持有人時，每位都當作 Account Holder，歸屬聯名帳戶全部結餘。CARF FAQ（2026 年 12 月版）Section II Q4：同一客戶關係有多過一位 Crypto-Asset User 時，每位都被歸屬 Section II(A)(3) 要報資料嘅全部。",
+   "quotes": [
+    {
+     "text": "When more than one Reportable Person is a joint holder, each Reportable Person is treated as an Account Holder and is attributed the entire balance of the jointly held account, including for purposes of applying the aggregation rules set forth in subparagraphs C(1) through (3) of Section VII.",
+     "pin": "OECD 2023 CARF & Amended CRS，CRS Commentary on Section VIII ¶140，p.127",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-20",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Under these circumstances, each Crypto-Asset User is attributed the entirety of the information reportable under Section II(A)(3).",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q4，p.3",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-20",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS 聯名帳戶有多位 Reportable Person 聯名持有人，同 CARF 同一客戶關係有多位 Crypto-Asset User，資料點歸屬？",
+   "back": "兩制都唔分攤：CRS 每位聯名 Reportable Person 歸屬聯名帳戶全部結餘（評註 Section VIII ¶140）；CARF 每位 Crypto-Asset User 歸屬 Section II(A)(3) 要報資料嘅全部（CARF FAQ Section II Q4）。",
+   "source_id": "OECD",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；香港採用 2026 年 12 月版 CARF FAQ 嘅情況以 IRD 公布為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_024",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "FIB-068",
+   "track": "INTEG",
+   "title": "CRS Pre-existing Entity Account：判斷 Reportable Jurisdiction 要睇幾多 indicia？",
+   "short": "所有 indicia 都要考慮，搵到一個都要繼續審閱",
+   "detail": "OECD CRS FAQ Section VIII-D Q9：所有列出嘅 indicia（註冊或成立地、地址如註冊地址、主要辦事處或實際管理地、信託受託人地址）及其他相關考慮都要納入；FI 即使已搵到一個 indicium 仍須繼續審閱所有可得資料；每個有 indicium 嘅管轄區都當作居民地，除非可應用 Section V(D)(1)(b) 修正程序。",
+   "quotes": [
+    {
+     "text": "Yes. All of the above-mentioned indications and other relevant considerations should be taken into account for determining the Reportable Jurisdictions with respect to a Pre-existing Entity Account Holder and Financial Institutions must continue to review all the information available even after one indicium of residence is found.",
+     "pin": "OECD CRS FAQ，Section VIII-D Q9，p.19",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-20",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "an address in a Reportable Jurisdiction (for example […] the registered address, principal office or place of effective management)",
+     "pin": "OECD CRS FAQ，Section VIII-D Q9（indications 列表），p.19",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-20",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "判斷 Pre-existing Entity Account Holder 嘅 Reportable Jurisdictions，搵到一個 indicium 可唔可以停？",
+   "back": "唔可以。要考慮所有 indicia 及其他相關考慮，並繼續審閱所有可得資料；每個有 indicium 嘅管轄區都當作居民地，除非可應用 Section V(D)(1)(b) 修正程序（CRS FAQ Section VIII-D Q9）。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；香港採用 2026 年 12 月版 CARF FAQ 嘅情況以 IRD 公布為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_024",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "FIB-069",
+   "track": "INTEG",
+   "title": "CARF：冇稅務居民地嘅合夥／LLP Entity Crypto-Asset User，可唔可以用主要辦事處地址？",
+   "short": "冇其他文件可決定實際管理地時，可以依賴主要辦事處地址",
+   "detail": "OECD CARF FAQ（2026 年 12 月版）Section III Q1：對於冇稅務居民地嘅合夥、有限責任合夥或類似法律安排，只要 RCASP 冇其他文件可以決定該 Entity Crypto-Asset User 嘅實際管理地，就可以依賴該實體主要辦事處嘅地址判斷其居民管轄區。",
+   "quotes": [
+    {
+     "text": "Yes, to the extent the Reporting Crypto-Asset Service Provider has no other documentation available to determine the place of effective management of the Entity Crypto-Asset User, the Reporting Crypto-Asset Service Provider may rely on the address of the principal office of the Entity for purposes of determining what jurisdiction such Entity is resident in for purposes of the CARF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section III Q1，p.4",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-20",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "rp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CARF 下，冇稅務居民地嘅 LLP user，RCASP 可唔可以靠主要辦事處地址判斷居民地？",
+   "back": "可以，但只限於 RCASP 冇其他文件可以決定該實體實際管理地嘅情況（CARF FAQ Section III Q1）。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；香港採用 2026 年 12 月版 CARF FAQ 嘅情況以 IRD 公布為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_024",
+   "updated": "2026-12-20"
   }
  ]
 }
