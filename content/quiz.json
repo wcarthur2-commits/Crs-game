@@ -158,7 +158,8 @@
     "Q2B-1494",
     "Q2B-1524",
     "Q2B-1561",
-    "Q2B-1576"
+    "Q2B-1576",
+    "Q2B-1580"
    ]
   },
   {
@@ -50994,6 +50995,288 @@
    "updated": "2026-12-20"
   },
   {
+   "id": "Q2B-1577",
+   "track": "CRS2",
+   "title": "按 OECD CRS FAQ（Section I Q7），信託嘅 settlor 係一個 Entity 時，RFI 要識別並申報 settlor 嘅 Controlling Person(s) 做信託嘅 Controlling Person(s)。呢項識別同申報只係喺設立信託嗰年要做，定係之後每年都要做？",
+   "short": "實體 settlor 嘅控權人：設立當年同之後每年都要識別申報",
+   "detail": "OECD CRS FAQ（Section I Q7）指出，標準規定信託嘅 settlor 係 Entity 時，RFI 亦要識別 settlor 嘅 Controlling Person(s)，並將佢哋當作 Controlling Person(s) 申報。FAQ 回答：識別同申報 settlor 嘅 Controlling Persons，唔只係喺設立信託嗰年要做，之後所有年度都要做。",
+   "quotes": [
+    {
+     "text": "Are the Controlling Persons to be identified and reported only in the year of settlement, or also in subsequent years?",
+     "pin": "OECD CRS FAQ，Section I Q7（問題），p.2",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The identification and reporting of Controlling Persons of the settlor is required not only in the year of settlement but also in all subsequent years.",
+     "pin": "OECD CRS FAQ，Section I Q7，p.2",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "trust",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "只係設立信託嗰年要做，之後年度只申報 settlor 本身",
+    "唔只設立當年，之後所有年度都要識別同申報 settlor 嘅 Controlling Persons",
+    "只係喺 settlor 嘅 Controlling Persons 有變動嘅年度先要做",
+    "只係信託本身係 Reporting Financial Institution 嗰陣先要做，而且只做一次"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 明確講唔只係設立當年。",
+    "正確。FAQ 原文：「required not only in the year of settlement but also in all subsequent years」。",
+    "錯。FAQ 冇將責任限於有變動嘅年度，而係講之後所有年度。",
+    "錯。FAQ 冇咁樣限制，亦冇講只做一次。"
+   ],
+   "explain": "OECD CRS FAQ（Section I Q7）指出，標準規定信託嘅 settlor 係 Entity 時，RFI 亦要識別 settlor 嘅 Controlling Person(s)，並將佢哋當作 Controlling Person(s) 申報。FAQ 回答：識別同申報 settlor 嘅 Controlling Persons，唔只係喺設立信託嗰年要做，之後所有年度都要做。\n✗ A：錯。FAQ 明確講唔只係設立當年。\n✓ B：正確。FAQ 原文：「required not only in the year of settlement but also in all subsequent years」。\n✗ C：錯。FAQ 冇將責任限於有變動嘅年度，而係講之後所有年度。\n✗ D：錯。FAQ 冇咁樣限制，亦冇講只做一次。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_040",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "Q2B-1578",
+   "track": "CRS2",
+   "title": "揾錯處：「開戶時客戶喺電話入面講嘅 self-certification 資料一律無效，因為 self-certification 一定要由客戶親筆填寫紙本表格。」",
+   "short": "口頭收集 self-cert 資料：符合條件可以",
+   "detail": "OECD CRS FAQ（Section II–VII Q10）指出，self-certification 可以用任何方式、任何形式提供。因此，只要 self-certification 包含所有所需資料，並且由客戶簽署或正面確認（positively affirmed），FI 就可以口頭收集用以填寫或取得 self-certification 嘅資料。取得方式應同 FI 開戶程序一致；FI 除咗保存 self-certification 本身，亦要為審計目的保存呢個過程嘅紀錄。",
+   "quotes": [
+    {
+     "text": "A self-certification may be provided in any manner and in any form (see for example Paragraph 9 to the Commentary on Section IV). Therefore, provided the self-certification contains all the required information (see for example Paragraph 7 to Commentary on Section IV) and the self-certification is signed or positively affirmed by the customer, a Financial Institution may gather verbally the information required to populate or otherwise obtain the self-certification.",
+     "pin": "OECD CRS FAQ，Section II–VII Q10，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Financial institution will need to maintain a record of this process for audit purposes, in addition to the self-certification itself.",
+     "pin": "OECD CRS FAQ，Section II–VII Q10（紀錄），p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；self-certification 只可以係客戶親筆簽署嘅紙本，口頭資料一律唔可以用",
+    "錯喺「一律無效」：只要 self-certification 包含所有所需資料並由客戶簽署或正面確認，FI 可以口頭收集資料，但要保存過程紀錄",
+    "錯喺口頭資料只可以用喺 Entity 帳戶，個人帳戶一定要用紙本",
+    "錯喺口頭收集之後唔需要客戶簽署或確認，職員記錄就已經足夠"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講明 self-certification 可以用任何方式、任何形式提供。",
+    "正確。FAQ 列出條件：包含所有所需資料，並由客戶簽署或正面確認；另外要保存過程紀錄作審計用途。",
+    "錯。FAQ 冇按個人或實體帳戶作出呢種區分。",
+    "錯。FAQ 要求 self-certification 由客戶簽署或正面確認。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q10）指出，self-certification 可以用任何方式、任何形式提供。因此，只要 self-certification 包含所有所需資料，並且由客戶簽署或正面確認（positively affirmed），FI 就可以口頭收集用以填寫或取得 self-certification 嘅資料。取得方式應同 FI 開戶程序一致；FI 除咗保存 self-certification 本身，亦要為審計目的保存呢個過程嘅紀錄。\n✗ A：錯。FAQ 講明 self-certification 可以用任何方式、任何形式提供。\n✓ B：正確。FAQ 列出條件：包含所有所需資料，並由客戶簽署或正面確認；另外要保存過程紀錄作審計用途。\n✗ C：錯。FAQ 冇按個人或實體帳戶作出呢種區分。\n✗ D：錯。FAQ 要求 self-certification 由客戶簽署或正面確認。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_040",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "Q2B-1579",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一間 Investment Entity 嘅客戶持有佢發行嘅票據，合規部想知道呢個係咪「debt interest」，但喺 CRS 標準入面搵唔到 debt interest 嘅定義。按 OECD CRS FAQ（Section VIII-C Q1），應該根據咩嚟判斷？",
+   "short": "debt interest 冇標準定義：按實施管轄區本地法",
+   "detail": "OECD CRS FAQ（Section VIII-C Q1）指出，標準冇為 debt interest 提供定義。標準規定，未有定義嘅用語應具有同適用管轄區本地法一致嘅意思（MCAA Section 1 第 2 段）。因此，debt interest 嘅定義由實施管轄區嘅本地法決定。",
+   "quotes": [
+    {
+     "text": "There is no definition of debt interest provided in the Standard.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q1，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Therefore, the definition of debt interest is determined under local law of the implementing jurisdiction.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q1（本地法），p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "bank",
+    "fund",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "按 OECD 評註入面 debt interest 嘅統一定義，各地都要一樣",
+    "按實施管轄區嘅本地法決定，因為標準冇定義 debt interest",
+    "按客戶居住地管轄區嘅本地法決定，同 FI 所在地無關",
+    "因為冇定義，所以 Investment Entity 發行嘅票據一律唔係 Financial Account"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 明確講標準冇提供 debt interest 嘅定義。",
+    "正確。FAQ 原文：「the definition of debt interest is determined under local law of the implementing jurisdiction」。",
+    "錯。FAQ 講嘅係實施管轄區（implementing jurisdiction）嘅本地法，唔係客戶居住地。",
+    "錯。FAQ 冇咁講；冇定義唔代表票據唔係 Financial Account。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-C Q1）指出，標準冇為 debt interest 提供定義。標準規定，未有定義嘅用語應具有同適用管轄區本地法一致嘅意思（MCAA Section 1 第 2 段）。因此，debt interest 嘅定義由實施管轄區嘅本地法決定。\n✗ A：錯。FAQ 明確講標準冇提供 debt interest 嘅定義。\n✓ B：正確。FAQ 原文：「the definition of debt interest is determined under local law of the implementing jurisdiction」。\n✗ C：錯。FAQ 講嘅係實施管轄區（implementing jurisdiction）嘅本地法，唔係客戶居住地。\n✗ D：錯。FAQ 冇咁講；冇定義唔代表票據唔係 Financial Account。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_040",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "Q2B-1580",
+   "track": "CRS2",
+   "title": "虛構例子：一間上市公司喺「海港銀行」開立新實體帳戶。開戶主任打算先向客戶索取 self-certification，再判斷佢係咪 Reportable Person。同事問：可唔可以調轉次序，先根據手上或公開資料判斷佢係咪 Reportable Person？如果判斷結果係唔係 Reportable Person，仲使唔使攞 self-certification？",
+   "short": "新實體：可先判斷身份，唔係 Reportable 毋須 self-cert",
+   "detail": "OECD CRS FAQ（Section II–VII Q20）指出，Section VI 評註第 6 段規定，取得 self-certification（(A)(1)(a)）同確認 Reportable Person 身份（(A)(1)(b)）兩個步驟可以按任何次序進行。因此，FI 可以先判斷新實體帳戶持有人係咪 Reportable Person；如果發現佢唔係 Reportable Person（例如佢係 Financial Institution 或上市公司），FI 就毋須按 (A)(1)(a) 向佢取得 self-certification。",
+   "quotes": [
+    {
+     "text": "Paragraph 6 of the Commentary on Section VI provides that the steps of subparagraph (A)(1)(a), i.e. obtaining a self-certification, and subparagraph (A)(1)(b), i.e. confirming the status as a Reportable Person, may be taken in either order. Consequently, a Financial Institution may first determine whether a New Entity Account Holder is a Reportable Person.",
+     "pin": "OECD CRS FAQ，Section II–VII Q20，p.7",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In case it is found that the New Entity Account Holder is not a Reportable Person (e.g. because it is a Financial Institution or a corporation that is publicly traded), the Financial Institution would not be required to obtain a self-certification from such New Entity Account Holder under subparagraph (A)(1)(a).",
+     "pin": "OECD CRS FAQ，Section II–VII Q20（結論），p.7",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "sc",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "唔可以調轉；一定要先攞 self-certification，之後先判斷身份",
+    "可以調轉次序；如果先判斷到持有人唔係 Reportable Person（例如上市公司），就毋須向佢取得 self-certification",
+    "可以調轉次序，但無論結果如何都一定要攞 self-certification 存檔",
+    "上市公司根本唔使做任何盡職審查，所以兩個步驟都唔使做"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講明兩個步驟可以按任何次序進行。",
+    "正確。FAQ 原文：步驟「may be taken in either order」，而持有人唔係 Reportable Person 時，「would not be required to obtain a self-certification」。",
+    "錯。FAQ 講如果發現持有人唔係 Reportable Person，就毋須取得 self-certification。",
+    "錯。FAQ 講嘅係可以先判斷身份，唔係上市公司完全唔使做盡職審查。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q20）指出，Section VI 評註第 6 段規定，取得 self-certification（(A)(1)(a)）同確認 Reportable Person 身份（(A)(1)(b)）兩個步驟可以按任何次序進行。因此，FI 可以先判斷新實體帳戶持有人係咪 Reportable Person；如果發現佢唔係 Reportable Person（例如佢係 Financial Institution 或上市公司），FI 就毋須按 (A)(1)(a) 向佢取得 self-certification。\n✗ A：錯。FAQ 講明兩個步驟可以按任何次序進行。\n✓ B：正確。FAQ 原文：步驟「may be taken in either order」，而持有人唔係 Reportable Person 時，「would not be required to obtain a self-certification」。\n✗ C：錯。FAQ 講如果發現持有人唔係 Reportable Person，就毋須取得 self-certification。\n✗ D：錯。FAQ 講嘅係可以先判斷身份，唔係上市公司完全唔使做盡職審查。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_040",
+   "updated": "2026-12-21"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -80616,6 +80899,334 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；香港採用 2026 年 12 月版 CARF FAQ 嘅情況以 IRD 公布為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_024",
    "updated": "2026-12-20"
+  },
+  {
+   "id": "QIB-097",
+   "track": "INTEG",
+   "title": "揾錯處：「CRS 同 CARF 嘅 self-certification 都只可以用紙本或電子表格收集；CRS 容許口頭收集資料，只係因為 CRS FAQ 有特別豁免，CARF 就完全冇彈性。」",
+   "short": "self-cert 形式：兩制都係任何方式、任何形式",
+   "detail": "OECD CRS FAQ（Section II–VII Q10）指出，self-certification 可以用任何方式、任何形式提供；只要包含所有所需資料並由客戶簽署或正面確認，FI 可以口頭收集資料。CARF 方面，OECD CARF 評註 Section III 第 41 段同樣寫明 self-certification 可以用任何方式、任何形式提供。所以兩邊都唔係只限紙本或電子表格；CRS FAQ 係說明呢個原則點樣適用於口頭收集，而唔係例外。",
+   "quotes": [
+    {
+     "text": "A self-certification may be provided in any manner and in any form (see for example Paragraph 9 to the Commentary on Section IV). Therefore, provided the self-certification contains all the required information (see for example Paragraph 7 to Commentary on Section IV) and the self-certification is signed or positively affirmed by the customer, a Financial Institution may gather verbally the information required to populate or otherwise obtain the self-certification.",
+     "pin": "OECD CRS FAQ，Section II–VII Q10，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The self-certification may be provided in any manner and in any form.",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF Commentary Section III ¶41，p.45",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "sc",
+    "csc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；兩制都只接受紙本或電子表格",
+    "錯；CRS FAQ 同 CARF 評註都講 self-certification 可以用任何方式、任何形式提供，CRS 口頭收集係呢個原則嘅應用，唔係豁免",
+    "錯；只有 CARF 容許任何方式，CRS 就只限紙本",
+    "錯；兩制都規定 self-certification 一定要口頭作出，書面反而無效"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。CRS FAQ 同 CARF 評註都寫明可以用任何方式、任何形式提供。",
+    "正確。CRS FAQ：「A self-certification may be provided in any manner and in any form」；CARF 評註第 41 段：「The self-certification may be provided in any manner and in any form.」",
+    "錯。CRS FAQ 亦講任何方式、任何形式。",
+    "錯。兩制都冇規定一定要口頭作出。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q10）指出，self-certification 可以用任何方式、任何形式提供；只要包含所有所需資料並由客戶簽署或正面確認，FI 可以口頭收集資料。CARF 方面，OECD CARF 評註 Section III 第 41 段同樣寫明 self-certification 可以用任何方式、任何形式提供。所以兩邊都唔係只限紙本或電子表格；CRS FAQ 係說明呢個原則點樣適用於口頭收集，而唔係例外。\n✗ A：錯。CRS FAQ 同 CARF 評註都寫明可以用任何方式、任何形式提供。\n✓ B：正確。CRS FAQ：「A self-certification may be provided in any manner and in any form」；CARF 評註第 41 段：「The self-certification may be provided in any manner and in any form.」\n✗ C：錯。CRS FAQ 亦講任何方式、任何形式。\n✗ D：錯。兩制都冇規定一定要口頭作出。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "QIB-098",
+   "track": "INTEG",
+   "title": "揾錯處：「新實體客戶嘅盡職審查步驟一定要按條文排列次序做：CRS 要先攞 self-certification，CARF 亦要先確定居民地，唔可以先判斷實體係咪 Reportable Person 或 Excluded Person。」",
+   "short": "實體客戶盡職審查：兩制都可以揀合適次序",
+   "detail": "OECD CRS FAQ（Section II–VII Q20）指出，新實體帳戶取得 self-certification 同確認 Reportable Person 身份兩個步驟可以按任何次序進行；如果先發現持有人唔係 Reportable Person（例如 Financial Institution 或上市公司），就毋須取得 self-certification。CARF 方面，評註 Section III 第 25 段指出，判斷 Entity Crypto-Asset User 係咪 Reportable User 時，RCASP 可以按當時情況最合適嘅次序跟從 B(1)(a) 同 (b) 嘅指引，例如先判斷佢係 Excluded Person，因而唔係 Reportable User。",
+   "quotes": [
+    {
+     "text": "Paragraph 6 of the Commentary on Section VI provides that the steps of subparagraph (A)(1)(a), i.e. obtaining a self-certification, and subparagraph (A)(1)(b), i.e. confirming the status as a Reportable Person, may be taken in either order. Consequently, a Financial Institution may first determine whether a New Entity Account Holder is a Reportable Person.",
+     "pin": "OECD CRS FAQ，Section II–VII Q20，p.7",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In case it is found that the New Entity Account Holder is not a Reportable Person (e.g. because it is a Financial Institution or a corporation that is publicly traded), the Financial Institution would not be required to obtain a self-certification from such New Entity Account Holder under subparagraph (A)(1)(a).",
+     "pin": "OECD CRS FAQ，Section II–VII Q20（結論），p.7",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In determining whether an Entity Crypto-Asset User is a Reportable User, the Reporting Crypto-Asset Service Provider may follow the guidance on subparagraphs B(1)(a) and (b) in the order most appropriate under the circumstances.",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF Commentary Section III ¶25，p.43",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "That would allow a Reporting Crypto-Asset Service Provider, for example, to determine under subparagraph B(1)(b) that an Entity Crypto-Asset User is an Excluded Person and, thus, is not a Reportable User.",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF Commentary Section III ¶25（例子），p.43",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "sc",
+    "rp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；兩制都規定步驟次序唔可以調換",
+    "錯；CRS 兩個步驟可以按任何次序，CARF 亦可以按最合適嘅次序，例如先判斷實體係咪 Excluded Person",
+    "錯；只有 CRS 可以調轉次序，CARF 一定要先確定居民地",
+    "錯；兩制都規定一定要先判斷身份，唔可以先攞 self-certification"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。CRS FAQ 講「may be taken in either order」；CARF 評註講「in the order most appropriate under the circumstances」。",
+    "正確。兩段原文都容許按合適次序處理實體客戶嘅身份判斷。",
+    "錯。CRS FAQ 亦容許任何次序。",
+    "錯。兩制容許選擇次序，並冇規定一定要先判斷身份。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q20）指出，新實體帳戶取得 self-certification 同確認 Reportable Person 身份兩個步驟可以按任何次序進行；如果先發現持有人唔係 Reportable Person（例如 Financial Institution 或上市公司），就毋須取得 self-certification。CARF 方面，評註 Section III 第 25 段指出，判斷 Entity Crypto-Asset User 係咪 Reportable User 時，RCASP 可以按當時情況最合適嘅次序跟從 B(1)(a) 同 (b) 嘅指引，例如先判斷佢係 Excluded Person，因而唔係 Reportable User。\n✗ A：錯。CRS FAQ 講「may be taken in either order」；CARF 評註講「in the order most appropriate under the circumstances」。\n✓ B：正確。兩段原文都容許按合適次序處理實體客戶嘅身份判斷。\n✗ C：錯。CRS FAQ 亦容許任何次序。\n✗ D：錯。兩制容許選擇次序，並冇規定一定要先判斷身份。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "QIB-099",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：「海港銀行」同時係 RFI 同 RCASP。CRS 方面，對一個 lower value pre-existing 個人帳戶應用 residence address test 後，搵到兩個符合條件嘅居住地址，分別喺兩個 Reportable Jurisdictions。CARF 方面，一位個人 Crypto-Asset User 喺兩個或以上管轄區都係稅務居民。兩邊分別可以點處理？",
+   "short": "多重居民：CRS 可攞 self-cert 或報全部稅區",
+   "detail": "OECD CRS FAQ（Section II–VII Q3）指出，只要符合應用 residence address test 嘅所有條件，測試結果可以搵到兩個地址；呢種情況下可以索取 self-certification，或者將帳戶向所有有居住地址嘅 Reportable Jurisdictions 申報。CARF 方面，評註 Section III 指出，個人可能喺兩個或以上管轄區係稅務居民；呢種情況下，預期 self-certification 會申報所有居民地，而 RCASP 要就每個 Reportable Jurisdiction 將該個人當作 Reportable User。",
+   "quotes": [
+    {
+     "text": "Yes. Provided all the conditions for applying the residence address test are met (Section III, B, (1), and the associated Commentary), then it would be possible for the residence address test to result in two addresses being found.",
+     "pin": "OECD CRS FAQ，Section II–VII Q3，p.4",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In this case a self-certification could be sought or the account could be reported to all Reportable Jurisdictions where there is a residence address.",
+     "pin": "OECD CRS FAQ，Section II–VII Q3（處理方法），p.4",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "However, an individual may be resident for tax purposes in two or more jurisdictions. In those circumstances, the expectation is that all jurisdictions of residence are to be declared in a self-certification and that the Reporting Crypto-Asset Service Provider must treat the Individual Crypto-Asset User as a Reportable User in respect of each Reportable Jurisdiction.",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF Commentary Section III（個人多重居民），p.39",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "tb",
+    "ctb"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：用 tiebreaker 揀一個地址申報；CARF：同樣只揀一個居民地",
+    "CRS：可以索取 self-certification，或者向所有有居住地址嘅 Reportable Jurisdictions 申報；CARF：self-certification 預期申報所有居民地，RCASP 就每個 Reportable Jurisdiction 當佢係 Reportable User",
+    "CRS：兩個地址即代表測試失敗，帳戶要當 undocumented account；CARF：唔使申報",
+    "CRS：只向帳戶所在地申報；CARF：只向第一個申報嘅居民地申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。CRS FAQ 冇講用 tiebreaker 揀一個；而且 2028 年起雙重居民唔可以用 tiebreaker 只填一個居民地。",
+    "正確。CRS FAQ：「a self-certification could be sought or the account could be reported to all Reportable Jurisdictions where there is a residence address」；CARF 評註：RCASP「must treat the Individual Crypto-Asset User as a Reportable User in respect of each Reportable Jurisdiction」。",
+    "錯。FAQ 冇話搵到兩個地址即係測試失敗。",
+    "錯。兩段原文都冇將申報限於一個管轄區。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q3）指出，只要符合應用 residence address test 嘅所有條件，測試結果可以搵到兩個地址；呢種情況下可以索取 self-certification，或者將帳戶向所有有居住地址嘅 Reportable Jurisdictions 申報。CARF 方面，評註 Section III 指出，個人可能喺兩個或以上管轄區係稅務居民；呢種情況下，預期 self-certification 會申報所有居民地，而 RCASP 要就每個 Reportable Jurisdiction 將該個人當作 Reportable User。\n✗ A：錯。CRS FAQ 冇講用 tiebreaker 揀一個；而且 2028 年起雙重居民唔可以用 tiebreaker 只填一個居民地。\n✓ B：正確。CRS FAQ：「a self-certification could be sought or the account could be reported to all Reportable Jurisdictions where there is a residence address」；CARF 評註：RCASP「must treat the Individual Crypto-Asset User as a Reportable User in respect of each Reportable Jurisdiction」。\n✗ C：錯。FAQ 冇話搵到兩個地址即係測試失敗。\n✗ D：錯。兩段原文都冇將申報限於一個管轄區。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "QIB-100",
+   "track": "INTEG",
+   "title": "虛構例子：「海港銀行」同時係 RFI 同 RCASP。CRS 方面，一個合計結餘低於 USD 1 million 嘅 Pre-existing Entity Account，持有人係 Passive NFE；銀行按 AML/KYC 只收集咗控權人嘅姓名，冇其他資料。CARF 方面，銀行要判斷一個 Entity Crypto-Asset User 嘅 Controlling Person 係咪 Reportable Person。兩邊分別可以靠咩判斷？",
+   "short": "控權人：CRS 低額既有帳戶可靠 AML；CARF 要 self-cert",
+   "detail": "OECD CRS FAQ（Section II–VII Q4）指出，合計結餘低於 USD 1 million（已應用合併規則）嘅帳戶，FI 可以依賴為監管或客戶關係目的收集及保存嘅資料（包括 AML/KYC 程序），判斷 Controlling Person 係咪 Reportable Person。例子中 FI 只有控權人姓名，冇亦毋須有任何顯示控權人可能係 Reportable Person 嘅資料，所以無法記錄控權人嘅居民地，亦毋須將該人當作 Controlling Person 申報。CARF 方面，評註 Section III 第 35 段指出，判斷 Entity Crypto-Asset User 嘅 Controlling Person 係咪 Reportable Person 時，RCASP 必須依賴 Entity Crypto-Asset User 或該 Controlling Person 提供嘅 self-certification，並根據所得資料（包括 AML/KYC 文件）確認其合理性。",
+   "quotes": [
+    {
+     "text": "The Standard provides that for accounts with a balance or value below USD 1 million (after applying the aggregation rules), the Financial Institution may rely on information collected and maintained for regulatory or customer relationship purposes, including AML/KYC procedures to determine whether a Controlling Person is a Reportable Person (Section V, D, (2), c)).",
+     "pin": "OECD CRS FAQ，Section II–VII Q4，p.4",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Since, in the example given, the Financial Institution does not have and is not required to have any such information on file that indicates the Controlling Person may be a Reportable Person, it cannot document the residence of the Controlling Persons and does not need to report that person as a Controlling Person.",
+     "pin": "OECD CRS FAQ，Section II–VII Q4（只有姓名），p.4",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For the purposes of determining whether a Controlling Person of an Entity Crypto-Asset User is a Reportable Person, a Reporting Crypto-Asset Service Provider must, pursuant to subparagraph B(2)(b), rely on a self-certification from either the Entity Crypto-Asset User or the Controlling Person and confirm the reasonableness of such self-certification based on the information obtained by the Reporting Crypto-Asset Service Provider, including any documentation collected pursuant to AML/KYC Procedures.",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF Commentary Section III ¶35，p.43",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "cp",
+    "ccp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "CRS：可以依賴 AML/KYC 資料；只有姓名而冇資料顯示控權人可能係 Reportable Person，就毋須將該人當作 Controlling Person 申報。CARF：必須依賴 Entity 或 Controlling Person 嘅 self-certification，並確認其合理性",
+    "兩邊都只可以靠 AML/KYC 資料，完全唔使 self-certification",
+    "CRS：只有姓名就一定要將該控權人當作 Reportable Person 申報；CARF：只靠 AML/KYC 就可以",
+    "兩邊都必須先取得 Controlling Person 本人簽署嘅 self-certification，否則要關閉帳戶"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "正確。CRS FAQ Q4 容許低於 USD 1 million 嘅既有實體帳戶依賴 AML/KYC 資料，只有姓名時毋須申報該控權人；CARF 評註第 35 段要求依賴 self-certification。",
+    "錯。CARF 評註第 35 段要求依賴 self-certification，AML/KYC 資料係用嚟確認合理性。",
+    "錯。CRS FAQ 講只有姓名而冇其他資料時，毋須將該人當作 Controlling Person 申報。",
+    "錯。兩段原文都冇講要關閉帳戶；CARF 亦容許 self-certification 由 Entity 或 Controlling Person 提供。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q4）指出，合計結餘低於 USD 1 million（已應用合併規則）嘅帳戶，FI 可以依賴為監管或客戶關係目的收集及保存嘅資料（包括 AML/KYC 程序），判斷 Controlling Person 係咪 Reportable Person。例子中 FI 只有控權人姓名，冇亦毋須有任何顯示控權人可能係 Reportable Person 嘅資料，所以無法記錄控權人嘅居民地，亦毋須將該人當作 Controlling Person 申報。CARF 方面，評註 Section III 第 35 段指出，判斷 Entity Crypto-Asset User 嘅 Controlling Person 係咪 Reportable Person 時，RCASP 必須依賴 Entity Crypto-Asset User 或該 Controlling Person 提供嘅 self-certification，並根據所得資料（包括 AML/KYC 文件）確認其合理性。\n✓ A：正確。CRS FAQ Q4 容許低於 USD 1 million 嘅既有實體帳戶依賴 AML/KYC 資料，只有姓名時毋須申報該控權人；CARF 評註第 35 段要求依賴 self-certification。\n✗ B：錯。CARF 評註第 35 段要求依賴 self-certification，AML/KYC 資料係用嚟確認合理性。\n✗ C：錯。CRS FAQ 講只有姓名而冇其他資料時，毋須將該人當作 Controlling Person 申報。\n✗ D：錯。兩段原文都冇講要關閉帳戶；CARF 亦容許 self-certification 由 Entity 或 Controlling Person 提供。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
   }
  ]
 }

@@ -7044,6 +7044,145 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；香港採用 2026 年 12 月版 CARF FAQ 嘅情況以 IRD 公布為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_024",
    "updated": "2026-12-20"
+  },
+  {
+   "id": "FIB-070",
+   "track": "INTEG",
+   "title": "口頭收集 self-certification 資料",
+   "short": "口頭 self-cert：要齊資料、客戶簽署或確認、保存紀錄",
+   "detail": "OECD CRS FAQ（Section II–VII Q10）：self-certification 可以用任何方式、任何形式提供；包含所有所需資料並由客戶簽署或正面確認，FI 就可以口頭收集資料，並要保存過程紀錄。CARF 評註 Section III 第 41 段：self-certification 可以用任何方式、任何形式提供。",
+   "quotes": [
+    {
+     "text": "A self-certification may be provided in any manner and in any form (see for example Paragraph 9 to the Commentary on Section IV). Therefore, provided the self-certification contains all the required information (see for example Paragraph 7 to Commentary on Section IV) and the self-certification is signed or positively affirmed by the customer, a Financial Institution may gather verbally the information required to populate or otherwise obtain the self-certification.",
+     "pin": "OECD CRS FAQ，Section II–VII Q10，p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Financial institution will need to maintain a record of this process for audit purposes, in addition to the self-certification itself.",
+     "pin": "OECD CRS FAQ，Section II–VII Q10（紀錄），p.5",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The self-certification may be provided in any manner and in any form.",
+     "pin": "OECD 2023 CARF & Amended CRS，CARF Commentary Section III ¶41，p.45",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "sc",
+    "csc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS 可唔可以口頭收集 self-certification 資料？CARF 對 self-certification 形式點講？",
+   "back": "CRS：可以，只要 self-certification 包含所有所需資料並由客戶簽署或正面確認，而且要保存過程紀錄作審計用途（CRS FAQ Section II–VII Q10）。CARF：評註第 41 段講 self-certification 可以用任何方式、任何形式提供。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "FIB-071",
+   "track": "INTEG",
+   "title": "實體 settlor 嘅 Controlling Persons：申報年份",
+   "short": "實體 settlor 控權人：設立當年及之後每年都要報",
+   "detail": "OECD CRS FAQ（Section I Q7）：信託 settlor 係 Entity 時，識別同申報 settlor 嘅 Controlling Persons，唔只係設立當年，之後所有年度都要做。",
+   "quotes": [
+    {
+     "text": "The identification and reporting of Controlling Persons of the settlor is required not only in the year of settlement but also in all subsequent years.",
+     "pin": "OECD CRS FAQ，Section I Q7，p.2",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "信託 settlor 係 Entity：settlor 嘅 Controlling Persons 要申報幾多年？",
+   "back": "唔只設立信託嗰年，之後所有年度都要識別同申報（OECD CRS FAQ Section I Q7）。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "FIB-072",
+   "track": "INTEG",
+   "title": "debt interest 嘅定義",
+   "short": "debt interest：標準冇定義，按實施管轄區本地法",
+   "detail": "OECD CRS FAQ（Section VIII-C Q1）：標準冇為 debt interest 提供定義，所以按實施管轄區嘅本地法決定。",
+   "quotes": [
+    {
+     "text": "There is no definition of debt interest provided in the Standard.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q1，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Therefore, the definition of debt interest is determined under local law of the implementing jurisdiction.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q1（本地法），p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-21",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS 標準有冇定義 debt interest？冇嘅話點決定？",
+   "back": "冇。標準冇定義嘅用語按適用管轄區本地法理解，所以 debt interest 嘅定義由實施管轄區本地法決定（OECD CRS FAQ Section VIII-C Q1）。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_025",
+   "updated": "2026-12-21"
   }
  ]
 }
