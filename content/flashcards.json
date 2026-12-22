@@ -7183,6 +7183,124 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_025",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "FIB-073",
+   "track": "INTEG",
+   "title": "場外衍生工具同 Financial Asset",
+   "short": "場外衍生工具都係 Financial Asset，唔分上市與否",
+   "detail": "OECD CRS FAQ（Section VIII-C Q4）：Financial Asset 嘅定義冇區分交易所買賣（或上市）嘅衍生工具同場外衍生工具，所以場外衍生工具都包括在內。",
+   "quotes": [
+    {
+     "text": "Yes, the definition of Financial Asset does not distinguish between exchange traded (or listed) derivatives or over-the-counter derivatives.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q4，p.16",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "場外（over-the-counter）衍生工具係咪 CRS 嘅 Financial Asset？",
+   "back": "係。Financial Asset 定義冇區分交易所買賣（或上市）嘅衍生工具同場外衍生工具。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "FIB-074",
+   "track": "INTEG",
+   "title": "已有客戶開新帳戶當作 Pre-existing Account 嘅條件",
+   "short": "開新戶要交新或修改資料：唔可以當 Pre-existing",
+   "detail": "OECD CRS FAQ（Section II–VII Q14）：將已有客戶開立嘅新帳戶當作 Pre-existing Account 嘅條件之一，係開戶唔需要客戶提供新、額外或經修改嘅客戶資料（CRS 用途除外）。呢個條件包括因法律、監管、合約、操作或其他要求而要提供新資料嘅情況，因為呢個時候可以一併取得 self-certification。",
+   "quotes": [
+    {
+     "text": "This condition should be interpreted to include any instances in which the Account Holder is required to provide the Reporting Financial Institution with new, additional or amended customer information (as a result of a legal, regulatory, contractual, operational or any other requirement) in order to open the account.",
+     "pin": "OECD CRS FAQ，Section II–VII Q14，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The rationale for this condition is that such instances provide an opportunity to obtain a self-certification together with new, additional or amended customer information as part of the opening of the account.",
+     "pin": "OECD CRS FAQ，Section II–VII Q14（理由），p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "已有客戶開新帳戶時，如果因操作規定要提供新或經修改嘅客戶資料，仲可唔可以將新帳戶當作 Pre-existing Account？",
+   "back": "唔可以符合呢個條件：條件包括因操作或其他要求而要提供新資料嘅情況，因為此時可以喺開戶時一併取得 self-certification。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "FIB-075",
+   "track": "INTEG",
+   "title": "Excluded Accounts：向監管或社保機構申報算唔算類似特徵",
+   "short": "向監管或社保機構申報：資料要可供稅局取用先算",
+   "detail": "OECD CRS FAQ（Section VIII-C Q6）：帳戶資料須向 RFI 所在管轄區嘅監管及／或社會保障機構申報，只係喺相關本地法確保該資料可供該管轄區稅務當局隨時取用嘅情況下，先構成 substantially similar characteristic。",
+   "quotes": [
+    {
+     "text": "The fact that the information in relation to an account is required to be reported to the regulatory and/or social security authorities of the jurisdiction of the Reporting Financial Institution does only represent a substantially similar characteristic to the extent it is ensure under relevant domestic law that such information is made readily available to the tax authorities of the jurisdiction of the Reporting Financial Institution.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q6，p.16",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "excl",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "帳戶資料須向監管或社會保障機構申報，係咪就等於符合 Excluded Account 嘅 substantially similar characteristic？",
+   "back": "唔一定。只有相關本地法確保該資料可供 RFI 所在管轄區稅務當局隨時取用，先算 substantially similar characteristic。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
   }
  ]
 }

@@ -202,7 +202,8 @@
     "Q2B-1226",
     "Q2B-1492",
     "Q2B-1520",
-    "Q2B-1572"
+    "Q2B-1572",
+    "Q2B-1584"
    ]
   },
   {
@@ -51277,6 +51278,289 @@
    "updated": "2026-12-21"
   },
   {
+   "id": "Q2B-1581",
+   "track": "CRS2",
+   "title": "按 OECD CRS FAQ（Section I Q8），以下兩種信託帳戶喺某個報告期內結束：(a) 由本身係 Reporting Financial Institution 嘅信託持有嘅帳戶；(b) 由 Reporting Financial Institution 為一個屬 Passive NFE 嘅信託開立嘅帳戶。結束帳戶嗰年要申報嘅 financial activity 包括咩？",
+   "short": "信託帳戶結束年度：要報結束呢件事同期內 gross payments",
+   "detail": "OECD CRS FAQ（Section I Q8）問：帳戶結束時要申報咩 financial activity，分別針對 (a) 由屬 Reporting Financial Institution 嘅信託持有嘅帳戶，同 (b) 由 Reporting Financial Institution 為屬 Passive NFE 嘅信託持有嘅帳戶。FAQ 回答：兩種情況都一樣，要申報嘅 financial activity 包括帳戶結束呢件事，以及該報告期內支付俾 Account Holder 嘅 gross payments。",
+   "quotes": [
+    {
+     "text": "What is the financial activity to be reported in case of closure of an account: a) maintained by a trust that is a Reporting Financial Institution? b) maintained by a Reporting Financial Institution for a trust that is a Passive NFE?",
+     "pin": "OECD CRS FAQ，Section I Q8（問題），p.2",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In both cases the financial activity to be reported includes both the fact of closure of the account and the gross payments made to the Account Holder during the relevant reporting period.",
+     "pin": "OECD CRS FAQ，Section I Q8，p.2",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ret2",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "trust",
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "只申報帳戶結束呢件事，期內支付俾 Account Holder 嘅款項唔使報",
+    "帳戶結束呢件事，以及該報告期內支付俾 Account Holder 嘅 gross payments，兩種信託帳戶都一樣",
+    "只申報期末帳戶結餘，帳戶結束本身唔使另外申報",
+    "只有 (a) 情況要申報結束同 gross payments；(b) 情況完全唔使申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講明包括帳戶結束呢件事，以及期內支付俾 Account Holder 嘅 gross payments。",
+    "正確。FAQ 原文：「In both cases the financial activity to be reported includes both the fact of closure of the account and the gross payments made to the Account Holder during the relevant reporting period.」",
+    "錯。FAQ 冇講只報期末結餘，而係講要報結束呢件事同 gross payments。",
+    "錯。FAQ 講明兩種情況（in both cases）都一樣。"
+   ],
+   "explain": "OECD CRS FAQ（Section I Q8）問：帳戶結束時要申報咩 financial activity，分別針對 (a) 由屬 Reporting Financial Institution 嘅信託持有嘅帳戶，同 (b) 由 Reporting Financial Institution 為屬 Passive NFE 嘅信託持有嘅帳戶。FAQ 回答：兩種情況都一樣，要申報嘅 financial activity 包括帳戶結束呢件事，以及該報告期內支付俾 Account Holder 嘅 gross payments。\n✗ A：錯。FAQ 講明包括帳戶結束呢件事，以及期內支付俾 Account Holder 嘅 gross payments。\n✓ B：正確。FAQ 原文：「In both cases the financial activity to be reported includes both the fact of closure of the account and the gross payments made to the Account Holder during the relevant reporting period.」\n✗ C：錯。FAQ 冇講只報期末結餘，而係講要報結束呢件事同 gross payments。\n✗ D：錯。FAQ 講明兩種情況（in both cases）都一樣。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_041",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "Q2B-1582",
+   "track": "CRS2",
+   "title": "揾錯處：「Passive NFE 嘅 Controlling Person 就算唔係 Reportable Jurisdiction Person，RFI 都一定要向佢收集 TIN，冇任何例外。」",
+   "short": "非 Reportable Jurisdiction 控權人：毋須收集 TIN",
+   "detail": "OECD CRS FAQ（Section I Q9）處理以下情況：一個屬 Section VIII(A)(6)(b) 所述、但唔係 Participating Jurisdiction Financial Institution 嘅 Investment Entity 會被當作 Passive NFE，要對佢嘅帳戶做盡職審查；如果佢有一個或以上屬 Reportable Person 嘅 Controlling Person，帳戶就係 Reportable Account。FAQ 問：如果某個 Controlling Person 唔係 Reportable Jurisdiction Person，係咪要向佢收集 TIN？FAQ 回答：在符合本地法規定（特別係 Annex 5 所述嘅「wider approach」）嘅前提下，如果 Controlling Person 唔係 Reportable Jurisdiction Person，就毋須向佢收集 TIN。",
+   "quotes": [
+    {
+     "text": "Subject to provisions in domestic law, in particular with respect to the so-called “wider approach”, as reflected in Annex 5 to the Standard, if a Controlling Person is not a Reportable Jurisdiction Person, the TIN is not required to be collected from such Controlling Person.",
+     "pin": "OECD CRS FAQ，Section I Q9，p.2",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "fund",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；所有 Controlling Persons 都一定要收集 TIN",
+    "錯喺「一定要」：在符合本地法（特別係 wider approach）嘅前提下，唔係 Reportable Jurisdiction Person 嘅 Controlling Person 毋須收集 TIN",
+    "錯喺只有個人 Controlling Person 先要收集 TIN，實體 Controlling Person 一律唔使",
+    "錯喺 TIN 只可以喺帳戶結束嗰年收集"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講明喺符合本地法嘅前提下，唔係 Reportable Jurisdiction Person 嘅 Controlling Person 毋須收集 TIN。",
+    "正確。FAQ 原文：「if a Controlling Person is not a Reportable Jurisdiction Person, the TIN is not required to be collected from such Controlling Person」，但要「Subject to provisions in domestic law」，特別係 wider approach。",
+    "錯。FAQ 冇按個人或實體 Controlling Person 作出呢種區分。",
+    "錯。FAQ 冇將收集 TIN 限於帳戶結束嗰年。"
+   ],
+   "explain": "OECD CRS FAQ（Section I Q9）處理以下情況：一個屬 Section VIII(A)(6)(b) 所述、但唔係 Participating Jurisdiction Financial Institution 嘅 Investment Entity 會被當作 Passive NFE，要對佢嘅帳戶做盡職審查；如果佢有一個或以上屬 Reportable Person 嘅 Controlling Person，帳戶就係 Reportable Account。FAQ 問：如果某個 Controlling Person 唔係 Reportable Jurisdiction Person，係咪要向佢收集 TIN？FAQ 回答：在符合本地法規定（特別係 Annex 5 所述嘅「wider approach」）嘅前提下，如果 Controlling Person 唔係 Reportable Jurisdiction Person，就毋須向佢收集 TIN。\n✗ A：錯。FAQ 講明喺符合本地法嘅前提下，唔係 Reportable Jurisdiction Person 嘅 Controlling Person 毋須收集 TIN。\n✓ B：正確。FAQ 原文：「if a Controlling Person is not a Reportable Jurisdiction Person, the TIN is not required to be collected from such Controlling Person」，但要「Subject to provisions in domestic law」，特別係 wider approach。\n✗ C：錯。FAQ 冇按個人或實體 Controlling Person 作出呢種區分。\n✗ D：錯。FAQ 冇將收集 TIN 限於帳戶結束嗰年。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_041",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "Q2B-1583",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：陳先生已經喺「海港銀行」有一個帳戶。佢今年再開一個新帳戶，但因為銀行內部操作規定，開新帳戶時佢要提供新嘅或經修改嘅客戶資料。銀行所在管轄區容許將已有客戶開立嘅新帳戶當作 Pre-existing Account 處理。按 OECD CRS FAQ（Section II–VII Q14），呢個新帳戶可唔可以用呢個寬免？",
+   "short": "已有客戶開新戶要交新資料：唔當 Pre-existing",
+   "detail": "OECD CRS FAQ（Section II–VII Q14）指出，評註容許管轄區讓 RFI 將已有客戶（或喺同一管轄區嘅 Related Entity 已有客戶）開立嘅新帳戶當作 Pre-existing Account，但要符合若干條件，包括開立帳戶唔需要 Account Holder 提供新嘅、額外或經修改嘅客戶資料（CRS 用途除外）。FAQ 解釋，呢個條件包括任何因法律、監管、合約、操作或其他要求，而要 Account Holder 為開戶提供新、額外或經修改客戶資料嘅情況。理由係呢類情況提供咗機會，可以喺開戶時連同新資料一併取得 self-certification。",
+   "quotes": [
+    {
+     "text": "Such conditions include that the opening of the Financial Account does not require the provision of new, additional or amended customer information by the Account Holder other than for purposes of the CRS.",
+     "pin": "OECD CRS FAQ，Section II–VII Q14（條件），p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "This condition should be interpreted to include any instances in which the Account Holder is required to provide the Reporting Financial Institution with new, additional or amended customer information (as a result of a legal, regulatory, contractual, operational or any other requirement) in order to open the account.",
+     "pin": "OECD CRS FAQ，Section II–VII Q14，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The rationale for this condition is that such instances provide an opportunity to obtain a self-certification together with new, additional or amended customer information as part of the opening of the account.",
+     "pin": "OECD CRS FAQ，Section II–VII Q14（理由），p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "sc",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "可以；只要客戶本身已經係銀行嘅已有客戶，新帳戶一律可以當 Pre-existing Account",
+    "唔可以；因為開新帳戶需要客戶提供新或經修改嘅客戶資料，呢個條件包括操作規定引起嘅情況，而呢個時候正正可以一併取得 self-certification",
+    "可以；只有法律或監管規定要求新資料時先唔可以用寬免，操作規定唔計",
+    "唔可以，但原因係個人客戶嘅帳戶永遠唔可以當作 Pre-existing Account"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。寬免有條件，包括開戶唔需要客戶提供新、額外或經修改嘅客戶資料。",
+    "正確。FAQ 講明條件包括因「legal, regulatory, contractual, operational or any other requirement」而要提供新資料嘅情況，理由係可以趁機取得 self-certification。",
+    "錯。FAQ 明確包括 operational requirement。",
+    "錯。FAQ 討論嘅係條件點樣理解，唔係個人帳戶一律唔可以當 Pre-existing Account。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q14）指出，評註容許管轄區讓 RFI 將已有客戶（或喺同一管轄區嘅 Related Entity 已有客戶）開立嘅新帳戶當作 Pre-existing Account，但要符合若干條件，包括開立帳戶唔需要 Account Holder 提供新嘅、額外或經修改嘅客戶資料（CRS 用途除外）。FAQ 解釋，呢個條件包括任何因法律、監管、合約、操作或其他要求，而要 Account Holder 為開戶提供新、額外或經修改客戶資料嘅情況。理由係呢類情況提供咗機會，可以喺開戶時連同新資料一併取得 self-certification。\n✗ A：錯。寬免有條件，包括開戶唔需要客戶提供新、額外或經修改嘅客戶資料。\n✓ B：正確。FAQ 講明條件包括因「legal, regulatory, contractual, operational or any other requirement」而要提供新資料嘅情況，理由係可以趁機取得 self-certification。\n✗ C：錯。FAQ 明確包括 operational requirement。\n✗ D：錯。FAQ 討論嘅係條件點樣理解，唔係個人帳戶一律唔可以當 Pre-existing Account。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_041",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "Q2B-1584",
+   "track": "CRS2",
+   "title": "虛構例子：「海港證券」係一間 Custodial Institution，客戶透過佢買賣場外（over-the-counter）衍生工具。營運部有同事認為，Financial Asset 只包括交易所買賣或上市嘅衍生工具，場外衍生工具唔計。之後第 2 步：如果場外衍生工具屬於 Financial Asset，為客戶持有呢類資產嘅帳戶可能屬邊類帳戶？",
+   "short": "場外衍生工具都屬 Financial Asset，唔分上市與否",
+   "detail": "OECD CRS FAQ（Section VIII-C Q4）引述 Section VIII(A)(7) 對 Financial Asset 嘅定義，包括證券、合夥權益、商品、swap、保險合約或年金合約，以及任何在證券、swap 等之上嘅權益（包括 futures、forward contract 或 option）。FAQ 問 Financial Asset 定義包唔包括場外衍生工具，答案係包括：定義冇區分交易所買賣（或上市）嘅衍生工具同場外衍生工具。至於第 2 步，按 OECD CRS FAQ Section VIII-C Q13，Custodial Account 係為他人利益持有一個或以上 Financial Assets 嘅帳戶，所以為客戶持有場外衍生工具嘅帳戶可以係 Custodial Account。",
+   "quotes": [
+    {
+     "text": "Yes, the definition of Financial Asset does not distinguish between exchange traded (or listed) derivatives or over-the-counter derivatives.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q4，p.16",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "As a Custodial Account is an account that holds one or more Financial Assets for the benefit of another person and the term Financial Assets does not include money, the accounts in which the Financial Institution holds the client funds do not constitute Custodial Accounts.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q13，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "dfp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "sec",
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "同事啱；場外衍生工具唔係 Financial Asset，所以相關帳戶唔會係 Custodial Account",
+    "同事錯；Financial Asset 定義冇區分上市或場外衍生工具，場外衍生工具都包括在內，為客戶持有呢類資產嘅帳戶可以係 Custodial Account",
+    "同事錯；但場外衍生工具只喺客戶係個人時先算 Financial Asset",
+    "同事啱；只有 swap 先係 Financial Asset，其他場外衍生工具唔計"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係包括場外衍生工具。",
+    "正確。FAQ 原文：「the definition of Financial Asset does not distinguish between exchange traded (or listed) derivatives or over-the-counter derivatives.」",
+    "錯。FAQ 冇按客戶係個人或實體作出區分。",
+    "錯。FAQ 講嘅係衍生工具整體，冇限於 swap。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-C Q4）引述 Section VIII(A)(7) 對 Financial Asset 嘅定義，包括證券、合夥權益、商品、swap、保險合約或年金合約，以及任何在證券、swap 等之上嘅權益（包括 futures、forward contract 或 option）。FAQ 問 Financial Asset 定義包唔包括場外衍生工具，答案係包括：定義冇區分交易所買賣（或上市）嘅衍生工具同場外衍生工具。至於第 2 步，按 OECD CRS FAQ Section VIII-C Q13，Custodial Account 係為他人利益持有一個或以上 Financial Assets 嘅帳戶，所以為客戶持有場外衍生工具嘅帳戶可以係 Custodial Account。\n✗ A：錯。FAQ 回答係包括場外衍生工具。\n✓ B：正確。FAQ 原文：「the definition of Financial Asset does not distinguish between exchange traded (or listed) derivatives or over-the-counter derivatives.」\n✗ C：錯。FAQ 冇按客戶係個人或實體作出區分。\n✗ D：錯。FAQ 講嘅係衍生工具整體，冇限於 swap。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_041",
+   "updated": "2026-12-22"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -81227,6 +81511,277 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_025",
    "updated": "2026-12-21"
+  },
+  {
+   "id": "QIB-101",
+   "track": "INTEG",
+   "title": "按 OECD CRS FAQ（Section VIII-A Q5），一個實體嘅 gross income 主要來自投資、再投資或買賣房地產（real property）。呢個實體係咪 Investment Entity？如果另一個實體持有一個直接持有房地產嘅實體嘅權益，又點處理？",
+   "short": "直接投資房地產：唔係 Investment Entity",
+   "detail": "OECD CRS FAQ（Section VIII-A Q5）指出，gross income 主要來自投資、再投資或買賣房地產嘅實體唔係 Investment Entity（無論是否專業管理），因為房地產唔係 Financial Asset。相反，如果一個實體持有另一個直接持有房地產嘅實體嘅權益，前者持有嘅權益係 Financial Asset，從該權益所得嘅 gross income 要計入，以判斷該實體是否符合 Section VIII(A)(6)(a)(iii) 或 (A)(6)(b) 嘅 Investment Entity 定義。",
+   "quotes": [
+    {
+     "text": "An Entity the gross income of which is primarily attributable to investing, reinvesting, or trading real property is not an Investment Entity (irrespective of whether it is professionally managed) because real property is not a Financial Asset.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q5，p.10",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If, instead, an Entity is holding an interest in another Entity that directly holds real property, the interest held by the first-mentioned Entity is a Financial Asset, and the gross income derived from that interest is to be taken into account to determine whether the Entity will meet the definition of Investment Entity under Section VIII, subparagraph (A)(6)(a)(iii) or paragraph (A)(6)(b).",
+     "pin": "OECD CRS FAQ，Section VIII-A Q5（間接持有），p.10",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "fo",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "直接投資房地產嘅實體一定係 Investment Entity；間接持有就唔係",
+    "直接投資房地產嘅實體唔係 Investment Entity，因為房地產唔係 Financial Asset；但間接持有嘅實體權益係 Financial Asset，相關收入要計入 Investment Entity 判斷",
+    "兩種情況都唔係 Investment Entity，因為任何同房地產有關嘅收入都唔計",
+    "兩種情況都係 Investment Entity，只要實體係專業管理"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講直接投資房地產嘅實體唔係 Investment Entity。",
+    "正確。FAQ 區分直接投資房地產（房地產唔係 Financial Asset）同持有直接持有房地產嘅實體嘅權益（該權益係 Financial Asset）。",
+    "錯。FAQ 講間接持有嘅權益所得收入要計入判斷。",
+    "錯。FAQ 講直接投資房地產嘅實體唔係 Investment Entity，「irrespective of whether it is professionally managed」。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q5）指出，gross income 主要來自投資、再投資或買賣房地產嘅實體唔係 Investment Entity（無論是否專業管理），因為房地產唔係 Financial Asset。相反，如果一個實體持有另一個直接持有房地產嘅實體嘅權益，前者持有嘅權益係 Financial Asset，從該權益所得嘅 gross income 要計入，以判斷該實體是否符合 Section VIII(A)(6)(a)(iii) 或 (A)(6)(b) 嘅 Investment Entity 定義。\n✗ A：錯。FAQ 講直接投資房地產嘅實體唔係 Investment Entity。\n✓ B：正確。FAQ 區分直接投資房地產（房地產唔係 Financial Asset）同持有直接持有房地產嘅實體嘅權益（該權益係 Financial Asset）。\n✗ C：錯。FAQ 講間接持有嘅權益所得收入要計入判斷。\n✗ D：錯。FAQ 講直接投資房地產嘅實體唔係 Investment Entity，「irrespective of whether it is professionally managed」。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "QIB-102",
+   "track": "INTEG",
+   "title": "揾錯處：「按 OECD CRS FAQ，corporate trustee 嘅服務費如果由律師行向客戶收取，而唔係直接支付俾 corporate trustee，計 Investment Entity 或 Custodial Institution 嘅 gross income tests 時就唔使計呢啲報酬。」",
+   "short": "gross income tests：報酬間接支付都要計入",
+   "detail": "OECD CRS FAQ（Section VIII-A Q9）描述：專業會計師行或律師行為客戶設立信託並委任 corporate trustee，客戶向會計師行或律師行支付所有服務費用，corporate trustee 本身冇直接收到報酬。FAQ 問計 gross income tests 時，係咪要求報酬支付俾被測試嘅實體本身。答案係唔需要：所有就該實體相關活動收取嘅報酬都要計入，不論係直接支付俾該實體定係支付俾另一個實體。提供託管服務嘅實體如果費用支付俾另一實體，都會出現同樣問題。",
+   "quotes": [
+    {
+     "text": "No. For the purposes of the gross income tests to be applied in the context of the definitions of Investment Entity and Custodial Institution all remuneration for the relevant activities of an Entity is to be taken into account, independent of whether that remuneration is paid directly to the Entity to which the test is applied or to another Entity.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q9，p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "trust",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；只有直接支付俾被測試實體嘅報酬先計入 gross income tests",
+    "錯；所有就該實體相關活動收取嘅報酬都要計入，不論直接支付俾該實體定係支付俾另一個實體",
+    "錯；但只有 Custodial Institution 嘅測試先要計入間接支付嘅報酬，Investment Entity 唔使",
+    "錯；間接支付嘅報酬只可以計一半"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係 No，即係唔要求報酬直接支付俾被測試實體。",
+    "正確。FAQ 原文：報酬要計入，「independent of whether that remuneration is paid directly to the Entity to which the test is applied or to another Entity」。",
+    "錯。FAQ 講明適用於 Investment Entity 同 Custodial Institution 兩個定義嘅 gross income tests。",
+    "錯。FAQ 冇講只計一部分。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q9）描述：專業會計師行或律師行為客戶設立信託並委任 corporate trustee，客戶向會計師行或律師行支付所有服務費用，corporate trustee 本身冇直接收到報酬。FAQ 問計 gross income tests 時，係咪要求報酬支付俾被測試嘅實體本身。答案係唔需要：所有就該實體相關活動收取嘅報酬都要計入，不論係直接支付俾該實體定係支付俾另一個實體。提供託管服務嘅實體如果費用支付俾另一實體，都會出現同樣問題。\n✗ A：錯。FAQ 回答係 No，即係唔要求報酬直接支付俾被測試實體。\n✓ B：正確。FAQ 原文：報酬要計入，「independent of whether that remuneration is paid directly to the Entity to which the test is applied or to another Entity」。\n✗ C：錯。FAQ 講明適用於 Investment Entity 同 Custodial Institution 兩個定義嘅 gross income tests。\n✗ D：錯。FAQ 冇講只計一部分。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "QIB-103",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：「海港銀行」（香港 RFI）嘅 Passive NFE 客戶有一個 Controlling Person 只係香港稅務居民。合規部問：按 OECD CRS FAQ（Section VIII-D Q1），標準係咪要求申報同 RFI 位於同一管轄區嘅 Controlling Person？",
+   "short": "同一管轄區居民控權人：標準唔要求申報",
+   "detail": "OECD CRS FAQ（Section VIII-D Q1）問：同 RFI 位於同一管轄區嘅 Entity Controlling Person(s) 需唔需要申報。FAQ 指出，標準只要求申報 Reportable Jurisdiction Persons；Reportable Jurisdiction Persons 係居住喺 RFI 所在 Participating Jurisdiction 本地實施法例所列出嘅一組管轄區嘅人，最少包括同該 Participating Jurisdiction 有自動交換資料協議嘅管轄區，因此唔包括只居住喺該 Participating Jurisdiction 本身嘅人。不過，標準討論咗一種做法，容許 Participating Jurisdiction 將申報擴展至涵蓋本身居民嘅 Controlling Persons，但呢個唔係標準嘅要求（Annex 5 第 5 段）。",
+   "quotes": [
+    {
+     "text": "This would therefore not include persons resident solely in that Participating Jurisdiction itself.",
+     "pin": "OECD CRS FAQ，Section VIII-D Q1，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "There is, though, an approach discussed in the Standard which would allow a Participating jurisdiction to extend reporting to cover their own residents that are Controlling Persons, although this is not a requirement of the Standard (Paragraph 5 of Annex 5 to the Standard).",
+     "pin": "OECD CRS FAQ，Section VIII-D Q1（wider approach），p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp",
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "標準要求申報所有 Controlling Persons，包括只係香港居民嘅人",
+    "標準唔要求申報只居住喺 RFI 所在 Participating Jurisdiction 本身嘅人；但管轄區可以選擇擴展申報至本身居民嘅 Controlling Persons",
+    "標準要求申報，但只限 Controlling Person 係實體嘅情況",
+    "標準禁止申報本身居民，管轄區就算想擴展都唔可以"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講標準只要求申報 Reportable Jurisdiction Persons，唔包括只居住喺該 Participating Jurisdiction 本身嘅人。",
+    "正確。FAQ 原文：「This would therefore not include persons resident solely in that Participating Jurisdiction itself」，並指出有做法容許擴展至本身居民，但唔係標準要求。",
+    "錯。FAQ 冇按 Controlling Person 係個人或實體作出呢種區分。",
+    "錯。FAQ 講管轄區可以選擇擴展申報，只係唔係標準要求。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-D Q1）問：同 RFI 位於同一管轄區嘅 Entity Controlling Person(s) 需唔需要申報。FAQ 指出，標準只要求申報 Reportable Jurisdiction Persons；Reportable Jurisdiction Persons 係居住喺 RFI 所在 Participating Jurisdiction 本地實施法例所列出嘅一組管轄區嘅人，最少包括同該 Participating Jurisdiction 有自動交換資料協議嘅管轄區，因此唔包括只居住喺該 Participating Jurisdiction 本身嘅人。不過，標準討論咗一種做法，容許 Participating Jurisdiction 將申報擴展至涵蓋本身居民嘅 Controlling Persons，但呢個唔係標準嘅要求（Annex 5 第 5 段）。\n✗ A：錯。FAQ 講標準只要求申報 Reportable Jurisdiction Persons，唔包括只居住喺該 Participating Jurisdiction 本身嘅人。\n✓ B：正確。FAQ 原文：「This would therefore not include persons resident solely in that Participating Jurisdiction itself」，並指出有做法容許擴展至本身居民，但唔係標準要求。\n✗ C：錯。FAQ 冇按 Controlling Person 係個人或實體作出呢種區分。\n✗ D：錯。FAQ 講管轄區可以選擇擴展申報，只係唔係標準要求。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "QIB-104",
+   "track": "INTEG",
+   "title": "虛構例子：一個集團主要經營非金融業務，集團入面一間實體負責為集團其他 Related Entities 集中管理營運資金，將正數同負數現金結餘互相調配（cash pooling），而且唔向任何非 Related Entity 提供呢項服務。第 1 步：呢個實體會唔會因為 cash pooling 而被視為從事銀行或類似業務，從而成為 Depository Institution？第 2 步：佢嘅 CRS 身份係咩？",
+   "short": "集團 cash pooling 實體：可屬 Active NFE",
+   "detail": "OECD CRS FAQ（Section VIII-A Q1）指出，判斷從事 cash pooling 嘅實體嘅 CRS 身份，要考慮佢係咪 Financial Institution（Depository Institution 或 Investment Entity）或 NFE。就判斷係咪 Depository Institution 而言，只為一個或以上 Related Entities 進行 cash pooling 嘅實體，唔會因為呢項活動而被視為從事銀行或類似業務。如果唔係 Depository Institution，仍可能係 Investment Entity，但該定義不包括因符合 (D)(9)(d) 至 (g) 而屬 Active NFE 嘅實體。cash pooling 通常為咗減少外部借貸同增加 Related Entities 可用流動資金，所以會被視為 Active NFE 定義下嘅 financing transaction。因此，為一個或以上唔係 Financial Institutions 嘅 Related Entities 進行 cash pooling、唔向任何非 Related Entity 提供呢項服務，而該等 Related Entities 所屬集團主要經營非金融業務嘅實體，CRS 身份係 Active NFE。",
+   "quotes": [
+    {
+     "text": "For purposes of determining whether an Entity is a Depository Institution, an Entity that engages in cash pooling exclusively on behalf of one or more Related Entities will not be engaged in a banking or similar business by virtue of such activity.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q1，p.10",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Therefore, an Entity that engages in cash pooling on behalf of one or more Related Entities that are not Financial Institutions and does not provide such cash pooling services to any Entity that is not a Related Entity, provided that the group of any such Related Entities is primarily engaged in a business other than that of a Financial Institution, will have the CRS status of Active NFE.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q1（結論），p.10",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-22",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "會；cash pooling 本身就係銀行業務，所以佢係 Depository Institution",
+    "唔會因為只為 Related Entities 做 cash pooling 而被視為從事銀行或類似業務；符合所述條件時，佢嘅 CRS 身份係 Active NFE",
+    "唔會係 Depository Institution，但一定係 Passive NFE",
+    "唔會係 Depository Institution，但一定係 Investment Entity"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講只為 Related Entities 做 cash pooling 嘅實體，唔會因此被視為從事銀行或類似業務。",
+    "正確。FAQ 原文結論係呢類實體「will have the CRS status of Active NFE」。",
+    "錯。FAQ 結論係 Active NFE，唔係 Passive NFE。",
+    "錯。FAQ 指出 Investment Entity 定義不包括因符合相關條件而屬 Active NFE 嘅實體。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q1）指出，判斷從事 cash pooling 嘅實體嘅 CRS 身份，要考慮佢係咪 Financial Institution（Depository Institution 或 Investment Entity）或 NFE。就判斷係咪 Depository Institution 而言，只為一個或以上 Related Entities 進行 cash pooling 嘅實體，唔會因為呢項活動而被視為從事銀行或類似業務。如果唔係 Depository Institution，仍可能係 Investment Entity，但該定義不包括因符合 (D)(9)(d) 至 (g) 而屬 Active NFE 嘅實體。cash pooling 通常為咗減少外部借貸同增加 Related Entities 可用流動資金，所以會被視為 Active NFE 定義下嘅 financing transaction。因此，為一個或以上唔係 Financial Institutions 嘅 Related Entities 進行 cash pooling、唔向任何非 Related Entity 提供呢項服務，而該等 Related Entities 所屬集團主要經營非金融業務嘅實體，CRS 身份係 Active NFE。\n✗ A：錯。FAQ 講只為 Related Entities 做 cash pooling 嘅實體，唔會因此被視為從事銀行或類似業務。\n✓ B：正確。FAQ 原文結論係呢類實體「will have the CRS status of Active NFE」。\n✗ C：錯。FAQ 結論係 Active NFE，唔係 Passive NFE。\n✗ D：錯。FAQ 指出 Investment Entity 定義不包括因符合相關條件而屬 Active NFE 嘅實體。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_026",
+   "updated": "2026-12-22"
   }
  ]
 }
