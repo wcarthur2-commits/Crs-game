@@ -7301,6 +7301,124 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_026",
    "updated": "2026-12-22"
+  },
+  {
+   "id": "FIB-076",
+   "track": "INTEG",
+   "title": "Relationship Manager 認知標準點樣落實",
+   "short": "RM 認知標準：定期指示同培訓，可記錄 RM 回覆",
+   "detail": "OECD CRS FAQ（Section II–VII Q15）指出，適用於 Relationship Manager 嘅認知標準（例如 Section III(C)(4) 及其評註），可以透過 FI 向所有按標準可被視為 Relationship Manager 嘅僱員提供定期（例如每年）指示同培訓嚟落實。呢個可以包括 FI 保存每位 Relationship Manager 作出嘅回覆紀錄，表明佢知悉自己嘅義務，以及傳達其所管理關係嘅 Account Holder 係 Reportable Person 嘅任何 reason to know 嘅渠道。",
+   "quotes": [
+    {
+     "text": "The standard of knowledge test applicable to a Relationship Manager (for example, Section III, C(4) and the associated Commentary) could be operationalised through regular (e.g. yearly) instructions and training by a Financial Institution to all of its employees that could be considered Relationship Managers according to the Standard (Paragraphs 38 to 42 of the Commentary to Section III, C(4)).",
+     "pin": "OECD CRS FAQ，Section II–VII Q15，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "This could include the Financial Institution maintaining a record of a response made by each Relationship Manager stating that they aware of their obligations and the channels to communicate any reason to know that an Account Holder for which they manage the relationship is a Reportable Person.",
+     "pin": "OECD CRS FAQ，Section II–VII Q15，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "適用於 Relationship Manager 嘅認知標準，OECD CRS FAQ 建議可以點樣喺實務上落實？",
+   "back": "可以透過 FI 向所有可被視為 Relationship Manager 嘅僱員提供定期（例如每年）指示同培訓；亦可以保存每位 RM 嘅回覆紀錄，表明佢知悉義務同傳達 reason to know 嘅渠道。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "FIB-077",
+   "track": "INTEG",
+   "title": "中央銀行為僱員持有嘅 Depository Account",
+   "short": "央行僱員存款帳戶：唔屬商業金融活動，央行仍係 NRFI",
+   "detail": "OECD CRS FAQ（Section VIII-B Q3）問：中央銀行為其僱員維持嘅 Depository Account，會唔會被視為與商業金融活動有關嘅義務，因而要中央銀行就該帳戶以 RFI 身份做盡職審查同申報。FAQ 回答：唔會。中央銀行為現任或前任僱員（以及該等僱員嘅配偶同子女）持有嘅 Depository Accounts，唔會被視為與商業金融活動有關，因此中央銀行就該等 Financial Accounts 仍屬 Non-Reporting Financial Institution。",
+   "quotes": [
+    {
+     "text": "No. Depository Accounts held by a Central Bank for current or former employees (and the spouse and children of such employees) will not be considered held in connection with a commercial financial activity and thus the Central Bank will be a Non-Reporting Financial Institution with respect to such Financial Accounts.",
+     "pin": "OECD CRS FAQ，Section VIII-B Q3，p.15",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "中央銀行為現任或前任僱員（及其配偶同子女）持有嘅 Depository Account，會唔會令中央銀行要就該帳戶做盡職審查同申報？",
+   "back": "唔會。呢類帳戶唔被視為與商業金融活動有關，中央銀行就該等帳戶仍屬 Non-Reporting Financial Institution。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "FIB-078",
+   "track": "INTEG",
+   "title": "屬 RFI 嘅信託嘅 protector 係咪 Account Holder",
+   "short": "RFI 信託 protector：有冇實際控制都當 Account Holder",
+   "detail": "OECD CRS FAQ（Section VIII-D Q6）問：屬 Reporting Financial Institution 嘅信託嘅 protectors，係喺所有情況下都被視為信託嘅 Account Holders，定係只有當其權力可被視為對信託行使控制時先係。FAQ 回答：protector 必須被當作 Account Holder，不論佢對信託有冇實際控制。",
+   "quotes": [
+    {
+     "text": "The protector must be treated as an Account Holder irrespective of whether it has effective control over the trust.",
+     "pin": "OECD CRS FAQ，Section VIII-D Q6，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cp",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "屬 RFI 嘅信託，其 protector 係咪只有喺對信託有實際控制時先當 Account Holder？",
+   "back": "唔係。protector 必須被當作 Account Holder，不論佢對信託有冇實際控制。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
   }
  ]
 }

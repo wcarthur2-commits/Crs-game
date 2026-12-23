@@ -304,7 +304,8 @@
     "Q2B-1478",
     "Q2B-1479",
     "Q2B-1482",
-    "Q2B-1568"
+    "Q2B-1568",
+    "Q2B-1588"
    ]
   },
   {
@@ -51561,6 +51562,268 @@
    "updated": "2026-12-22"
   },
   {
+   "id": "Q2B-1585",
+   "track": "CRS2",
+   "title": "按 OECD CRS FAQ（Section II–VII Q1），Reporting Financial Institution 係咪一定要保留盡職審查程序中收集嘅 Documentary Evidence 紙本副本？如果唔保留紙本，可以點做？",
+   "short": "Documentary Evidence 唔一定留紙本，可記文件類別、日期同編號",
+   "detail": "OECD CRS FAQ（Section II–VII Q1）問：標準係咪要求 RFI 保留盡職審查程序中收集嘅 Documentary Evidence 紙本副本。FAQ 回答：唔係，RFI 唔一定要保留紙本副本，但可以咁做（Section VIII 評註第 157 段）。RFI 可以保留 Documentary Evidence 嘅正本、核證副本或影印本；或者改為記錄所審閱文件嘅類別、審閱日期，以及文件識別號碼（如有）（例如護照號碼）。",
+   "quotes": [
+    {
+     "text": "No. A Reporting Financial Institution is not required to retain a paper copy of the Documentary Evidence, but may do so (Paragraph 157 to the Commentary on Section VIII).",
+     "pin": "OECD CRS FAQ，Section II–VII Q1，p.3",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A Reporting Financial institution may retain an original, certified copy, or photocopy of the Documentary Evidence or, instead, a notation of the type of documentation reviewed, the date the documentation was reviewed, and the document’s identification number (if any) (for example, a passport number).",
+     "pin": "OECD CRS FAQ，Section II–VII Q1，p.3",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rec2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "係，一定要保留紙本副本，冇其他做法",
+    "唔一定；RFI 可以保留正本、核證副本或影印本，或者改為記錄所審閱文件嘅類別、審閱日期同文件識別號碼（如有）",
+    "唔一定；但如果不保留紙本，就唔使留任何紀錄",
+    "係，除非客戶係個人，實體客戶先可以唔留紙本"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「No」，RFI 唔一定要保留紙本副本。",
+    "正確。FAQ 原文：「A Reporting Financial institution may retain an original, certified copy, or photocopy of the Documentary Evidence or, instead, a notation of the type of documentation reviewed, the date the documentation was reviewed, and the document’s identification number (if any)」。",
+    "錯。唔保留紙本時，FAQ 列出可以改為記錄文件類別、審閱日期同識別號碼。",
+    "錯。FAQ 冇按客戶係個人或實體作出呢種區分。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q1）問：標準係咪要求 RFI 保留盡職審查程序中收集嘅 Documentary Evidence 紙本副本。FAQ 回答：唔係，RFI 唔一定要保留紙本副本，但可以咁做（Section VIII 評註第 157 段）。RFI 可以保留 Documentary Evidence 嘅正本、核證副本或影印本；或者改為記錄所審閱文件嘅類別、審閱日期，以及文件識別號碼（如有）（例如護照號碼）。\n✗ A：錯。FAQ 回答係「No」，RFI 唔一定要保留紙本副本。\n✓ B：正確。FAQ 原文：「A Reporting Financial institution may retain an original, certified copy, or photocopy of the Documentary Evidence or, instead, a notation of the type of documentation reviewed, the date the documentation was reviewed, and the document’s identification number (if any)」。\n✗ C：錯。唔保留紙本時，FAQ 列出可以改為記錄文件類別、審閱日期同識別號碼。\n✗ D：錯。FAQ 冇按客戶係個人或實體作出呢種區分。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_042",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "Q2B-1586",
+   "track": "CRS2",
+   "title": "揾錯處：「Section III 評註講嘅『penalty of perjury』，只包括法律上罪名本身叫作偽證罪（perjury）嘅情況；如果管轄區對提供虛假聲明只係設其他刑事性質嘅處罰，就唔算。」",
+   "short": "Penalty of perjury：包括任何對虛假聲明嘅刑事性質處罰",
+   "detail": "OECD CRS FAQ（Section II–VII Q18）指出，Section III 評註說明喺咩情況下可以用 Residence Address Test，第 10 段提到一份 under penalty of perjury 簽署嘅聲明，並問「penalty of perjury」係咩意思。FAQ 回答：喺呢個語境下，「penalty of perjury」旨在包括所有管轄區喺其法律中對提供虛假聲明設有刑事性質處罰嘅情況。",
+   "quotes": [
+    {
+     "text": "\"Penalty of perjury\" in this context is meant to include all situations where a jurisdiction has included a penalty of a criminal nature for providing a false declaration in its law.",
+     "pin": "OECD CRS FAQ，Section II–VII Q18，p.6",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "sc",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；只有罪名叫 perjury 先算",
+    "錯；「penalty of perjury」包括所有管轄區喺法律中對提供虛假聲明設有刑事性質處罰嘅情況，唔限於罪名叫 perjury",
+    "錯；「penalty of perjury」只包括民事罰款，唔包括刑事處罰",
+    "錯；「penalty of perjury」只適用於實體客戶"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講明包括所有對提供虛假聲明設有刑事性質處罰嘅情況。",
+    "正確。FAQ 原文：「\"Penalty of perjury\" in this context is meant to include all situations where a jurisdiction has included a penalty of a criminal nature for providing a false declaration in its law.」",
+    "錯。FAQ 講嘅係刑事性質（criminal nature）嘅處罰。",
+    "錯。FAQ 冇將呢個詞限於實體客戶。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q18）指出，Section III 評註說明喺咩情況下可以用 Residence Address Test，第 10 段提到一份 under penalty of perjury 簽署嘅聲明，並問「penalty of perjury」係咩意思。FAQ 回答：喺呢個語境下，「penalty of perjury」旨在包括所有管轄區喺其法律中對提供虛假聲明設有刑事性質處罰嘅情況。\n✗ A：錯。FAQ 講明包括所有對提供虛假聲明設有刑事性質處罰嘅情況。\n✓ B：正確。FAQ 原文：「\"Penalty of perjury\" in this context is meant to include all situations where a jurisdiction has included a penalty of a criminal nature for providing a false declaration in its law.」\n✗ C：錯。FAQ 講嘅係刑事性質（criminal nature）嘅處罰。\n✗ D：錯。FAQ 冇將呢個詞限於實體客戶。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_042",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "Q2B-1587",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一個唔係公司（corporation）嘅實體，佢嘅權益單位喺認可證券市場經常買賣。佢聲稱自己因為「stock regularly traded on an established securities market」而屬 Active NFE。按 OECD CRS FAQ（Section VIII-D Q5），公司以外嘅實體可唔可以有「stock which is regularly traded on an established securities market」？",
+   "short": "「stock」只限公司股份，只有公司可憑此做 Active NFE",
+   "detail": "OECD CRS FAQ（Section VIII-D Q5）指出，Active NFE 包括股票喺認可證券市場經常買賣嘅 NFE，或者係呢類實體嘅 Related Entity 嘅 NFE。FAQ 問：公司以外嘅實體可唔可以有「stock which is regularly traded on an established securities market」？FAQ 回答：唔可以。「stock」一詞限於公司（corporation）嘅股份，因此只有公司可以憑其股票喺認可證券市場經常買賣而屬 Active NFE。",
+   "quotes": [
+    {
+     "text": "No. The term “stock” is limited to shares in a corporation. Accordingly, only a corporation can qualify as an Active NFE on the basis of the fact that its stock is regularly traded on an established securities market.",
+     "pin": "OECD CRS FAQ，Section VIII-D Q5，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "fund",
+    "trust",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "可以；任何實體只要權益經常買賣，都可以憑此屬 Active NFE",
+    "唔可以；「stock」只限於公司股份，只有公司可以憑股票經常買賣而屬 Active NFE",
+    "可以，但只限信託形式嘅實體",
+    "唔可以；任何實體（包括公司）都唔可以憑股票經常買賣而屬 Active NFE"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「No」，「stock」限於公司股份。",
+    "正確。FAQ 原文：「The term “stock” is limited to shares in a corporation. Accordingly, only a corporation can qualify as an Active NFE on the basis of the fact that its stock is regularly traded on an established securities market.」",
+    "錯。FAQ 講只有公司可以，冇為信託另設例外。",
+    "錯。FAQ 講公司可以憑此屬 Active NFE。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-D Q5）指出，Active NFE 包括股票喺認可證券市場經常買賣嘅 NFE，或者係呢類實體嘅 Related Entity 嘅 NFE。FAQ 問：公司以外嘅實體可唔可以有「stock which is regularly traded on an established securities market」？FAQ 回答：唔可以。「stock」一詞限於公司（corporation）嘅股份，因此只有公司可以憑其股票喺認可證券市場經常買賣而屬 Active NFE。\n✗ A：錯。FAQ 回答係「No」，「stock」限於公司股份。\n✓ B：正確。FAQ 原文：「The term “stock” is limited to shares in a corporation. Accordingly, only a corporation can qualify as an Active NFE on the basis of the fact that its stock is regularly traded on an established securities market.」\n✗ C：錯。FAQ 講只有公司可以，冇為信託另設例外。\n✗ D：錯。FAQ 講公司可以憑此屬 Active NFE。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_042",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "Q2B-1588",
+   "track": "CRS2",
+   "title": "虛構例子：「海港投資公司」持有客戶嘅 Equity Interest。呢個權益嘅價值並非由公司經常釐定，例如冇定期重新計算以向客戶報告。第 1 步：按 OECD CRS FAQ（Section I Q1），要申報嘅結餘或價值係咩？第 2 步：如果公司冇因其他原因重新計算該結餘或價值，視乎情況，呢個價值可以係咩？",
+   "short": "Equity Interest 價值：按最頻密估值目的計算，可為購入時價值",
+   "detail": "OECD CRS FAQ（Section I Q1）問：當 Financial Institution 冇經常釐定 Equity Interest 嘅價值時（例如冇定期重新計算以向客戶報告），應申報咩結餘或價值。FAQ 指出，標準將 Equity Interest 嘅帳戶結餘或價值定義為 Financial Institution 為需要最頻密釐定價值嘅目的而計算嘅價值（Section 1(A)(4) 評註）。呢個價值視乎具體事實；視乎情況，例如如果 Financial Institution 冇因其他原因重新計算結餘或價值，可以係該權益購入時嘅價值。",
+   "quotes": [
+    {
+     "text": "The Standard defines the account balance or value in the case of an Equity interest as the value calculated by the Financial Institution for the purpose that requires the most frequent determination of value (Commentary to Section 1, A(4)).",
+     "pin": "OECD CRS FAQ，Section I Q1，p.1",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "What this value is will depend on the particular facts. Depending on the circumstances it could, for example, be the value of the interest upon acquisition if the Financial Institution has not otherwise recalculated the balance or value for other reasons.",
+     "pin": "OECD CRS FAQ，Section I Q1，p.1",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ret2",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "fund",
+    "sec",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "一定要報零；第 2 步：因為冇經常估值，就唔使申報呢個權益",
+    "報 Financial Institution 為需要最頻密釐定價值嘅目的而計算嘅價值；第 2 步：視乎情況，例如可以係該權益購入時嘅價值",
+    "報客戶自己估計嘅市場價值；第 2 步：一定要用年終最後一個交易日嘅收市價",
+    "報權益嘅面值；第 2 步：面值永遠唔可以係購入時價值"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 冇講報零或唔使申報。",
+    "正確。FAQ 原文講價值係「the value calculated by the Financial Institution for the purpose that requires the most frequent determination of value」，並舉例「it could, for example, be the value of the interest upon acquisition」。",
+    "錯。FAQ 講嘅係 Financial Institution 計算嘅價值，冇要求一定用年終收市價。",
+    "錯。FAQ 舉例可以係購入時價值。"
+   ],
+   "explain": "OECD CRS FAQ（Section I Q1）問：當 Financial Institution 冇經常釐定 Equity Interest 嘅價值時（例如冇定期重新計算以向客戶報告），應申報咩結餘或價值。FAQ 指出，標準將 Equity Interest 嘅帳戶結餘或價值定義為 Financial Institution 為需要最頻密釐定價值嘅目的而計算嘅價值（Section 1(A)(4) 評註）。呢個價值視乎具體事實；視乎情況，例如如果 Financial Institution 冇因其他原因重新計算結餘或價值，可以係該權益購入時嘅價值。\n✗ A：錯。FAQ 冇講報零或唔使申報。\n✓ B：正確。FAQ 原文講價值係「the value calculated by the Financial Institution for the purpose that requires the most frequent determination of value」，並舉例「it could, for example, be the value of the interest upon acquisition」。\n✗ C：錯。FAQ 講嘅係 Financial Institution 計算嘅價值，冇要求一定用年終收市價。\n✗ D：錯。FAQ 舉例可以係購入時價值。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_042",
+   "updated": "2026-12-23"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -81782,6 +82045,268 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_026",
    "updated": "2026-12-22"
+  },
+  {
+   "id": "QIB-105",
+   "track": "INTEG",
+   "title": "按 OECD CRS FAQ（Section VIII-A Q6），喺 Section VIII(A)(6)(b) 嘅語境下，「managed by」係咪包括一個實體有酌情權管理另一個實體嘅全部或部分資產、但並冇管理該另一個實體本身嘅情況？判斷 Investment Entity 時點理解？",
+   "short": "「managed by」包括有酌情權管理對方資產嘅情況",
+   "detail": "OECD CRS FAQ（Section VIII-A Q6）問：喺 Section VIII(A)(6)(b) 嘅語境下，「managed by」嘅概念係咪包括一個實體有酌情權管理另一個實體嘅全部或部分資產、但並冇管理該第二個實體本身嘅情況。FAQ 回答：係，Section VIII(A)(6)(b) 下「managed by」嘅概念亦涵蓋呢類情況。",
+   "quotes": [
+    {
+     "text": "Yes, the concept of “managed by” under Section VIII (A)(6)(b) also covers cases where an Entity has discretionary authority to manage the assets (in whole or part) of another Entity, but does not manage the second Entity itself.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q6，p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "fo",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "唔包括；只有管理該實體本身先算「managed by」",
+    "包括；有酌情權管理另一個實體全部或部分資產，就算冇管理該實體本身，都屬「managed by」",
+    "包括，但只有管理全部資產先算，管理部分資產唔算",
+    "唔包括；酌情權只喺 CARF 下先相關"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「Yes」。",
+    "正確。FAQ 原文：「the concept of “managed by” under Section VIII (A)(6)(b) also covers cases where an Entity has discretionary authority to manage the assets (in whole or part) of another Entity, but does not manage the second Entity itself.」",
+    "錯。FAQ 寫明「in whole or part」，管理部分資產都包括。",
+    "錯。FAQ 講嘅係 CRS Section VIII(A)(6)(b)。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q6）問：喺 Section VIII(A)(6)(b) 嘅語境下，「managed by」嘅概念係咪包括一個實體有酌情權管理另一個實體嘅全部或部分資產、但並冇管理該第二個實體本身嘅情況。FAQ 回答：係，Section VIII(A)(6)(b) 下「managed by」嘅概念亦涵蓋呢類情況。\n✗ A：錯。FAQ 回答係「Yes」。\n✓ B：正確。FAQ 原文：「the concept of “managed by” under Section VIII (A)(6)(b) also covers cases where an Entity has discretionary authority to manage the assets (in whole or part) of another Entity, but does not manage the second Entity itself.」\n✗ C：錯。FAQ 寫明「in whole or part」，管理部分資產都包括。\n✗ D：錯。FAQ 講嘅係 CRS Section VIII(A)(6)(b)。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "QIB-106",
+   "track": "INTEG",
+   "title": "揾錯處：「判斷 Investment Entity 嘅『50% gross income test』時，三年測試只可以喺曆年最後一日應用；如果實體用非曆年會計期，就唔可以參考 Custodial Institution『20% gross income test』嘅做法。」",
+   "short": "Investment Entity 50% 測試：可於非曆年會計期最後一日應用",
+   "detail": "OECD CRS FAQ（Section VIII-A Q7）問：判斷一個實體是否符合 Investment Entity 定義下嘅「50% gross income test」時，可唔可以好似 Custodial Institution 嘅「20% gross income test」咁，喺非曆年會計期嘅最後一日應用三年測試。FAQ 回答：可以。與 Custodial Institution 所用做法一致，判斷實體是否符合 Investment Entity 定義下「50% gross income test」嘅三年測試，可以喺作出判斷嗰年之前一年嘅非曆年會計期最後一日應用。",
+   "quotes": [
+    {
+     "text": "Yes. In line with the approach chosen for Custodial Institutions, the three-year test for determining whether an Entity meets the “50% gross income test” under the definition of Investment Entity may be applied on the final day of a non-calendar year accounting period of the year preceding the year in which the determination is made.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q7，p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；三年測試只可以喺曆年最後一日應用",
+    "錯；三年測試可以喺作出判斷嗰年之前一年嘅非曆年會計期最後一日應用，與 Custodial Institution 嘅做法一致",
+    "錯；Investment Entity 根本冇三年測試",
+    "錯；三年測試只可以喺會計期第一日應用"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「Yes」，可以喺非曆年會計期最後一日應用。",
+    "正確。FAQ 原文：「the three-year test for determining whether an Entity meets the “50% gross income test” under the definition of Investment Entity may be applied on the final day of a non-calendar year accounting period of the year preceding the year in which the determination is made.」",
+    "錯。FAQ 正正討論 Investment Entity 嘅三年測試。",
+    "錯。FAQ 講嘅係會計期最後一日。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q7）問：判斷一個實體是否符合 Investment Entity 定義下嘅「50% gross income test」時，可唔可以好似 Custodial Institution 嘅「20% gross income test」咁，喺非曆年會計期嘅最後一日應用三年測試。FAQ 回答：可以。與 Custodial Institution 所用做法一致，判斷實體是否符合 Investment Entity 定義下「50% gross income test」嘅三年測試，可以喺作出判斷嗰年之前一年嘅非曆年會計期最後一日應用。\n✗ A：錯。FAQ 回答係「Yes」，可以喺非曆年會計期最後一日應用。\n✓ B：正確。FAQ 原文：「the three-year test for determining whether an Entity meets the “50% gross income test” under the definition of Investment Entity may be applied on the final day of a non-calendar year accounting period of the year preceding the year in which the determination is made.」\n✗ C：錯。FAQ 正正討論 Investment Entity 嘅三年測試。\n✗ D：錯。FAQ 講嘅係會計期最後一日。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "QIB-107",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：某管轄區本地實施 FATF 建議時，為 AML/KYC 識別公司 controlling ownership interest 所用嘅擁有權門檻低過 25%。該管轄區想容許受呢啲本地 AML/KYC 規定約束嘅 RFI，喺 CRS 申報時仍然用 25% 門檻。按 OECD CRS FAQ（Section II–VII Q26），可唔可以？",
+   "short": "本地 AML 門檻低過 25%：CRS 都要跟本地 AML 程序",
+   "detail": "OECD CRS FAQ（Section II–VII Q26）指出，CRS 規定「Controlling Person」一詞須以符合 FATF 建議第 10 項及其解釋註釋嘅方式詮釋；解釋註釋提到，就公司而言，controlling ownership interest 可以基於門檻，例如擁有超過某個百分比（例如 25%）。FAQ 問：如果管轄區本地實施 FATF 建議時，為 AML/KYC 識別公司 controlling ownership interest 嘅門檻低過 25%，該管轄區可唔可以容許受該等本地 AML/KYC 規定約束嘅 RFI 在 CRS 申報時仍然用 25% 門檻。FAQ 回答：唔可以。CRS 規定，為判斷 Account Holder 嘅 Controlling Persons，適用按本地法實施、而 RFI 受其約束嘅反洗錢或類似規定下嘅 AML/KYC Procedures。",
+   "quotes": [
+    {
+     "text": "If the domestic implementation of the FATF Recommendations of a jurisdiction provides for an ownership threshold lower than 25% for the identification of controlling ownership interests in companies for AML/KYC purposes, may such jurisdiction allow a Reporting Financial Institution that is subject to such domestic AML/KYC requirements to still apply the 25% threshold for its reporting under the CRS?",
+     "pin": "OECD CRS FAQ，Section II–VII Q26（問題），p.8",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "No. The CRS provides that for purposes of determining the Controlling Persons of an Account Holder the AML/KYC Procedures pursuant to the anti-money laundering or similar requirements as implemented in the domestic law and to which the Reporting Financial Institution is subject apply.",
+     "pin": "OECD CRS FAQ，Section II–VII Q26，p.8",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "可以；CRS 一律用 25%，本地 AML 門檻唔影響",
+    "唔可以；判斷 Controlling Persons 時，適用按本地法實施、而 RFI 受其約束嘅 AML/KYC Procedures",
+    "可以，但只限 Controlling Person 係實體嘅情況",
+    "唔可以；但 RFI 可以自行揀一個介乎本地門檻同 25% 之間嘅門檻"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「No」。",
+    "正確。FAQ 原文：「for purposes of determining the Controlling Persons of an Account Holder the AML/KYC Procedures pursuant to the anti-money laundering or similar requirements as implemented in the domestic law and to which the Reporting Financial Institution is subject apply.」",
+    "錯。FAQ 冇按 Controlling Person 係個人或實體作出呢種例外。",
+    "錯。FAQ 冇容許 RFI 自行揀中間門檻。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q26）指出，CRS 規定「Controlling Person」一詞須以符合 FATF 建議第 10 項及其解釋註釋嘅方式詮釋；解釋註釋提到，就公司而言，controlling ownership interest 可以基於門檻，例如擁有超過某個百分比（例如 25%）。FAQ 問：如果管轄區本地實施 FATF 建議時，為 AML/KYC 識別公司 controlling ownership interest 嘅門檻低過 25%，該管轄區可唔可以容許受該等本地 AML/KYC 規定約束嘅 RFI 在 CRS 申報時仍然用 25% 門檻。FAQ 回答：唔可以。CRS 規定，為判斷 Account Holder 嘅 Controlling Persons，適用按本地法實施、而 RFI 受其約束嘅反洗錢或類似規定下嘅 AML/KYC Procedures。\n✗ A：錯。FAQ 回答係「No」。\n✓ B：正確。FAQ 原文：「for purposes of determining the Controlling Persons of an Account Holder the AML/KYC Procedures pursuant to the anti-money laundering or similar requirements as implemented in the domestic law and to which the Reporting Financial Institution is subject apply.」\n✗ C：錯。FAQ 冇按 Controlling Person 係個人或實體作出呢種例外。\n✗ D：錯。FAQ 冇容許 RFI 自行揀中間門檻。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
+  },
+  {
+   "id": "QIB-108",
+   "track": "INTEG",
+   "title": "虛構例子：一個金融集團嘅 treasury centre，只代表集團內 Related Entities 進行活動，例如代表相關金融集團訂立外匯對沖，以消除集團嘅外匯風險，但冇向集團以外提供服務。第 1 步：按 OECD CRS FAQ（Section VIII-A Q2），只代表 Related Entities 進行活動，會唔會令佢唔屬 Financial Institution？第 2 步：呢個例子入面，佢要符合咩先屬 Financial Institution？",
+   "short": "集團 treasury centre：只代關連實體行事都可以係 FI",
+   "detail": "OECD CRS FAQ（Section VIII-A Q2）問：金融集團嘅控股公司或 treasury centre 喺咩情況下會屬 CRS 下嘅 Financial Institution。FAQ 指出，如果佢符合 Section VIII 第 A 段嘅 Financial Institution 定義，就會屬 Financial Institution；是否屬 Financial Institution 視乎事實同情況，特別係佢有冇從事 Financial Institution 嘅指定活動或業務，即使該等活動或業務只係代表 Related Entities 或其股東進行。FAQ 舉例：一個實體代表其 Related Entity 金融集團訂立外匯對沖以消除集團外匯風險，只要符合 Investment Entity 定義嘅其他要求，就會符合 Financial Institution 定義。",
+   "quotes": [
+    {
+     "text": "Thus, whether a holding company or treasury centre has the status of Financial Institution depends of the facts and circumstances, and in particular on whether it engages in the specified activities or operations of a Financial Institution (as defined in Section VIII, paragraph A.) even if those activities or operations are engaged in solely on behalf of Related Entities or its shareholders.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q2，p.10",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An Entity that, for example, enters into foreign exchange hedges on behalf of the Entity’s Related Entity financial group to eliminate the foreign exchange risk of such group, will meet the definition of Financial Institution provided that the other requirements of Investment Entity definition are met.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q2，p.10",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-23",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fo",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "會；只代表 Related Entities 行事就一定唔係 Financial Institution；第 2 步：要向集團以外客戶提供服務先可以係 FI",
+    "唔會；是否屬 FI 視乎事實，特別係有冇從事 FI 嘅指定活動，即使只代表 Related Entities；第 2 步：例子中只要符合 Investment Entity 定義嘅其他要求，就符合 FI 定義",
+    "會；treasury centre 永遠只係 Active NFE；第 2 步：冇其他要求",
+    "唔會；但只有控股公司可以係 FI，treasury centre 唔可以；第 2 步：要改組為控股公司"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講即使活動只代表 Related Entities 或其股東進行，都可以屬 FI。",
+    "正確。FAQ 原文：「even if those activities or operations are engaged in solely on behalf of Related Entities or its shareholders」，並講外匯對沖例子「will meet the definition of Financial Institution provided that the other requirements of Investment Entity definition are met.」",
+    "錯。FAQ 討論嘅正正係 treasury centre 何時屬 FI。",
+    "錯。FAQ 同時討論控股公司同 treasury centre。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q2）問：金融集團嘅控股公司或 treasury centre 喺咩情況下會屬 CRS 下嘅 Financial Institution。FAQ 指出，如果佢符合 Section VIII 第 A 段嘅 Financial Institution 定義，就會屬 Financial Institution；是否屬 Financial Institution 視乎事實同情況，特別係佢有冇從事 Financial Institution 嘅指定活動或業務，即使該等活動或業務只係代表 Related Entities 或其股東進行。FAQ 舉例：一個實體代表其 Related Entity 金融集團訂立外匯對沖以消除集團外匯風險，只要符合 Investment Entity 定義嘅其他要求，就會符合 Financial Institution 定義。\n✗ A：錯。FAQ 講即使活動只代表 Related Entities 或其股東進行，都可以屬 FI。\n✓ B：正確。FAQ 原文：「even if those activities or operations are engaged in solely on behalf of Related Entities or its shareholders」，並講外匯對沖例子「will meet the definition of Financial Institution provided that the other requirements of Investment Entity definition are met.」\n✗ C：錯。FAQ 討論嘅正正係 treasury centre 何時屬 FI。\n✗ D：錯。FAQ 同時討論控股公司同 treasury centre。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_027",
+   "updated": "2026-12-23"
   }
  ]
 }

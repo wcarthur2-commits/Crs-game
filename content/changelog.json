@@ -17349,6 +17349,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-23",
+   "item_id": "Q2B-1585",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "Q2B-1586",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "Q2B-1587",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "Q2B-1588",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "QIB-105",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "QIB-106",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "QIB-107",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "QIB-108",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "FIB-076",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "FIB-077",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "FIB-078",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -17937,6 +18025,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_041",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "batch-crs2-042",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-23）：新增 4 題（OECD CRS FAQ：Documentary Evidence 保存方式、penalty of perjury 含義、Active NFE 嘅 stock 只限公司、Equity Interest 結餘或價值）",
+   "note": "CRS 2.0 每日加題（2026-12-23）：新增 4 題（OECD CRS FAQ：Documentary Evidence 保存方式、penalty of perjury 含義、Active NFE 嘅 stock 只限公司、Equity Interest 結餘或價值）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_042",
    "counts": {
     "quiz": 4
    }
@@ -18591,6 +18693,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_026",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-23",
+   "item_id": "batch-integ-027",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-23）：新增 4 題＋3 張閃卡（OECD CRS FAQ：managed by 包括酌情管理資產、Investment Entity 三年測試、本地 AML 門檻低過 25%、集團 treasury centre；閃卡：RM 認知標準落實、央行僱員帳戶、RFI 信託 protector）",
+   "note": "跨框架整合每日加題（2026-12-23）：新增 4 題＋3 張閃卡（OECD CRS FAQ：managed by 包括酌情管理資產、Investment Entity 三年測試、本地 AML 門檻低過 25%、集團 treasury centre；閃卡：RM 認知標準落實、央行僱員帳戶、RFI 信託 protector）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_027",
    "counts": {
     "quiz": 4,
     "flashcards": 3
