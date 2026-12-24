@@ -7419,6 +7419,144 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_027",
    "updated": "2026-12-23"
+  },
+  {
+   "id": "FIB-079",
+   "track": "INTEG",
+   "title": "CRS504 付款類別代碼",
+   "short": "CRS504 可用於保單、年金、股權及債務權益嘅付款",
+   "detail": "OECD CRS FAQ（Section VIII-D Q7）問：可否用代碼 CRS504 識別就 Cash Value Insurance Contract、Annuity Contract、Equity Interest 及 debt interest 申報嘅所有付款類別。FAQ 回答：可以，CRS504 可用於識別就呢幾類合約或權益申報嘅所有付款類別，包括該等付款屬股息、利息、所得總額或贖回款項嘅情況。標準並無要求使用特定代碼（即 CRS501、CRS502 或 CRS503）識別就呢幾類合約或權益申報嘅每種付款類別。",
+   "quotes": [
+    {
+     "text": "Yes, code CRS504 may be used to identify all the payment types that are reported with respect to a Cash Value Insurance Contract, an Annuity Contract, an Equity Interest and a debt interest, including where such payments are dividends, interest, gross proceeds or redemption payments.",
+     "pin": "OECD CRS FAQ，Section VIII-D Q7，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Standard does not require the use of a specific code (i.e. CRS501, CRS502 or CRS503) to identify each payment type that is reported with respect to a Cash Value Insurance Contract, an Annuity Contract, an Equity Interest or a debt interest.",
+     "pin": "OECD CRS FAQ，Section VIII-D Q7，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ret2",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "就現金值保險合約、年金合約、Equity Interest 或 debt interest 申報付款時，可唔可以用 CRS504？一定要用 CRS501–CRS503 嗎？",
+   "back": "可以用 CRS504 識別呢幾類合約或權益嘅所有付款類別（包括股息、利息、所得總額或贖回款項）。標準並無要求用特定代碼（CRS501、CRS502 或 CRS503）識別每種付款類別。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "FIB-080",
+   "track": "INTEG",
+   "title": "Self-certification 表格",
+   "short": "RFI 可自行設計 self-cert 表格，但要確保收集所需資料",
+   "detail": "IRD Self-certification 頁指出，每間 RFI 可以自行設計 self-certification 表格，但必須確保收集所需資料。該頁亦指出，相關資料可由 RFI 提交俾 IRD，轉交另一司法管轄區嘅稅務機關；如有需要，IRD 可以查核 self-certification 嘅詳情。",
+   "quotes": [
+    {
+     "text": "Each reporting financial institution can design its own self-certification form, but must ensure that the required data is collected.",
+     "pin": "IRD Self-certification 頁",
+     "source_id": "SC",
+     "url": "https://www.ird.gov.hk/eng/tax/aeoi/self_cert.htm",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The relevant data may be furnished by the reporting financial institution to the Inland Revenue Department for transmission to the tax authority of another jurisdiction. The Inland Revenue Department may check the details of the self-certification, if necessary.",
+     "pin": "IRD Self-certification 頁",
+     "source_id": "SC",
+     "url": "https://www.ird.gov.hk/eng/tax/aeoi/self_cert.htm",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "SC"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/tax/aeoi/self_cert.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "RFI 係咪一定要用 IRD 嘅 self-certification 範本？",
+   "back": "唔一定。每間 RFI 可以自行設計 self-certification 表格，但必須確保收集所需資料。相關資料可由 RFI 提交俾 IRD 轉交另一稅區；如有需要，IRD 可以查核 self-certification 嘅詳情。",
+   "source_id": "SC",
+   "caveat": "IRD 網頁屬官方行政資料；具體要求以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "FIB-081",
+   "track": "INTEG",
+   "title": "央行、國際組織或政府實體：NRFI 定 Active NFE？",
+   "short": "先判斷係咪 FI：係就可屬 NRFI；唔係就屬 Active NFE",
+   "detail": "OECD CRS FAQ（Section VIII-B Q1）問：中央銀行、國際組織或政府實體可以同時符合 Non-reporting Financial Institution 同 Active NFE 嘅要求，是否矛盾。FAQ 指出，標準點樣適用取決於事實。NFE 嘅定義明確排除 Financial Institutions（Section VIII, D(7)），所以首先要判斷該實體係咪符合 Financial Institution 資格；呢個係功能測試，取決於事實。如果佢係 Financial Institution，只要符合標準要求，就可以列為 Non-reporting Financial Institution（Section VIII, B, (1) 至 (4) 及相關評註）。如果佢唔符合 Financial Institution 資格，就會係 NFE，並因而列為 Active NFE（Section VIII, D, (9) 及相關評註）。",
+   "quotes": [
+    {
+     "text": "The first test will therefore be whether the Central Bank, International Organisation or Governmental Entity qualifies as a Financial Institution. This is a functional test and depends on the facts.",
+     "pin": "OECD CRS FAQ，Section VIII-B Q1，p.14",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Where the Central Bank, International Organisation or Governmental Entity does not meet the requirements to be classified as a Financial Institution then it will be a NFE and will be consequently classified as an Active NFE (Section VIII, D, (9) and the associated Commentary).",
+     "pin": "OECD CRS FAQ，Section VIII-B Q1，p.14",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "中央銀行、國際組織或政府實體，幾時屬 Non-reporting Financial Institution，幾時屬 Active NFE？",
+   "back": "先按功能測試判斷佢係咪 Financial Institution。如果係 FI 並符合標準要求，可列為 Non-reporting Financial Institution；如果唔係 FI，就係 NFE，並因而列為 Active NFE。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
   }
  ]
 }

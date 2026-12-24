@@ -203,7 +203,8 @@
     "Q2B-1492",
     "Q2B-1520",
     "Q2B-1572",
-    "Q2B-1584"
+    "Q2B-1584",
+    "Q2B-1592"
    ]
   },
   {
@@ -51824,6 +51825,294 @@
    "updated": "2026-12-23"
   },
   {
+   "id": "Q2B-1589",
+   "track": "CRS2",
+   "title": "按 OECD CRS FAQ（Section VIII-A Q4），司法管轄區實施 CRS 時，可唔可以單獨依賴 Model 1 FATCA IGA 入面嘅 Investment Entity 定義？兩套定義之間有咩關係？",
+   "short": "唔可以單獨用 Model 1 IGA 嘅投資實體定義",
+   "detail": "OECD CRS FAQ（Section VIII-A Q4）問：司法管轄區為實施 CRS，可唔可以依賴 Model 1 FATCA IGA 所用嘅 Investment Entity 定義。FAQ 回答：唔可以，Model 1 FATCA IGA 第 1(1)(j) 條嘅 Investment Entity 定義唔可以單獨用於 CRS 目的，因為佢冇 Section VIII(A)(6) 嘅 Investment Entity 定義咁具體（prescriptive）。不過，Model 1 FATCA IGA 同 CRS 嘅定義可以一致地理解；例如 CRS 定義包含 gross income test，可以用嚟詮釋 Model 1 FATCA IGA 定義中較唔具體嘅部分。",
+   "quotes": [
+    {
+     "text": "No, the definition of Investment Entity in Article 1(1)( j) of the Model 1 FATCA IGA cannot be used for CRS purposes on its own, as it is less prescriptive than the definition of Investment Entity in Section VIII(A)(6).",
+     "pin": "OECD CRS FAQ，Section VIII-A Q4，p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "However, the definitions of the Model 1 FATCA IGA and the CRS can be read consistently. For example, the CRS definition includes a gross income test to determine whether an Entity is treated as primarily conducting as a business one or more of the activities described in subparagraph A(6)(a), or an Entity's gross income is primarily attributable to investing, reinvesting, or trading in Financial Assets for purposes of subparagraph A(6)(b), and could be used to interpret the less prescriptive aspects of the Model 1 FATCA IGA definition.",
+     "pin": "OECD CRS FAQ，Section VIII-A Q4，p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "可以，兩套定義完全相同，可以直接照用",
+    "唔可以單獨用，因為 IGA 定義冇 CRS Section VIII(A)(6) 嘅定義咁具體；但兩套定義可以一致地理解，CRS 嘅 gross income test 可用嚟詮釋 IGA 定義較唔具體嘅部分",
+    "唔可以，而且兩套定義互相矛盾，絕對唔可以一齊參考",
+    "可以，但只限銀行業；基金業就要用 CRS 定義"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「No」，IGA 定義唔可以單獨用於 CRS 目的。",
+    "正確。FAQ 原文：「No, the definition of Investment Entity in Article 1(1)( j) of the Model 1 FATCA IGA cannot be used for CRS purposes on its own, as it is less prescriptive than the definition of Investment Entity in Section VIII(A)(6).」",
+    "錯。FAQ 講兩套定義可以一致地理解（can be read consistently）。",
+    "錯。FAQ 冇按行業作出呢種區分。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-A Q4）問：司法管轄區為實施 CRS，可唔可以依賴 Model 1 FATCA IGA 所用嘅 Investment Entity 定義。FAQ 回答：唔可以，Model 1 FATCA IGA 第 1(1)(j) 條嘅 Investment Entity 定義唔可以單獨用於 CRS 目的，因為佢冇 Section VIII(A)(6) 嘅 Investment Entity 定義咁具體（prescriptive）。不過，Model 1 FATCA IGA 同 CRS 嘅定義可以一致地理解；例如 CRS 定義包含 gross income test，可以用嚟詮釋 Model 1 FATCA IGA 定義中較唔具體嘅部分。\n✗ A：錯。FAQ 回答係「No」，IGA 定義唔可以單獨用於 CRS 目的。\n✓ B：正確。FAQ 原文：「No, the definition of Investment Entity in Article 1(1)( j) of the Model 1 FATCA IGA cannot be used for CRS purposes on its own, as it is less prescriptive than the definition of Investment Entity in Section VIII(A)(6).」\n✗ C：錯。FAQ 講兩套定義可以一致地理解（can be read consistently）。\n✗ D：錯。FAQ 冇按行業作出呢種區分。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_043",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "Q2B-1590",
+   "track": "CRS2",
+   "title": "揾錯處：「OECD 評註以年結餘不超過 USD 1,000 嘅休眠帳戶作為低風險 Excluded Account 嘅例子。既然 USD 1,000 只係例子，選擇將休眠帳戶列為低風險 Excluded Account 嘅司法管轄區可以任意訂一個高好多嘅門檻，例如 USD 50,000。」",
+   "short": "休眠帳戶門檻：USD 1,000 只屬指示性，但唔應大幅超出",
+   "detail": "OECD CRS FAQ（Section VIII-C Q3）指出，標準以年結餘不超過 USD 1,000 嘅休眠帳戶，作為低風險 Excluded Account 嘅例子（Section VIII 評註第 103 段，例子 6）。FAQ 問：既然 USD 1,000 只係例子，選擇將休眠帳戶列為低風險 Excluded Account 嘅司法管轄區可以將門檻訂高幾多？FAQ 回答：雖然 USD 1,000 只屬指示性，但預期選擇將休眠帳戶列為低風險 Excluded Account 嘅司法管轄區，唔會訂一個大幅超出呢個金額嘅門檻。",
+   "quotes": [
+    {
+     "text": "The Standard provides, as an example of a Low-risk Excluded Account, a dormant account with an annual balance that does not exceed USD 1000. See Commentary on Section VIII, paragraph 103, Example 6.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q3，p.16",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Even though the USD 1000 amount is only indicative it is expected that jurisdictions electing to include dormant accounts as a Low-risk Excluded Account do not fix a threshold that substantially exceeds this amount.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q3，p.16",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；USD 1,000 只係例子，門檻可以任意訂高",
+    "錯；USD 1,000 雖然只屬指示性，但預期司法管轄區唔會訂一個大幅超出呢個金額嘅門檻",
+    "錯；USD 1,000 係硬性上限，任何司法管轄區都唔可以訂高過呢個金額",
+    "錯；標準根本冇提及休眠帳戶作為低風險 Excluded Account 嘅例子"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 預期司法管轄區唔會訂大幅超出 USD 1,000 嘅門檻。",
+    "正確。FAQ 原文：「Even though the USD 1000 amount is only indicative it is expected that jurisdictions electing to include dormant accounts as a Low-risk Excluded Account do not fix a threshold that substantially exceeds this amount.」",
+    "錯。FAQ 講 USD 1,000 只屬指示性（only indicative），唔係話絕對唔可以高過。",
+    "錯。FAQ 指出標準以呢類休眠帳戶作為低風險 Excluded Account 嘅例子。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-C Q3）指出，標準以年結餘不超過 USD 1,000 嘅休眠帳戶，作為低風險 Excluded Account 嘅例子（Section VIII 評註第 103 段，例子 6）。FAQ 問：既然 USD 1,000 只係例子，選擇將休眠帳戶列為低風險 Excluded Account 嘅司法管轄區可以將門檻訂高幾多？FAQ 回答：雖然 USD 1,000 只屬指示性，但預期選擇將休眠帳戶列為低風險 Excluded Account 嘅司法管轄區，唔會訂一個大幅超出呢個金額嘅門檻。\n✗ A：錯。FAQ 預期司法管轄區唔會訂大幅超出 USD 1,000 嘅門檻。\n✓ B：正確。FAQ 原文：「Even though the USD 1000 amount is only indicative it is expected that jurisdictions electing to include dormant accounts as a Low-risk Excluded Account do not fix a threshold that substantially exceeds this amount.」\n✗ C：錯。FAQ 講 USD 1,000 只屬指示性（only indicative），唔係話絕對唔可以高過。\n✗ D：錯。FAQ 指出標準以呢類休眠帳戶作為低風險 Excluded Account 嘅例子。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_043",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "Q2B-1591",
+   "track": "CRS2",
+   "title": "邊條適用？以下邊一項係 OECD CRS FAQ（Section VIII-B Q2）列出、Model FATCA IGA 附件 2 有但冇納入 CRS 標準 Non-Reporting Financial Institutions 類別嘅類別？另外，標準為司法管轄區特有嘅低風險 FI 提供咗咩安排？",
+   "short": "FATCA 附件 2 部分類別冇納入 CRS；另設剩餘低風險類別",
+   "detail": "OECD CRS FAQ（Section VIII-B Q2）指出，標準中 Non-Reporting Financial Institutions 嘅類別（Section VIII, B 及相關評註）包括 Model FATCA IGA 附件 2 入面部分類型嘅機構。但制定標準時，決定附件 2 中有幾個類別喺標準嘅背景下唔適當或唔理想，因此冇納入，例如 Treaty Qualified Retirement Funds、Financial Institutions with a Local Client Base、Local Banks、Financial Institutions with Only Low-Value Accounts、Sponsored Investment Entities and Controlled Foreign Corporations、Sponsored and Closely Held Investment Vehicles。不過，可能有司法管轄區特有嘅 FI，可以合理理解為與標準已包括類別同樣低風險，但未必被標準類別涵蓋，因此標準提供咗一個剩餘類別，容許參與管轄區將呢啲司法管轄區特有嘅低風險 FI 具體列為 Non-Reporting Financial Institutions，前提係符合標準 Section VIII, B, (1), c) 及相關評註嘅要求。",
+   "quotes": [
+    {
+     "text": "During the process of developing the Standard, however, it was decided that several of the categories in Annex 2 of the Model FATCA IGA were either not appropriate or not desirable in the context of the Standard and they were therefore not included. These are categories such as Treaty Qualified Retirement Funds, Financial Institutions with a Local Client Base, Local Banks, Financial Institutions with Only Low-Value Accounts, Sponsored Investment Entities and Controlled Foreign Corporations, Sponsored and Closely Held Investment Vehicles.",
+     "pin": "OECD CRS FAQ，Section VIII-B Q2，p.14",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A residual category was therefore provided to allow Participating Jurisdictions to specifically identify these jurisdiction-specific low risk Financial Institutions as Non-Reporting Financial Institutions, provided they meet the requirements set out in the Standard (Section VIII, B, (1), c)) and the associated Commentary).",
+     "pin": "OECD CRS FAQ，Section VIII-B Q2，p.14",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "Local Banks；標準冇為司法管轄區特有嘅低風險 FI 提供任何安排",
+    "Qualified Credit Card Issuer；標準另設剩餘類別",
+    "Local Banks；標準另設剩餘類別，容許參與管轄區將符合 Section VIII, B, (1), c) 要求嘅司法管轄區特有低風險 FI 具體列為 Non-Reporting Financial Institutions",
+    "Central Bank；標準另設剩餘類別"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。Local Banks 確實係 FAQ 列出冇納入嘅類別，但標準有提供剩餘類別。",
+    "錯。FAQ 列出冇納入嘅類別中冇 Qualified Credit Card Issuer。",
+    "正確。FAQ 原文列出「Local Banks」等冇納入嘅類別，並講：「A residual category was therefore provided to allow Participating Jurisdictions to specifically identify these jurisdiction-specific low risk Financial Institutions as Non-Reporting Financial Institutions, provided they meet the requirements set out in the Standard (Section VIII, B, (1), c)) and the associated Commentary).」",
+    "錯。FAQ 列出冇納入嘅類別中冇 Central Bank。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-B Q2）指出，標準中 Non-Reporting Financial Institutions 嘅類別（Section VIII, B 及相關評註）包括 Model FATCA IGA 附件 2 入面部分類型嘅機構。但制定標準時，決定附件 2 中有幾個類別喺標準嘅背景下唔適當或唔理想，因此冇納入，例如 Treaty Qualified Retirement Funds、Financial Institutions with a Local Client Base、Local Banks、Financial Institutions with Only Low-Value Accounts、Sponsored Investment Entities and Controlled Foreign Corporations、Sponsored and Closely Held Investment Vehicles。不過，可能有司法管轄區特有嘅 FI，可以合理理解為與標準已包括類別同樣低風險，但未必被標準類別涵蓋，因此標準提供咗一個剩餘類別，容許參與管轄區將呢啲司法管轄區特有嘅低風險 FI 具體列為 Non-Reporting Financial Institutions，前提係符合標準 Section VIII, B, (1), c) 及相關評註嘅要求。\n✗ A：錯。Local Banks 確實係 FAQ 列出冇納入嘅類別，但標準有提供剩餘類別。\n✗ B：錯。FAQ 列出冇納入嘅類別中冇 Qualified Credit Card Issuer。\n✓ C：正確。FAQ 原文列出「Local Banks」等冇納入嘅類別，並講：「A residual category was therefore provided to allow Participating Jurisdictions to specifically identify these jurisdiction-specific low risk Financial Institutions as Non-Reporting Financial Institutions, provided they meet the requirements set out in the Standard (Section VIII, B, (1), c)) and the associated Commentary).」\n✗ D：錯。FAQ 列出冇納入嘅類別中冇 Central Bank。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_043",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "Q2B-1592",
+   "track": "CRS2",
+   "title": "虛構例子：「海港信託基金」係一個以信託形式組成、屬 Reporting Financial Institution 嘅 CIV，具有公開發售 CIV 嘅特徵：受託人與受益人互不相關；權益以單位劃分；基金須備存最新嘅登記單位持有人名冊；部分登記單位持有人係 Custodial Institutions，代投資者喺 Custodial Account 持有基金單位；單位係可自由轉讓嘅金融工具。第 1 步：按 OECD CRS FAQ（Section VIII-C Q8），基金可唔可以將登記單位持有人視為其 Account Holders？第 2 步：作為登記單位持有人嘅 Custodial Institution，要負責申報咩？",
+   "short": "信託型 CIV：登記單位持有人可作 Account Holder",
+   "detail": "OECD CRS FAQ（Section VIII-C Q8）討論具有公開發售 CIV 特徵、以信託形式組成並屬 Reporting Financial Institution 嘅 CIV。FAQ 回答：可以，喺呢種情況下，登記單位持有人會係該 CIV 中 Equity Interests 嘅 Account Holders（除非佢哋係 Section VIII(E)(1) 所述、並非 Financial Institution 而代他人或為他人帳戶持有 Equity Interest 嘅人）。作為登記單位持有人嘅 Custodial Institutions，要負責申報佢哋喺 Custodial Account 中為可申報 Account Holders 持有嘅 CIV Equity Interests（Section VIII 評註第 71 段）。",
+   "quotes": [
+    {
+     "text": "Certain CIVs that are Reporting Financial Institutions and that are organised in the form of a trust have the characteristics of publicly offered CIVs: the trustee and the beneficiaries are unrelated parties; the interests in the CIV are unitised; the CIV is required to keep an up-to-date register of the registered unit holders; certain registered unit holders are Custodial Institutions who maintain the units in the CIV on behalf of the investors in a Custodial Account; and the units are freely transferable financial instruments.",
+     "pin": "OECD CRS FAQ，Section VIII-C Q8，p.17",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes, in such case these registered unit holders will be the Account Holders of the Equity Interests in the CIV (unless they are persons other than a Financial Institutions, holding the Equity Interest for the benefit or account of another person as described in Section VIII(E)(1)).",
+     "pin": "OECD CRS FAQ，Section VIII-C Q8，p.17",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Custodial Institutions that are the registered unit holders will be responsible for reporting the Equity Interests in the CIV which they maintain for reportable Account Holders in a Custodial Account (see paragraph 71 of the Commentary on Section VIII).",
+     "pin": "OECD CRS FAQ，Section VIII-C Q8，p.17",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "fund",
+    "trust"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：唔可以，信託形式嘅 CIV 一定要以受益人作 Account Holder；第 2 步：Custodial Institution 唔使申報任何嘢",
+    "第 1 步：可以，登記單位持有人會係 CIV 中 Equity Interests 嘅 Account Holders（除非屬 Section VIII(E)(1) 所述代他人持有嘅非 FI）；第 2 步：作為登記單位持有人嘅 Custodial Institution 要負責申報佢喺 Custodial Account 中為可申報 Account Holders 持有嘅 CIV Equity Interests",
+    "第 1 步：可以，但只限受託人與受益人係相關人士嘅情況；第 2 步：由基金受託人統一申報所有投資者",
+    "第 1 步：可以；第 2 步：Custodial Institution 只需申報自己作為投資者持有嘅單位，代客持有嘅唔使報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「Yes」，呢類 CIV 可以將登記單位持有人視為 Account Holders。",
+    "正確。FAQ 原文：「Yes, in such case these registered unit holders will be the Account Holders of the Equity Interests in the CIV (unless they are persons other than a Financial Institutions, holding the Equity Interest for the benefit or account of another person as described in Section VIII(E)(1)).」「The Custodial Institutions that are the registered unit holders will be responsible for reporting the Equity Interests in the CIV which they maintain for reportable Account Holders in a Custodial Account (see paragraph 71 of the Commentary on Section VIII).」",
+    "錯。FAQ 描述嘅特徵係受託人與受益人互不相關（unrelated parties）。",
+    "錯。FAQ 講 Custodial Institution 要負責申報佢為可申報 Account Holders 持有嘅 CIV Equity Interests。"
+   ],
+   "explain": "OECD CRS FAQ（Section VIII-C Q8）討論具有公開發售 CIV 特徵、以信託形式組成並屬 Reporting Financial Institution 嘅 CIV。FAQ 回答：可以，喺呢種情況下，登記單位持有人會係該 CIV 中 Equity Interests 嘅 Account Holders（除非佢哋係 Section VIII(E)(1) 所述、並非 Financial Institution 而代他人或為他人帳戶持有 Equity Interest 嘅人）。作為登記單位持有人嘅 Custodial Institutions，要負責申報佢哋喺 Custodial Account 中為可申報 Account Holders 持有嘅 CIV Equity Interests（Section VIII 評註第 71 段）。\n✗ A：錯。FAQ 回答係「Yes」，呢類 CIV 可以將登記單位持有人視為 Account Holders。\n✓ B：正確。FAQ 原文：「Yes, in such case these registered unit holders will be the Account Holders of the Equity Interests in the CIV (unless they are persons other than a Financial Institutions, holding the Equity Interest for the benefit or account of another person as described in Section VIII(E)(1)).」「The Custodial Institutions that are the registered unit holders will be responsible for reporting the Equity Interests in the CIV which they maintain for reportable Account Holders in a Custodial Account (see paragraph 71 of the Commentary on Section VIII).」\n✗ C：錯。FAQ 描述嘅特徵係受託人與受益人互不相關（unrelated parties）。\n✗ D：錯。FAQ 講 Custodial Institution 要負責申報佢為可申報 Account Holders 持有嘅 CIV Equity Interests。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CRS FAQ 屬國際指引，唔係香港法例；香港條文以 IRO（Cap. 112）同 IRD 指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_043",
+   "updated": "2026-12-24"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -82307,6 +82596,276 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_027",
    "updated": "2026-12-23"
+  },
+  {
+   "id": "QIB-109",
+   "track": "INTEG",
+   "title": "按 OECD CRS FAQ（Section II–VII Q19），如果 Account Holder 嘅 self-certification 係喺 Section III B(6) 嘅補正程序（curing procedure）中取得，並顯示 Account Holder 係 Reportable Person，RFI 係咪一定要確保 self-certification 上有 TIN？",
+   "short": "補正程序 self-cert 冇 TIN 仍可依賴，要繼續盡力攞",
+   "detail": "OECD CRS FAQ（Section II–VII Q19）問：如果 Account Holder 嘅 self-certification 係喺 Section III 第 B(6) 段所述補正程序中取得，並顯示 Account Holder 係 Reportable Person，RFI 係咪需要確保上面有 TIN。FAQ 指出，喺 Preexisting Accounts 嘅盡職審查程序中，FI 須盡合理努力（reasonable efforts）取得 TIN。如果 self-certification 係喺補正程序中收到，呢點至少意味 FI 要求 Account Holder 提供一份（如適用）包括 TIN 嘅 self-certification。即使該 self-certification 冇包含 Account Holder 嘅 TIN，FI 仍然可以依賴佢，前提係 FI 繼續盡合理努力取得 TIN。",
+   "quotes": [
+    {
+     "text": "In the context of the due diligence procedures for Preexisting Accounts, the Financial Institution is required to use reasonable efforts to obtain a TIN. In case the self-certification is received in the course of the curing procedure, this implies as a minimum that the Financial Institution requests the Account Holder to provide a self-certification which includes a TIN, if applicable.",
+     "pin": "OECD CRS FAQ，Section II–VII Q19，p.7",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Financial Institution can rely on such a self-certification, even if it does not contain a TIN of the Account Holder, provided it continues to use reasonable efforts to obtain the TIN.",
+     "pin": "OECD CRS FAQ，Section II–VII Q19，p.7",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "sc",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "係，冇 TIN 嘅 self-certification 一律無效，要重新取得",
+    "唔一定；FI 至少要要求 Account Holder 提供包括 TIN（如適用）嘅 self-certification，但即使冇 TIN，只要繼續盡合理努力取得 TIN，仍然可以依賴",
+    "唔一定；冇 TIN 都可以依賴，而且之後唔使再嘗試取得 TIN",
+    "係，而且 FI 要自行向稅局查詢 TIN"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講即使冇 TIN，FI 仍然可以依賴該 self-certification。",
+    "正確。FAQ 原文：「The Financial Institution can rely on such a self-certification, even if it does not contain a TIN of the Account Holder, provided it continues to use reasonable efforts to obtain the TIN.」",
+    "錯。FAQ 嘅前提係 FI 繼續盡合理努力取得 TIN。",
+    "錯。FAQ 冇要求 FI 自行向稅局查詢 TIN。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q19）問：如果 Account Holder 嘅 self-certification 係喺 Section III 第 B(6) 段所述補正程序中取得，並顯示 Account Holder 係 Reportable Person，RFI 係咪需要確保上面有 TIN。FAQ 指出，喺 Preexisting Accounts 嘅盡職審查程序中，FI 須盡合理努力（reasonable efforts）取得 TIN。如果 self-certification 係喺補正程序中收到，呢點至少意味 FI 要求 Account Holder 提供一份（如適用）包括 TIN 嘅 self-certification。即使該 self-certification 冇包含 Account Holder 嘅 TIN，FI 仍然可以依賴佢，前提係 FI 繼續盡合理努力取得 TIN。\n✗ A：錯。FAQ 講即使冇 TIN，FI 仍然可以依賴該 self-certification。\n✓ B：正確。FAQ 原文：「The Financial Institution can rely on such a self-certification, even if it does not contain a TIN of the Account Holder, provided it continues to use reasonable efforts to obtain the TIN.」\n✗ C：錯。FAQ 嘅前提係 FI 繼續盡合理努力取得 TIN。\n✗ D：錯。FAQ 冇要求 FI 自行向稅局查詢 TIN。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "QIB-110",
+   "track": "INTEG",
+   "title": "揾錯處：「一間 RFI 進入清盤或解散程序。因為機構即將消失，佢嘅 Reportable Accounts 由清盤開始當日起就唔使再申報；OECD CRS FAQ 亦冇提及可以依賴第三方 service provider。」",
+   "short": "清盤中 RFI：帳戶關閉前仍須每年申報",
+   "detail": "OECD CRS FAQ（Section I Q11）問：正在清盤或解散嘅 RFI 應如何履行 CRS 下嘅盡職審查同申報義務。FAQ 指出，一般而言，Financial Account 自按盡職審查程序被識別為 Reportable Account 之日起視為 Reportable Account，並一直保持可申報，直至不再係 Reportable Account（例如帳戶關閉）。如果 Reportable Account 因 RFI 清盤或解散而關閉，有關帳戶嘅資料仍須每年申報，直至 RFI 喺清盤或解散框架下關閉該 Financial Account 之日（Section II(A) 評註）。司法管轄區可以就此提供進一步指引；其中一個選擇係容許依賴第三方 service provider，以確保 RFI 嘅所有盡職審查同申報義務得到適當履行（Section II(D)）。",
+   "quotes": [
+    {
+     "text": "If a Reportable Account is closed due to the liquidation or winding up of the Reporting Financial Institution, information with respect to such account remains annually reportable until the date of closure of the Financial Account (Commentary to Section II(A)) by the Reporting Financial Institution in the framework of the liquidation or the winding-up.",
+     "pin": "OECD CRS FAQ，Section I Q11，p.3",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In this respect, an option could be to allow reliance on a third-party service provider to ensure that all due diligence and reporting obligations of the Reporting Financial Institution are adequately carried out (Section II(D)).",
+     "pin": "OECD CRS FAQ，Section I Q11，p.3",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ret2",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "all"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯；清盤開始後就唔使再申報",
+    "錯；因清盤或解散而關閉嘅 Reportable Account，其資料仍須每年申報，直至帳戶關閉之日；FAQ 亦提到可以考慮容許依賴第三方 service provider",
+    "錯；清盤中嘅 RFI 要一次過申報未來五年嘅資料",
+    "錯；清盤中嘅 RFI 嘅申報義務自動轉移俾稅局"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 講有關資料仍須每年申報，直至帳戶關閉之日。",
+    "正確。FAQ 原文：「If a Reportable Account is closed due to the liquidation or winding up of the Reporting Financial Institution, information with respect to such account remains annually reportable until the date of closure of the Financial Account (Commentary to Section II(A)) by the Reporting Financial Institution in the framework of the liquidation or the winding-up.」",
+    "錯。FAQ 冇講要預先申報未來年度。",
+    "錯。FAQ 冇講義務轉移俾稅局；提到嘅選擇係依賴第三方 service provider。"
+   ],
+   "explain": "OECD CRS FAQ（Section I Q11）問：正在清盤或解散嘅 RFI 應如何履行 CRS 下嘅盡職審查同申報義務。FAQ 指出，一般而言，Financial Account 自按盡職審查程序被識別為 Reportable Account 之日起視為 Reportable Account，並一直保持可申報，直至不再係 Reportable Account（例如帳戶關閉）。如果 Reportable Account 因 RFI 清盤或解散而關閉，有關帳戶嘅資料仍須每年申報，直至 RFI 喺清盤或解散框架下關閉該 Financial Account 之日（Section II(A) 評註）。司法管轄區可以就此提供進一步指引；其中一個選擇係容許依賴第三方 service provider，以確保 RFI 嘅所有盡職審查同申報義務得到適當履行（Section II(D)）。\n✗ A：錯。FAQ 講有關資料仍須每年申報，直至帳戶關閉之日。\n✓ B：正確。FAQ 原文：「If a Reportable Account is closed due to the liquidation or winding up of the Reporting Financial Institution, information with respect to such account remains annually reportable until the date of closure of the Financial Account (Commentary to Section II(A)) by the Reporting Financial Institution in the framework of the liquidation or the winding-up.」\n✗ C：錯。FAQ 冇講要預先申報未來年度。\n✗ D：錯。FAQ 冇講義務轉移俾稅局；提到嘅選擇係依賴第三方 service provider。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "QIB-111",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：「海港數碼」係 HKRCASP，收購另一間 RCASP 嘅業務，連同一批個人 crypto-asset users 一齊轉入。轉讓方已就呢批個人 users 完成 Section III 要求嘅全部盡職審查。按 OECD CARF 評註（Section III ¶53），「海港數碼」一般可唔可以依賴轉讓方對呢批個人 users 嘅身份判斷？可以依賴到幾時？",
+   "short": "收購 RCASP 業務：一般可依賴轉讓方對個人 user 嘅判斷",
+   "detail": "OECD CARF 評註（Section III ¶53）指出，一間 Reporting Crypto-Asset Service Provider 收購另一間 RCASP 嘅業務，而該 RCASP 已就轉讓嘅個人 Crypto-Asset Users 完成 Section III 要求嘅全部盡職審查，一般亦會獲准依賴前身或轉讓方對個人 Crypto-Asset User 身份嘅判斷，直至收購方知道或有理由知道該身份不準確，或出現 change in circumstances。",
+   "quotes": [
+    {
+     "text": "A Reporting Crypto-Asset Service Provider that acquires the business of another Reporting Crypto-Asset Service Provider that has completed all the due diligence required under Section III with respect to the Individual Crypto-Asset Users transferred, would generally be permitted to also rely upon the predecessor's or transferor's determination of status of an Individual Crypto-Asset User until the acquirer knows, or has reason to know, that the status is inaccurate or a change in circumstances occurs.",
+     "pin": "OECD CARF Commentary，Section III ¶53",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "coc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "vasp",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "唔可以；收購方一定要就轉入嘅個人 users 重新做晒全部盡職審查",
+    "可以；一般可依賴前身或轉讓方對個人 user 身份嘅判斷，直至收購方知道或有理由知道身份不準確，或出現 change in circumstances",
+    "可以；而且可以無限期依賴，即使之後出現 change in circumstances 都唔受影響",
+    "可以；但只限轉讓方同收購方屬同一集團"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。評註講收購方一般會獲准依賴前身或轉讓方嘅身份判斷。",
+    "正確。評註原文：「A Reporting Crypto-Asset Service Provider that acquires the business of another Reporting Crypto-Asset Service Provider that has completed all the due diligence required under Section III with respect to the Individual Crypto-Asset Users transferred, would generally be permitted to also rely upon the predecessor's or transferor's determination of status of an Individual Crypto-Asset User until the acquirer knows, or has reason to know, that the status is inaccurate or a change in circumstances occurs.」",
+    "錯。評註嘅前提係直至收購方知道或有理由知道身份不準確，或出現 change in circumstances。",
+    "錯。評註冇要求雙方屬同一集團。"
+   ],
+   "explain": "OECD CARF 評註（Section III ¶53）指出，一間 Reporting Crypto-Asset Service Provider 收購另一間 RCASP 嘅業務，而該 RCASP 已就轉讓嘅個人 Crypto-Asset Users 完成 Section III 要求嘅全部盡職審查，一般亦會獲准依賴前身或轉讓方對個人 Crypto-Asset User 身份嘅判斷，直至收購方知道或有理由知道該身份不準確，或出現 change in circumstances。\n✗ A：錯。評註講收購方一般會獲准依賴前身或轉讓方嘅身份判斷。\n✓ B：正確。評註原文：「A Reporting Crypto-Asset Service Provider that acquires the business of another Reporting Crypto-Asset Service Provider that has completed all the due diligence required under Section III with respect to the Individual Crypto-Asset Users transferred, would generally be permitted to also rely upon the predecessor's or transferor's determination of status of an Individual Crypto-Asset User until the acquirer knows, or has reason to know, that the status is inaccurate or a change in circumstances occurs.」\n✗ C：錯。評註嘅前提係直至收購方知道或有理由知道身份不準確，或出現 change in circumstances。\n✗ D：錯。評註冇要求雙方屬同一集團。",
+   "source_id": "OECD",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
+  },
+  {
+   "id": "QIB-112",
+   "track": "INTEG",
+   "title": "虛構例子：「海港銀行」為一個新實體帳戶做開戶審查。帳戶持有人係一個位於非參與管轄區、屬 Section VIII(A)(6)(b) 所述 Investment Entity 嘅信託型 CIV，廣泛持有並受規管。第 1 步：按 Section VI(2) 嘅 look-through 要求判斷 Controlling Persons 時，按 OECD CRS FAQ（Section II–VII Q23），銀行需唔需要超越按本地 AML/KYC 程序收集同保存嘅資料（該程序至少符合 2012 年 2 月通過嘅 FATF 建議第 10 及 25 項）？第 2 步：FAQ 引用邊一段評註支持呢個結論？",
+   "short": "非參與管轄區信託型 CIV：唔使超越 AML/KYC 資料",
+   "detail": "OECD CRS FAQ（Section II–VII Q23）問：對位於非參與管轄區、屬 Section VIII(A)(6)(b) 所述 Investment Entity、廣泛持有並受規管嘅信託型集體投資工具（CIV）或信託型退休基金，就新實體帳戶應用 Section VI(2) 嘅 look-through 要求以判斷 Controlling Persons 時，RFI 需唔需要超越按本地 AML/KYC 程序（至少符合 2012 年 2 月通過嘅 FATF 建議第 10 及 25 項）收集同保存嘅資料。FAQ 回答：唔需要，如 Section VIII 評註第 137 段所述。",
+   "quotes": [
+    {
+     "text": "When determining the Controlling Persons for New Entity Accounts as part of the application of the \"look-through\" requirement pursuant to Section VI(2) with respect to an Investment Entity described in Section VIII(A)(6)(b) resident in a non-Participating Jurisdiction that is a widely-held, regulated, trust-type Collective Investment Vehicle (CIV) or a trust-type pension fund, do Reporting Financial Institutions need to go beyond the information collected and maintained pursuant to domestic AML/KYC Procedures which are as a minimum consistent with Recommendations 10 and 25 of the FATF Recommendations (as adopted in February 2012)?",
+     "pin": "OECD CRS FAQ，Section II–VII Q23，p.8",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "No, as provided for in Paragraph 137 of the Commentary on Section VIII.",
+     "pin": "OECD CRS FAQ，Section II–VII Q23，p.8",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-24",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "cp",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "fund",
+    "bank",
+    "all"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：需要，一定要向基金索取所有單位持有人名單；第 2 步：Section VIII 評註第 71 段",
+    "第 1 步：唔需要；第 2 步：Section VIII 評註第 137 段",
+    "第 1 步：唔需要，但只限退休基金，CIV 就需要；第 2 步：Section V 評註第 10 段",
+    "第 1 步：需要，因為基金位於非參與管轄區，AML/KYC 資料一律不可靠；第 2 步：Section III 評註第 10 段"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 回答係「No」，唔需要超越 AML/KYC 資料。",
+    "正確。FAQ 原文：「No, as provided for in Paragraph 137 of the Commentary on Section VIII.」",
+    "錯。FAQ 同時涵蓋信託型 CIV 同信託型退休基金。",
+    "錯。FAQ 回答係「No」。"
+   ],
+   "explain": "OECD CRS FAQ（Section II–VII Q23）問：對位於非參與管轄區、屬 Section VIII(A)(6)(b) 所述 Investment Entity、廣泛持有並受規管嘅信託型集體投資工具（CIV）或信託型退休基金，就新實體帳戶應用 Section VI(2) 嘅 look-through 要求以判斷 Controlling Persons 時，RFI 需唔需要超越按本地 AML/KYC 程序（至少符合 2012 年 2 月通過嘅 FATF 建議第 10 及 25 項）收集同保存嘅資料。FAQ 回答：唔需要，如 Section VIII 評註第 137 段所述。\n✗ A：錯。FAQ 回答係「No」，唔需要超越 AML/KYC 資料。\n✓ B：正確。FAQ 原文：「No, as provided for in Paragraph 137 of the Commentary on Section VIII.」\n✗ C：錯。FAQ 同時涵蓋信託型 CIV 同信託型退休基金。\n✗ D：錯。FAQ 回答係「No」。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_028",
+   "updated": "2026-12-24"
   }
  ]
 }

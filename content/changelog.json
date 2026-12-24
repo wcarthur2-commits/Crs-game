@@ -17437,6 +17437,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-24",
+   "item_id": "Q2B-1589",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "Q2B-1590",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "Q2B-1591",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "Q2B-1592",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "QIB-109",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "QIB-110",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "QIB-111",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "QIB-112",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "FIB-079",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "FIB-080",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "FIB-081",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -18039,6 +18127,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_042",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "batch-crs2-043",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-24）：新增 4 題（OECD CRS FAQ：Model 1 FATCA IGA 嘅 Investment Entity 定義、休眠帳戶低風險門檻、FATCA 附件 2 冇納入嘅 NRFI 類別、廣泛持有信託型 CIV 嘅登記單位持有人）",
+   "note": "CRS 2.0 每日加題（2026-12-24）：新增 4 題（OECD CRS FAQ：Model 1 FATCA IGA 嘅 Investment Entity 定義、休眠帳戶低風險門檻、FATCA 附件 2 冇納入嘅 NRFI 類別、廣泛持有信託型 CIV 嘅登記單位持有人）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_043",
    "counts": {
     "quiz": 4
    }
@@ -18708,6 +18810,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_027",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "item_id": "batch-integ-028",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-24）：新增 4 題＋3 張閃卡（OECD CRS FAQ：補正程序 self-cert 嘅 TIN、清盤中 RFI 嘅申報、收購 RCASP 業務後依賴轉讓方對個人 user 嘅判斷、非參與管轄區廣泛持有信託型 CIV 嘅 look-through；閃卡：CRS504、self-cert 表格可自行設計、央行／國際組織／政府實體）",
+   "note": "跨框架整合每日加題（2026-12-24）：新增 4 題＋3 張閃卡（OECD CRS FAQ：補正程序 self-cert 嘅 TIN、清盤中 RFI 嘅申報、收購 RCASP 業務後依賴轉讓方對個人 user 嘅判斷、非參與管轄區廣泛持有信託型 CIV 嘅 look-through；閃卡：CRS504、self-cert 表格可自行設計、央行／國際組織／政府實體）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_028",
    "counts": {
     "quiz": 4,
     "flashcards": 3
