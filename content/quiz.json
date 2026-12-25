@@ -159,7 +159,8 @@
     "Q2B-1524",
     "Q2B-1561",
     "Q2B-1576",
-    "Q2B-1580"
+    "Q2B-1580",
+    "Q2B-1596"
    ]
   },
   {
@@ -52113,6 +52114,274 @@
    "updated": "2026-12-24"
   },
   {
+   "id": "Q2B-1593",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一間上市投資公司（listed investment entity）嘅股權權益喺認可證券市場經常買賣。營運部同事記得 FATCA 下，投資實體中經常買賣嘅股權及債務權益唔屬 financial account，因此認為呢啲上市權益喺香港 AEOI 都唔使理會。按 IRD 指引（第 13 章），AEOI 有冇同樣豁除？",
+   "short": "AEOI 冇 FATCA 嗰種上市投資實體權益豁除",
+   "detail": "IRD 指引第 13 章指出，AEOI 同 FATCA 有一個分別：FATCA 下，投資實體中經常在認可證券市場買賣嘅股權及債務權益唔屬 financial account；AEOI 則冇類似豁除。因此，若干上市投資實體（例如上市投資公司）嘅股權及債務權益可以納入 AEOI 範圍。",
+   "quotes": [
+    {
+     "text": "A difference between AEOI and FATCA1 is that under the FATCA regime, the definition of financial account excludes equity and debt interests in an investment entity where those interests are regularly traded on an established securities market. Under the AEOI regime, there is no similar exclusion. That means that equity and debt interests in certain listed investment entities (LIEs), for example listed investment companies, can be in scope under AEOI.",
+     "pin": "IRD Guidance for FIs（2016）Ch.13 ¶1（p.13-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "有，AEOI 同 FATCA 一樣，經常買賣嘅上市投資實體股權及債務權益一律唔屬 financial account",
+    "冇；AEOI 冇 FATCA 嗰種豁除，若干上市投資實體（例如上市投資公司）嘅股權及債務權益可以納入 AEOI 範圍",
+    "冇，但只限債務權益；上市投資實體嘅股權權益仍然完全豁除",
+    "有，但只限該上市投資實體本身唔係 reporting financial institution"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引明確指出 AEOI 冇 FATCA 嗰種豁除。",
+    "正確。指引原文：「A difference between AEOI and FATCA1 is that under the FATCA regime, the definition of financial account excludes equity and debt interests in an investment entity where those interests are regularly traded on an established securities market. Under the AEOI regime, there is no similar exclusion. That means that equity and debt interests in certain listed investment entities (LIEs), for example listed investment companies, can be in scope under AEOI.」",
+    "錯。指引講嘅係 equity and debt interests，冇將股權權益排除在外。",
+    "錯。指引冇以該實體是否 reporting financial institution 作為呢個分別嘅條件。"
+   ],
+   "explain": "IRD 指引第 13 章指出，AEOI 同 FATCA 有一個分別：FATCA 下，投資實體中經常在認可證券市場買賣嘅股權及債務權益唔屬 financial account；AEOI 則冇類似豁除。因此，若干上市投資實體（例如上市投資公司）嘅股權及債務權益可以納入 AEOI 範圍。\n✗ A：錯。指引明確指出 AEOI 冇 FATCA 嗰種豁除。\n✓ B：正確。指引原文：「A difference between AEOI and FATCA1 is that under the FATCA regime, the definition of financial account excludes equity and debt interests in an investment entity where those interests are regularly traded on an established securities market. Under the AEOI regime, there is no similar exclusion. That means that equity and debt interests in certain listed investment entities (LIEs), for example listed investment companies, can be in scope under AEOI.」\n✗ C：錯。指引講嘅係 equity and debt interests，冇將股權權益排除在外。\n✗ D：錯。指引冇以該實體是否 reporting financial institution 作為呢個分別嘅條件。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_044",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "Q2B-1594",
+   "track": "CRS2",
+   "title": "揾錯處：「基金平台以 nominee 身份持有 CIS 權益嘅法律所有權，而且只有平台出現在 CIS 嘅股東名冊上。因為平台只係分銷渠道，向 IRD 申報呢啲帳戶嘅責任仍然只屬 CIS。」",
+   "short": "平台以 nominee 持有法律所有權時，由平台負責申報",
+   "detail": "IRD 指引第 16 章指出，基金平台通常以 nominee 身份代客戶持有 CIS 權益嘅法律所有權。客戶透過平台買賣及管理投資，平台以 CIS 持倉支持客戶指示，但只有平台會出現在 CIS 嘅股東名冊上。在此情況下，平台須負責就其 financial accounts 作出申報。",
+   "quotes": [
+    {
+     "text": "fund platforms typically hold legal title to interests in CISs as nominees on behalf of their customers (the investors). The customers access the platform in order to buy and sell investments and to manage their investment portfolio. The platform will back the customers' orders with holdings in the CISs, and possibly other assets, but only the platform will appear on the shareholders' register of the CISs. Where this is the case the platform will be responsible for the reporting on its financial accounts.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶9（p.16-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "IRD 指引",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "講法正確：分銷平台永遠唔係申報責任人，CIS 一定要穿透平台向最終投資者申報",
+    "講法錯誤：只有平台出現在 CIS 股東名冊時，平台須負責就其 financial accounts 作出申報",
+    "講法正確：nominee 只係代持，法律上唔可以維持 financial account",
+    "講法錯誤：呢類平台同 CIS 要就同一批最終投資者各自向 IRD 重複申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引指出，客戶經基金平台投資 CIS 時，申報責任可以落在平台。",
+    "正確。指引原文：「fund platforms typically hold legal title to interests in CISs as nominees on behalf of their customers (the investors). The customers access the platform in order to buy and sell investments and to manage their investment portfolio. The platform will back the customers' orders with holdings in the CISs, and possibly other assets, but only the platform will appear on the shareholders' register of the CISs. Where this is the case the platform will be responsible for the reporting on its financial accounts.」",
+    "錯。指引將以 nominee 身份持有法律所有權嘅平台，視為負責申報其 financial accounts 嘅一方。",
+    "錯。指引係將該等帳戶嘅申報責任放在平台，並冇要求 CIS 就同一批最終投資者重複申報。"
+   ],
+   "explain": "IRD 指引第 16 章指出，基金平台通常以 nominee 身份代客戶持有 CIS 權益嘅法律所有權。客戶透過平台買賣及管理投資，平台以 CIS 持倉支持客戶指示，但只有平台會出現在 CIS 嘅股東名冊上。在此情況下，平台須負責就其 financial accounts 作出申報。\n✗ A：錯。指引指出，客戶經基金平台投資 CIS 時，申報責任可以落在平台。\n✓ B：正確。指引原文：「fund platforms typically hold legal title to interests in CISs as nominees on behalf of their customers (the investors). The customers access the platform in order to buy and sell investments and to manage their investment portfolio. The platform will back the customers' orders with holdings in the CISs, and possibly other assets, but only the platform will appear on the shareholders' register of the CISs. Where this is the case the platform will be responsible for the reporting on its financial accounts.」\n✗ C：錯。指引將以 nominee 身份持有法律所有權嘅平台，視為負責申報其 financial accounts 嘅一方。\n✗ D：錯。指引係將該等帳戶嘅申報責任放在平台，並冇要求 CIS 就同一批最終投資者重複申報。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_044",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "Q2B-1595",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一位財務顧問只以 advisory-only 身份為客戶提供意見，並在 CIS 與客戶之間作中介，但唔持有資產嘅法律所有權；客戶自己出現在 CIS 嘅股東名冊，或作為基金平台嘅直接客戶。按 IRD 指引（第 16 章），呢位顧問會唔會被視為維持該等 financial accounts 嘅 financial institution？",
+   "short": "只作顧問、唔持有法律所有權，唔視為維持帳戶嘅 FI",
+   "detail": "IRD 指引第 16 章指出，大多數但並非全部財務顧問以 advisory-only 身份行事。他們為客戶提供投資意見，並可能在 CIS（或基金平台）與客戶之間作中介，但不會持有資產嘅法律所有權；客戶出現在 CIS 股東名冊，或作為基金平台的直接客戶。以此方式行事的財務顧問，不會被視為維持該等 financial accounts 的 financial institution。",
+   "quotes": [
+    {
+     "text": "they will not hold legal title to the assets, instead the customer appears on",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶10（p.16-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the share register of the CIS or as a direct customer to a fund platform. Financial advisers acting in this manner will not be regarded as the financial institution that maintains the financial accounts.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶10（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "fund",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "IRD 指引",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "會；只要顧問曾向客戶推介該 CIS，就視為維持帳戶嘅 financial institution",
+    "唔會；以此方式行事的財務顧問，不會被視為維持該等 financial accounts 的 financial institution",
+    "會；advisory-only 顧問一律視為 custodial institution",
+    "唔會，但條件係顧問必須同時持有資產的法律所有權"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引的判斷重點是顧問不持有法律所有權，而客戶直接出現在名冊或平台。",
+    "正確。指引原文：「they will not hold legal title to the assets, instead the customer appears on … the share register of the CIS or as a direct customer to a fund platform. Financial advisers acting in this manner will not be regarded as the financial institution that maintains the financial accounts.」",
+    "錯。指引沒有把 advisory-only 顧問一律當作 custodial institution。",
+    "錯。指引所述情況正是顧問不持有法律所有權。"
+   ],
+   "explain": "IRD 指引第 16 章指出，大多數但並非全部財務顧問以 advisory-only 身份行事。他們為客戶提供投資意見，並可能在 CIS（或基金平台）與客戶之間作中介，但不會持有資產嘅法律所有權；客戶出現在 CIS 股東名冊，或作為基金平台的直接客戶。以此方式行事的財務顧問，不會被視為維持該等 financial accounts 的 financial institution。\n✗ A：錯。指引的判斷重點是顧問不持有法律所有權，而客戶直接出現在名冊或平台。\n✓ B：正確。指引原文：「they will not hold legal title to the assets, instead the customer appears on … the share register of the CIS or as a direct customer to a fund platform. Financial advisers acting in this manner will not be regarded as the financial institution that maintains the financial accounts.」\n✗ C：錯。指引沒有把 advisory-only 顧問一律當作 custodial institution。\n✗ D：錯。指引所述情況正是顧問不持有法律所有權。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_044",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "Q2B-1596",
+   "track": "CRS2",
+   "title": "虛構例子：「海港基金平台」有混合業務：對部分客戶只擔任顧問或 pure intermediary；對另一些客戶則以自己名義持有 CIS 權益的法律所有權。第 1 步：平台持有法律所有權的那些權益，平台是否有申報責任？第 2 步：平台只擔任顧問或 pure intermediary 的帳戶，平台是否被視為維持該等帳戶？第 3 步：若平台屬 custodial institution，為判斷先前託管帳戶是否 high value 而合併帳戶時，要否考慮同一客戶在平台持有、但相關權益屬於不同 CIS 的所有 financial accounts？",
+   "short": "混合業務平台：持有法律所有權先有申報責任",
+   "detail": "IRD 指引第 16 章指出，平台如有混合業務，對部分客戶擔任顧問或 pure intermediary，同時又代其他客戶持有權益的法律所有權。在持有法律所有權的情況下，平台是就該等權益負有申報責任的 financial institution。從平台角度，凡它只擔任顧問或 pure intermediary，不會被視為維持該等帳戶。另外，為合併帳戶以判斷先前託管帳戶是否 high value，custodial institution 須考慮每名客戶在它那裏持有的所有 financial accounts，即使相關權益屬於不同 CIS。",
+   "quotes": [
+    {
+     "text": "In the case where legal title is held, the platform will be a financial institution with a reporting obligation in respect of those interests.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶11（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "From the platform's perspective, it will not be treated as maintaining those accounts where it acts as an adviser or \"pure intermediary\".",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶12（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For the purpose of aggregating accounts to determine whether any pre-existing custodial accounts are high value accounts, a custodial institution needs to consider all the financial accounts held with them by each customer even though the underlying interests are in different CISs.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶18（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "IRD 指引",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步冇責任；第 2 步視為維持；第 3 步只合併同一 CIS 的帳戶",
+    "第 1 步有申報責任；第 2 步不視為維持該等帳戶；第 3 步要考慮該客戶在平台的所有 financial accounts，即使相關權益屬於不同 CIS",
+    "第 1 步有申報責任；第 2 步亦視為維持；第 3 步不用合併",
+    "第 1 步冇責任，因為混合業務平台一律由 CIS 申報；第 2 步不視為維持；第 3 步要合併"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。持有法律所有權時，平台是就該等權益負有申報責任的 financial institution。",
+    "正確。三步分別對應指引：「In the case where legal title is held, the platform will be a financial institution with a reporting obligation in respect of those interests.」；「From the platform's perspective, it will not be treated as maintaining those accounts where it acts as an adviser or \"pure intermediary\".」；「For the purpose of aggregating accounts to determine whether any pre-existing custodial accounts are high value accounts, a custodial institution needs to consider all the financial accounts held with them by each customer even though the underlying interests are in different CISs.」",
+    "錯。平台只擔任顧問或 pure intermediary 時，不會被視為維持該等帳戶。",
+    "錯。混合業務並不表示平台一律沒有申報責任；持有法律所有權的部分仍由平台負責。"
+   ],
+   "explain": "IRD 指引第 16 章指出，平台如有混合業務，對部分客戶擔任顧問或 pure intermediary，同時又代其他客戶持有權益的法律所有權。在持有法律所有權的情況下，平台是就該等權益負有申報責任的 financial institution。從平台角度，凡它只擔任顧問或 pure intermediary，不會被視為維持該等帳戶。另外，為合併帳戶以判斷先前託管帳戶是否 high value，custodial institution 須考慮每名客戶在它那裏持有的所有 financial accounts，即使相關權益屬於不同 CIS。\n✗ A：錯。持有法律所有權時，平台是就該等權益負有申報責任的 financial institution。\n✓ B：正確。三步分別對應指引：「In the case where legal title is held, the platform will be a financial institution with a reporting obligation in respect of those interests.」；「From the platform's perspective, it will not be treated as maintaining those accounts where it acts as an adviser or \"pure intermediary\".」；「For the purpose of aggregating accounts to determine whether any pre-existing custodial accounts are high value accounts, a custodial institution needs to consider all the financial accounts held with them by each customer even though the underlying interests are in different CISs.」\n✗ C：錯。平台只擔任顧問或 pure intermediary 時，不會被視為維持該等帳戶。\n✗ D：錯。混合業務並不表示平台一律沒有申報責任；持有法律所有權的部分仍由平台負責。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_044",
+   "updated": "2026-12-25"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -82866,6 +83135,287 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_028",
    "updated": "2026-12-24"
+  },
+  {
+   "id": "QIB-113",
+   "track": "INTEG",
+   "title": "揾錯處：「RFI 透過合併或整批收購取得帳戶後，可以無條件依賴前身金融機構所定的帳戶持有人身份，即使前身並未履行盡職審查責任。」",
+   "short": "合併或整批收購：前身已履行盡職審查才可依賴其身份判斷",
+   "detail": "IRD 指引第 18 章指出，RFI 透過合併或整批收購取得帳戶時，可以依賴前身金融機構所定的帳戶持有人身份，但前提是前身已履行其盡職審查責任。IRD 並期望收購方對所取得帳戶作抽樣覆核，以判斷前身所定身份是否可靠。若收購方有理由知道身份不正確，或出現 change in circumstances，便須按盡職審查程序核實。",
+   "quotes": [
+    {
+     "text": "Where a reporting financial institution acquires accounts by way of a merger or bulk acquisition, the reporting financial institution can rely on the status of account holders as determined by the predecessor financial institution, provided that the predecessor financial institution had met its due diligence obligations.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶28（p.18-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The IRD would expect that the reporting financial institution undertake a sample review of the acquired accounts to determine that the account holders' status, assigned by the predecessor financial institution, is reliable. An account holder's status needs to be verified by the acquiring financial institution in accordance with the due diligence procedures should the acquirer have reason to know that it is incorrect or if there is a change in circumstances.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶30（p.18-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "講法正確：合併或整批收購後，前身的身份判斷可以無條件沿用",
+    "講法錯誤：可以依賴前身所定身份，但前提是前身已履行盡職審查責任；IRD 亦期望收購方作抽樣覆核",
+    "講法錯誤：收購方在任何情況下都必須把全部取得的帳戶當作全新帳戶重新開戶審查",
+    "講法正確，但只限前身是海外金融機構"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引的前提是前身已履行盡職審查責任，並非無條件。",
+    "正確。指引原文：「Where a reporting financial institution acquires accounts by way of a merger or bulk acquisition, the reporting financial institution can rely on the status of account holders as determined by the predecessor financial institution, provided that the predecessor financial institution had met its due diligence obligations.」；「The IRD would expect that the reporting financial institution undertake a sample review of the acquired accounts to determine that the account holders' status, assigned by the predecessor financial institution, is reliable. An account holder's status needs to be verified by the acquiring financial institution in accordance with the due diligence procedures should the acquirer have reason to know that it is incorrect or if there is a change in circumstances.」",
+    "錯。指引容許在前身已履行盡職審查的前提下依賴其身份判斷，並非一律重新審查。",
+    "錯。指引沒有以前身是否海外機構作為條件。"
+   ],
+   "explain": "IRD 指引第 18 章指出，RFI 透過合併或整批收購取得帳戶時，可以依賴前身金融機構所定的帳戶持有人身份，但前提是前身已履行其盡職審查責任。IRD 並期望收購方對所取得帳戶作抽樣覆核，以判斷前身所定身份是否可靠。若收購方有理由知道身份不正確，或出現 change in circumstances，便須按盡職審查程序核實。\n✗ A：錯。指引的前提是前身已履行盡職審查責任，並非無條件。\n✓ B：正確。指引原文：「Where a reporting financial institution acquires accounts by way of a merger or bulk acquisition, the reporting financial institution can rely on the status of account holders as determined by the predecessor financial institution, provided that the predecessor financial institution had met its due diligence obligations.」；「The IRD would expect that the reporting financial institution undertake a sample review of the acquired accounts to determine that the account holders' status, assigned by the predecessor financial institution, is reliable. An account holder's status needs to be verified by the acquiring financial institution in accordance with the due diligence procedures should the acquirer have reason to know that it is incorrect or if there is a change in circumstances.」\n✗ C：錯。指引容許在前身已履行盡職審查的前提下依賴其身份判斷，並非一律重新審查。\n✗ D：錯。指引沒有以前身是否海外機構作為條件。",
+   "source_id": "GUID",
+   "caveat": "IRD 指引同 OECD 評註／FAQ 屬行政或國際指引，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "QIB-114",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：兩隻投資實體基金合併，存續基金接收被合併基金的資產，並向被合併基金的投資者發行股份或單位；被合併基金的股份或單位其後註銷。兩隻基金之前並非由同一人管理，存續基金亦沒有接手並持有被合併基金債務及股權持有人的 reportable status 資料。按 IRD 指引（第 18 章），存續基金的新股份屬甚麼帳戶？",
+   "short": "投資實體合併：存續基金新股份一般屬新帳戶",
+   "detail": "IRD 指引第 18 章指出，投資實體的合併可以不同於託管機構或存款機構的合併。投資實體的 financial accounts 是其股權及債務權益，因此兩個投資實體合併，會在存續實體產生一系列新帳戶。存續基金的新股份屬新帳戶，除非兩隻基金之前由同一人（例如代表投資實體申報的基金經理）管理，或合併後的基金接手並持有被合併基金債務及股權持有人的 reportable status 資料，因而可以繼續按該等資料申報。",
+   "quotes": [
+    {
+     "text": "The financial accounts of investment entities are its equity and debt interest, so the merger of two such entities creates a series of new accounts in the surviving entity.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶32（p.18-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The new shares in the surviving fund are new accounts except where both funds were previously administered by the same person, for example the fund manager, who reported on behalf of the investment entities or the merged fund takes over and holds the information on the reportable status of the debt and equity holders in the merged fund and can, therefore, continue to report on the basis of that information.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶33（p.18-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "一律屬先前帳戶，因為投資者本身沒有改變",
+    "屬新帳戶，因為題設不符合「同一人管理」或「接手並持有 reportable status 資料」的例外",
+    "不屬 financial account，因為被合併基金的單位已經註銷",
+    "屬新帳戶，但只限存續基金是存款機構"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引指出投資實體合併會在存續實體產生一系列新帳戶。",
+    "正確。指引原文：「The financial accounts of investment entities are its equity and debt interest, so the merger of two such entities creates a series of new accounts in the surviving entity.」；「The new shares in the surviving fund are new accounts except where both funds were previously administered by the same person, for example the fund manager, who reported on behalf of the investment entities or the merged fund takes over and holds the information on the reportable status of the debt and equity holders in the merged fund and can, therefore, continue to report on the basis of that information.」",
+    "錯。存續基金向投資者發行的新股份是其 financial accounts。",
+    "錯。這段指引針對投資實體合併，不是存款機構。"
+   ],
+   "explain": "IRD 指引第 18 章指出，投資實體的合併可以不同於託管機構或存款機構的合併。投資實體的 financial accounts 是其股權及債務權益，因此兩個投資實體合併，會在存續實體產生一系列新帳戶。存續基金的新股份屬新帳戶，除非兩隻基金之前由同一人（例如代表投資實體申報的基金經理）管理，或合併後的基金接手並持有被合併基金債務及股權持有人的 reportable status 資料，因而可以繼續按該等資料申報。\n✗ A：錯。指引指出投資實體合併會在存續實體產生一系列新帳戶。\n✓ B：正確。指引原文：「The financial accounts of investment entities are its equity and debt interest, so the merger of two such entities creates a series of new accounts in the surviving entity.」；「The new shares in the surviving fund are new accounts except where both funds were previously administered by the same person, for example the fund manager, who reported on behalf of the investment entities or the merged fund takes over and holds the information on the reportable status of the debt and equity holders in the merged fund and can, therefore, continue to report on the basis of that information.」\n✗ C：錯。存續基金向投資者發行的新股份是其 financial accounts。\n✗ D：錯。這段指引針對投資實體合併，不是存款機構。",
+   "source_id": "GUID",
+   "caveat": "IRD 指引同 OECD 評註／FAQ 屬行政或國際指引，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "QIB-115",
+   "track": "INTEG",
+   "title": "虛構例子：「海港銀行」是 RFI，透過合併取得另一間金融機構的帳戶；同集團的「海港數碼」是 HKRCASP，收購另一間 RCASP 的業務，並轉入一批實體 crypto-asset users，轉讓方已就該批實體 users 完成 CARF Section III 要求的全部盡職審查。第 1 步：按 IRD 指引，海港銀行可否依賴前身所定的帳戶持有人身份？第 2 步：按 OECD CARF FAQ（2026 年 12 月版）Section III Q2，海港數碼一般可否依賴轉讓方對該批實體 users（包括其 controlling persons）的身份判斷？第 3 步：兩邊的依賴是否都有停止條件？",
+   "short": "CRS 合併依賴與 CARF 收購實體 user 的依賴可以對照",
+   "detail": "IRD 指引第 18 章：RFI 透過合併或整批收購取得帳戶時，可以依賴前身所定的帳戶持有人身份，前提是前身已履行盡職審查責任；若收購方有理由知道身份不正確，或出現 change in circumstances，則須核實。OECD CARF FAQ（Section III Q2）指出，收購另一間 RCASP 業務、而該 RCASP 已就轉讓的實體 Crypto-Asset Users 完成 Section III 全部盡職審查的 RCASP，一般亦獲准依賴轉讓方對該等實體 users（包括其 controlling persons）的身份判斷，直至收購方知道或有理由知道身份不準確，或出現 change in circumstances。",
+   "quotes": [
+    {
+     "text": "Where a reporting financial institution acquires accounts by way of a merger or bulk acquisition, the reporting financial institution can rely on the status of account holders as determined by the predecessor financial institution, provided that the predecessor financial institution had met its due diligence obligations.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶28（p.18-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The IRD would expect that the reporting financial institution undertake a sample review of the acquired accounts to determine that the account holders' status, assigned by the predecessor financial institution, is reliable. An account holder's status needs to be verified by the acquiring financial institution in accordance with the due diligence procedures should the acquirer have reason to know that it is incorrect or if there is a change in circumstances.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶30（p.18-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes, Reporting Crypto-Asset Service Providers are generally permitted to rely on the transferor's determination of status of such Entity Crypto-Asset Users (including its Controlling Persons) in these instances, until the acquirer knows, or has reason to know, that the status is inaccurate or a change in circumstances occurs.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section III Q2，p.3",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "ddshare",
+    "coc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "integ",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步不可以；第 2 步不可以；第 3 步兩邊都沒有停止條件",
+    "第 1 步可以，前提是前身已履行盡職審查；第 2 步一般可以，包括實體 users 的 controlling persons；第 3 步兩邊都有停止條件：知道或有理由知道身份不正確／不準確，或出現 change in circumstances",
+    "第 1 步可以且永遠不受 change in circumstances 影響；第 2 步只限個人 users",
+    "第 1 步可以；第 2 步不可以，因為 CARF 只容許依賴個人 users 的身份判斷"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。兩邊在各自條件下都容許依賴前身或轉讓方的身份判斷。",
+    "正確。對照原文：「Where a reporting financial institution acquires accounts by way of a merger or bulk acquisition, the reporting financial institution can rely on the status of account holders as determined by the predecessor financial institution, provided that the predecessor financial institution had met its due diligence obligations.」；「The IRD would expect that the reporting financial institution undertake a sample review of the acquired accounts to determine that the account holders' status, assigned by the predecessor financial institution, is reliable. An account holder's status needs to be verified by the acquiring financial institution in accordance with the due diligence procedures should the acquirer have reason to know that it is incorrect or if there is a change in circumstances.」；「Yes, Reporting Crypto-Asset Service Providers are generally permitted to rely on the transferor's determination of status of such Entity Crypto-Asset Users (including its Controlling Persons) in these instances, until the acquirer knows, or has reason to know, that the status is inaccurate or a change in circumstances occurs.」",
+    "錯。CRS 方面，收購方有理由知道身份不正確或出現 change in circumstances 時須核實；CARF FAQ 這條講的是實體 users。",
+    "錯。CARF FAQ Section III Q2 的回答是 Yes，實體 users（包括 controlling persons）一般亦可依賴。"
+   ],
+   "explain": "IRD 指引第 18 章：RFI 透過合併或整批收購取得帳戶時，可以依賴前身所定的帳戶持有人身份，前提是前身已履行盡職審查責任；若收購方有理由知道身份不正確，或出現 change in circumstances，則須核實。OECD CARF FAQ（Section III Q2）指出，收購另一間 RCASP 業務、而該 RCASP 已就轉讓的實體 Crypto-Asset Users 完成 Section III 全部盡職審查的 RCASP，一般亦獲准依賴轉讓方對該等實體 users（包括其 controlling persons）的身份判斷，直至收購方知道或有理由知道身份不準確，或出現 change in circumstances。\n✗ A：錯。兩邊在各自條件下都容許依賴前身或轉讓方的身份判斷。\n✓ B：正確。對照原文：「Where a reporting financial institution acquires accounts by way of a merger or bulk acquisition, the reporting financial institution can rely on the status of account holders as determined by the predecessor financial institution, provided that the predecessor financial institution had met its due diligence obligations.」；「The IRD would expect that the reporting financial institution undertake a sample review of the acquired accounts to determine that the account holders' status, assigned by the predecessor financial institution, is reliable. An account holder's status needs to be verified by the acquiring financial institution in accordance with the due diligence procedures should the acquirer have reason to know that it is incorrect or if there is a change in circumstances.」；「Yes, Reporting Crypto-Asset Service Providers are generally permitted to rely on the transferor's determination of status of such Entity Crypto-Asset Users (including its Controlling Persons) in these instances, until the acquirer knows, or has reason to know, that the status is inaccurate or a change in circumstances occurs.」\n✗ C：錯。CRS 方面，收購方有理由知道身份不正確或出現 change in circumstances 時須核實；CARF FAQ 這條講的是實體 users。\n✗ D：錯。CARF FAQ Section III Q2 的回答是 Yes，實體 users（包括 controlling persons）一般亦可依賴。",
+   "source_id": "GUID",
+   "caveat": "IRD 指引同 OECD 評註／FAQ 屬行政或國際指引，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "QIB-116",
+   "track": "INTEG",
+   "title": "揾錯處：「第三方過戶代理（transfer agent）向 CIS 提供服務，因此它本身一定要識別並申報該 CIS 的帳戶；CIS 則不再是負責合規的 reporting financial institution。」",
+   "short": "第三方過戶代理一般沒有直接識別或申報 CIS 帳戶的責任",
+   "detail": "IRD 指引第 16 章指出，因投資、管理或管理 CIS 的 financial assets 而落入 investment entity 定義、但本身並不維持 financial accounts 的實體，無須識別或申報它所管理的帳戶。例如，以第三方身份向 CIS 提供服務的過戶代理，通常沒有直接責任去識別或申報 CIS 的帳戶。它可以同意提供額外服務以協助 CIS 履行責任，但在此情況下，CIS 仍是負責合規的 reporting financial institution。",
+   "quotes": [
+    {
+     "text": "An entity within the definition of investment entity, by virtue of investing, administering or managing financial assets of a CIS but which does not itself maintain financial accounts is not required to identify or report the accounts it administers or manages. For example, a transfer agent who provides services to a CIS on a third party basis, would not typically have a direct obligation to identify or report the accounts of the CIS. It may agree to provide additional services to the CIS to assist with the CIS's obligations, but the CIS in this case would be the reporting financial institution with responsibility for compliance with the obligations.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶3（p.16-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "fi",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "all"
+   ],
+   "set": "integ",
+   "topic": "IRD 指引",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "講法正確：過戶代理一定要自行申報 CIS 帳戶，CIS 因此免責",
+    "講法錯誤：第三方過戶代理通常沒有直接責任識別或申報 CIS 帳戶；CIS 仍是負責合規的 reporting financial institution",
+    "講法正確，但只限過戶代理位於香港以外",
+    "講法錯誤：過戶代理與 CIS 都完全沒有任何 AEOI 責任"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引說第三方過戶代理通常沒有直接責任，而且 CIS 仍負責合規。",
+    "正確。指引原文：「An entity within the definition of investment entity, by virtue of investing, administering or managing financial assets of a CIS but which does not itself maintain financial accounts is not required to identify or report the accounts it administers or manages. For example, a transfer agent who provides services to a CIS on a third party basis, would not typically have a direct obligation to identify or report the accounts of the CIS. It may agree to provide additional services to the CIS to assist with the CIS's obligations, but the CIS in this case would be the reporting financial institution with responsibility for compliance with the obligations.」",
+    "錯。指引沒有以過戶代理是否位於香港以外作為這項說明的條件。",
+    "錯。CIS 在此情況下仍是負責合規的 reporting financial institution。"
+   ],
+   "explain": "IRD 指引第 16 章指出，因投資、管理或管理 CIS 的 financial assets 而落入 investment entity 定義、但本身並不維持 financial accounts 的實體，無須識別或申報它所管理的帳戶。例如，以第三方身份向 CIS 提供服務的過戶代理，通常沒有直接責任去識別或申報 CIS 的帳戶。它可以同意提供額外服務以協助 CIS 履行責任，但在此情況下，CIS 仍是負責合規的 reporting financial institution。\n✗ A：錯。指引說第三方過戶代理通常沒有直接責任，而且 CIS 仍負責合規。\n✓ B：正確。指引原文：「An entity within the definition of investment entity, by virtue of investing, administering or managing financial assets of a CIS but which does not itself maintain financial accounts is not required to identify or report the accounts it administers or manages. For example, a transfer agent who provides services to a CIS on a third party basis, would not typically have a direct obligation to identify or report the accounts of the CIS. It may agree to provide additional services to the CIS to assist with the CIS's obligations, but the CIS in this case would be the reporting financial institution with responsibility for compliance with the obligations.」\n✗ C：錯。指引沒有以過戶代理是否位於香港以外作為這項說明的條件。\n✗ D：錯。CIS 在此情況下仍是負責合規的 reporting financial institution。",
+   "source_id": "GUID",
+   "caveat": "IRD 指引同 OECD 評註／FAQ 屬行政或國際指引，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
   }
  ]
 }

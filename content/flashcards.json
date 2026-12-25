@@ -7557,6 +7557,124 @@
    "caveat": "OECD 標準、評註同 FAQ 屬國際框架，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_028",
    "updated": "2026-12-24"
+  },
+  {
+   "id": "FIB-082",
+   "track": "INTEG",
+   "title": "上市投資實體與 HKSCC Nominees",
+   "short": "LIE 的股權由 HKSCC Nominees 持有時，LIE 無須就它申報",
+   "detail": "IRD 指引第 13 章指出，就屬 reporting financial institution 的上市投資實體（LIE）而言，其股權權益全部由 HKSCC Nominees Limited 作為 equity interest holder 持有（少數例外稱為 Other LIE）。由於 HKSCC Nominees 是 reporting financial institution，該 LIE 無須就 HKSCC Nominees 作出申報，而 HKSCC Nominees 須自行識別並申報其帳戶持有人。",
+   "quotes": [
+    {
+     "text": "For an LIE that is a reporting financial institution, the equity interests in the LIE are all held by HKSCC Nominees Limited (HKSCC Nominees) as the equity interest holder (with a few exceptions known as \"Other LIE\"). Since HKSCC Nominees is a reporting financial institution, the LIE is not required to report on HKSCC Nominees and HKSCC Nominees would have its own obligation to identify and report on its own account holders.",
+     "pin": "IRD Guidance for FIs（2016）Ch.13 ¶2（p.13-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "屬 RFI 的上市投資實體，股權由 HKSCC Nominees 持有時，誰負責申報？",
+   "back": "該 LIE 無須就 HKSCC Nominees 作出申報。HKSCC Nominees 是 reporting financial institution，須自行識別並申報其帳戶持有人。少數例外稱為 Other LIE。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "FIB-083",
+   "track": "INTEG",
+   "title": "Other LIE 的新帳戶持有人",
+   "short": "二級市場產生的新帳戶持有人須定期檢查；一級市場可用認購表收集 self-cert",
+   "detail": "IRD 指引第 13 章指出，Other LIE 若因二級市場購入權益（而 HKSCC Nominees 不是帳戶持有人）而出現新帳戶持有人，須定期檢查新帳戶持有人。檢查頻率視乎其系統及程序；若系統足夠穩健，在年結時作年度檢查可被視為足夠，但亦可每六個月或更頻密。若新帳戶持有人因 Other LIE 在一級市場發行權益而產生，Other LIE 須對新帳戶持有人進行盡職審查；該等權益的股份認購表可以修改，以包括開立新帳戶所需的 self-certification。",
+   "quotes": [
+    {
+     "text": "Where new account holders in Other LIE arise as a result of interests (as to which HKSCC Nominees is not the account holder) being acquired on the secondary market, a periodic check for new account holders will be required to be done by the Other LIE. The frequency of such checks will depend on the systems and processes of the Other LIE that are in place. An annual check may be considered adequate if performed at the year-end if the systems in place are sufficiently robust. However, for operational reasons such checks may be performed at every six months or at more frequent intervals.",
+     "pin": "IRD Guidance for FIs（2016）Ch.13 ¶4（p.13-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For new account holders that arise as a result of primary market issues of interests (as to which HKSCC Nominees is not the account holder) by Other LIE, the Other LIE would be required to perform due diligence on the new account holders, whether through procedures described below or otherwise. The share application form for such interests can be amended to include the self-certification required on new account opening.",
+     "pin": "IRD Guidance for FIs（2016）Ch.13 ¶5（p.13-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "Other LIE 怎樣處理二級市場及一級市場產生的新帳戶持有人？",
+   "back": "二級市場：須定期檢查新帳戶持有人；系統足夠穩健時，年結年度檢查可被視為足夠。一級市場：須對新帳戶持有人做盡職審查，並可修改股份認購表以包括開戶所需的 self-certification。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
+  },
+  {
+   "id": "FIB-084",
+   "track": "INTEG",
+   "title": "CIS 只須識別登記帳戶持有人",
+   "short": "間接經 RFI 持有的帳戶，CIS 只須識別直接帳戶持有人（該 FI）",
+   "detail": "IRD 指引第 16 章指出，CIS 的帳戶盡職審查及申報責任只適用於其登記帳戶持有人。它須按附表 17D 的盡職審查責任識別所有直接個人帳戶持有人。若間接個人帳戶是透過 reporting financial institution（例如平台或其他 nominee）持有，CIS 的責任只是識別直接帳戶持有人（即該 financial institution）。該中介 financial institution 則須自行識別並申報其帳戶持有人。",
+   "quotes": [
+    {
+     "text": "The CIS's account due diligence and reporting obligations apply only to its registered account holders. It is required to identify all direct individual account holders pursuant to the due diligence obligations set out in Schedule 17D to the IRO. To the extent that indirect individual accounts are held through a reporting financial institution (e.g. platforms or other nominees), the CIS's obligation is to identify the direct account holder (i.e. the financial institution) only. In turn, the intermediary financial institution will have its own obligation to identify and report on its own account holders.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶24（p.16-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-25",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CIS 要否穿透平台或其他 nominee，識別間接持有的個人？",
+   "back": "不用。CIS 的責任只適用於登記帳戶持有人。間接個人帳戶經 RFI 持有時，CIS 只須識別直接帳戶持有人（該 financial institution）；中介 FI 自行識別並申報其帳戶持有人。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_029",
+   "updated": "2026-12-25"
   }
  ]
 }
