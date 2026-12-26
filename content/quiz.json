@@ -160,7 +160,8 @@
     "Q2B-1561",
     "Q2B-1576",
     "Q2B-1580",
-    "Q2B-1596"
+    "Q2B-1596",
+    "Q2B-1600"
    ]
   },
   {
@@ -52382,6 +52383,321 @@
    "updated": "2026-12-25"
   },
   {
+   "id": "Q2B-1597",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一個以非法團形式成立嘅認可集體投資計劃（authorized CIS）屬香港申報財務機構。合規部同事爭論喺 IRO 第 50B、50C 及 50D 條下，究竟係邊個被視為「代該機構維持財務帳戶嘅人」去承擔責任？按 IRD 指引（第 7 章），一般應點樣判斷？",
+   "short": "非法團認可 CIS 一般由負責 AML 嘅基金經理代擔責任",
+   "detail": "IRD 指引第 7 章指出，就非法團嘅申報財務機構而言，IRO 第 50B、50C 及 50D 條適用於代該機構維持財務帳戶嘅人，猶如責任施加於該人身上。判斷邊個係代維持帳戶嘅人須考慮所有相關事實，特別係該人有否履行 AML 法例下嘅盡職審查責任；就認可 CIS（authorized CIS）而言，一般係作為該 CIS 產品發行人、負責履行 AML 責任或對股權／債務權益持有人有最深入認識嘅基金經理（fund manager）。",
+   "quotes": [
+    {
+     "text": "For a reporting financial institution that is not a corporation, sections 50B, 50C and 50D of the IRO apply to a person who acts for the institution to maintain financial accounts as if the obligations were imposed on that person.",
+     "pin": "IRD Guidance for FIs（2016）Ch.7 ¶1（p.7-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "To determine whether a person acts for a reporting financial institution to maintain financial accounts, all the relevant facts have to be considered, in particular whether the person is performing due diligence obligations under AML legislation.",
+     "pin": "IRD Guidance for FIs（2016）Ch.7 ¶2（p.7-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The fund manager who is the product provider of the CIS with responsibility for fulfilling the AML obligations or having the most in-depth knowledge of equity or debt interest holders",
+     "pin": "IRD Guidance for FIs（2016）Ch.7 ¶2(b)（p.7-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "gov",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "trust",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "一律由該認可 CIS 嘅獨立核數師代為承擔第 50B、50C 及 50D 條責任",
+    "須考慮所有相關事實（特別係有否履行 AML 盡職審查責任）；就認可 CIS 而言，一般係作為產品發行人、負責履行 AML 責任或對權益持有人有最深入認識嘅基金經理",
+    "只要該 CIS 唔係法團，第 50B、50C 及 50D 條就自動豁免適用，無須任何人代為申報",
+    "一律由持有最多單位嘅投資者承擔申報責任"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引第 7 章並無指定核數師為代維持財務帳戶嘅人。",
+    "正確。指引第 7 章第 1 至 2(b) 段明確指出須按相關事實（特別係 AML 盡職審查責任）判斷，認可 CIS 一般為負責履行 AML 責任或對權益持有人有最深入認識、作為產品發行人嘅基金經理。",
+    "錯。指引第 7 章第 1 段清楚說明第 50B、50C 及 50D 條適用於代該非法團機構維持財務帳戶嘅人，並非豁免。",
+    "錯。指引係按邊個代機構維持財務帳戶及履行 AML 責任判斷，唔係由最大投資者承擔。"
+   ],
+   "explain": "IRD 指引第 7 章指出，就非法團嘅申報財務機構而言，IRO 第 50B、50C 及 50D 條適用於代該機構維持財務帳戶嘅人，猶如責任施加於該人身上。判斷邊個係代維持帳戶嘅人須考慮所有相關事實，特別係該人有否履行 AML 法例下嘅盡職審查責任；就認可 CIS（authorized CIS）而言，一般係作為該 CIS 產品發行人、負責履行 AML 責任或對股權／債務權益持有人有最深入認識嘅基金經理（fund manager）。\n✗ A：錯。指引第 7 章並無指定核數師為代維持財務帳戶嘅人。\n✓ B：正確。指引第 7 章第 1 至 2(b) 段明確指出須按相關事實（特別係 AML 盡職審查責任）判斷，認可 CIS 一般為負責履行 AML 責任或對權益持有人有最深入認識、作為產品發行人嘅基金經理。\n✗ C：錯。指引第 7 章第 1 段清楚說明第 50B、50C 及 50D 條適用於代該非法團機構維持財務帳戶嘅人，並非豁免。\n✗ D：錯。指引係按邊個代機構維持財務帳戶及履行 AML 責任判斷，唔係由最大投資者承擔。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_045",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "Q2B-1598",
+   "track": "CRS2",
+   "title": "揾錯處：「『海港證券』只係擔任執行經紀（executing broker）幫客戶執行或轉遞買賣盤。如果遇到交收失敗（failed trade），令『海港證券』暫時拎住該資產嘅法定所有權或者相關市場申索（market claims），就即時構成一個由『海港證券』維持嘅 CRS 財務帳戶，必須即刻做盡職審查同申報。」邊度錯？",
+   "short": "執行經紀交易設施及 failed trade 唔構成財務帳戶",
+   "detail": "IRD 指引第 5 章第 5 至 6 段指出，財務機構如只係擔任執行經紀（executing broker），單純執行交易指令或向另一執行經紀轉遞指令，無須將為此設立嘅設施視為財務帳戶；相關盡職審查同申報責任由擔任託管人（custodian）嘅財務機構承擔。即使遇上交收失敗（failed trades）令執行經紀暫時取得資產法定所有權或產生相關市場申索（market claims），亦唔會因此由執行經紀建立財務帳戶。",
+   "quotes": [
+    {
+     "text": "Where a financial institution is acting as an executing broker, and simply executing trading instructions, or receiving and transmitting such instructions to another executing broker, (either through Hong Kong Stock Exchange, multilateral trading facility or equivalent of such, a clearing organization or on a bilateral basis) then the financial institution will not be required to treat the facilities established for the purposes of executing a trading instruction, or receiving and transmitting such instructions, as a financial account under the agreement. In these cases the financial institution acting as custodian will be responsible for performing due diligence procedures and reporting where necessary.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶5（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "It is also possible that a financial institution acting as an executing broker may be subject to failed trades and find themselves with the legal ownership of the asset that they intended to broker. In this case neither the holding of the asset, nor any resultant claims (market claims such as the passing of entitlement on dividend and coupon payments, claims compensated through a clearing house, securities depository etc.) will lead to a financial account being established by the executing broker.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶6（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "excl",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "sec",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "錯喺話要「即刻做」；其實 failed trade 構成財務帳戶，只係可以拖到 90 日後先做盡職審查",
+    "錯喺把 failed trade 持有資產或市場申索當成執行經紀維持嘅財務帳戶；按指引第 5 章，執行經紀單純執行／轉遞指令及因 failed trades 暫時持有法定所有權或相關市場申索都唔會建立財務帳戶，責任喺託管人（custodian）",
+    "錯喺提到香港交易所；指引只豁免雙邊場外交易嘅執行經紀，經港交所執行嘅就構成財務帳戶",
+    "其實冇錯，只要執行經紀短暫取得法定所有權，就一定變成託管帳戶"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引第 5 章第 6 段係話唔會建立財務帳戶，而唔係延後 90 日審查。",
+    "正確。指引第 5 章第 5 至 6 段明確說明執行經紀嘅交易設施、以及因 failed trades 暫時持有資產或相關市場申索均唔會令執行經紀建立財務帳戶，應由託管人負責。",
+    "錯。指引第 5 章第 5 段明文涵蓋經 Hong Kong Stock Exchange、多邊交易設施、結算機構或雙邊方式執行指令。",
+    "錯。指引第 5 章第 6 段正好針對 failed trades 暫時取得法定所有權嘅情況，明文排除構成財務帳戶。"
+   ],
+   "explain": "IRD 指引第 5 章第 5 至 6 段指出，財務機構如只係擔任執行經紀（executing broker），單純執行交易指令或向另一執行經紀轉遞指令，無須將為此設立嘅設施視為財務帳戶；相關盡職審查同申報責任由擔任託管人（custodian）嘅財務機構承擔。即使遇上交收失敗（failed trades）令執行經紀暫時取得資產法定所有權或產生相關市場申索（market claims），亦唔會因此由執行經紀建立財務帳戶。\n✗ A：錯。指引第 5 章第 6 段係話唔會建立財務帳戶，而唔係延後 90 日審查。\n✓ B：正確。指引第 5 章第 5 至 6 段明確說明執行經紀嘅交易設施、以及因 failed trades 暫時持有資產或相關市場申索均唔會令執行經紀建立財務帳戶，應由託管人負責。\n✗ C：錯。指引第 5 章第 5 段明文涵蓋經 Hong Kong Stock Exchange、多邊交易設施、結算機構或雙邊方式執行指令。\n✗ D：錯。指引第 5 章第 6 段正好針對 failed trades 暫時取得法定所有權嘅情況，明文排除構成財務帳戶。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_045",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "Q2B-1599",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一個喺海外法域成立、亦喺海外管理同控制嘅投資信託，本身屬投資實體；其中一位個人受託人（individual trustee）並非通常居於香港，但喺相關課稅年度喺香港逗留 160 日，並喺連續兩個課稅年度（其中一個係相關課稅年度）累計喺香港逗留 310 日。按 IRD 指引（第 3 章），該信託係咪屬香港居民財務機構？",
+   "short": "個人受託人兩年逗留逾 300 日，信託即屬香港居民 FI",
+   "detail": "IRD 指引第 3 章第 3(b) 及 4(a) 段指出，如財務機構屬信託，只要有一名或以上受託人居於香港，該信託即屬居於香港嘅財務機構。而個人受託人如通常居於香港，或喺某課稅年度內在港逗留超過 180 日，或喺連續兩個課稅年度（其中一個係相關課稅年度）內在港逗留超過 300 日，即屬居於香港。本例中該個人受託人兩年累計逗留 310 日（超過 300 日），故該信託屬香港居民財務機構。",
+   "quotes": [
+    {
+     "text": "(i) it is constituted under the laws of Hong Kong; (ii) if constituted outside Hong Kong, it is normally managed or controlled in Hong Kong; or (iii) one or more of its trustees are resident in Hong Kong;",
+     "pin": "IRD Guidance for FIs（2016）Ch.3 ¶3(b)（p.3-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(where the trustee is an individual) the trustee ordinarily resides in Hong Kong or stays in Hong Kong for– (i) more than 180 days during a year of assessment; or (ii) more than 300 days in 2 consecutive years of assessment one of which is the relevant year of assessment;",
+     "pin": "IRD Guidance for FIs（2016）Ch.3 ¶4(a)（p.3-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "reg2",
+    "gov"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "trust",
+    "fo"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "唔係，因為信託喺海外成立同管理，而且個人受託人喺相關年度只係逗留 160 日（未過 180 日）",
+    "係；只要有一名或以上受託人居於香港，信託即屬香港居民財務機構，而個人受託人喺連續兩個課稅年度（其中一個係相關課稅年度）逗留超過 300 日即屬居於香港",
+    "唔係，除非全部受託人都通常居於香港，否則海外成立嘅信託唔算香港居民財務機構",
+    "係，但只限該信託同時喺香港設有實體辦公室"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。指引第 3 章第 4(a)(ii) 段設有兩年累計超過 300 日嘅準則，唔係只睇單一年度 180 日。",
+    "正確。第 3(b)(iii) 段訂明只要一名或以上受託人居於香港即屬香港居民信託；第 4(a)(ii) 段訂明個人受託人連續兩個課稅年度（含相關課稅年度）在港逗留超過 300 日即屬居於香港。",
+    "錯。第 3(b)(iii) 段寫明「one or more of its trustees」，唔需要全部受託人居於香港。",
+    "錯。第 3(b) 同第 4(a) 段並無要求信託喺香港設有實體辦公室。"
+   ],
+   "explain": "IRD 指引第 3 章第 3(b) 及 4(a) 段指出，如財務機構屬信託，只要有一名或以上受託人居於香港，該信託即屬居於香港嘅財務機構。而個人受託人如通常居於香港，或喺某課稅年度內在港逗留超過 180 日，或喺連續兩個課稅年度（其中一個係相關課稅年度）內在港逗留超過 300 日，即屬居於香港。本例中該個人受託人兩年累計逗留 310 日（超過 300 日），故該信託屬香港居民財務機構。\n✗ A：錯。指引第 3 章第 4(a)(ii) 段設有兩年累計超過 300 日嘅準則，唔係只睇單一年度 180 日。\n✓ B：正確。第 3(b)(iii) 段訂明只要一名或以上受託人居於香港即屬香港居民信託；第 4(a)(ii) 段訂明個人受託人連續兩個課稅年度（含相關課稅年度）在港逗留超過 300 日即屬居於香港。\n✗ C：錯。第 3(b)(iii) 段寫明「one or more of its trustees」，唔需要全部受託人居於香港。\n✗ D：錯。第 3(b) 同第 4(a) 段並無要求信託喺香港設有實體辦公室。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_045",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "Q2B-1600",
+   "track": "CRS2",
+   "title": "多步案例：虛構例子：一間實體投資者喺二級市場買入一個投資信託（香港 RFI）嘅股份，該 RFI 喺事後先知悉新實體帳戶已經產生，無法喺「day one」取得自我證明。其後該實體提交自我證明，顯示佢喺 A 國註冊（A 國以註冊地定稅務居民身份），而實際管理地點（place of effective management）喺 B 國（B 國以實際管理地點定稅務居民身份）。按 IRD 指引第 12 章同 OECD 修訂後 CRS 評註，RFI 應點樣分步處理？",
+   "short": "新實體帳戶 90 日內補攞自證；雙重居民須報齊兩國",
+   "detail": "第一步（補攞自證期限）：IRD 指引第 12 章第 7 至 8 段指出，如因二級市場購入投資信託股份等情況無法喺「day one」取得自我證明，RFI 須盡快並無論如何喺知悉新帳戶產生後 90 日內取得自我證明（且須趕及在識別該帳戶所屬申報期內申報）。第二步（雙重稅務居民處理）：按指引第 12 章第 12(b) 段例子 2，該公司同時屬 A 國同 B 國稅務居民；按 OECD 2023 修訂後 CRS 評註第 26 段，喺 tiebreaker 情況下，帳戶持有人須自我證明所有稅務居民管轄區並被視為所有已識別管轄區嘅稅務居民，修訂生效後前瞻上唔再容許靠協定 tiebreaker 規則只填一國。",
+   "quotes": [
+    {
+     "text": "“day one” of the account opening process, for example where an insurance contract has been assigned from one person to another or in the case where an investor acquires shares in an investment trust on the secondary market and this does not come to the attention of the financial institution until after the event.",
+     "pin": "IRD Guidance for FIs（2016）Ch.12 ¶7（pp.12-2 to 12-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In such circumstances, the self-certification should be obtained as soon as possible and in any case within a period of 90 days after the reporting financial institution has knowledge that a new account has come into existence.",
+     "pin": "IRD Guidance for FIs（2016）Ch.12 ¶8（p.12-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Example 2: Same facts as Example 1, except that, under the laws of Jurisdiction B, residence for tax purposes is determined by reference to place of effective management. Thus, the company is resident in both Jurisdictions A and B.",
+     "pin": "IRD Guidance for FIs（2016）Ch.12 ¶12(b)（p.12-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Commentary is therefore revised in order to ensure that, in tiebreaker scenarios, all jurisdictions of tax residence should be self-certified by the Account Holder and the Account Holder should be treated as tax resident in all identified jurisdictions. The Commentary further clarifies that reliance on tiebreaker rules to determine the jurisdiction of residence for self-certification purposes is no longer permitted on a prospective basis, once the changes to the CRS have taken effect.",
+     "pin": "OECD 2023 CARF & Amended CRS，Part II Introduction ¶26（p.95）",
+     "source_id": "OECD",
+     "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "OECD"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2023/06/international-standards-for-automatic-exchange-of-information-in-tax-matters_ab3a23bc/896d79d1-en.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "tb",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "ins",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第一步須喺知悉新帳戶產生後 30 日內取得自我證明；第二步容許客戶按 A、B 兩國稅收協定 tiebreaker 只申報其中一國",
+    "第一步須盡快並無論如何喺知悉新帳戶產生後 90 日內取得自我證明；第二步該公司同時屬 A、B 兩國稅務居民，喺修訂後 CRS 下唔再容許靠 tiebreaker 規則只填一國，必須自我證明並視為兩國嘅稅務居民",
+    "第一步二級市場買入股份無須取得自我證明，只靠 AML 紀錄即可；第二步只按註冊地 A 國申報",
+    "第一步可延至翌年年底先補攞自我證明；第二步只按實際管理地點 B 國申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。期限係 90 日（唔係 30 日），而且修訂後 CRS 評註前瞻上唔再容許靠 tiebreaker 規則只填一國。",
+    "正確。指引第 12 章第 7 至 8 段訂明 90 日補攞期限，第 12(b) 段確認該公司同時屬 A、B 兩國居民，而 OECD 2023 修訂後 CRS 評註第 26 段明確規定所有稅務居民管轄區都要自我證明並申報，唔再容許用 tiebreaker 排除另一國。",
+    "錯。二級市場購入仍須補攞自我證明，而且唔可以忽略 B 國居民身份。",
+    "錯。並非延至翌年年底，而且唔可以忽略 A 國居民身份。"
+   ],
+   "explain": "第一步（補攞自證期限）：IRD 指引第 12 章第 7 至 8 段指出，如因二級市場購入投資信託股份等情況無法喺「day one」取得自我證明，RFI 須盡快並無論如何喺知悉新帳戶產生後 90 日內取得自我證明（且須趕及在識別該帳戶所屬申報期內申報）。第二步（雙重稅務居民處理）：按指引第 12 章第 12(b) 段例子 2，該公司同時屬 A 國同 B 國稅務居民；按 OECD 2023 修訂後 CRS 評註第 26 段，喺 tiebreaker 情況下，帳戶持有人須自我證明所有稅務居民管轄區並被視為所有已識別管轄區嘅稅務居民，修訂生效後前瞻上唔再容許靠協定 tiebreaker 規則只填一國。\n✗ A：錯。期限係 90 日（唔係 30 日），而且修訂後 CRS 評註前瞻上唔再容許靠 tiebreaker 規則只填一國。\n✓ B：正確。指引第 12 章第 7 至 8 段訂明 90 日補攞期限，第 12(b) 段確認該公司同時屬 A、B 兩國居民，而 OECD 2023 修訂後 CRS 評註第 26 段明確規定所有稅務居民管轄區都要自我證明並申報，唔再容許用 tiebreaker 排除另一國。\n✗ C：錯。二級市場購入仍須補攞自我證明，而且唔可以忽略 B 國居民身份。\n✗ D：錯。並非延至翌年年底，而且唔可以忽略 A 國居民身份。",
+   "source_id": "OECD",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_045",
+   "updated": "2026-12-26"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -83416,6 +83732,349 @@
    "caveat": "IRD 指引同 OECD 評註／FAQ 屬行政或國際指引，唔係香港法例；香港實施條文以 IRO（Cap. 112）及相關修訂條例為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_029",
    "updated": "2026-12-25"
+  },
+  {
+   "id": "QIB-117",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一間外地集團同時經營傳統銀行業務同虛擬資產兌換服務，喺香港設有分行（Branch），並且喺其他已實施 CARF 嘅管轄區並無更高 nexus 亦無其他分行。合規團隊比較 CRS 同 CARF 下「分行」嘅申報範圍，邊個講法啱？",
+   "short": "CRS 只報香港分行帳戶；CARF 分行 nexus 原則報全實體交易",
+   "detail": "兩制對分行範圍有明顯分別。CRS 下（IRD 指引第 3 章第 2 段），香港申報財務機構包括居於香港嘅財務機構（唔包海外分行）以及非香港居民財務機構喺香港嘅分行（即只就香港分行範圍履行責任）。相反，按 OECD CARF FAQ（Section I Q1），如 RCASP 對某 CARF 實施管轄區嘅最高 nexus 係透過分行構成常設營業地點（regular place of business，Section I(A)(4)），原則上須就整個實體（all Relevant Transactions effectuated by the Entity）完成盡職審查同申報，而唔單止限於該分行；惟於初期分階段實施首數年設有例外過渡安排，除非當地另有規定，否則可暫時只就該分行促成嘅交易申報。",
+   "quotes": [
+    {
+     "text": "A reporting financial institution is any financial institution resident in Hong Kong (excluding any branch of the financial institution located outside Hong Kong), as well as any branch of a non-resident financial institution located in Hong Kong.",
+     "pin": "IRD Guidance for FIs（2016）Ch.3 ¶2（p.3-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Because the highest nexus that the Reporting Crypto-Asset Service Provider has to a jurisdiction that has implemented CARF is a regular place of business through a Branch, the Reporting Crypto-Asset Service Provider should complete the reporting and due diligence requirements in the Jurisdiction with respect to all Relevant Transactions effectuated by the Entity, not only those effectuated by the Branch, unless the Entity has another Branch in a jurisdiction that has implemented CARF and Sections I(G) or (H) are applicable.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section I Q1，p.1",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Exceptionally, and unless an implementing jurisdiction specifies otherwise, during the first years of initial staggered implementation by the jurisdictions committed to implement the CARF at a specified date, a Reporting Crypto-Asset Service Provider may complete the reporting and due diligence requirements in the jurisdiction of the Branch only with respect to Relevant Transactions effectuated by such Branch.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section I Q1，p.1",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "GUID"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "rcasp",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2",
+    "r3"
+   ],
+   "industries": [
+    "vasp",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "兩制完全一樣：非居民機構喺香港設有分行，CRS 同 CARF 永遠都只係報香港分行本身嘅帳戶同交易",
+    "CRS 下香港分行屬非居民 FI 嘅香港分行（香港 RFI 亦唔包海外分行）；CARF 下若分行屬實體喺 CARF 管轄區嘅最高 nexus，原則上須就整個實體嘅所有 Relevant Transactions 審查同申報（唯初期分階段實施首數年除非當地另有規定，否則可例外只報該分行交易）",
+    "兩制都係報整個實體全球所有交易，而且兩制都冇任何過渡例外",
+    "CARF 下只要透過分行觸發 regular place of business，就一定唔使報該實體任何交易，只需通知總部"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。CARF Section I Q1 明確指出當分行係最高 nexus 時，原則上須就整個實體促成嘅所有 Relevant Transactions 審查同申報。",
+    "正確。CRS 按 IRD 指引第 3 章第 2 段以香港分行／排除海外分行劃界；CARF 按 Section I Q1 原則覆蓋全實體交易，並附帶初期分階段實施首數年可暫只報該分行交易嘅例外過渡安排。",
+    "錯。CRS 唔包海外分行，而 CARF 亦有初期分階段實施首數年嘅過渡例外。",
+    "錯。分行構成 regular place of business 正正觸發 Section I(A)(4) 嘅審查同申報責任。"
+   ],
+   "explain": "兩制對分行範圍有明顯分別。CRS 下（IRD 指引第 3 章第 2 段），香港申報財務機構包括居於香港嘅財務機構（唔包海外分行）以及非香港居民財務機構喺香港嘅分行（即只就香港分行範圍履行責任）。相反，按 OECD CARF FAQ（Section I Q1），如 RCASP 對某 CARF 實施管轄區嘅最高 nexus 係透過分行構成常設營業地點（regular place of business，Section I(A)(4)），原則上須就整個實體（all Relevant Transactions effectuated by the Entity）完成盡職審查同申報，而唔單止限於該分行；惟於初期分階段實施首數年設有例外過渡安排，除非當地另有規定，否則可暫時只就該分行促成嘅交易申報。\n✗ A：錯。CARF Section I Q1 明確指出當分行係最高 nexus 時，原則上須就整個實體促成嘅所有 Relevant Transactions 審查同申報。\n✓ B：正確。CRS 按 IRD 指引第 3 章第 2 段以香港分行／排除海外分行劃界；CARF 按 Section I Q1 原則覆蓋全實體交易，並附帶初期分階段實施首數年可暫只報該分行交易嘅例外過渡安排。\n✗ C：錯。CRS 唔包海外分行，而 CARF 亦有初期分階段實施首數年嘅過渡例外。\n✗ D：錯。分行構成 regular place of business 正正觸發 Section I(A)(4) 嘅審查同申報責任。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "QIB-118",
+   "track": "INTEG",
+   "title": "揾錯處：「喺 CARF 下，如果 RCASP 係以商戶代理人（agent of the merchant）身份處理超過 USD 50,000 嘅加密資產零售付款，就永遠唔使當商戶個客係 Crypto-Asset User；而且低於或等於 USD 50,000 嘅零售付款轉移會完全豁除出 CARF 申報，就好似 CRS 下非申報管轄區居民帳戶完全唔使報一樣。」邊度錯？",
+   "short": "商戶代理受 AML 核實須報客戶；低門檻零售付款仍入 Transfers",
+   "detail": "呢段講法有兩個錯誤。第一，按 OECD CARF FAQ（Section II Q1），即使 RCASP 擔任商戶代理人，只要按當地反洗錢規則須核實商戶客戶身份，就必須同時將該客戶視為 Crypto-Asset User，並就該客戶將交易申報為 Reportable Retail Payment Transaction。第二，單純因未達 USD 50,000 門檻而唔屬 Reportable Retail Payment Transactions 嘅轉移，並唔係豁除唔報，而係須計入一般 Transfers 嘅彙總申報資料內。相反，喺 CRS 下（IRD 指引第 2 章第 4 段），如帳戶持有人（或被動 NFE 控制人）並非任何申報管轄區稅務居民，該帳戶就唔屬申報帳戶，完全無須申報。",
+   "quotes": [
+    {
+     "text": "However, with respect to such Transfers, if the Reporting Crypto-Asset Service Provider is required to verify the identity of the merchant’s customer pursuant to domestic anti-money laundering rules, then the Reporting Crypto- Asset Service Provider is required to also treat the customer of the merchant as the Crypto-Asset User and to report the transaction as a Reportable Retail Payment Transaction with respect to the customer.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q1，p.2",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Aggregate information with respect to Transfers that do not constitute Reportable Retail Payment Transactions solely by virtue of not meeting the de minimis threshold should be included in the aggregate information reported with respect to Transfers, and not as Reportable Retail Payment Transactions.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q1，p.2",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the account holder (or the controlling person of the account holder that is a passive NFE) of a financial account is not a tax resident of any reportable jurisdiction, the financial account is not a reportable account and the reporting financial institution is not required to report the information of that account.",
+     "pin": "IRD Guidance for FIs（2016）Ch.2 ¶4（p.2-1）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "GUID"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "crep",
+    "rtx",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "vasp",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "只有後半句錯；擔任商戶代理人確實永遠唔使理會商戶客戶，只係低於 USD 50,000 嗰啲都要報入 Transfers",
+    "兩部分都錯：即使係商戶代理人，如按當地 AML 規則須核實商戶客戶身份，須同時當客戶係 Crypto-Asset User 並報作 Reportable Retail Payment Transaction；且未達 USD 50,000 門檻嘅轉移唔係豁除，而係計入 Transfers 彙總申報（唔同 CRS 非申報居民帳戶完全唔報）",
+    "只有前半句錯；未達 USD 50,000 嘅零售付款轉移確實完全豁除，唔使計入 Transfers",
+    "其實冇錯，CARF 同 CRS 一樣，低過門檻就完全豁除申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。前半句都錯：如當地 AML 規則要求核實商戶客戶身份，商戶代理人仍須將該客戶視為 Crypto-Asset User 並申報。",
+    "正確。CARF FAQ Section II Q1 明確指出兩點：（1）受當地 AML 核實義務約束時須就商戶客戶申報 Reportable Retail Payment Transaction；（2）未達 USD 50,000 門檻者須歸入 Transfers 彙總資料，與 CRS 非申報居民帳戶完全無須申報不同。",
+    "錯。後半句都錯：未達門檻者須包含喺 Transfers 彙總申報內。",
+    "錯。CARF 嘅 USD 50,000 門檻只影響係咪分開報作 Reportable Retail Payment Transactions，而唔係完全豁除申報。"
+   ],
+   "explain": "呢段講法有兩個錯誤。第一，按 OECD CARF FAQ（Section II Q1），即使 RCASP 擔任商戶代理人，只要按當地反洗錢規則須核實商戶客戶身份，就必須同時將該客戶視為 Crypto-Asset User，並就該客戶將交易申報為 Reportable Retail Payment Transaction。第二，單純因未達 USD 50,000 門檻而唔屬 Reportable Retail Payment Transactions 嘅轉移，並唔係豁除唔報，而係須計入一般 Transfers 嘅彙總申報資料內。相反，喺 CRS 下（IRD 指引第 2 章第 4 段），如帳戶持有人（或被動 NFE 控制人）並非任何申報管轄區稅務居民，該帳戶就唔屬申報帳戶，完全無須申報。\n✗ A：錯。前半句都錯：如當地 AML 規則要求核實商戶客戶身份，商戶代理人仍須將該客戶視為 Crypto-Asset User 並申報。\n✓ B：正確。CARF FAQ Section II Q1 明確指出兩點：（1）受當地 AML 核實義務約束時須就商戶客戶申報 Reportable Retail Payment Transaction；（2）未達 USD 50,000 門檻者須歸入 Transfers 彙總資料，與 CRS 非申報居民帳戶完全無須申報不同。\n✗ C：錯。後半句都錯：未達門檻者須包含喺 Transfers 彙總申報內。\n✗ D：錯。CARF 嘅 USD 50,000 門檻只影響係咪分開報作 Reportable Retail Payment Transactions，而唔係完全豁除申報。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "QIB-119",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一間同時係香港 RFI 同 HKRCASP 嘅機構正設定 CRS 報表同 CARF 報表嘅識別欄位。技術團隊問：CARF 申報每隻 Relevant Crypto-Asset 嘅名稱時應該填咩格式？同 CRS AEOI 報表要求申報嘅識別號碼（AEOI ID、TIN）有咩分別？",
+   "short": "CARF 資產名優先用 DTI 代碼；CRS 報 AEOI ID 及 TIN",
+   "detail": "按 OECD CARF FAQ（Section II Q2），根據 CARF Section II(A)(3)(a) 及 XML Schema User Guide，Relevant Crypto-Asset 嘅名稱凡已獲 Digital Token Identifier Foundation（dtif.org）編配 Digital Token Identifier（DTI）代碼嘅，應使用該 DTI 代碼申報；只有喺冇 DTI 可用時，先至填報該加密資產嘅全名（full name）。至於 CRS（IRD 指引第 2 章第 6 至 7 段及腳註 2），AEOI 報表須包含 RFI 嘅名稱同識別編號（AEOI ID）、帳戶編號或等同功能編號，以及帳戶持有人／控制人嘅 TIN（除非相關居民管轄區唔簽發 TIN 或當地法例唔要求收集 TIN）。",
+   "quotes": [
+    {
+     "text": "The name of the Relevant Crypto-Asset is to be reported using the Digital Token Identifier code registered in the Digital Token Identifier Foundation (dtif.org), whenever such identifier is issued in respect of the Relevant Crypto-Asset. Where a Digital Token Identifier is not available, the full name of the Relevant Crypto-Asset is to be reported.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q2，p.2",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The AEOI Return furnished must include, among others, the name and identifying number (i.e. AEOI ID) of the reporting financial institution.",
+     "pin": "IRD Guidance for FIs（2016）Ch.2 ¶6（p.2-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Reporting of TIN is required unless: (i) the TIN is not issued by the relevant jurisdiction of residence; or (ii) the domestic law of the relevant jurisdiction does not require the collection of TIN.",
+     "pin": "IRD Guidance for FIs（2016）Ch.2 ¶7 fn.2（p.2-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "GUID"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "crep",
+    "sys",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "vasp",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "CARF 永遠只可以填交易所自訂 ticker（例如 BTC、ETH）；CRS 則無須報 RFI 嘅 AEOI ID",
+    "CARF 凡已獲 dtif.org 編配 Digital Token Identifier（DTI）代碼嘅，須用 DTI 代碼申報，冇 DTI 先填全名；CRS 報表則須包括 RFI 嘅 AEOI ID、帳戶編號及客戶 TIN（除非居民地唔發或法例唔要求收集）",
+    "CARF 永遠只可以填全名，唔可以用 DTI 代碼；CRS 則無論居民地有冇發 TIN 都強制要報",
+    "CARF 同 CRS 兩套報表都要用 DTI 代碼取代 TIN"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。CARF FAQ 明確要求優先使用 dtif.org 嘅 DTI 代碼（非自訂 ticker），而 CRS 報表須包括 AEOI ID。",
+    "正確。完全對應 OECD CARF FAQ Section II Q2（優先 DTI、否則全名）及 IRD 指引第 2 章第 6 至 7 段及腳註 2（AEOI ID、TIN 及兩項例外）。",
+    "錯。CARF 係優先用 DTI 代碼，冇先用全名；CRS 亦對 TIN 設有兩項例外。",
+    "錯。DTI 係識別 Relevant Crypto-Asset 嘅代碼，並唔係用嚟取代納稅人 TIN。"
+   ],
+   "explain": "按 OECD CARF FAQ（Section II Q2），根據 CARF Section II(A)(3)(a) 及 XML Schema User Guide，Relevant Crypto-Asset 嘅名稱凡已獲 Digital Token Identifier Foundation（dtif.org）編配 Digital Token Identifier（DTI）代碼嘅，應使用該 DTI 代碼申報；只有喺冇 DTI 可用時，先至填報該加密資產嘅全名（full name）。至於 CRS（IRD 指引第 2 章第 6 至 7 段及腳註 2），AEOI 報表須包含 RFI 嘅名稱同識別編號（AEOI ID）、帳戶編號或等同功能編號，以及帳戶持有人／控制人嘅 TIN（除非相關居民管轄區唔簽發 TIN 或當地法例唔要求收集 TIN）。\n✗ A：錯。CARF FAQ 明確要求優先使用 dtif.org 嘅 DTI 代碼（非自訂 ticker），而 CRS 報表須包括 AEOI ID。\n✓ B：正確。完全對應 OECD CARF FAQ Section II Q2（優先 DTI、否則全名）及 IRD 指引第 2 章第 6 至 7 段及腳註 2（AEOI ID、TIN 及兩項例外）。\n✗ C：錯。CARF 係優先用 DTI 代碼，冇先用全名；CRS 亦對 TIN 設有兩項例外。\n✗ D：錯。DTI 係識別 Relevant Crypto-Asset 嘅代碼，並唔係用嚟取代納稅人 TIN。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "QIB-120",
+   "track": "INTEG",
+   "title": "多步案例：虛構例子：「海港金融集團」同時營運 HKRCASP 同香港銀行（RFI）。第一步（CARF）：客戶喺平台將 ETH 換成代表 ETH 嘅流動性質押代幣（liquid-staked token，當地稅法唔當應課稅處置），並另外存入 BTC 作質押品借入 USDT。第二步（CRS）：同集團銀行為一間新實體客戶開戶，已確認佢係被動 NFE，前線想單靠 AML/KYC 檔案同時決定「誰係控制人」以及「控制人係咪申報對象」。按 OECD CARF FAQ（Section IV Q2–Q3）同 IRD 指引（第 12 章），兩步分別應點處理？",
+   "short": "流動質押屬兌換、質押借貸屬轉移；CRS 控制人居民地靠自證",
+   "detail": "第一步（CARF 交易分類）：按 OECD CARF FAQ（Section IV Q2），wrapping 及 liquid staking 涉及以一隻 Relevant Crypto-Asset 換取另一隻代表佢嘅 Relevant Crypto-Asset，屬於 Exchange Transactions，不論適用稅法有冇產生應課稅處置；而按 Section IV Q3，質押借貸（collateralised loans）唔係作價交換，須申報為 Transfers——借入同歸還借入資產報作 Transfer type「Crypto loan」，存入同歸還質押品報作「Collateral」。第二步（CRS 新實體被動 NFE 控制人）：按 IRD 指引第 12 章第 17 至 18 段，RFI 可依賴符合 2012 年 FATF 建議嘅 AML/KYC 資料去「識別邊個係控制人」，但要判斷「控制人係咪申報對象（reportable person）」，就只可以依賴實體帳戶持有人或控制人提供嘅自我證明。",
+   "quotes": [
+    {
+     "text": "Yes, because they involve the exchange of a Relevant Crypto-Asset for another Relevant Crypto-Asset they constitute Exchange Transactions. This is irrespective of whether an Exchange Transaction gives rise to a taxable disposition under applicable tax rules.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q2，p.5",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Both the Transfers effectuated for the borrowing and the return of the borrowed Relevant Crypto-Assets must be reported as Transfer type “Crypto loan”. The transfer of Relevant Crypto-Assets in connection with the deposit and return of the collateral must be reported as Transfer type “Collateral”.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q3，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "pursuant to AML/KYC procedures if these procedures are in accordance with the 2012 FATF Recommendations.",
+     "pin": "IRD Guidance for FIs（2016）Ch.12 ¶17（pp.12-4 to 12-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For the purposes of determining whether a controlling person of a passive NFE is a reportable person, a reporting financial institution may only rely on a selfcertification from either the entity account holder or the controlling person.",
+     "pin": "IRD Guidance for FIs（2016）Ch.12 ¶18（p.12-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "GUID"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "rtx",
+    "rcasp",
+    "ccp",
+    "rp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "industries": [
+    "vasp",
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第一步兩項都係 Transfer（因 liquid staking 唔屬應課稅處置）；第二步 CRS 可單靠 AML/KYC 同時決定控制人身份同居民地",
+    "第一步 liquid staking 屬 Exchange Transaction（不論是否應課稅處置），質押借貸屬 Transfer（分別報作「Crypto loan」同「Collateral」）；第二步 CRS 可用符合 2012 FATF 建議嘅 AML/KYC 識別誰係控制人，但判斷控制人係咪申報對象只可依賴自我證明",
+    "第一步兩項都係 Exchange Transaction；第二步 CRS 連識別邊個係控制人都唔可以用 AML/KYC",
+    "第一步 liquid staking 豁免申報；第二步只要控制人自己唔簽字，實體帳戶持有人都唔可以代交控制人自我證明"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。Liquid staking 屬 Exchange Transaction（與是否應課稅處置無關），且 CRS 判斷控制人是否申報對象唔可以單靠 AML/KYC。",
+    "正確。第一步符合 CARF FAQ Section IV Q2（Exchange Transaction）及 Q3（Crypto loan / Collateral）；第二步符合 IRD 指引第 12 章第 17 至 18 段（AML/KYC 識別控制人，自證判斷是否申報對象）。",
+    "錯。質押借貸唔係 Exchange Transaction 而係 Transfer；且 CRS 容許用符合 2012 FATF 建議嘅 AML/KYC 識別控制人。",
+    "錯。Liquid staking 並無豁免；且 IRD 指引第 12 章第 18 段容許由實體帳戶持有人或控制人任何一方提供自我證明。"
+   ],
+   "explain": "第一步（CARF 交易分類）：按 OECD CARF FAQ（Section IV Q2），wrapping 及 liquid staking 涉及以一隻 Relevant Crypto-Asset 換取另一隻代表佢嘅 Relevant Crypto-Asset，屬於 Exchange Transactions，不論適用稅法有冇產生應課稅處置；而按 Section IV Q3，質押借貸（collateralised loans）唔係作價交換，須申報為 Transfers——借入同歸還借入資產報作 Transfer type「Crypto loan」，存入同歸還質押品報作「Collateral」。第二步（CRS 新實體被動 NFE 控制人）：按 IRD 指引第 12 章第 17 至 18 段，RFI 可依賴符合 2012 年 FATF 建議嘅 AML/KYC 資料去「識別邊個係控制人」，但要判斷「控制人係咪申報對象（reportable person）」，就只可以依賴實體帳戶持有人或控制人提供嘅自我證明。\n✗ A：錯。Liquid staking 屬 Exchange Transaction（與是否應課稅處置無關），且 CRS 判斷控制人是否申報對象唔可以單靠 AML/KYC。\n✓ B：正確。第一步符合 CARF FAQ Section IV Q2（Exchange Transaction）及 Q3（Crypto loan / Collateral）；第二步符合 IRD 指引第 12 章第 17 至 18 段（AML/KYC 識別控制人，自證判斷是否申報對象）。\n✗ C：錯。質押借貸唔係 Exchange Transaction 而係 Transfer；且 CRS 容許用符合 2012 FATF 建議嘅 AML/KYC 識別控制人。\n✗ D：錯。Liquid staking 並無豁免；且 IRD 指引第 12 章第 18 段容許由實體帳戶持有人或控制人任何一方提供自我證明。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
   }
  ]
 }

@@ -17613,6 +17613,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-26",
+   "item_id": "Q2B-1597",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "Q2B-1598",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "Q2B-1599",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "Q2B-1600",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "QIB-117",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "QIB-118",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "QIB-119",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "QIB-120",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "FIB-085",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "FIB-086",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "FIB-087",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -18243,6 +18331,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_044",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "batch-crs2-045",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-26）：新增 4 題（IRD 指引第 3、5、7、12 章：非法團 RFI 代維持帳戶責任人、執行經紀與 failed trades 唔構成財務帳戶、個人受託人 180/300 日香港居民準則、新實體帳戶未能「day one」取自證之 90 日期限與修訂後 CRS 雙重居民地處理）",
+   "note": "CRS 2.0 每日加題（2026-12-26）：新增 4 題（IRD 指引第 3、5、7、12 章：非法團 RFI 代維持帳戶責任人、執行經紀與 failed trades 唔構成財務帳戶、個人受託人 180/300 日香港居民準則、新實體帳戶未能「day one」取自證之 90 日期限與修訂後 CRS 雙重居民地處理）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_045",
    "counts": {
     "quiz": 4
    }
@@ -18942,6 +19044,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_029",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-26",
+   "item_id": "batch-integ-030",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-26）：新增 4 題＋3 張閃卡（CARF 分行 regular place of business 與 CRS 香港分行範圍對照、CARF 商戶代理 AML 核實及低門檻零售付款歸入 Transfers、DTI 命名與 CRS 報表識別欄對照、liquid staking／質押借貸與 CRS 新實體控制人自證；閃卡：客戶基礎唔構成 regular place of business、DTI 命名規則、質押借貸三種 Transfer type）",
+   "note": "跨框架整合每日加題（2026-12-26）：新增 4 題＋3 張閃卡（CARF 分行 regular place of business 與 CRS 香港分行範圍對照、CARF 商戶代理 AML 核實及低門檻零售付款歸入 Transfers、DTI 命名與 CRS 報表識別欄對照、liquid staking／質押借貸與 CRS 新實體控制人自證；閃卡：客戶基礎唔構成 regular place of business、DTI 命名規則、質押借貸三種 Transfer type）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_030",
    "counts": {
     "quiz": 4,
     "flashcards": 3

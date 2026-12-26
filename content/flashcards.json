@@ -7675,6 +7675,113 @@
    "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_029",
    "updated": "2026-12-25"
+  },
+  {
+   "id": "FIB-085",
+   "track": "INTEG",
+   "title": "CARF 客戶基礎唔構成常設營業地點",
+   "short": "單靠客戶基礎唔構成 CARF 常設營業地點",
+   "detail": "OECD CARF FAQ（Section I Q2）明確指出，單純喺一個 CARF 實施管轄區內擁有客戶基礎（customer base），並唔構成 CARF Section I(A)(4) 所指嘅常設營業地點（regular place of business），唔會單憑此點觸發該管轄區嘅審查同申報責任。",
+   "quotes": [
+    {
+     "text": "No. The sole existence of a customer base in a implementing jurisdiction does not constitute a regular place of business for purposes of Section I(A)(4) of the CARF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section I Q2，p.1",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rcasp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "單純喺某 CARF 實施管轄區擁有客戶基礎（customer base），會唔會構成 Section I(A)(4) 嘅「regular place of business」？",
+   "back": "唔會。OECD CARF FAQ（Section I Q2）明文確認，單靠當地存在客戶基礎並唔構成 Section I(A)(4) 所指嘅 regular place of business。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "FIB-086",
+   "track": "INTEG",
+   "title": "CARF 加密資產名稱：DTI 優先於全名",
+   "short": "CARF 申報加密資產名須優先用 dtif.org 嘅 DTI 代碼",
+   "detail": "OECD CARF FAQ（Section II Q2）解釋 CARF Section II(A)(3)(a) 同 XML Schema User Guide 嘅實務要求：凡 Relevant Crypto-Asset 已獲 Digital Token Identifier Foundation（dtif.org）編配 Digital Token Identifier（DTI）代碼，須用該 DTI 代碼申報；冇 DTI 先至填報該加密資產嘅全名。",
+   "quotes": [
+    {
+     "text": "The name of the Relevant Crypto-Asset is to be reported using the Digital Token Identifier code registered in the Digital Token Identifier Foundation (dtif.org), whenever such identifier is issued in respect of the Relevant Crypto-Asset. Where a Digital Token Identifier is not available, the full name of the Relevant Crypto-Asset is to be reported.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section II Q2，p.2",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "crep",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "喺 CARF 報表入面申報 Relevant Crypto-Asset 名稱時，點樣決定填 DTI 代碼定係全名？",
+   "back": "凡已獲 Digital Token Identifier Foundation（dtif.org）發出 Digital Token Identifier（DTI）代碼嘅，須用 DTI 代碼申報；只有冇 DTI 可用時，先至申報全名（full name）。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
+  },
+  {
+   "id": "FIB-087",
+   "track": "INTEG",
+   "title": "CARF 質押借貸三種 Transfer type",
+   "short": "質押借貸分報 Crypto loan、Collateral、Other",
+   "detail": "OECD CARF FAQ（Section IV Q3）訂明質押加密資產借貸喺整個借貸週期嘅申報類別：借入同歸還所借加密資產報作 Transfer type「Crypto loan」；存入同歸還質押品報作「Collateral」；如另行向貸款人轉移加密資產作為借貸補償（compensation），則報作「Other」。",
+   "quotes": [
+    {
+     "text": "Both the Transfers effectuated for the borrowing and the return of the borrowed Relevant Crypto-Assets must be reported as Transfer type “Crypto loan”. The transfer of Relevant Crypto-Assets in connection with the deposit and return of the collateral must be reported as Transfer type “Collateral”. If, separately from the return of the borrowed Relevant Crypto-Assets, an amount of Relevant Crypto-Assets is transferred to the lender by way of compensation for the loan, such Transfer must be reported as Transfer type “Other”.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q3，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-26",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rtx",
+    "crep"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CARF 下質押加密資產借貸（collateralised loan）整個週期內，三種轉移應分別報邊款 Transfer type？",
+   "back": "1. 借入及歸還借入資產：「Crypto loan」；2. 存入及歸還質押品：「Collateral」；3. 另行付予貸款人作為借貸補償嘅加密資產：「Other」。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_030",
+   "updated": "2026-12-26"
   }
  ]
 }
