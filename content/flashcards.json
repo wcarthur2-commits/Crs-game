@@ -7782,6 +7782,123 @@
    "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_030",
    "updated": "2026-12-26"
+  },
+  {
+   "id": "FIB-088",
+   "track": "INTEG",
+   "title": "Tokenised deposit 唔屬 Crypto-Asset 嘅兩個條件",
+   "short": "存款申索，並一直記錄為存款帳戶結餘",
+   "detail": "OECD CARF FAQ（Section IV Q10）：存款機構用 token 記錄 Depository Account 權益時，只有帳戶持有人嘅權益係存款申索，並且一直記錄為存款機構所維持嘅 Depository Account 結餘一部分，token 先唔屬 CARF 同 amended CRS 嘅 Crypto-Asset。條件唔符合就要按完整 Crypto-Asset 定義評估。",
+   "quotes": [
+    {
+     "text": "a) a deposit claim arising under its account relationship with a Depository Institution; and",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q10，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "b) always recorded as part of the account balance of a Depository Account maintained with a Depository Institution.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q10，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "dfp",
+    "rca"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "存款機構用 token 記錄存款帳戶權益。咩條件下呢啲 token 唔屬 CARF／amended CRS 嘅 Crypto-Asset？",
+   "back": "權益係 (a) 因與存款機構嘅帳戶關係而產生嘅存款申索，以及 (b) 一直記錄為存款機構所維持嘅 Depository Account 結餘一部分。條件唔符合，就要按完整 Crypto-Asset 定義評估。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "FIB-089",
+   "track": "INTEG",
+   "title": "DeFi 安排：控制或足夠影響力測試可押後",
+   "short": "實施管轄區可押後，直至有進一步解釋指引",
+   "detail": "OECD CARF FAQ（Section IV Q1）：特別喺 DeFi 安排，實施管轄區可以押後應用 control and sufficient influence 測試，直至有進一步解釋指引，並考慮包括 FATF 層面嘅相關監管發展。",
+   "quotes": [
+    {
+     "text": "Specifically in the context of DeFi arrangements, an implementing jurisdiction may defer its application of the control and sufficient influence test, until further interpretative guidance is issued to clarify the application of the Crypto-Asset Reporting Framework in this respect, taking into account relevant regulatory developments, including at the level of the FATF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q1，p.5",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "rcasp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "DeFi 安排下，實施管轄區可以點處理「控制或足夠影響力」測試？",
+   "back": "可以押後應用，直至有進一步解釋指引澄清 CARF 喺呢方面嘅應用，並考慮包括 FATF 層面嘅相關監管發展。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "FIB-090",
+   "track": "INTEG",
+   "title": "CRS 文件審閱：較近期或較具體者優先",
+   "short": "審閱文件時，較近期或資料較具體者優先",
+   "detail": "IRD 指引第 18 章第 14 段：審閱 documentary evidence 時，金融機構應優先採用較近期嘅文件，或資料較具體嘅文件，而非另一份文件。",
+   "quotes": [
+    {
+     "text": "When reviewing documentary evidence, a financial institution is expected to give preference to more recent documents, or those with more specific information, than another document.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶14（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "front": "CRS 審閱 documentary evidence 時，如果文件之間有出入，IRD 指引期望金融機構點揀？",
+   "back": "優先採用較近期嘅文件，或資料較具體嘅文件，而非另一份文件。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
   }
  ]
 }

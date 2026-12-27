@@ -206,7 +206,8 @@
     "Q2B-1520",
     "Q2B-1572",
     "Q2B-1584",
-    "Q2B-1592"
+    "Q2B-1592",
+    "Q2B-1604"
    ]
   },
   {
@@ -52698,6 +52699,332 @@
    "updated": "2026-12-26"
   },
   {
+   "id": "Q2B-1601",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港基金」係受規管為集體投資工具（collective investment vehicle）嘅投資實體，全部權益都由或透過非 reportable persons 持有，亦冇 passive NFE 持有人嘅問題。不過基金多年前曾經發行實體不記名股份（physical shares in bearer form），2017 年 1 月 1 日之後冇再發行，亦承諾交回時註銷。合規部問：基金會唔會單因為曾經發行呢類股份，就唔符合 exempt collective investment vehicle 呢類 NRFI？按 IRD 指引（第 4 章），答案係咩？",
+   "short": "符合 (c)–(f) 條件就唔會單因不記名股份而失去 NRFI 資格",
+   "detail": "IRD 指引第 4 章第 9 段指出，受規管為集體投資工具嘅投資實體，唔會單因為曾經發行實體不記名股份，就唔符合 exempt collective investment vehicle 作為 NRFI 嘅資格，但要符合 (c) 至 (f) 四項條件：(c) 喺 2017 年 1 月 1 日之後冇發行、亦唔會發行任何實體不記名股份；(d) 所有呢類股份喺交回（surrender）時註銷；(e) 按 IRO Schedule 17D 嘅盡職審查規定，喺呢類股份提交贖回或作其他付款時，進行盡職審查並申報須申報嘅資料；(f) 有政策及程序確保呢類股份盡快被贖回或停止流通（immobilized），無論如何要喺 2018 年 1 月 1 日之前。",
+   "quotes": [
+    {
+     "text": "An investment entity that is regulated as a collective investment vehicle does not fail to qualify under the paragraph above as a non-reporting financial institution solely because the investment entity has issued physical shares in bearer form, if",
+     "pin": "IRD Guidance for FIs（2016）Ch.4 ¶9（p.4-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the investment entity has not issued, and does not issue, any physical shares in bearer form after 1 January 2017;",
+     "pin": "IRD Guidance for FIs（2016）Ch.4 ¶9(c)（p.4-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the investment entity retires all such shares on surrender;",
+     "pin": "IRD Guidance for FIs（2016）Ch.4 ¶9(d)（p.4-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the investment entity applies the due diligence requirements in Schedule 17D to the IRO and reports any information required to be reported with respect to any such shares when such shares are presented for redemption or other payment; and",
+     "pin": "IRD Guidance for FIs（2016）Ch.4 ¶9(e)（p.4-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the investment entity has in place policies and procedures to ensure that such shares are redeemed or immobilized as soon as possible, and in any event prior to 1 January 2018.",
+     "pin": "IRD Guidance for FIs（2016）Ch.4 ¶9(f)（p.4-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "會。只要曾經發行實體不記名股份，就永遠唔可以係 exempt collective investment vehicle",
+    "唔會，但只限基金喺 2017 年 1 月 1 日之後冇再發行呢類股份；其餘條件只屬建議",
+    "唔會單因此失去資格，但要符合 (c) 至 (f)：2017 年 1 月 1 日後冇再發行、交回時註銷、提交贖回或付款時做盡職審查並申報，並有程序確保盡快贖回或停止流通（不遲於 2018 年 1 月 1 日）",
+    "唔會，但基金必須喺 2018 年 1 月 1 日之前將所有不記名股份轉為記名股份，否則要向 IRD 申請豁免"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。指引明文話唔會「solely because」曾經發行實體不記名股份就失去資格，前提係符合 (c) 至 (f)。",
+    "錯。(c) 只係四項條件之一；(d) 交回時註銷、(e) 贖回或付款時做盡職審查並申報、(f) 盡快贖回或停止流通，都係條件。",
+    "啱。(c) 至 (f) 四項條件全部要符合，先可以唔因曾經發行實體不記名股份而失去 NRFI 資格。",
+    "錯。指引講嘅係贖回或停止流通（redeemed or immobilized），冇講一定要轉為記名股份，亦冇講要向 IRD 申請豁免。"
+   ],
+   "explain": "IRD 指引第 4 章第 9 段指出，受規管為集體投資工具嘅投資實體，唔會單因為曾經發行實體不記名股份，就唔符合 exempt collective investment vehicle 作為 NRFI 嘅資格，但要符合 (c) 至 (f) 四項條件：(c) 喺 2017 年 1 月 1 日之後冇發行、亦唔會發行任何實體不記名股份；(d) 所有呢類股份喺交回（surrender）時註銷；(e) 按 IRO Schedule 17D 嘅盡職審查規定，喺呢類股份提交贖回或作其他付款時，進行盡職審查並申報須申報嘅資料；(f) 有政策及程序確保呢類股份盡快被贖回或停止流通（immobilized），無論如何要喺 2018 年 1 月 1 日之前。\n✗ A：錯。指引明文話唔會「solely because」曾經發行實體不記名股份就失去資格，前提係符合 (c) 至 (f)。\n✗ B：錯。(c) 只係四項條件之一；(d) 交回時註銷、(e) 贖回或付款時做盡職審查並申報、(f) 盡快贖回或停止流通，都係條件。\n✓ C：啱。(c) 至 (f) 四項條件全部要符合，先可以唔因曾經發行實體不記名股份而失去 NRFI 資格。\n✗ D：錯。指引講嘅係贖回或停止流通（redeemed or immobilized），冇講一定要轉為記名股份，亦冇講要向 IRD 申請豁免。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_046",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "Q2B-1602",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港銀行」同其 Related Entity Group 成員共用一個資訊系統。客戶喺集團另一成員開嘅帳戶已提交文件，銀行想依賴嗰份文件去支持客戶喺銀行本身帳戶嘅身份，但唔打算自己取得同審閱文件副本。按 IRD 指引（第 18 章）shared account systems，銀行要符合咩條件？",
+   "short": "共用文件帳戶當 consolidated；可向 IRD 交出文件",
+   "detail": "IRD 指引第 18 章第 23 段：RFI 可以依賴客戶就同一機構另一地點、或 Related Entity Group 成員所在地點持有嘅帳戶所提供嘅文件，條件係 (a) 機構將所有共用文件嘅帳戶當作 consolidated accounts，以及 (b) 機構同該地點或集團成員共用下文所述嘅資訊系統。第 25 段：如果 RFI 知悉任何可能影響文件可靠性嘅事實，資訊系統必須容許機構容易記錄該資料。第 27 段：如果 RFI 選擇依賴共用帳戶系統所定嘅帳戶持有人身份，而冇取得同審閱支持該身份嘅文件副本，就必須能夠應 IRD 要求交出與所聲稱身份相關嘅所有文件（如果機構按 AML 目的毋須保留文件副本，則交出已審閱文件證據嘅註記）。",
+   "quotes": [
+    {
+     "text": "the financial institution treats all accounts that share documentation as consolidated accounts; and",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶23(a)（p.18-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the reporting financial institution becomes aware of any fact that may affect the reliability of the documentation, the information system must allow the financial institution to easily record this data in the system.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶25（p.18-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A reporting financial institution that opts to rely upon the status designated for the account holder in the shared account system, without obtaining and reviewing copies of the documentation supporting the status, must be able to produce upon request by the IRD all documentation (or a notation of the documentary evidence reviewed, if the financial institution is not required to retain copies of the documentary evidence for AML purposes) relevant to the status claimed.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶27（p.18-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "rec2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "只要集團成員口頭確認文件有效，銀行就可以依賴，毋須共用資訊系統",
+    "銀行要將所有共用文件嘅帳戶當作 consolidated accounts，並與該地點或集團成員共用符合要求嘅資訊系統；系統要能記錄影響文件可靠性嘅事實；如冇審閱文件副本，要能應 IRD 要求交出相關文件或註記",
+    "銀行可以依賴，但只限同一法人實體嘅其他分行，Related Entity Group 成員嘅文件一律唔可以用",
+    "銀行一旦依賴共用系統，就毋須再理會文件可靠性，亦毋須向 IRD 交出任何文件"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 23(b) 段要求共用符合第 24 段所述嘅資訊系統，口頭確認唔足夠。",
+    "啱。對應第 23(a)、(b) 段、第 25 段同第 27 段。",
+    "錯。第 23 段明文包括「a location of a member of the Related Entity Group of the financial institution」。",
+    "錯。第 25 段要求系統能記錄影響可靠性嘅事實；第 27 段要求能應 IRD 要求交出文件或註記。"
+   ],
+   "explain": "IRD 指引第 18 章第 23 段：RFI 可以依賴客戶就同一機構另一地點、或 Related Entity Group 成員所在地點持有嘅帳戶所提供嘅文件，條件係 (a) 機構將所有共用文件嘅帳戶當作 consolidated accounts，以及 (b) 機構同該地點或集團成員共用下文所述嘅資訊系統。第 25 段：如果 RFI 知悉任何可能影響文件可靠性嘅事實，資訊系統必須容許機構容易記錄該資料。第 27 段：如果 RFI 選擇依賴共用帳戶系統所定嘅帳戶持有人身份，而冇取得同審閱支持該身份嘅文件副本，就必須能夠應 IRD 要求交出與所聲稱身份相關嘅所有文件（如果機構按 AML 目的毋須保留文件副本，則交出已審閱文件證據嘅註記）。\n✗ A：錯。第 23(b) 段要求共用符合第 24 段所述嘅資訊系統，口頭確認唔足夠。\n✓ B：啱。對應第 23(a)、(b) 段、第 25 段同第 27 段。\n✗ C：錯。第 23 段明文包括「a location of a member of the Related Entity Group of the financial institution」。\n✗ D：錯。第 25 段要求系統能記錄影響可靠性嘅事實；第 27 段要求能應 IRD 要求交出文件或註記。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_046",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "Q2B-1603",
+   "track": "CRS2",
+   "title": "揾錯處：「客戶喺『海港銀行』另一個地點，或者喺銀行關連實體嘅地點，已經交過開戶文件。銀行想用嗰份文件支持客戶喺本行新帳戶嘅身份。只要兩邊都係同一集團，銀行就可以直接依賴，唔使將共用文件嘅帳戶當作單一帳戶處理，亦唔使有客戶識別碼可以系統性檢索客戶其他帳戶。」邊度錯？",
+   "short": "universal account system 要當單一帳戶並有客戶識別碼",
+   "detail": "IRD 指引第 18 章第 21 段（universal account systems）：RFI 可以依賴客戶就同一機構另一地點、或該機構關連實體所在地點持有嘅帳戶所提供嘅文件，但條件係機構將所有共用文件嘅帳戶當作單一帳戶（single account）處理，以進行盡職審查及申報，而且機構同該另一地點或關連實體屬於一個 universal account system，該系統使用一個客戶識別碼（customer identifier），可以系統性地檢索客戶所有其他帳戶。所以題目話「唔使當作單一帳戶」、「唔使有客戶識別碼」係錯。第 22 段亦要求機構能夠向 IRD 交出與所聲稱身份相關嘅必要紀錄及文件（或註記）。",
+   "quotes": [
+    {
+     "text": "A reporting financial institution may rely on documentation furnished by a customer for an account held at another location of the same financial institution or at a location of a related entity of the financial institution if the financial institution treats all accounts that share documentation as a single account for due diligence and reporting purposes, and the financial institution and the other location or related entity are part of a universal account system that uses a customer identifier that can be used to retrieve systematically all other accounts of the customer.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶21（p.18-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In this scenario a reporting financial institution must be able to produce to the IRD the necessary records and documentation relevant to the status claimed (or a notation of the documentary evidence reviewed, if the financial institution is not required to retain copies of the documentary evidence for AML purposes).",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶22（p.18-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 1,
+   "element_ids": [
+    "rec2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：同一集團就可以直接共用文件，冇其他條件",
+    "錯在「另一個地點」：文件只可以喺同一分行內共用",
+    "錯在條件：要將所有共用文件嘅帳戶當作單一帳戶作盡職審查及申報，而且要屬於使用客戶識別碼、可系統性檢索客戶所有其他帳戶嘅 universal account system",
+    "錯在關連實體：指引只容許同一機構其他地點，唔容許關連實體"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。第 21 段設有兩個條件：當作單一帳戶，以及屬於有客戶識別碼嘅 universal account system。",
+    "錯。第 21 段明文包括同一機構另一地點，以及關連實體所在地點。",
+    "啱。呢兩個條件正正係題目漏咗嘅。",
+    "錯。第 21 段包括「a location of a related entity of the financial institution」。"
+   ],
+   "explain": "IRD 指引第 18 章第 21 段（universal account systems）：RFI 可以依賴客戶就同一機構另一地點、或該機構關連實體所在地點持有嘅帳戶所提供嘅文件，但條件係機構將所有共用文件嘅帳戶當作單一帳戶（single account）處理，以進行盡職審查及申報，而且機構同該另一地點或關連實體屬於一個 universal account system，該系統使用一個客戶識別碼（customer identifier），可以系統性地檢索客戶所有其他帳戶。所以題目話「唔使當作單一帳戶」、「唔使有客戶識別碼」係錯。第 22 段亦要求機構能夠向 IRD 交出與所聲稱身份相關嘅必要紀錄及文件（或註記）。\n✗ A：錯。第 21 段設有兩個條件：當作單一帳戶，以及屬於有客戶識別碼嘅 universal account system。\n✗ B：錯。第 21 段明文包括同一機構另一地點，以及關連實體所在地點。\n✓ C：啱。呢兩個條件正正係題目漏咗嘅。\n✗ D：錯。第 21 段包括「a location of a related entity of the financial institution」。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_046",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "Q2B-1604",
+   "track": "CRS2",
+   "title": "多步案例：虛構例子：「海港基金平台」以 nominee 身份代客戶持有多個 CIS 權益嘅法律所有權。第 1 步：平台嘅 nominee 收入記喺集團另一間公司，令佢唔清楚自己係咪符合 custodial institution 嘅 20% 總收入測試。如果唔符合，平台仲係咪 FI？第 2 步：假設極少數情況下平台唔屬 FI。按 IRD 指引（第 16 章），邊個要負責識別最終投資者並履行盡職審查及申報？",
+   "short": "未達 20% 仍可因屬投資實體而係 FI；極少數情況由 CIS 負責",
+   "detail": "第 1 步：IRD 指引第 16 章第 15 段指出，有時未必清楚分銷商係咪符合「20% 總收入來自持有金融資產及相關金融服務」嘅條件，例如擔任 nominee 嘅收入記喺集團另一間公司，或者收入來自佣金、折扣等。第 16 段：如果唔符合呢個條件，fund nominees、fund intermediaries 同 fund platforms 仍然係 FI，因為佢哋否則會屬投資實體定義；此時財務帳戶係分銷商維持嘅帳戶，由分銷商負責履行相關責任。第 2 步：第 17 段：喺極少數情況下，如果呢啲分銷商唔屬 FI 定義，CIS 就要負責識別最終投資者（即帳戶持有人），並確保就呢啲帳戶履行盡職審查及申報責任。",
+   "quotes": [
+    {
+     "text": "the income derived from acting as nominee arises in another group company,",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶15（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Where this condition is not met, fund nominees, fund intermediaries and fund platforms will nevertheless still be financial institutions because they would otherwise be within the definition of investment entity.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶16（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In the rare case, if the fund nominees, fund intermediaries and fund platforms do not fall within the definition of financial institution, the CIS will be responsible for identifying the ultimate investors (i.e. the account holders) and ensuring compliance with the due diligence and reporting obligations in respect of these accounts.",
+     "pin": "IRD Guidance for FIs（2016）Ch.16 ¶17（p.16-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：唔符合 20% 測試，平台就唔係 FI；第 2 步：冇人需要識別最終投資者",
+    "第 1 步：唔符合 20% 測試，平台仍然係 FI，因為否則會屬投資實體定義，並負責自己維持嘅帳戶；第 2 步：極少數情況下平台唔屬 FI，就由 CIS 負責識別最終投資者並履行盡職審查及申報",
+    "第 1 步：平台一定係 custodial institution，20% 測試唔適用；第 2 步：由基金經理個人負責",
+    "第 1 步：平台仍然係 FI；第 2 步：極少數情況下由投資者自己向 IRD 申報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 16 段話唔符合 20% 條件時，分銷商仍然係 FI。",
+    "啱。第 16 段處理 20% 測試唔符合嘅情況；第 17 段處理極少數唔屬 FI 嘅情況，責任落喺 CIS。",
+    "錯。第 15 段正正討論 20% 測試可能唔清楚嘅情況；指引冇將責任放喺基金經理個人。",
+    "錯。第 17 段將責任放喺 CIS，唔係投資者自己申報。"
+   ],
+   "explain": "第 1 步：IRD 指引第 16 章第 15 段指出，有時未必清楚分銷商係咪符合「20% 總收入來自持有金融資產及相關金融服務」嘅條件，例如擔任 nominee 嘅收入記喺集團另一間公司，或者收入來自佣金、折扣等。第 16 段：如果唔符合呢個條件，fund nominees、fund intermediaries 同 fund platforms 仍然係 FI，因為佢哋否則會屬投資實體定義；此時財務帳戶係分銷商維持嘅帳戶，由分銷商負責履行相關責任。第 2 步：第 17 段：喺極少數情況下，如果呢啲分銷商唔屬 FI 定義，CIS 就要負責識別最終投資者（即帳戶持有人），並確保就呢啲帳戶履行盡職審查及申報責任。\n✗ A：錯。第 16 段話唔符合 20% 條件時，分銷商仍然係 FI。\n✓ B：啱。第 16 段處理 20% 測試唔符合嘅情況；第 17 段處理極少數唔屬 FI 嘅情況，責任落喺 CIS。\n✗ C：錯。第 15 段正正討論 20% 測試可能唔清楚嘅情況；指引冇將責任放喺基金經理個人。\n✗ D：錯。第 17 段將責任放喺 CIS，唔係投資者自己申報。",
+   "source_id": "GUID",
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "crs2/batch_046",
+   "updated": "2026-12-27"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -84075,6 +84402,334 @@
    "caveat": "OECD FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_030",
    "updated": "2026-12-26"
+  },
+  {
+   "id": "QIB-121",
+   "track": "INTEG",
+   "title": "揾錯處：「一間香港銀行發行 token 記錄客戶喺存款帳戶嘅權益。只要發行人係銀行，呢啲 token 就一定唔屬 CARF 同 amended CRS 嘅 Crypto-Asset，就算客戶將 token 轉出之後，銀行唔再將佢記錄為存款帳戶結餘嘅一部分都一樣；而且唔符合條件時，token 就自動變成 CRS 嘅 depository account，唔使再評估。」邊度錯？",
+   "short": "要符合存款申索並一直記錄為存款結餘；否則按完整定義評估",
+   "detail": "OECD CARF FAQ（Section IV Q10）指出，存款機構用 token 記錄 Depository Account 權益時，只有喺帳戶持有人嘅權益係 (a) 因其與存款機構嘅帳戶關係而產生嘅存款申索，以及 (b) 一直（always）記錄為存款機構所維持嘅 Depository Account 結餘一部分，呢啲 token 先唔屬 CARF Section IV(A)(1) 同 amended CRS Section VIII(A)(12) 嘅 Crypto-Asset。如果上述條件唔符合，token 必須按完整嘅 Crypto-Asset 定義評估，而唔係自動當作 CRS depository account。所以題目兩個講法都錯：唔係「只要係銀行」就豁除，亦唔係唔符合條件就自動變成 depository account。",
+   "quotes": [
+    {
+     "text": "a) a deposit claim arising under its account relationship with a Depository Institution; and",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q10，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "b) always recorded as part of the account balance of a Depository Account maintained with a Depository Institution.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q10，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Where the above conditions are not met, the tokens must be assessed under the full Crypto-Asset definition.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q10，p.9",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "dfp",
+    "rca",
+    "dual"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：銀行發行嘅 token 一律唔屬 Crypto-Asset",
+    "錯在條件：唔係單憑發行人係銀行，而要權益係存款申索，並且一直記錄為存款機構所維持嘅 Depository Account 結餘一部分；條件唔符合就要按完整 Crypto-Asset 定義評估",
+    "錯在框架：tokenised deposits 只喺 CRS 討論，CARF 完全唔涉及",
+    "錯在結果：條件唔符合時，token 一定唔屬 Crypto-Asset"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ 要求 (a) 同 (b) 兩個條件，唔係單憑發行人係銀行。",
+    "啱。條件 (b) 用「always」；條件唔符合時，「must be assessed under the full Crypto-Asset definition」。",
+    "錯。FAQ 同時引用 CARF Section IV(A)(1) 同 amended CRS Section VIII(A)(12)。",
+    "錯。條件唔符合時要按完整定義評估，唔係一定唔屬 Crypto-Asset。"
+   ],
+   "explain": "OECD CARF FAQ（Section IV Q10）指出，存款機構用 token 記錄 Depository Account 權益時，只有喺帳戶持有人嘅權益係 (a) 因其與存款機構嘅帳戶關係而產生嘅存款申索，以及 (b) 一直（always）記錄為存款機構所維持嘅 Depository Account 結餘一部分，呢啲 token 先唔屬 CARF Section IV(A)(1) 同 amended CRS Section VIII(A)(12) 嘅 Crypto-Asset。如果上述條件唔符合，token 必須按完整嘅 Crypto-Asset 定義評估，而唔係自動當作 CRS depository account。所以題目兩個講法都錯：唔係「只要係銀行」就豁除，亦唔係唔符合條件就自動變成 depository account。\n✗ A：錯。FAQ 要求 (a) 同 (b) 兩個條件，唔係單憑發行人係銀行。\n✓ B：啱。條件 (b) 用「always」；條件唔符合時，「must be assessed under the full Crypto-Asset definition」。\n✗ C：錯。FAQ 同時引用 CARF Section IV(A)(1) 同 amended CRS Section VIII(A)(12)。\n✗ D：錯。條件唔符合時要按完整定義評估，唔係一定唔屬 Crypto-Asset。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "QIB-122",
+   "track": "INTEG",
+   "title": "揾錯處：「CARF 下，冇為客戶託管加密資產嘅交易平台一定唔係 RCASP，因為 CRS 嘅 custodial institution 都係以代他人持有金融資產為業務；所以兩制都要求『託管』先有申報責任。」邊度錯？",
+   "short": "CARF 平台可冇託管；CRS 託管機構先以代持資產為業務",
+   "detail": "OECD CARF FAQ（Section IV Q1）問 RCASP 定義係咪排除提供兌換交易嘅非託管服務，答案係「No」。交易平台可以由個人或實體提供，不論有冇提供託管服務；判斷係咪「making available a trading platform」，關鍵係對平台行使控制或足夠影響力，從而能夠就平台上完成嘅兌換交易履行盡職審查及申報責任。相反，香港法例下 custodial institution 嘅定義係「an entity that holds, as a substantial portion of its business, financial assets for the account of another individual or entity」，即係以代他人持有金融資產為業務嘅重要部分。所以題目將「託管」當成兩制共同前提係錯：CARF 嘅 RCASP 可以冇託管，而 CRS 嘅 custodial institution 概念本身就係代持資產。",
+   "quotes": [
+    {
+     "text": "a trading platform may be made available by an individual or Entity with or without offering custodial services.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q1，p.5",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "custodial institution (託管機構) means an entity that holds, as a substantial portion of its business, financial assets for the account of another individual or entity;",
+     "pin": "IRO（Cap. 112）s.50A(1) custodial institution（Ord. No. 8 of 2026 文本）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "O8"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "rcasp",
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "vasp",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：兩制都要託管客戶資產先有申報責任",
+    "錯在 CRS：custodial institution 唔需要代他人持有金融資產",
+    "錯在 CARF：RCASP 定義冇排除非託管服務，交易平台可以喺有或冇託管服務下提供；CRS 嘅 custodial institution 就係以代他人持有金融資產為業務重要部分嘅實體",
+    "錯在兩者：CARF 一定要託管，CRS 一定唔使託管"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。CARF FAQ 明確話 RCASP 定義冇排除非託管服務。",
+    "錯。法定定義正正係代他人持有金融資產。",
+    "啱。CARF 睇控制或足夠影響力，唔以託管為前提；CRS custodial institution 則以代持金融資產為定義核心。",
+    "錯。方向相反：CARF 唔以託管為前提。"
+   ],
+   "explain": "OECD CARF FAQ（Section IV Q1）問 RCASP 定義係咪排除提供兌換交易嘅非託管服務，答案係「No」。交易平台可以由個人或實體提供，不論有冇提供託管服務；判斷係咪「making available a trading platform」，關鍵係對平台行使控制或足夠影響力，從而能夠就平台上完成嘅兌換交易履行盡職審查及申報責任。相反，香港法例下 custodial institution 嘅定義係「an entity that holds, as a substantial portion of its business, financial assets for the account of another individual or entity」，即係以代他人持有金融資產為業務嘅重要部分。所以題目將「託管」當成兩制共同前提係錯：CARF 嘅 RCASP 可以冇託管，而 CRS 嘅 custodial institution 概念本身就係代持資產。\n✗ A：錯。CARF FAQ 明確話 RCASP 定義冇排除非託管服務。\n✗ B：錯。法定定義正正係代他人持有金融資產。\n✓ C：啱。CARF 睇控制或足夠影響力，唔以託管為前提；CRS custodial institution 則以代持金融資產為定義核心。\n✗ D：錯。方向相反：CARF 唔以託管為前提。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "QIB-123",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一個集團同時有香港銀行（RFI）同虛擬資產平台（HKRCASP）。CRS 方面，銀行有一個屬 RFI 嘅信託帳戶，信託設有 protector，但 protector 嘅權力唔足以被視為對信託行使控制。CARF 方面，平台營運一個 DeFi 安排，要判斷自己有冇對平台行使控制或足夠影響力。按 OECD CRS FAQ 同 CARF FAQ，兩邊分別點處理？",
+   "short": "protector 不論控制都係 Account Holder；DeFi 可押後",
+   "detail": "CRS 方面：OECD CRS FAQ（Section VIII-D Q6）問，屬 Reporting Financial Institution 嘅信託嘅 protectors，係所有情況下都係信託嘅 Account Holders，定係只有權力足以被視為對信託行使控制時先係。答案係 protector 必須被當作 Account Holder，不論佢對信託有冇實際控制。CARF 方面：OECD CARF FAQ（Section IV Q1）指出，特別喺 DeFi 安排，實施管轄區可以押後應用 control and sufficient influence 測試，直至有進一步解釋指引澄清 CARF 喺呢方面嘅應用，並考慮包括 FATF 層面嘅相關監管發展。香港有冇選擇押後，本題唔作判斷。",
+   "quotes": [
+    {
+     "text": "The protector must be treated as an Account Holder irrespective of whether it has effective control over the trust.",
+     "pin": "OECD CRS FAQ Section VIII-D Q6，p.18",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Specifically in the context of DeFi arrangements, an implementing jurisdiction may defer its application of the control and sufficient influence test, until further interpretative guidance is issued to clarify the application of the Crypto-Asset Reporting Framework in this respect, taking into account relevant regulatory developments, including at the level of the FATF.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q1，p.5",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CRSFAQ",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "rp2",
+    "rcasp",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "trust",
+    "vasp",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：protector 只有實際控制信託先係 Account Holder；CARF：DeFi 嘅控制或足夠影響力測試任何管轄區都唔可以押後",
+    "CRS：protector 必須被當作 Account Holder，不論有冇實際控制；CARF：DeFi 安排下，實施管轄區可以押後應用控制或足夠影響力測試，直至有進一步解釋指引",
+    "CRS：protector 永遠唔係 Account Holder；CARF：DeFi 平台一律唔係 RCASP",
+    "CRS：protector 必須被當作 Account Holder；CARF：DeFi 測試已經由 OECD 永久取消"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。CRS FAQ 話不論有冇實際控制都要當作 Account Holder；CARF FAQ 容許實施管轄區押後該測試。",
+    "啱。分別對應 CRS FAQ Section VIII-D Q6 同 CARF FAQ Section IV Q1。",
+    "錯。protector 必須被當作 Account Holder；FAQ 冇話 DeFi 平台一律唔係 RCASP。",
+    "錯。FAQ 講嘅係實施管轄區可以押後應用，唔係永久取消。"
+   ],
+   "explain": "CRS 方面：OECD CRS FAQ（Section VIII-D Q6）問，屬 Reporting Financial Institution 嘅信託嘅 protectors，係所有情況下都係信託嘅 Account Holders，定係只有權力足以被視為對信託行使控制時先係。答案係 protector 必須被當作 Account Holder，不論佢對信託有冇實際控制。CARF 方面：OECD CARF FAQ（Section IV Q1）指出，特別喺 DeFi 安排，實施管轄區可以押後應用 control and sufficient influence 測試，直至有進一步解釋指引澄清 CARF 喺呢方面嘅應用，並考慮包括 FATF 層面嘅相關監管發展。香港有冇選擇押後，本題唔作判斷。\n✗ A：錯。CRS FAQ 話不論有冇實際控制都要當作 Account Holder；CARF FAQ 容許實施管轄區押後該測試。\n✓ B：啱。分別對應 CRS FAQ Section VIII-D Q6 同 CARF FAQ Section IV Q1。\n✗ C：錯。protector 必須被當作 Account Holder；FAQ 冇話 DeFi 平台一律唔係 RCASP。\n✗ D：錯。FAQ 講嘅係實施管轄區可以押後應用，唔係永久取消。",
+   "source_id": "CRSFAQ",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
+  },
+  {
+   "id": "QIB-124",
+   "track": "INTEG",
+   "title": "多步案例：虛構例子：「海港金融集團」有虛擬資產平台（HKRCASP）同證券行（RFI）。第 1 步（CARF）：平台為客戶處理一個 NFT 交易，該 NFT 唔代表金融資產或可互換加密資產，唔係以投資產品推銷亦唔受金融規管，按 FATF 建議唔屬 AML/KYC 嘅 virtual asset，而且按平台申報時嘅合理認知價值低、冇實質成交量。平台可唔可以判定呢個 NFT 唔可以用作付款或投資？第 2 步（amended CRS）：證券行客戶持有參考 Relevant Crypto-Asset 嘅期貨，另外亦有客戶透過一般託管安排持有 Relevant Crypto-Asset。按 OECD CRS FAQ，邊類權益屬 Financial Asset？",
+   "short": "四項條件符合可判定 NFT 唔用作付款或投資；衍生權益先屬",
+   "detail": "第 1 步：OECD CARF FAQ（Section IV Q5）列出 RCASP 可以充分判定 NFT 唔可以用作付款或投資嘅條件：1. 唔代表 Financial Assets 或可互換 Crypto-Assets；2. 唔係以投資產品推銷，亦唔受金融規管；3. 按 FATF 建議唔屬 AML/KYC 嘅 virtual asset；4. 按 RCASP 申報時嘅合理認知，價值低（例如成交價從未超過 USD 200），而且以價值及交易數目計冇實質成交量。管轄區可以喺本地法律明確訂明咩係「low value」同「no meaningful trading volume」。第 2 步：OECD CRS FAQ（Section VIII-A Q10）指出，屬 Financial Asset 定義嘅 Relevant Crypto-Asset 權益，係參考 Relevant Crypto-Asset 嘅衍生權益，例如 futures、forward contracts 同 options；就 Relevant Crypto-Assets 而言，唔包括因一般託管安排而產生嘅資產權益。",
+   "quotes": [
+    {
+     "text": "A Reporting Crypto-Asset Service Provider can adequately determine that an NFT with respect to which it is providing a service effectuating a transaction cannot be used for payment or investment purposes provided that:",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q5，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "it has a low value (e.g. it has not traded at a value exceeding USD 200) and no meaningful trading volume in terms of value and number of transactions.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q5，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Jurisdictions may explicitly specify in their domestic law what constitutes “low value” and “no meaningful trading volume”.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q5，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The types of interests in a Relevant Crypto-Asset that fall within the definition of Financial Asset are derivative interests that reference a Relevant Crypto-Asset, such as futures, forward contracts and options.",
+     "pin": "OECD CRS FAQ Section VIII-A Q10（amended CRS），p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "this does not include interests in assets arising from ordinary custody arrangements.",
+     "pin": "OECD CRS FAQ Section VIII-A Q10（amended CRS），p.11",
+     "source_id": "CRSFAQ",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/crs-related-faqs.pdf",
+     "lang": "en",
+     "accessed": "2026-12-27",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "CARFFAQ26",
+    "CRSFAQ"
+   ],
+   "source_url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "rca",
+    "dfp",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "vasp",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：可以，四項條件都符合；第 2 步：參考 Relevant Crypto-Asset 嘅衍生權益（如期貨、遠期合約、期權）屬 Financial Asset，一般託管安排產生嘅權益唔包括在內",
+    "第 1 步：唔可以，NFT 一律可以用作付款或投資；第 2 步：一般託管安排產生嘅權益都屬 Financial Asset",
+    "第 1 步：可以；第 2 步：只有直接持有 Relevant Crypto-Asset 先屬 Financial Asset，衍生權益唔屬",
+    "第 1 步：可以，但只限 NFT 成交價超過 USD 200；第 2 步：兩類權益都唔屬 Financial Asset"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。第 1 步符合 FAQ 四項條件；第 2 步對應 CRS FAQ 對衍生權益同一般託管安排嘅區分。",
+    "錯。符合四項條件就可以充分判定唔可以用作付款或投資；一般託管安排產生嘅權益不包括在 Financial Asset 呢個範圍。",
+    "錯。FAQ 講嘅係衍生權益屬 Financial Asset。",
+    "錯。低價值例子係「has not traded at a value exceeding USD 200」，方向相反。"
+   ],
+   "explain": "第 1 步：OECD CARF FAQ（Section IV Q5）列出 RCASP 可以充分判定 NFT 唔可以用作付款或投資嘅條件：1. 唔代表 Financial Assets 或可互換 Crypto-Assets；2. 唔係以投資產品推銷，亦唔受金融規管；3. 按 FATF 建議唔屬 AML/KYC 嘅 virtual asset；4. 按 RCASP 申報時嘅合理認知，價值低（例如成交價從未超過 USD 200），而且以價值及交易數目計冇實質成交量。管轄區可以喺本地法律明確訂明咩係「low value」同「no meaningful trading volume」。第 2 步：OECD CRS FAQ（Section VIII-A Q10）指出，屬 Financial Asset 定義嘅 Relevant Crypto-Asset 權益，係參考 Relevant Crypto-Asset 嘅衍生權益，例如 futures、forward contracts 同 options；就 Relevant Crypto-Assets 而言，唔包括因一般託管安排而產生嘅資產權益。\n✓ A：啱。第 1 步符合 FAQ 四項條件；第 2 步對應 CRS FAQ 對衍生權益同一般託管安排嘅區分。\n✗ B：錯。符合四項條件就可以充分判定唔可以用作付款或投資；一般託管安排產生嘅權益不包括在 Financial Asset 呢個範圍。\n✗ C：錯。FAQ 講嘅係衍生權益屬 Financial Asset。\n✗ D：錯。低價值例子係「has not traded at a value exceeding USD 200」，方向相反。",
+   "source_id": "CARFFAQ26",
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "batch": "integ/batch_031",
+   "updated": "2026-12-27"
   }
  ]
 }
