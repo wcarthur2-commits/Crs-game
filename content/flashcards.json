@@ -7899,6 +7899,145 @@
    "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_031",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "FIB-091",
+   "track": "INTEG",
+   "title": "Placing agent 短期持有：何時不視為財務帳戶",
+   "short": "符合 (a) 至 (c) 就不視為財務帳戶",
+   "detail": "IRD 指引第 5 章第 7 段：placing agent 通常在 2 至 3 日（最長 7 日）內以 nominee 身份持有股份，並在相若期間持有投資者現金。符合 (a) 至 (c) 時，這些資金不視為財務帳戶。",
+   "quotes": [
+    {
+     "text": "such funds will not be regarded as financial accounts provided that:",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the account is established and used solely to secure the obligation of the parties to the transaction;",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7(a)（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the assets of the account, including the income earned thereon, is paid or otherwise distributed for the benefit of the parties when the transaction is completed.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7(c)（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "front": "Placing agent 短期以 nominee 身份持有股份及投資者現金。甚麼條件下這些資金不視為財務帳戶？",
+   "back": "符合三項條件：(a) 帳戶只為擔保交易各方責任而設立及使用；(b) 只持有與該交易直接相關的款項、類似付款或金融資產；(c) 交易完成時，資產連同收入為各方利益而支付或分配。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "FIB-092",
+   "track": "INTEG",
+   "title": "銀團貸款 Agent 會否持有 custodial account",
+   "short": "代表銀團行事的 Agent 不會因此持有 custodial account",
+   "detail": "IRD 指引第 5 章第 22 段：貸款人參與銀團貸款，而 reporting financial institution 是代表銀團行事的 agent，不會因此產生由該 agent 持有的 custodial account。",
+   "quotes": [
+    {
+     "text": "In these circumstances, the participation of a lender in a syndicated loan, where a reporting financial institution is the agent acting for and on behalf of the syndicate, does not lead to the creation of a custodial account held by the agent.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶22（p.5-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "front": "RFI 擔任銀團貸款 Agent，代為收款及分派。貸款人的參與會否令 Agent 持有 custodial account？",
+   "back": "不會。在這些情況下，不會因此產生由該 agent 持有的 custodial account。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "FIB-093",
+   "track": "INTEG",
+   "title": "年金再保險與 keyman insurance",
+   "short": "年金再保險不是 annuities；keyman 不是現金價值保單",
+   "detail": "IRD 指引第 5 章第 30 段：保險公司之間就年金合約的再保險不是 annuities。第 25 段：keyman insurance 可以用作抵押，但不是 cash value insurance contracts，因為抵押並不依賴退保或終止時的付款。",
+   "quotes": [
+    {
+     "text": "Reinsurance of annuity contracts between insurance companies are not annuities.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶30（p.5-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Other types of general insurance may be used as collateral, for example keyman insurance, but these are not cash value insurance contracts because the collateral is not reliant on any payment on surrender or termination of the contract.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶25（p.5-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；教育用途，唔係正式稅務意見。",
+   "front": "保險公司之間的年金再保險是不是 annuities？keyman insurance 是不是現金價值保單？",
+   "back": "年金再保險不是 annuities。keyman insurance 不是 cash value insurance contracts，因為用作抵押時並不依賴退保或終止時的付款。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
   }
  ]
 }

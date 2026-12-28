@@ -207,7 +207,8 @@
     "Q2B-1572",
     "Q2B-1584",
     "Q2B-1592",
-    "Q2B-1604"
+    "Q2B-1604",
+    "Q2B-1608"
    ]
   },
   {
@@ -53025,6 +53026,354 @@
    "updated": "2026-12-27"
   },
   {
+   "id": "Q2B-1605",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港證券」擔任 placing agent，通常在 2 至 3 日（最長 7 日）內以 nominee 身份為相關投資者取得股份，同期亦收取投資者存入嘅現金，之後股份交到投資者指定嘅託管人。帳戶只為擔保交易各方責任而設立，只持有與該交易直接相關嘅款項，交易完成時資產連同收益撥歸各方。按 IRD 指引第 5 章，呢啲資金會唔會被視為財務帳戶？",
+   "short": "符合 (a) 至 (c) 就唔當財務帳戶",
+   "detail": "IRD 指引第 5 章第 7 段指出，placing agent 通常在 2 至 3 日（最長 7 日）內以 nominee 身份為相關投資者取得股份，並在相若期間持有投資者存入嘅現金。為避免產生一連串在 2 至 3 日內開立又結束、因而可能須申報嘅 custodial accounts，呢啲資金在符合三項條件時不會被視為財務帳戶：(a) 帳戶只為擔保交易各方責任而設立及使用；(b) 帳戶只持有用以擔保一方直接與該交易相關嘅責任所需款項、類似付款，或與該交易相關而存入嘅金融資產；(c) 帳戶資產（包括所賺取收入）在交易完成時，為各方利益而支付或分配。",
+   "quotes": [
+    {
+     "text": "In certain circumstances “placing agents” will typically acquire shares for a 2-3 day period (maximum 7 days) and hold these as nominee for an underlying investor.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "such funds will not be regarded as financial accounts provided that:",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the account is established and used solely to secure the obligation of the parties to the transaction;",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7(a)（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the account only holds the monies appropriate to secure an obligation of",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7(b)（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "one of the parties directly related to the transaction, or a similar payment, or with a financial asset that is deposited in the account in connection with the transaction;",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7(b)（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the assets of the account, including the income earned thereon, is paid or otherwise distributed for the benefit of the parties when the transaction is completed.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶7(c)（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "fi",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "會。只要 placing agent 以 nominee 身份持有股份或現金，就一定係 custodial account",
+    "唔會，但只限持有期不超過 2 至 3 日；持有到第 7 日就一定係財務帳戶，其餘條件只屬建議",
+    "符合 (a) 至 (c) 就唔會被視為財務帳戶：只為擔保交易責任而設立、只持有與交易直接相關嘅款項或金融資產，並在交易完成時將資產連同收益撥歸各方",
+    "唔會，但前提係 placing agent 本身係 non-reporting financial institution"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。指引正正係為避免呢類短期 nominee 持有被當成 custodial account，並在符合條件時不視為財務帳戶。",
+    "錯。指引寫 typically 2-3 day period (maximum 7 days)，並以 (a) 至 (c) 為條件，冇話第 7 日就一定成為財務帳戶。",
+    "啱。三項條件都符合時，such funds will not be regarded as financial accounts。",
+    "錯。第 7 段嘅條件係帳戶用途、所持資產同完成時分配，唔係 placing agent 嘅 NRFI 身份。"
+   ],
+   "explain": "IRD 指引第 5 章第 7 段指出，placing agent 通常在 2 至 3 日（最長 7 日）內以 nominee 身份為相關投資者取得股份，並在相若期間持有投資者存入嘅現金。為避免產生一連串在 2 至 3 日內開立又結束、因而可能須申報嘅 custodial accounts，呢啲資金在符合三項條件時不會被視為財務帳戶：(a) 帳戶只為擔保交易各方責任而設立及使用；(b) 帳戶只持有用以擔保一方直接與該交易相關嘅責任所需款項、類似付款，或與該交易相關而存入嘅金融資產；(c) 帳戶資產（包括所賺取收入）在交易完成時，為各方利益而支付或分配。\n✗ A：錯。指引正正係為避免呢類短期 nominee 持有被當成 custodial account，並在符合條件時不視為財務帳戶。\n✗ B：錯。指引寫 typically 2-3 day period (maximum 7 days)，並以 (a) 至 (c) 為條件，冇話第 7 日就一定成為財務帳戶。\n✓ C：啱。三項條件都符合時，such funds will not be regarded as financial accounts。\n✗ D：錯。第 7 段嘅條件係帳戶用途、所持資產同完成時分配，唔係 placing agent 嘅 NRFI 身份。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_047",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "Q2B-1606",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港銀行」係銀團貸款（syndicated loan）嘅 Agent，代表銀團成員處理日常行政：借款人把利息、還本及其他付款交給銀行，銀行再按銀團協議分派；貸款人亦經銀行向借款人放款。銀行只履行營運職能並收取費用。按 IRD 指引第 5 章，貸款人參與這筆銀團貸款，會唔會令 Agent 持有一個 custodial account？",
+   "short": "Agent 代銀團行事，唔會因此產生 custodial account",
+   "detail": "IRD 指引第 5 章第 21 段指出，Agent 只履行營運職能，例如借款人把利息、還本及其他付款交給 Agent，再由 Agent 按銀團協議分派給成員；貸款人亦經 Agent 放款。第 22 段指出，在這些情況下，貸款人參與銀團貸款，而 reporting financial institution 是代表銀團行事的 agent，不會因此產生由該 agent 持有的 custodial account。",
+   "quotes": [
+    {
+     "text": "The Agent performs exclusively operational functions.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶21（p.5-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In these circumstances, the participation of a lender in a syndicated loan, where a reporting financial institution is the agent acting for and on behalf of the syndicate, does not lead to the creation of a custodial account held by the agent.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶22（p.5-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r1"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "會。Agent 代為收取並分派利息同本金，所以每位貸款人在 Agent 處都有一個 custodial account",
+    "會，但只限 Agent 收取費用；不收費就不會產生 custodial account",
+    "唔會。在這些情況下，貸款人參與銀團貸款，而 RFI 是代表銀團行事的 agent，不會因此產生由該 agent 持有的 custodial account",
+    "唔會，但只限銀團貸款沒有抵押品；一旦有抵押品，Agent 就一定持有 custodial account"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。指引第 22 段明確說這不會導致 agent 持有 custodial account。",
+    "錯。第 21 段說銀團協議通常讓 Agent 收費履行這些角色，但第 22 段的結論不以是否收費為條件。",
+    "啱。原文：does not lead to the creation of a custodial account held by the agent。",
+    "錯。第 22 段沒有以有沒有抵押品作為這項結論的條件。"
+   ],
+   "explain": "IRD 指引第 5 章第 21 段指出，Agent 只履行營運職能，例如借款人把利息、還本及其他付款交給 Agent，再由 Agent 按銀團協議分派給成員；貸款人亦經 Agent 放款。第 22 段指出，在這些情況下，貸款人參與銀團貸款，而 reporting financial institution 是代表銀團行事的 agent，不會因此產生由該 agent 持有的 custodial account。\n✗ A：錯。指引第 22 段明確說這不會導致 agent 持有 custodial account。\n✗ B：錯。第 21 段說銀團協議通常讓 Agent 收費履行這些角色，但第 22 段的結論不以是否收費為條件。\n✓ C：啱。原文：does not lead to the creation of a custodial account held by the agent。\n✗ D：錯。第 22 段沒有以有沒有抵押品作為這項結論的條件。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_047",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "Q2B-1607",
+   "track": "CRS2",
+   "title": "揾錯處：「對手方交來的保證金或抵押品，只要是代對手方收取，就一律構成 custodial account；即使抵押品以全面所有權轉讓（full title transfer）方式提供，令持有人在合約期間成為全部法定及實益擁有人，都一樣。」按 IRD 指引第 5 章，邊度錯？",
+   "short": "全面所有權轉讓的抵押品不構成 custodial account",
+   "detail": "IRD 指引第 5 章第 18 段指出，代對手方收取保證金或抵押品的交易，可能落入 custodial account 的定義，具體合約條款會影響這項理解。但是，如果抵押品以 full title transfer 方式提供，令抵押品持有人在合約期間成為該抵押品的全部法定及實益擁有人，這就不會構成 AEOI 所指的 custodial account。",
+   "quotes": [
+    {
+     "text": "Transactions which include the collection of margin or collateral on behalf of a counterparty may fall within the definition of custodial account.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶18（p.5-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "if collateral is provided on a full title transfer basis so that the collateral holder becomes the full legal and beneficial owner of the collateral during the term of the contract, this will not constitute a custodial account for the purposes of AEOI.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶18（p.5-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "bank",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：代對手方收取的抵押品一律是 custodial account，轉讓方式不影響",
+    "錯在全面所有權轉讓：持有人在合約期間成為全部法定及實益擁有人時，這不構成 AEOI 的 custodial account",
+    "錯在範圍：只有保證金才可能是 custodial account，抵押品從來不是",
+    "錯在結果：全面所有權轉讓的抵押品一定是 depository account，而不是不構成 custodial account"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 18 段用 However 帶出 full title transfer 的例外。",
+    "啱。原文：this will not constitute a custodial account for the purposes of AEOI。",
+    "錯。原文同時提到 margin or collateral。",
+    "錯。指引說的是不構成 custodial account，沒有說一定變成 depository account。"
+   ],
+   "explain": "IRD 指引第 5 章第 18 段指出，代對手方收取保證金或抵押品的交易，可能落入 custodial account 的定義，具體合約條款會影響這項理解。但是，如果抵押品以 full title transfer 方式提供，令抵押品持有人在合約期間成為該抵押品的全部法定及實益擁有人，這就不會構成 AEOI 所指的 custodial account。\n✗ A：錯。第 18 段用 However 帶出 full title transfer 的例外。\n✓ B：啱。原文：this will not constitute a custodial account for the purposes of AEOI。\n✗ C：錯。原文同時提到 margin or collateral。\n✗ D：錯。指引說的是不構成 custodial account，沒有說一定變成 depository account。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_047",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "Q2B-1608",
+   "track": "CRS2",
+   "title": "多步案例：虛構例子：「海港人壽」是指明保險公司。第 1 步：客戶把一份 keyman insurance 用作抵押，但抵押並不依賴退保或終止時的付款，而是在受保事故發生時把合約利益轉讓給貸款人。第 2 步：另一份現金價值保單，退保或終止時可收取的金額（不扣除退保費用或未償還貸款）低於保單持有人可借取的金額。第 3 步：兩間保險公司之間就年金合約訂立再保險。按 IRD 指引第 5 章，三步分別點判斷？",
+   "short": "keyman 不是現金價值保單；現金價值取較大者；再保險不是年金",
+   "detail": "第 1 步：IRD 指引第 5 章第 25 段指出，其他一般保險可以用作抵押，例如 keyman insurance，但這些不是 cash value insurance contracts，因為抵押並不依賴退保或終止時的任何付款。第 2 步：第 26 至 28 段指出，現金價值是以下兩者中的較大者：(a) 保單持有人在退保或終止時有權收取、不扣除退保費用或未償還貸款的金額；以及 (b) 保單持有人可就該保單借取的金額。第 3 步：第 30 段指出，保險公司之間就年金合約的再保險不是 annuities。",
+   "quotes": [
+    {
+     "text": "Other types of general insurance may be used as collateral, for example keyman insurance, but these are not cash value insurance contracts because the collateral is not reliant on any payment on surrender or termination of the contract.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶25（p.5-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The cash value of a cash value insurance contract is the greater of:",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶26–28（p.5-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the amount that the policyholder is entitled to receive on the surrender or termination of the contract without reduction for any surrender charge or loans outstanding against the policy",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶27(a)（p.5-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the amount the policyholder can borrow against or with regard to the policy.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶28(b)（p.5-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Reinsurance of annuity contracts between insurance companies are not annuities.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶30（p.5-6）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r1"
+   ],
+   "industries": [
+    "ins"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步 keyman insurance 因為可作抵押，所以是現金價值保單；第 2 步現金價值只計退保金額；第 3 步再保險仍是年金",
+    "第 1 步 keyman insurance 不是現金價值保單；第 2 步現金價值取退保／終止可得金額與可借取金額兩者中的較大者；第 3 步保險公司之間的年金再保險不是 annuities",
+    "第 1 步 keyman insurance 不是現金價值保單；第 2 步現金價值取兩者中的較小者；第 3 步再保險是年金",
+    "第 1 步 keyman insurance 是現金價值保單；第 2 步現金價值取較大者；第 3 步再保險不是 annuities"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 25 段說 keyman insurance 不是 cash value insurance contracts；現金價值是 greater of；再保險不是 annuities。",
+    "啱。三步分別對應第 25、26 至 28 及 30 段。",
+    "錯。現金價值是 greater of，不是較小者；再保險不是 annuities。",
+    "錯。keyman insurance 不是 cash value insurance contracts。"
+   ],
+   "explain": "第 1 步：IRD 指引第 5 章第 25 段指出，其他一般保險可以用作抵押，例如 keyman insurance，但這些不是 cash value insurance contracts，因為抵押並不依賴退保或終止時的任何付款。第 2 步：第 26 至 28 段指出，現金價值是以下兩者中的較大者：(a) 保單持有人在退保或終止時有權收取、不扣除退保費用或未償還貸款的金額；以及 (b) 保單持有人可就該保單借取的金額。第 3 步：第 30 段指出，保險公司之間就年金合約的再保險不是 annuities。\n✗ A：錯。第 25 段說 keyman insurance 不是 cash value insurance contracts；現金價值是 greater of；再保險不是 annuities。\n✓ B：啱。三步分別對應第 25、26 至 28 及 30 段。\n✗ C：錯。現金價值是 greater of，不是較小者；再保險不是 annuities。\n✗ D：錯。keyman insurance 不是 cash value insurance contracts。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_047",
+   "updated": "2026-12-28"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -84730,6 +85079,378 @@
    "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
    "batch": "integ/batch_031",
    "updated": "2026-12-27"
+  },
+  {
+   "id": "QIB-125",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一個集團同時有香港銀行（RFI）同虛擬資產平台（HKRCASP）。CRS 方面，銀行以全面所有權轉讓（full title transfer）方式收取抵押品，在合約期間成為該抵押品的全部法定及實益擁有人。CARF 方面，平台知道客戶把 Relevant Crypto-Assets 作為抵押品轉入，以換取一筆加密資產或法定貨幣貸款，協議要求歸還抵押品及借入資產。兩邊分別點處理？",
+   "short": "CRS 唔構成託管帳戶；CARF 報作 Transfer",
+   "detail": "CRS 方面：IRD 指引第 5 章第 18 段指出，如果抵押品以 full title transfer 方式提供，令抵押品持有人在合約期間成為全部法定及實益擁有人，這不會構成 AEOI 的 custodial account。CARF 方面：OECD CARF FAQ（Section IV Q3）指出，Relevant Crypto-Assets 作為貸款或抵押品轉讓時，並不是為取得其他 Relevant Crypto-Assets 而支付的代價，因此須申報為 Transfer；與存入及歸還抵押品有關的轉讓，報作 Transfer type「Collateral」。兩制問的不是同一件事：前者判斷有沒有 custodial account，後者判斷交易應報作 Exchange 還是 Transfer。",
+   "quotes": [
+    {
+     "text": "if collateral is provided on a full title transfer basis so that the collateral holder becomes the full legal and beneficial owner of the collateral during the term of the contract, this will not constitute a custodial account for the purposes of AEOI.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶18（p.5-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Where Relevant Crypto-Assets are transferred as a loan or as collateral, they are not transferred as compensation for the acquisition of other Relevant Crypto-Assets.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q3，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Therefore, in those instances, or where the Reporting Crypto-Asset Service Provider does not have knowledge about the characteristics of the Relevant Transaction, it must report it as a Transfer.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q3，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The transfer of Relevant Crypto-Assets in connection with the deposit and return of the collateral must be reported as Transfer type “Collateral”.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q3，p.6",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "fi",
+    "rtx",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：全面所有權轉讓的抵押品不構成 custodial account。CARF：作為抵押品轉讓的 Relevant Crypto-Assets 須報作 Transfer，存入及歸還抵押品報作 Transfer type「Collateral」",
+    "CRS：全面所有權轉讓的抵押品一定是 custodial account。CARF：抵押品轉讓一律報作 Exchange Transaction",
+    "兩邊都把抵押品當成沒有申報後果：CRS 不構成帳戶，CARF 亦不用申報該 Transfer",
+    "CRS：不構成 custodial account。CARF：只有平台不知道交易性質時才報作 Transfer；知道是抵押品就報作 Exchange Transaction"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。CRS 看第 5 章第 18 段；CARF 看 FAQ Section IV Q3，抵押品轉讓報作 Transfer，並用 Transfer type「Collateral」。",
+    "錯。方向相反：CRS 在 full title transfer 下不構成 custodial account；CARF 把抵押品轉讓報作 Transfer，不是 Exchange Transaction。",
+    "錯。CARF FAQ 要求報作 Transfer，不是不用申報。",
+    "錯。FAQ 說作為貸款或抵押品轉讓時須報作 Transfer；不知道交易性質時也是報作 Transfer。"
+   ],
+   "explain": "CRS 方面：IRD 指引第 5 章第 18 段指出，如果抵押品以 full title transfer 方式提供，令抵押品持有人在合約期間成為全部法定及實益擁有人，這不會構成 AEOI 的 custodial account。CARF 方面：OECD CARF FAQ（Section IV Q3）指出，Relevant Crypto-Assets 作為貸款或抵押品轉讓時，並不是為取得其他 Relevant Crypto-Assets 而支付的代價，因此須申報為 Transfer；與存入及歸還抵押品有關的轉讓，報作 Transfer type「Collateral」。兩制問的不是同一件事：前者判斷有沒有 custodial account，後者判斷交易應報作 Exchange 還是 Transfer。\n✓ A：啱。CRS 看第 5 章第 18 段；CARF 看 FAQ Section IV Q3，抵押品轉讓報作 Transfer，並用 Transfer type「Collateral」。\n✗ B：錯。方向相反：CRS 在 full title transfer 下不構成 custodial account；CARF 把抵押品轉讓報作 Transfer，不是 Exchange Transaction。\n✗ C：錯。CARF FAQ 要求報作 Transfer，不是不用申報。\n✗ D：錯。FAQ 說作為貸款或抵押品轉讓時須報作 Transfer；不知道交易性質時也是報作 Transfer。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "QIB-126",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一個集團的證券行（RFI）只擔任 executing broker，單純執行交易指令或把指令轉遞給另一執行經紀；同集團虛擬資產平台（HKRCASP）則提供交易平台，但沒有為客戶提供託管服務。按 IRD 指引第 5 章同 OECD CARF FAQ（Section IV Q1），兩邊分別點判斷？",
+   "short": "執行經紀設施不是財務帳戶；非託管平台仍可是 RCASP",
+   "detail": "CRS 方面：IRD 指引第 5 章第 5 段指出，財務機構如擔任 executing broker，單純執行交易指令或向另一執行經紀轉遞指令，無須把為此設立的設施視為財務帳戶；在這些情況下，擔任 custodian 的財務機構負責盡職審查及在需要時申報。CARF 方面：OECD CARF FAQ（Section IV Q1）指出，RCASP 定義不排除提供兌換交易的非託管服務；交易平台可以由個人或實體提供，不論有沒有提供託管服務。",
+   "quotes": [
+    {
+     "text": "Where a financial institution is acting as an executing broker, and simply executing trading instructions, or receiving and transmitting such instructions to another executing broker",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶5（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "financial institution will not be required to treat the facilities established for the purposes of executing a trading instruction, or receiving and transmitting such instructions, as a financial account under the agreement.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶5（p.5-2）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For that purpose, a trading platform may be made available by an individual or Entity with or without offering custodial services.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q1，p.5",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "fi",
+    "rcasp",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "sec",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：執行經紀為執行或轉遞指令而設立的設施不是財務帳戶，責任在 custodian。CARF：交易平台可以在有或沒有託管服務下提供，沒有託管不代表不是 RCASP",
+    "CRS：執行經紀的設施一定是財務帳戶。CARF：沒有託管服務的平台一定不是 RCASP",
+    "CRS：執行經紀的設施不是財務帳戶。CARF：沒有託管服務的平台也一定不是 RCASP，因為兩制都以託管為前提",
+    "CRS：執行經紀自己負責盡職審查及申報，custodian 不用負責。CARF：平台必須提供託管服務才是 RCASP"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。指引第 5 章第 5 段把責任放在 custodian；CARF FAQ 說平台可以 with or without offering custodial services。",
+    "錯。兩句都與原文相反。",
+    "錯。CARF 不以託管為 RCASP 的前提。",
+    "錯。指引說 custodian 負責；CARF 不要求必須提供託管。"
+   ],
+   "explain": "CRS 方面：IRD 指引第 5 章第 5 段指出，財務機構如擔任 executing broker，單純執行交易指令或向另一執行經紀轉遞指令，無須把為此設立的設施視為財務帳戶；在這些情況下，擔任 custodian 的財務機構負責盡職審查及在需要時申報。CARF 方面：OECD CARF FAQ（Section IV Q1）指出，RCASP 定義不排除提供兌換交易的非託管服務；交易平台可以由個人或實體提供，不論有沒有提供託管服務。\n✓ A：啱。指引第 5 章第 5 段把責任放在 custodian；CARF FAQ 說平台可以 with or without offering custodial services。\n✗ B：錯。兩句都與原文相反。\n✗ C：錯。CARF 不以託管為 RCASP 的前提。\n✗ D：錯。指引說 custodian 負責；CARF 不要求必須提供託管。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "QIB-127",
+   "track": "INTEG",
+   "title": "揾錯處：「存款帳戶一定要計息，否則不是 depository account；信用卡因退貨而出現的貸方結餘也一定不是 depository account。另外，由發行人保薦的 nominee 所持有、在其他方面等同發行人股東名冊上所持有的股份，一律是 custodial account。」按 IRD 指引第 5 章，邊度錯？",
+   "short": "存款帳戶不必計息；發行人保薦 nominee 股份唔屬託管帳戶",
+   "detail": "IRD 指引第 5 章第 11 段指出，depository account 不必是計息帳戶。第 12 段指出，depository account 可以包括信用卡上的貸方結餘，例如購買獲退款，但該信用卡須由從事銀行或類似業務的信用卡公司發出。第 16 段指出，custodial account 不包括由發行人保薦其本身股份的 nominee 所持有的金融工具或合約（例如公司股份），而這些在其他方面等同發行人股東名冊上所持有者。本題屬 CRS 財務帳戶範圍，放在整合題庫供同時處理 CRS 與 CARF 的團隊複習帳戶分類。",
+   "quotes": [
+    {
+     "text": "A depository account does not have to be an interest bearing account.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶11（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A depository account can include a credit balance on a credit card, for example where a purchase has been refunded, provided the credit card has been issued by a credit card company engaged in banking or a similar business.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶12（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A custodial account does not include financial instruments or contracts (for example, a share or stock in a corporation) held in a nominee sponsored by the issuer of its own shares, which are in every other respect analogous to those held on the issuer’s share register.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶16（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "fi",
+    "excl"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r1"
+   ],
+   "industries": [
+    "bank",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "冇錯：不計息就不是存款帳戶，信用卡貸方結餘不是存款帳戶，發行人保薦 nominee 持有的股份是 custodial account",
+    "錯在三處：存款帳戶不必計息；符合條件的信用卡貸方結餘可以是 depository account；發行人保薦 nominee 所持、等同股東名冊的股份不屬 custodial account",
+    "錯只在計息：存款帳戶不必計息，但信用卡貸方結餘同發行人保薦 nominee 的說法正確",
+    "錯只在 nominee：發行人保薦 nominee 的股份不是 custodial account，但不計息帳戶同信用卡貸方結餘都不是 depository account"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。三句都與第 11、12、16 段不符。",
+    "啱。三處都錯。",
+    "錯。第 12 段容許信用卡貸方結餘成為 depository account；第 16 段排除該類 nominee 持有。",
+    "錯。第 11 段說不必計息；第 12 段說信用卡貸方結餘可以包括在內。"
+   ],
+   "explain": "IRD 指引第 5 章第 11 段指出，depository account 不必是計息帳戶。第 12 段指出，depository account 可以包括信用卡上的貸方結餘，例如購買獲退款，但該信用卡須由從事銀行或類似業務的信用卡公司發出。第 16 段指出，custodial account 不包括由發行人保薦其本身股份的 nominee 所持有的金融工具或合約（例如公司股份），而這些在其他方面等同發行人股東名冊上所持有者。本題屬 CRS 財務帳戶範圍，放在整合題庫供同時處理 CRS 與 CARF 的團隊複習帳戶分類。\n✗ A：錯。三句都與第 11、12、16 段不符。\n✓ B：啱。三處都錯。\n✗ C：錯。第 12 段容許信用卡貸方結餘成為 depository account；第 16 段排除該類 nominee 持有。\n✗ D：錯。第 11 段說不必計息；第 12 段說信用卡貸方結餘可以包括在內。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
+  },
+  {
+   "id": "QIB-128",
+   "track": "INTEG",
+   "title": "多步案例：虛構例子：「海港金融集團」有保險公司（RFI）同虛擬資產平台（HKRCASP）。第 1 步（CRS）：一份現金價值保單或年金合約本身被放在 custodial account 內作為資產。第 2 步（CRS）：一個屬投資實體的合夥，要判斷甚麼是 equity interest；另一個屬投資實體的信託，要判斷 reportable person 何時被視為受益人。第 3 步（CARF）：平台提供交易平台但沒有託管服務，要判斷會否因此被排除出 RCASP。按 IRD 指引第 5 章同 OECD CARF FAQ，三步分別點處理？",
+   "short": "保險人只須提供結餘；合夥看資本或利潤；非託管仍可是 RCASP",
+   "detail": "第 1 步：IRD 指引第 5 章第 15 段指出，現金價值保單或年金合約本身不是 custodial account，但可以是 custodial account 內持有的資產。當它們是 custodial account 內的資產時，保險人只須向 custodian 提供該現金價值保單的結餘或價值。第 2 步：第 33 段指出，投資實體如屬合夥，equity interest 是合夥的資本或利潤權益。第 35 段指出，reportable person 如有權收取信託的強制分配（可直接或間接，例如經 nominee），或可收取信託的酌情付款（可直接或間接），會被視為信託受益人。第 3 步：OECD CARF FAQ（Section IV Q1）指出，交易平台可以在有或沒有託管服務下提供。",
+   "quotes": [
+    {
+     "text": "Where they are assets in a custodial account, the insurer will only need to provide the custodian with the balance or value of the cash value insurance contract.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶15（p.5-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In the case of an investment entity that is a partnership, an equity interest is either a capital or profits interest in the partnership.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶33（p.5-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A reportable person will be treated as being a beneficiary of a trust if such a person:",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶35（p.5-8）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "has the right to receive a mandatory distribution from the trust and this distribution can be received either directly or indirectly, for example through a nominee; or",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶35(a)（p.5-8）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "may receive a discretionary payment from the trust and this receipt can be either directly or indirectly from the trust.",
+     "pin": "IRD Guidance for FIs（2016）Ch.5 ¶35(b)（p.5-8）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "For that purpose, a trading platform may be made available by an individual or Entity with or without offering custodial services.",
+     "pin": "OECD CARF FAQ（Last updated December 2026）Section IV Q1，p.5",
+     "source_id": "CARFFAQ26",
+     "url": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issues/tax-transparency-and-international-co-operation/faqs-crypto-asset-reporting-framework.pdf",
+     "lang": "en",
+     "accessed": "2026-12-28",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "CARFFAQ26"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "fi",
+    "rp2",
+    "rcasp",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "OECD CARF FAQ 屬國際標準詮釋指引，IRD 2016 指引屬行政指引，香港具體執行以 IRO（Cap. 112，經 2026 年修訂）及稅務局最新指引為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r4"
+   ],
+   "industries": [
+    "ins",
+    "fund",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步保險人只須向 custodian 提供結餘或價值；第 2 步合夥的 equity interest 是資本或利潤權益，有權收取強制分配或可收取酌情付款的 reportable person 視為受益人；第 3 步沒有託管的平台仍可是 RCASP",
+    "第 1 步保險人要向 custodian 提供全部保單條款；第 2 步合夥只有資本權益才是 equity interest；第 3 步沒有託管的平台不是 RCASP",
+    "第 1 步保險人只須提供結餘或價值；第 2 步只有直接收取分配的人才視為受益人，經 nominee 間接收取不算；第 3 步沒有託管的平台仍可是 RCASP",
+    "第 1 步現金價值保單放入 custodial account 後，保險人完全不用提供資料；第 2 步酌情受益人一律不是受益人；第 3 步平台必須託管才是 RCASP"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。分別對應第 15、33、35 段及 CARF FAQ Section IV Q1。",
+    "錯。第 15 段只要求提供結餘或價值；合夥的 equity interest 是資本或利潤權益；沒有託管不排除 RCASP。",
+    "錯。第 35 段明言可直接或間接，例如經 nominee。",
+    "錯。保險人仍須提供結餘或價值；可收取酌情付款的人可以是受益人；CARF 不以託管為前提。"
+   ],
+   "explain": "第 1 步：IRD 指引第 5 章第 15 段指出，現金價值保單或年金合約本身不是 custodial account，但可以是 custodial account 內持有的資產。當它們是 custodial account 內的資產時，保險人只須向 custodian 提供該現金價值保單的結餘或價值。第 2 步：第 33 段指出，投資實體如屬合夥，equity interest 是合夥的資本或利潤權益。第 35 段指出，reportable person 如有權收取信託的強制分配（可直接或間接，例如經 nominee），或可收取信託的酌情付款（可直接或間接），會被視為信託受益人。第 3 步：OECD CARF FAQ（Section IV Q1）指出，交易平台可以在有或沒有託管服務下提供。\n✓ A：啱。分別對應第 15、33、35 段及 CARF FAQ Section IV Q1。\n✗ B：錯。第 15 段只要求提供結餘或價值；合夥的 equity interest 是資本或利潤權益；沒有託管不排除 RCASP。\n✗ C：錯。第 35 段明言可直接或間接，例如經 nominee。\n✗ D：錯。保險人仍須提供結餘或價值；可收取酌情付款的人可以是受益人；CARF 不以託管為前提。",
+   "source_id": "GUID",
+   "batch": "integ/batch_032",
+   "updated": "2026-12-28"
   }
  ]
 }
