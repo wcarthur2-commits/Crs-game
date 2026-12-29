@@ -161,7 +161,8 @@
     "Q2B-1576",
     "Q2B-1580",
     "Q2B-1596",
-    "Q2B-1600"
+    "Q2B-1600",
+    "Q2B-1612"
    ]
   },
   {
@@ -53374,6 +53375,369 @@
    "updated": "2026-12-28"
   },
   {
+   "id": "Q2B-1609",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港設計」係一間 NFE，喺 18 個月前成立，至今未開始經營業務，亦冇先前經營歷史，正將資本投資於資產，打算經營金融機構以外嘅業務。按 IRD 指引第 18 章，佢可唔可以屬 active NFE？",
+   "short": "初創 NFE 喺成立後首 24 個月內可以屬 active NFE",
+   "detail": "IRD 指引第 18 章第 10(e) 段：初創 NFE 尚未經營業務、冇先前經營歷史，但正將資本投資於資產，打算經營金融機構以外嘅業務，可以屬 active NFE；呢一類只適用於 NFE 首次成立後嘅首 24 個月。第 9 段指出 passive NFE 實際上係預設類別，任何唔符合 active NFE 準則嘅 NFE 都係 passive NFE。「海港設計」成立 18 個月，仍在首 24 個月內，因此可以憑第 10(e) 段屬 active NFE。",
+   "quotes": [
+    {
+     "text": "it is a start-up NFE which is not yet operating a business and has no prior operating history, but is investing capital into assets with the intention of operating a business other than that of a financial institution.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶10(e)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "This category only applies during the first 24 months after the date that the NFE was first formed;",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶10(e)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The passive NFE category is effectively a default category, any NFE that does not meet the criteria to be an active NFE is a passive NFE.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶9（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "cp",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "唔可以。NFE 未開始經營業務，就一定係 passive NFE",
+    "可以。初創 NFE 尚未經營業務、冇先前經營歷史，但正將資本投資於資產並打算經營非金融機構業務，而呢一類只適用於首次成立後首 24 個月；佢成立 18 個月，仍在期限內",
+    "可以，而且冇時間限制；只要一直未開始營業，就可以一直屬初創 active NFE",
+    "唔可以，除非佢嘅股份喺認可證券市場經常買賣"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 10(e) 段正正容許尚未經營業務嘅初創 NFE 在條件符合時屬 active NFE。",
+    "啱。第 10(e) 段列出初創 NFE 嘅條件，並寫明只適用於首次成立後首 24 個月；18 個月仍在期限內。",
+    "錯。原文寫 This category only applies during the first 24 months after the date that the NFE was first formed。",
+    "錯。股份經常買賣係第 10(b) 段另一項 active NFE 準則，唔係第 10(e) 段初創類別嘅條件。"
+   ],
+   "explain": "IRD 指引第 18 章第 10(e) 段：初創 NFE 尚未經營業務、冇先前經營歷史，但正將資本投資於資產，打算經營金融機構以外嘅業務，可以屬 active NFE；呢一類只適用於 NFE 首次成立後嘅首 24 個月。第 9 段指出 passive NFE 實際上係預設類別，任何唔符合 active NFE 準則嘅 NFE 都係 passive NFE。「海港設計」成立 18 個月，仍在首 24 個月內，因此可以憑第 10(e) 段屬 active NFE。\n✗ A：錯。第 10(e) 段正正容許尚未經營業務嘅初創 NFE 在條件符合時屬 active NFE。\n✓ B：啱。第 10(e) 段列出初創 NFE 嘅條件，並寫明只適用於首次成立後首 24 個月；18 個月仍在期限內。\n✗ C：錯。原文寫 This category only applies during the first 24 months after the date that the NFE was first formed。\n✗ D：錯。股份經常買賣係第 10(b) 段另一項 active NFE 準則，唔係第 10(e) 段初創類別嘅條件。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_048",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "Q2B-1610",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港銀行」要為一個實體帳戶持有人確立身份。客戶交來一份經審核財務報表，以及一份第三方信貸報告，都係正本或核證副本。另外一個信託客戶交來信託契據副本。按 IRD 指引第 18 章，呢啲文件可唔可以作為 documentary evidence？",
+   "short": "經審核財務報表、第三方信貸報告可作文件證據",
+   "detail": "IRD 指引第 18 章第 12 段：RFI（或代其行事的第三方服務提供者）可以接受正本或核證副本形式的 documentary evidence 支持帳戶持有人身份，只要文件符合所列準則之一。第 12(d) 段包括任何經審核財務報表、第三方信貸報告、破產呈請或證券監管機構報告。第 12(a) 段包括帳戶持有人聲稱居住的稅區的適當稅務官員發出的 Certificate of Residence。第 13(d) 段列出信託的例子：信託契據及證明受託人委任與權力的附屬契據副本，或契據摘錄的核證副本。",
+   "quotes": [
+    {
+     "text": "can accept documentary evidence to support an account holder’s status provided the documentation (in original or certified copy form) meets any of the following criteria:",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶12（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "any audited financial statement, third party credit report, bankruptcy filing, or securities regulator’s report.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶12(d)（p.18-4）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "a Certificate of Residence issued by an appropriate tax official of the jurisdiction in which the account holder claims to be resident, for example, a Certificate of Resident Status in relation to a person’s Hong Kong tax residence issued by the IRD;",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶12(a)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "for trusts: either a copy of the trust deed and any subsidiary deed evidencing the appointment and powers of trustees, or certified copies of extracts from the deeds.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶13(d)（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "trust"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "唔可以。documentary evidence 只限政府機構發出的身份證明文件，經審核財務報表同第三方信貸報告一律唔計",
+    "可以，但只限文件係電子副本；正本或核證副本反而唔接受",
+    "可以。第 12 段容許接受正本或核證副本；第 12(d) 段包括經審核財務報表、第三方信貸報告、破產呈請或證券監管機構報告；信託亦可按第 13(d) 段用信託契據副本",
+    "可以，但信託只可以用受託人自行撰寫的說明信，唔可以用信託契據"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。第 12(d) 段明確包括 any audited financial statement, third party credit report, bankruptcy filing, or securities regulator’s report。",
+    "錯。第 12 段寫明接受 original or certified copy form，冇話電子副本先接受。",
+    "啱。正本或核證副本，加上第 12(d) 段的文件類別，以及第 13(d) 段的信託例子，都支持呢個答案。",
+    "錯。第 13(d) 段的信託例子係信託契據及附屬契據副本，或契據摘錄的核證副本。"
+   ],
+   "explain": "IRD 指引第 18 章第 12 段：RFI（或代其行事的第三方服務提供者）可以接受正本或核證副本形式的 documentary evidence 支持帳戶持有人身份，只要文件符合所列準則之一。第 12(d) 段包括任何經審核財務報表、第三方信貸報告、破產呈請或證券監管機構報告。第 12(a) 段包括帳戶持有人聲稱居住的稅區的適當稅務官員發出的 Certificate of Residence。第 13(d) 段列出信託的例子：信託契據及證明受託人委任與權力的附屬契據副本，或契據摘錄的核證副本。\n✗ A：錯。第 12(d) 段明確包括 any audited financial statement, third party credit report, bankruptcy filing, or securities regulator’s report。\n✗ B：錯。第 12 段寫明接受 original or certified copy form，冇話電子副本先接受。\n✓ C：啱。正本或核證副本，加上第 12(d) 段的文件類別，以及第 13(d) 段的信託例子，都支持呢個答案。\n✗ D：錯。第 13(d) 段的信託例子係信託契據及附屬契據副本，或契據摘錄的核證副本。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_048",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "Q2B-1611",
+   "track": "CRS2",
+   "title": "揾錯處：「用嚟確立帳戶持有人身份嘅 documentary evidence（包括 self-certification）每 3 年就自動失效，要重新收集。另外，如果 RFI 按 AML 盡職審查程序毋須保留所審閱文件的副本，就一定唔可以只留紀錄摘記。」按 IRD 指引第 18 章，邊度錯？",
+   "short": "文件證據無限期有效，直至情況改變；可留摘記",
+   "detail": "IRD 指引第 18 章第 14 段：用以確立帳戶持有人身份的 documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的 change in circumstance。第 17 段：按 AML 盡職審查程序毋須保留所審閱文件副本的 RFI，如果在檔案中保留紀錄，註明 (a) 審閱日期、(b) 每類文件、(c) 文件識別號碼（如有，例如護照號碼）及 (d) 有否發現申報稅區居民 indicia，即視為已保留該文件的紀錄。",
+   "quotes": [
+    {
+     "text": "Documentary evidence, including a self-certification, used to establish an account holder’s status remains valid indefinitely subject to a change in circumstance which results in a change of the account holder’s status.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶14（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "is treated as having retained a record of such documentation if it retains a record in its files noting:",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶17（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the document’s identification number where present (for example, a passport number); and",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶17(c)（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "whether any indicia of residence in a reportable jurisdiction were identified.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶17(d)（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "sc",
+    "rec2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "兩處都錯：文件證據（包括 self-certification）無限期有效，除非出現導致身份改變的情況改變；而毋須保留副本的 RFI 可以保留載有審閱日期、文件類別、識別號碼及有否發現 indicia 的紀錄，即視為已保留紀錄",
+    "只有「每 3 年自動失效」錯；「唔可以只留摘記」係啱",
+    "只有「唔可以只留摘記」錯；文件證據確實每 3 年失效",
+    "兩處都啱，冇錯"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。第 14 段寫 remains valid indefinitely subject to a change in circumstance which results in a change of the account holder’s status；第 17 段容許以註明事項的紀錄視為已保留文件紀錄。",
+    "錯。第 17 段容許這類 RFI 以檔案紀錄視為已保留文件紀錄，所以第二句都錯。",
+    "錯。第 14 段冇 3 年自動失效的規定。",
+    "錯。兩句都與第 14 段及第 17 段不符。"
+   ],
+   "explain": "IRD 指引第 18 章第 14 段：用以確立帳戶持有人身份的 documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的 change in circumstance。第 17 段：按 AML 盡職審查程序毋須保留所審閱文件副本的 RFI，如果在檔案中保留紀錄，註明 (a) 審閱日期、(b) 每類文件、(c) 文件識別號碼（如有，例如護照號碼）及 (d) 有否發現申報稅區居民 indicia，即視為已保留該文件的紀錄。\n✓ A：啱。第 14 段寫 remains valid indefinitely subject to a change in circumstance which results in a change of the account holder’s status；第 17 段容許以註明事項的紀錄視為已保留文件紀錄。\n✗ B：錯。第 17 段容許這類 RFI 以檔案紀錄視為已保留文件紀錄，所以第二句都錯。\n✗ C：錯。第 14 段冇 3 年自動失效的規定。\n✗ D：錯。兩句都與第 14 段及第 17 段不符。",
+   "source_id": "GUID",
+   "batch": "crs2/batch_048",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "Q2B-1612",
+   "track": "CRS2",
+   "title": "多步案例：虛構例子：「海港銀行」的客戶。第 1 步：一位帳戶持有人的稅務居民身份改變，影響其 self-certification 所載資料。按 IRD AEOI FAQ，他一般應在多久內提供更新的 self-certification？第 2 步：一位 C 國稅務居民為其配偶的利益持有帳戶，配偶不是 C 國稅務居民。邊個係 account holder？第 3 步：另一客戶交來的 self-certification 已用了 6 年，期間沒有導致身份改變的情況改變。按 IRD 指引第 18 章，它是否仍然有效？",
+   "short": "一般 30 日內更新；受益人先係帳戶持有人；文件無限期有效",
+   "detail": "第 1 步：IRD AEOI FAQ Q8 指出，帳戶持有人及控權人應告知 RFI 任何影響其稅務居民身份、或令 self-certification 所載資料變得不正確的情況改變；一般而言，他們應在該情況改變後 30 日內向金融機構提供適當更新的 self-certification 表格。第 2 步：FAQ Q14 指出，account holder 是帳戶的受益人，而不是代理人；只有受益人（而非代理人）是相關稅區稅務居民的帳戶資料才會交換。第 3 步：IRD 指引第 18 章第 14 段指出，用以確立帳戶持有人身份的 documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的情況改變。",
+   "quotes": [
+    {
+     "text": "Account holders and controlling persons should advise the reporting financial institutions of any change in circumstances which affects their tax residency status or causes the information contained in a self-certification to become incorrect.",
+     "pin": "IRD AEOI FAQ Q8",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Generally, they should provide financial institutions with a suitably updated self-certification form within 30 days of such change in circumstances.",
+     "pin": "IRD AEOI FAQ Q8",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The account holder is the beneficiary, not the agent, of the account.",
+     "pin": "IRD AEOI FAQ Q14",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Only information of a financial account of which the beneficiary, and not the agent, is a tax resident of Country C will be exchanged.",
+     "pin": "IRD AEOI FAQ Q14",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Documentary evidence, including a self-certification, used to establish an account holder’s status remains valid indefinitely subject to a change in circumstance which results in a change of the account holder’s status.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶14（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "GUID"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 3,
+   "element_ids": [
+    "coc2",
+    "rp2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 Common AEOI Issues 頁屬稅務局說明，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：一般 90 日內；第 2 步：代理人係 account holder；第 3 步：已失效，因為超過 5 年",
+    "第 1 步：一般 30 日內；第 2 步：受益人（配偶）係 account holder，代理人唔係；第 3 步：仍然有效，因為文件證據（包括 self-certification）無限期有效，除非出現導致身份改變的情況改變",
+    "第 1 步：一般 30 日內；第 2 步：代理人係 account holder；第 3 步：仍然有效",
+    "第 1 步：冇任何時間參考；第 2 步：受益人係 account holder；第 3 步：已失效"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q8 寫的是一般 30 日內；Q14 寫 account holder 是受益人而非代理人；第 14 段寫無限期有效。",
+    "啱。三步分別對應 FAQ Q8 的一般 30 日、FAQ Q14 的受益人是 account holder，以及指引第 18 章第 14 段的無限期有效。",
+    "錯。FAQ Q14 明確寫 The account holder is the beneficiary, not the agent, of the account。",
+    "錯。FAQ Q8 有一般 30 日的說明；第 14 段亦冇因時間過去而失效的規定。"
+   ],
+   "explain": "第 1 步：IRD AEOI FAQ Q8 指出，帳戶持有人及控權人應告知 RFI 任何影響其稅務居民身份、或令 self-certification 所載資料變得不正確的情況改變；一般而言，他們應在該情況改變後 30 日內向金融機構提供適當更新的 self-certification 表格。第 2 步：FAQ Q14 指出，account holder 是帳戶的受益人，而不是代理人；只有受益人（而非代理人）是相關稅區稅務居民的帳戶資料才會交換。第 3 步：IRD 指引第 18 章第 14 段指出，用以確立帳戶持有人身份的 documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的情況改變。\n✗ A：錯。FAQ Q8 寫的是一般 30 日內；Q14 寫 account holder 是受益人而非代理人；第 14 段寫無限期有效。\n✓ B：啱。三步分別對應 FAQ Q8 的一般 30 日、FAQ Q14 的受益人是 account holder，以及指引第 18 章第 14 段的無限期有效。\n✗ C：錯。FAQ Q14 明確寫 The account holder is the beneficiary, not the agent, of the account。\n✗ D：錯。FAQ Q8 有一般 30 日的說明；第 14 段亦冇因時間過去而失效的規定。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_048",
+   "updated": "2026-12-29"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -85451,6 +85815,375 @@
    "source_id": "GUID",
    "batch": "integ/batch_032",
    "updated": "2026-12-28"
+  },
+  {
+   "id": "QIB-129",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一個集團同時有香港銀行（RFI）同虛擬資產平台（HKRCASP）。CRS 方面，銀行有一個 NFE 客戶，20 個月前成立，尚未經營業務、冇先前經營歷史，正將資本投資於資產，打算經營非金融機構業務。CARF 方面，平台有一個實體 user，成立後已超過 24 個月，仍從未經營業務。兩邊的初創類別分別點判斷？",
+   "short": "CRS 初創限首 24 個月；CARF 要成立不超過 24 個月",
+   "detail": "CRS：IRD 指引第 18 章第 10(e) 段指出，初創 NFE 尚未經營業務、冇先前經營歷史，但正將資本投資於資產並打算經營金融機構以外的業務，可以屬 active NFE；這一類只適用於 NFE 首次成立後的首 24 個月。銀行客戶成立 20 個月，仍在期限內。CARF：s.50M(1) active entity (c) 要求自實體成立、組成或設立之日起不超過 24 個月，而且實體從未經營業務，並正將資本投資於資產，意圖經營金融機構以外的業務。平台的實體 user 已超過 24 個月，不能憑 (c) 項成為 active entity。",
+   "quotes": [
+    {
+     "text": "it is a start-up NFE which is not yet operating a business and has no prior operating history, but is investing capital into assets with the intention of operating a business other than that of a financial institution.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶10(e)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "This category only applies during the first 24 months after the date that the NFE was first formed;",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶10(e)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "not more than 24 months have elapsed since the date of the incorporation, formation or constitution of the entity and the entity—",
+     "pin": "IRO s.50M(1) active entity (c)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(i) has never operated a business; and",
+     "pin": "IRO s.50M(1) active entity (c)(i)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "cmp",
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD 2016 指引及 IRD FAQ 屬行政說明，CARF 部分以 IRO（Cap. 112）s.50M 及 Sch 17EA（經 Ord. No. 8 of 2026 加入）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：20 個月的客戶仍在首 24 個月內，可以憑第 10(e) 段屬 active NFE。CARF：實體 user 已超過 24 個月，不能憑 s.50M(1) active entity (c) 成為 active entity",
+    "CRS：初創類別冇時間限制。CARF：只要從未經營業務，超過 24 個月仍可憑 (c) 項",
+    "CRS：20 個月的客戶一定係 passive NFE。CARF：超過 24 個月仍可憑 (c) 項",
+    "兩邊都只睇收入及資產測試，成立時間無關"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。指引第 10(e) 段限首次成立後首 24 個月；s.50M(1) active entity (c) 要求 not more than 24 months have elapsed。",
+    "錯。兩邊都有 24 個月的限制。",
+    "錯。20 個月仍在首 24 個月內；CARF (c) 項亦有 24 個月限制。",
+    "錯。初創類別本身以成立後的時間為條件。"
+   ],
+   "explain": "CRS：IRD 指引第 18 章第 10(e) 段指出，初創 NFE 尚未經營業務、冇先前經營歷史，但正將資本投資於資產並打算經營金融機構以外的業務，可以屬 active NFE；這一類只適用於 NFE 首次成立後的首 24 個月。銀行客戶成立 20 個月，仍在期限內。CARF：s.50M(1) active entity (c) 要求自實體成立、組成或設立之日起不超過 24 個月，而且實體從未經營業務，並正將資本投資於資產，意圖經營金融機構以外的業務。平台的實體 user 已超過 24 個月，不能憑 (c) 項成為 active entity。\n✓ A：啱。指引第 10(e) 段限首次成立後首 24 個月；s.50M(1) active entity (c) 要求 not more than 24 months have elapsed。\n✗ B：錯。兩邊都有 24 個月的限制。\n✗ C：錯。20 個月仍在首 24 個月內；CARF (c) 項亦有 24 個月限制。\n✗ D：錯。初創類別本身以成立後的時間為條件。",
+   "source_id": "GUID",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "QIB-130",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：「海港銀行」同時係 RFI 同 HKRCASP。CRS 方面，一份用以確立帳戶持有人身份的 self-certification 已保存多年，期間沒有導致身份改變的情況改變。CARF 方面，平台知道或有理由知道某 crypto-asset user 的 self-certification 或 documentary evidence 不正確或不可靠。兩邊分別可以點依賴這些文件？",
+   "short": "CRS 文件無限期有效；CARF 知悉不可靠就唔可以依賴",
+   "detail": "CRS：IRD 指引第 18 章第 14 段指出，用以確立帳戶持有人身份的 documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的 change in circumstance；審閱時應優先採用較近期或資料較具體的文件。CARF：Sch 17EA Pt 6 s.2 規定，如果 HKRCASP 知道或有理由知道 self-certification 或 documentary evidence 不正確或不可靠，就不得依賴該 self-certification 或 documentary evidence。",
+   "quotes": [
+    {
+     "text": "Documentary evidence, including a self-certification, used to establish an account holder’s status remains valid indefinitely subject to a change in circumstance which results in a change of the account holder’s status.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶14（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "When reviewing documentary evidence, a financial institution is expected to give preference to more recent documents, or those with more specific information, than another document.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶14（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An HKRCASP may not rely on self-certification or documentary evidence if the HKRCASP knows, or has reason to know, that the self-certification or documentary evidence is incorrect or unreliable",
+     "pin": "IRO Sch 17EA Pt 6 s.2（Ord. No. 8 of 2026，PDF p.70）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "ddshare",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD 2016 指引及 IRD FAQ 屬行政說明，CARF 部分以 IRO（Cap. 112）s.50M 及 Sch 17EA（經 Ord. No. 8 of 2026 加入）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：文件每年失效。CARF：即使知道文件不可靠，仍可繼續依賴",
+    "CRS：文件無限期有效，除非出現導致帳戶持有人身份改變的情況改變。CARF：HKRCASP 知道或有理由知道 self-certification 或 documentary evidence 不正確或不可靠時，不得依賴",
+    "CRS：文件無限期有效。CARF：只有文件遺失時才不得依賴，知道文件不可靠仍可依賴",
+    "兩邊都規定文件保存滿 6 年就自動失效"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 14 段寫無限期有效；Sch 17EA Pt 6 s.2 禁止在知道或有理由知道不正確或不可靠時依賴。",
+    "啱。分別對應指引第 18 章第 14 段及 Sch 17EA Pt 6 s.2。",
+    "錯。Sch 17EA Pt 6 s.2 的條件是知道或有理由知道文件不正確或不可靠。",
+    "錯。6 年是保存紀錄的期間，不是文件有效期。"
+   ],
+   "explain": "CRS：IRD 指引第 18 章第 14 段指出，用以確立帳戶持有人身份的 documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的 change in circumstance；審閱時應優先採用較近期或資料較具體的文件。CARF：Sch 17EA Pt 6 s.2 規定，如果 HKRCASP 知道或有理由知道 self-certification 或 documentary evidence 不正確或不可靠，就不得依賴該 self-certification 或 documentary evidence。\n✗ A：錯。第 14 段寫無限期有效；Sch 17EA Pt 6 s.2 禁止在知道或有理由知道不正確或不可靠時依賴。\n✓ B：啱。分別對應指引第 18 章第 14 段及 Sch 17EA Pt 6 s.2。\n✗ C：錯。Sch 17EA Pt 6 s.2 的條件是知道或有理由知道文件不正確或不可靠。\n✗ D：錯。6 年是保存紀錄的期間，不是文件有效期。",
+   "source_id": "GUID",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "QIB-131",
+   "track": "INTEG",
+   "title": "揾錯處：「IRD AEOI FAQ 話，稅務居民身份改變後，帳戶持有人一般要在 90 日內交更新的 self-certification。另外，為配偶利益持有帳戶的人，如果只是代理人，佢先係 account holder。」按 IRD AEOI FAQ 及 Common AEOI Issues 頁，邊度錯？",
+   "short": "FAQ 一般係 30 日；受益人先係 account holder",
+   "detail": "IRD AEOI FAQ Q8：帳戶持有人及控權人應告知 RFI 影響其稅務居民身份、或令 self-certification 資料變得不正確的情況改變；一般而言，應在該情況改變後 30 日內提供適當更新的 self-certification 表格。90 日是另一個環節：IRD Common AEOI Issues 第 4 項指出，識別到情況改變後，金融機構必須要求帳戶持有人提供 self-certification 及新文件證據；如果帳戶持有人在通知或發現情況改變後 90 日內沒有回應，金融機構應把帳戶持有人視為須向其持有 indicia 的每個稅區申報。FAQ Q14：account holder 是帳戶的受益人，而不是代理人。",
+   "quotes": [
+    {
+     "text": "Generally, they should provide financial institutions with a suitably updated self-certification form within 30 days of such change in circumstances.",
+     "pin": "IRD AEOI FAQ Q8",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the account holder fails to respond to the request within 90 days following the notice or discovery of the change of circumstances, the financial institution should treat the account holder as reportable to each jurisdiction for which it holds indicia.",
+     "pin": "IRD Common AEOI Issues ¶4",
+     "source_id": "ISS",
+     "url": "https://www.ird.gov.hk/eng/tax/aeoi/issues.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The account holder is the beneficiary, not the agent, of the account.",
+     "pin": "IRD AEOI FAQ Q14",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "ISS"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 3,
+   "element_ids": [
+    "ddshare",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 Common AEOI Issues 頁屬稅務局說明，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r1",
+    "r2"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "兩處都錯：FAQ Q8 寫的是一般 30 日內；90 日是帳戶持有人沒有回應金融機構索取 self-certification 及新文件證據的期限。FAQ Q14 寫 account holder 是受益人，不是代理人",
+    "只有日數錯；代理人係 account holder 這句啱",
+    "只有 account holder 那句錯；FAQ 確實寫一般 90 日",
+    "兩處都啱"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。FAQ Q8 是 within 30 days；90 日見 Common AEOI Issues 第 4 項；FAQ Q14 是 beneficiary, not the agent。",
+    "錯。FAQ Q14 寫明 account holder 是受益人，不是代理人。",
+    "錯。FAQ Q8 寫 within 30 days，不是 90 日。",
+    "錯。兩句都與官方文字不符。"
+   ],
+   "explain": "IRD AEOI FAQ Q8：帳戶持有人及控權人應告知 RFI 影響其稅務居民身份、或令 self-certification 資料變得不正確的情況改變；一般而言，應在該情況改變後 30 日內提供適當更新的 self-certification 表格。90 日是另一個環節：IRD Common AEOI Issues 第 4 項指出，識別到情況改變後，金融機構必須要求帳戶持有人提供 self-certification 及新文件證據；如果帳戶持有人在通知或發現情況改變後 90 日內沒有回應，金融機構應把帳戶持有人視為須向其持有 indicia 的每個稅區申報。FAQ Q14：account holder 是帳戶的受益人，而不是代理人。\n✓ A：啱。FAQ Q8 是 within 30 days；90 日見 Common AEOI Issues 第 4 項；FAQ Q14 是 beneficiary, not the agent。\n✗ B：錯。FAQ Q14 寫明 account holder 是受益人，不是代理人。\n✗ C：錯。FAQ Q8 寫 within 30 days，不是 90 日。\n✗ D：錯。兩句都與官方文字不符。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "QIB-132",
+   "track": "INTEG",
+   "title": "多步案例：虛構例子：「海港金融集團」有銀行（RFI）同虛擬資產平台（HKRCASP）。第 1 步（CRS）：一個 NFE 在過去 5 年不曾是金融機構，現正清盤資產，或正重組以期繼續或重新經營非金融機構業務。它可否屬 active NFE？第 2 步（CRS）：銀行按 AML 程序毋須保留所審閱文件副本，但在檔案註明審閱日期、文件類別、識別號碼及有否發現 indicia。是否視為已保留紀錄？第 3 步（CARF）：平台有理由知道實體 user 的 documentary evidence 不可靠。可否依賴？",
+   "short": "清盤或重組 NFE 可屬 active；註明紀錄可接受；CARF 不可靠不可依賴",
+   "detail": "第 1 步：IRD 指引第 18 章第 10(f) 段指出，過去 5 年不曾是金融機構，並正在清盤資產或重組以期繼續或重新經營非金融機構業務的 NFE，可以屬 active NFE。第 2 步：第 17 段指出，按 AML 盡職審查程序毋須保留所審閱文件副本的 RFI，如果在檔案保留紀錄，註明審閱日期、每類文件、文件識別號碼（如有）及有否發現申報稅區居民 indicia，即視為已保留該文件的紀錄。第 16 段亦指出 documentary evidence 可以正本、影印本或電子格式保存。第 3 步：Sch 17EA Pt 6 s.2 規定，HKRCASP 知道或有理由知道 self-certification 或 documentary evidence 不正確或不可靠時，不得依賴。",
+   "quotes": [
+    {
+     "text": "it is an NFE that has not been a financial institution in the last 5 years and which is in the process of liquidating its assets or is reorganizing with a view to continuing or recommencing business operations other than as a financial institution;",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶10(f)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "is treated as having retained a record of such documentation if it retains a record in its files noting:",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶17（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the document’s identification number where present (for example, a passport number); and",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶17(c)（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "whether any indicia of residence in a reportable jurisdiction were identified.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶17(d)（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The documentary evidence can be retained as originals, photocopies or in an electronic format.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶16（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An HKRCASP may not rely on self-certification or documentary evidence if the HKRCASP knows, or has reason to know, that the self-certification or documentary evidence is incorrect or unreliable",
+     "pin": "IRO Sch 17EA Pt 6 s.2（Ord. No. 8 of 2026，PDF p.70）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 3,
+   "element_ids": [
+    "cmp",
+    "rec2",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD 2016 指引及 IRD FAQ 屬行政說明，CARF 部分以 IRO（Cap. 112）s.50M 及 Sch 17EA（經 Ord. No. 8 of 2026 加入）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：唔可以，清盤中的 NFE 一定係 passive NFE；第 2 步：唔視為已保留；第 3 步：可以依賴",
+    "第 1 步：可以屬 active NFE；第 2 步：視為已保留紀錄；第 3 步：唔可以依賴",
+    "第 1 步：可以屬 active NFE；第 2 步：唔視為已保留，因為一定要保留正本；第 3 步：唔可以依賴",
+    "第 1 步：可以，但只限它曾經是金融機構；第 2 步：視為已保留；第 3 步：可以依賴"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。第 10(f) 段容許這類 NFE 屬 active NFE；第 17 段視為已保留紀錄；Sch 17EA Pt 6 s.2 不得依賴。",
+    "啱。三步分別對應第 10(f) 段、第 17 段及 Sch 17EA Pt 6 s.2。",
+    "錯。第 17 段容許以註明事項的紀錄視為已保留；第 16 段亦容許影印本或電子格式。",
+    "錯。第 10(f) 段要求過去 5 年不曾是金融機構；CARF 方面有理由知道不可靠就不得依賴。"
+   ],
+   "explain": "第 1 步：IRD 指引第 18 章第 10(f) 段指出，過去 5 年不曾是金融機構，並正在清盤資產或重組以期繼續或重新經營非金融機構業務的 NFE，可以屬 active NFE。第 2 步：第 17 段指出，按 AML 盡職審查程序毋須保留所審閱文件副本的 RFI，如果在檔案保留紀錄，註明審閱日期、每類文件、文件識別號碼（如有）及有否發現申報稅區居民 indicia，即視為已保留該文件的紀錄。第 16 段亦指出 documentary evidence 可以正本、影印本或電子格式保存。第 3 步：Sch 17EA Pt 6 s.2 規定，HKRCASP 知道或有理由知道 self-certification 或 documentary evidence 不正確或不可靠時，不得依賴。\n✗ A：錯。第 10(f) 段容許這類 NFE 屬 active NFE；第 17 段視為已保留紀錄；Sch 17EA Pt 6 s.2 不得依賴。\n✓ B：啱。三步分別對應第 10(f) 段、第 17 段及 Sch 17EA Pt 6 s.2。\n✗ C：錯。第 17 段容許以註明事項的紀錄視為已保留；第 16 段亦容許影印本或電子格式。\n✗ D：錯。第 10(f) 段要求過去 5 年不曾是金融機構；CARF 方面有理由知道不可靠就不得依賴。",
+   "source_id": "GUID",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
   }
  ]
 }

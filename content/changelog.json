@@ -17877,6 +17877,94 @@
    "baseline": true
   },
   {
+   "date": "2026-12-29",
+   "item_id": "Q2B-1609",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "Q2B-1610",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "Q2B-1611",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "Q2B-1612",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "QIB-129",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "QIB-130",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "QIB-131",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "QIB-132",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "FIB-094",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "FIB-095",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "FIB-096",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -18549,6 +18637,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_047",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "batch-crs2-048",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-29）：新增 4 題（IRD 指引第 18 章初創 NFE 首 24 個月、documentary evidence 類別與信託例子、文件證據無限期有效與 AML 紀錄摘記；IRD FAQ 情況改變一般 30 日與受益人為帳戶持有人）",
+   "note": "CRS 2.0 每日加題（2026-12-29）：新增 4 題（IRD 指引第 18 章初創 NFE 首 24 個月、documentary evidence 類別與信託例子、文件證據無限期有效與 AML 紀錄摘記；IRD FAQ 情況改變一般 30 日與受益人為帳戶持有人）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_048",
    "counts": {
     "quiz": 4
    }
@@ -19293,6 +19395,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_032",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "item_id": "batch-integ-033",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-29）：新增 4 題＋3 張閃卡（初創 24 個月 CRS 對 CARF、文件證據無限期有效對 CARF 依賴限制、FAQ 30 日與 90 日及受益人為帳戶持有人、清盤或重組 NFE／AML 紀錄摘記／CARF 不可靠文件；閃卡同題材）",
+   "note": "跨框架整合每日加題（2026-12-29）：新增 4 題＋3 張閃卡（初創 24 個月 CRS 對 CARF、文件證據無限期有效對 CARF 依賴限制、FAQ 30 日與 90 日及受益人為帳戶持有人、清盤或重組 NFE／AML 紀錄摘記／CARF 不可靠文件；閃卡同題材）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_033",
    "counts": {
     "quiz": 4,
     "flashcards": 3

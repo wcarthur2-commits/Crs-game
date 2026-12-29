@@ -8038,6 +8038,158 @@
    "source_id": "GUID",
    "batch": "integ/batch_032",
    "updated": "2026-12-28"
+  },
+  {
+   "id": "FIB-094",
+   "track": "INTEG",
+   "title": "初創實體：CRS active NFE 與 CARF active entity 的 24 個月",
+   "short": "兩邊初創類別都以成立後 24 個月為限",
+   "detail": "IRD 指引第 18 章第 10(e) 段：初創 NFE 只在首次成立後首 24 個月內可憑該類別屬 active NFE。s.50M(1) active entity (c)：自成立、組成或設立起不超過 24 個月，從未經營業務，並正投資資本以經營非金融機構業務。",
+   "quotes": [
+    {
+     "text": "This category only applies during the first 24 months after the date that the NFE was first formed;",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶10(e)（p.18-3）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "not more than 24 months have elapsed since the date of the incorporation, formation or constitution of the entity and the entity—",
+     "pin": "IRO s.50M(1) active entity (c)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "(i) has never operated a business; and",
+     "pin": "IRO s.50M(1) active entity (c)(i)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD 2016 指引及 IRD FAQ 屬行政說明，CARF 部分以 IRO（Cap. 112）s.50M 及 Sch 17EA（經 Ord. No. 8 of 2026 加入）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "初創 NFE／實體要憑「初創」類別成為 active NFE 或 CARF active entity，時間上有咩限制？",
+   "back": "CRS：只適用於 NFE 首次成立後首 24 個月。CARF：自成立、組成或設立起不超過 24 個月，而且從未經營業務。",
+   "source_id": "GUID",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "FIB-095",
+   "track": "INTEG",
+   "title": "文件證據有效期與 CARF 依賴限制",
+   "short": "CRS 文件無限期有效；CARF 知悉不可靠不得依賴",
+   "detail": "IRD 指引第 18 章第 14 段：documentary evidence（包括 self-certification）無限期有效，除非出現導致帳戶持有人身份改變的情況改變。Sch 17EA Pt 6 s.2：HKRCASP 知道或有理由知道 self-certification 或 documentary evidence 不正確或不可靠時，不得依賴。",
+   "quotes": [
+    {
+     "text": "Documentary evidence, including a self-certification, used to establish an account holder’s status remains valid indefinitely subject to a change in circumstance which results in a change of the account holder’s status.",
+     "pin": "IRD Guidance for FIs（2016）Ch.18 ¶14（p.18-5）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "An HKRCASP may not rely on self-certification or documentary evidence if the HKRCASP knows, or has reason to know, that the self-certification or documentary evidence is incorrect or unreliable",
+     "pin": "IRO Sch 17EA Pt 6 s.2（Ord. No. 8 of 2026，PDF p.70）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD 2016 指引及 IRD FAQ 屬行政說明，CARF 部分以 IRO（Cap. 112）s.50M 及 Sch 17EA（經 Ord. No. 8 of 2026 加入）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "CRS 的 documentary evidence 有效多久？CARF 下 HKRCASP 幾時不得依賴 self-certification 或 documentary evidence？",
+   "back": "CRS：無限期有效，除非出現導致帳戶持有人身份改變的情況改變。CARF：知道或有理由知道文件不正確或不可靠時，不得依賴。",
+   "source_id": "GUID",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "FIB-096",
+   "track": "INTEG",
+   "title": "情況改變：客戶更新 self-cert 的 30 日與金融機構的 90 日",
+   "short": "客戶一般 30 日更新；90 日係冇回應的後果",
+   "detail": "IRD AEOI FAQ Q8：情況改變影響稅務居民身份時，帳戶持有人及控權人一般應在 30 日內提供適當更新的 self-certification。IRD Common AEOI Issues 第 4 項：識別到情況改變後，金融機構須要求 self-certification 及新文件證據；帳戶持有人在通知或發現情況改變後 90 日內沒有回應，金融機構應視之為須向其持有 indicia 的每個稅區申報。",
+   "quotes": [
+    {
+     "text": "Generally, they should provide financial institutions with a suitably updated self-certification form within 30 days of such change in circumstances.",
+     "pin": "IRD AEOI FAQ Q8",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the account holder fails to respond to the request within 90 days following the notice or discovery of the change of circumstances, the financial institution should treat the account holder as reportable to each jurisdiction for which it holds indicia.",
+     "pin": "IRD Common AEOI Issues ¶4",
+     "source_id": "ISS",
+     "url": "https://www.ird.gov.hk/eng/tax/aeoi/issues.htm",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "ISS"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "ddshare",
+    "coc2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 Common AEOI Issues 頁屬稅務局說明，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "稅務居民身份有情況改變時，FAQ 講客戶一般幾耐內交更新 self-cert？90 日又係指咩？",
+   "back": "客戶一般在情況改變後 30 日內提供更新的 self-certification。90 日是金融機構要求 self-certification 及新文件證據後，帳戶持有人沒有回應的期限；屆時應視之為須向其持有 indicia 的每個稅區申報。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_033",
+   "updated": "2026-12-29"
   }
  ]
 }
