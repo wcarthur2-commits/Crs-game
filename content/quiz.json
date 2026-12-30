@@ -93,7 +93,8 @@
     "Q2B-1548",
     "Q2B-1552",
     "Q2B-1556",
-    "Q2B-1560"
+    "Q2B-1560",
+    "Q2B-1616"
    ]
   },
   {
@@ -53738,6 +53739,317 @@
    "updated": "2026-12-29"
   },
   {
+   "id": "Q2B-1613",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：「海港資產管理」持有《證券及期貨條例》第 9 類牌照，但不獲准持有客戶資產。它是香港 reporting financial institution。按 IRD AEOI FAQ 新增的強制登記問答，它要不要在 AEOI Portal 登記？",
+   "short": "第 9 類資產管理公司若是 RFI，不論可否持有客戶資產都要登記",
+   "detail": "IRD AEOI FAQ Q31：持有 SFO 第 9 類（資產管理）牌照的法團，屬 s.50A(1) 所述的 investment entity，因而屬 financial institution。財務機構除非是 reporting financial institution，否則沒有香港 AEOI 責任。如果該資產管理公司是 reporting financial institution，不論是否獲准持有客戶資產，都要在 AEOI Portal 登記。",
+   "quotes": [
+    {
+     "text": "If the asset management company is a reporting financial institution, it is required to register in the AEOI Portal, regardless of whether it is allowed to hold client assets.",
+     "pin": "IRD AEOI FAQ Q31（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A financial institution does not have obligations under the AEOI regime in Hong Kong, unless it is a \"reporting financial institution\" which is defined to mean a financial institution resident in Hong Kong or a branch of a non-resident financial institution located in Hong Kong.",
+     "pin": "IRD AEOI FAQ Q31（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Starting from 1 January 2027, all reporting financial institutions in Hong Kong are required to register in the AEOI Portal, irrespective of whether they have any information to report to IRD.",
+     "pin": "IRD AEOI FAQ Q24（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "reg2",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "sec"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "唔使。唔獲准持有客戶資產，就唔會係 reporting financial institution，亦唔使登記",
+    "要。如果該資產管理公司是 reporting financial institution，不論是否獲准持有客戶資產，都要在 AEOI Portal 登記",
+    "只有它同時以基金經理身份管理其他基金時，才需要為自己登記",
+    "只要它沒有任何資料要向 IRD 申報，就可以不登記"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q31 寫明，如果該資產管理公司是 reporting financial institution，不論是否獲准持有客戶資產，都要登記。",
+    "啱。FAQ Q31：If the asset management company is a reporting financial institution, it is required to register in the AEOI Portal, regardless of whether it is allowed to hold client assets.",
+    "錯。為其他基金登記是另一項安排；它自己若是 RFI，仍要登記，並不取決於是否管理其他基金。",
+    "錯。FAQ Q24 寫明所有香港 RFI 都要在 AEOI Portal 登記，irrespective of whether they have any information to report to IRD。"
+   ],
+   "explain": "IRD AEOI FAQ Q31：持有 SFO 第 9 類（資產管理）牌照的法團，屬 s.50A(1) 所述的 investment entity，因而屬 financial institution。財務機構除非是 reporting financial institution，否則沒有香港 AEOI 責任。如果該資產管理公司是 reporting financial institution，不論是否獲准持有客戶資產，都要在 AEOI Portal 登記。\n✗ A：錯。FAQ Q31 寫明，如果該資產管理公司是 reporting financial institution，不論是否獲准持有客戶資產，都要登記。\n✓ B：啱。FAQ Q31：If the asset management company is a reporting financial institution, it is required to register in the AEOI Portal, regardless of whether it is allowed to hold client assets.\n✗ C：錯。為其他基金登記是另一項安排；它自己若是 RFI，仍要登記，並不取決於是否管理其他基金。\n✗ D：錯。FAQ Q24 寫明所有香港 RFI 都要在 AEOI Portal 登記，irrespective of whether they have any information to report to IRD。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_049",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "Q2B-1614",
+   "track": "CRS2",
+   "title": "邊條適用？虛構例子：一個強積金計劃是 reporting financial institution，其 data file 以往在核准匯集投資基金的 AEOI Return 內申報。由 2027 年起，該核准匯集投資基金會繼續申報這個計劃的財務帳戶資料（包括 nil reporting）。按 IRD AEOI FAQ，這個計劃要怎樣登記？",
+   "short": "強積金計劃仍要登記；資料續由核准匯集投資基金申報時須在其帳戶下登記",
+   "detail": "IRD AEOI FAQ Q28：強積金計劃即使以往的 data file 在核准匯集投資基金的 AEOI Return 內申報，仍要在 AEOI Portal 登記。它可以自行開立 AEOI Account，或在核准匯集投資基金的 AEOI Account 下登記。如果其財務帳戶資料（包括 nil reporting）會繼續由核准匯集投資基金申報，該計劃必須在該核准匯集投資基金的 AEOI Account 下登記。",
+   "quotes": [
+    {
+     "text": "Yes. The mandatory provident fund scheme can either open its own AEOI Account or can be registered under the AEOI Account of the approved pooled investment fund to fulfil the mandatory registration requirement.",
+     "pin": "IRD AEOI FAQ Q28（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the financial account information (including nil reporting) of the mandatory provident fund scheme will continue to be reported by the approved pooled investment fund in its AEOI Return, the mandatory provident fund scheme must be registered under the AEOI Account of the approved pooled investment fund.",
+     "pin": "IRD AEOI FAQ Q28（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "不用登記，因為其資料以往已由核准匯集投資基金申報",
+    "必須自行開立 AEOI Account，不可以在核准匯集投資基金的 AEOI Account 下登記",
+    "要登記。如果其財務帳戶資料（包括 nil reporting）會繼續由核准匯集投資基金在其 AEOI Return 申報，該計劃必須在該核准匯集投資基金的 AEOI Account 下登記",
+    "只需在它開始維持 reportable account 之後才登記"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。FAQ Q28 的答案是 Yes，該強積金計劃仍要登記。",
+    "錯。FAQ Q28 容許它自行開立 AEOI Account，或在核准匯集投資基金的 AEOI Account 下登記；但若資料繼續由該基金申報，就必須在該基金的帳戶下登記。",
+    "啱。FAQ Q28：仍要登記；若資料（包括 nil reporting）繼續由核准匯集投資基金申報，該計劃必須在該基金的 AEOI Account 下登記。",
+    "錯。FAQ Q27 就尚未開始維持 reportable account 的 sub-fund 亦表明仍要登記；強制登記不以已開始維持 reportable account 為條件。"
+   ],
+   "explain": "IRD AEOI FAQ Q28：強積金計劃即使以往的 data file 在核准匯集投資基金的 AEOI Return 內申報，仍要在 AEOI Portal 登記。它可以自行開立 AEOI Account，或在核准匯集投資基金的 AEOI Account 下登記。如果其財務帳戶資料（包括 nil reporting）會繼續由核准匯集投資基金申報，該計劃必須在該核准匯集投資基金的 AEOI Account 下登記。\n✗ A：錯。FAQ Q28 的答案是 Yes，該強積金計劃仍要登記。\n✗ B：錯。FAQ Q28 容許它自行開立 AEOI Account，或在核准匯集投資基金的 AEOI Account 下登記；但若資料繼續由該基金申報，就必須在該基金的帳戶下登記。\n✓ C：啱。FAQ Q28：仍要登記；若資料（包括 nil reporting）繼續由核准匯集投資基金申報，該計劃必須在該基金的 AEOI Account 下登記。\n✗ D：錯。FAQ Q27 就尚未開始維持 reportable account 的 sub-fund 亦表明仍要登記；強制登記不以已開始維持 reportable account 為條件。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_049",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "Q2B-1615",
+   "track": "CRS2",
+   "title": "揾錯處：「一間 reporting financial institution 在 2026 年 12 月 31 日或之前已經開立 AEOI Account，2027 年仍要再登記一次，才符合強制登記。另外，一個 umbrella fund 的 sub-fund 尚未開始維持 reportable account，所以該 sub-fund 不用在 AEOI Portal 登記。」按 IRD AEOI FAQ，邊度錯？",
+   "short": "已開戶不用再登記；未開始的子基金仍要登記",
+   "detail": "IRD AEOI FAQ Q25：如果 RFI 在 2026 年 12 月 31 日或之前已開立 AEOI Account，它已符合強制登記要求，不用再登記。FAQ Q27：屬 umbrella fund 的 sub-fund、尚未開始維持 reportable account 的 RFI，仍要登記；它可以自行開立 AEOI Account，或在 umbrella fund 的 AEOI Account 下登記。",
+   "quotes": [
+    {
+     "text": "No. If a reporting financial institution has opened an AEOI Account on or before 31 December 2026, the reporting financial institution has already fulfilled the mandatory registration requirement.",
+     "pin": "IRD AEOI FAQ Q25（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes. The sub-fund can either open its own AEOI Account or can be registered under the AEOI Account of the umbrella fund to fulfil the mandatory registration requirement.",
+     "pin": "IRD AEOI FAQ Q27（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "兩處都錯。在 2026 年 12 月 31 日或之前已開立 AEOI Account 的 RFI，已符合強制登記，不用再登記；尚未開始維持 reportable account 的 sub-fund 仍要登記，可以自行開立 AEOI Account，或在 umbrella fund 的 AEOI Account 下登記",
+    "只有「要再登記」那句錯；尚未開始維持 reportable account 的 sub-fund 確實不用登記",
+    "只有 sub-fund 那句錯；已開立 AEOI Account 的 RFI 在 2027 年仍要再登記一次",
+    "兩處都啱"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。FAQ Q25：已在 2026 年 12 月 31 日或之前開立 AEOI Account，即已符合強制登記。FAQ Q27：尚未開始維持 reportable account 的 sub-fund 仍要登記。",
+    "錯。FAQ Q27 的答案是 Yes，該 sub-fund 仍要登記。",
+    "錯。FAQ Q25 的答案是 No，不用再登記。",
+    "錯。兩句都與 FAQ Q25 及 Q27 相反。"
+   ],
+   "explain": "IRD AEOI FAQ Q25：如果 RFI 在 2026 年 12 月 31 日或之前已開立 AEOI Account，它已符合強制登記要求，不用再登記。FAQ Q27：屬 umbrella fund 的 sub-fund、尚未開始維持 reportable account 的 RFI，仍要登記；它可以自行開立 AEOI Account，或在 umbrella fund 的 AEOI Account 下登記。\n✓ A：啱。FAQ Q25：已在 2026 年 12 月 31 日或之前開立 AEOI Account，即已符合強制登記。FAQ Q27：尚未開始維持 reportable account 的 sub-fund 仍要登記。\n✗ B：錯。FAQ Q27 的答案是 Yes，該 sub-fund 仍要登記。\n✗ C：錯。FAQ Q25 的答案是 No，不用再登記。\n✗ D：錯。兩句都與 FAQ Q25 及 Q27 相反。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_049",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "Q2B-1616",
+   "track": "CRS2",
+   "title": "多步案例：虛構例子。第 1 步：一個 trustee-documented trust 過去數年在自己的 AEOI Account 申報財務帳戶資料，由 2027 年起改由受託人申報。受託人要做甚麼？該信託自己的 AEOI Account 又怎樣處理？第 2 步：一個受管理基金已經開立自己的 AEOI Account，現由基金經理在基金經理的 AEOI Account 下登記。該基金應怎樣避免重複申報？第 3 步：一間 RFI 已開始維持 reportable account。它要在 AEOI Account 提供哪些日期？",
+   "short": "TDT 及受管理基金交 nil return；並提供三個日期",
+   "detail": "IRD AEOI FAQ Q29：trustee-documented trust 若由 2027 年起改由受託人申報，受託人須用「Register for Other Financial Institutions」為該信託登記；信託已開立自己的 AEOI Account，會繼續收到 AEOI Return，並須提交 nil return。FAQ Q32：已開立自己 AEOI Account 的受管理基金，若現由基金經理登記，應在自己的 AEOI Account 提交 nil return，以避免重複申報。FAQ Q39：RFI 須在 AEOI Account 提供開始維持 reportable account 的日期、停止維持所有 reportable accounts 的日期，以及重新開始維持 reportable account 的日期。",
+   "quotes": [
+    {
+     "text": "Yes. If the financial account information of the trustee-documented trust will be reported by the trustee starting from 2027, the trustee is required to register for the trustee-documented trust using the “Register for Other Financial Institutions” function under the “Profile” tab in its AEOI Account.",
+     "pin": "IRD AEOI FAQ Q29（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "As the trust has already opened its own AEOI Account, it will continue to receive AEOI Return. In this circumstance, the trust is required to submit a nil return.",
+     "pin": "IRD AEOI FAQ Q29（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If a managed fund, which is now registered by the fund manager, has already opened its own AEOI Account, such fund should submit a nil return in its own AEOI Account to avoid duplicative reporting.",
+     "pin": "IRD AEOI FAQ Q32（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes. The reporting financial institution is required to provide the following dates in its AEOI Account using the “Update Details of the Financial Institution” function under the “Profile” tab: commencement date of maintaining a reportable account; cessation date of maintaining all reportable accounts; and recommencement date of maintaining a reportable account.",
+     "pin": "IRD AEOI FAQ Q39（Notification to IRD with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 3,
+   "element_ids": [
+    "reg2",
+    "ret2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "trust"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：受託人不用為該信託登記，信託繼續用自己的帳戶申報即可；第 2 步：該基金不用提交 nil return；第 3 步：只需提供開始維持 reportable account 的日期",
+    "第 1 步：受託人須為該 trustee-documented trust 登記；信託會繼續收到 AEOI Return，並須提交 nil return；第 2 步：該基金應在自己的 AEOI Account 提交 nil return，以避免重複申報；第 3 步：開始維持 reportable account 的日期、停止維持所有 reportable accounts 的日期，以及重新開始維持 reportable account 的日期",
+    "第 1 步：受託人須為該信託登記，但信託可以取消自己的 AEOI Account，因此不用交 nil return；第 2 步：該基金應在自己的帳戶提交 nil return；第 3 步：三個日期都要提供",
+    "第 1 步：受託人須為該信託登記，信託須提交 nil return；第 2 步：該基金應把資料再報一次，不用 nil return；第 3 步：三個日期都要提供"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q29 要求受託人為該 trustee-documented trust 登記，而信託須提交 nil return；FAQ Q32 要求已有自己帳戶的受管理基金提交 nil return；FAQ Q39 列出三個日期。",
+    "啱。三步分別對應 FAQ Q29、Q32 及 Q39。",
+    "錯。FAQ Q36 寫明 AEOI Account 一經登記，其後沒有取消機制；FAQ Q29 亦要求信託提交 nil return。",
+    "錯。FAQ Q32 寫明該基金應在自己的 AEOI Account 提交 nil return，以避免重複申報。"
+   ],
+   "explain": "IRD AEOI FAQ Q29：trustee-documented trust 若由 2027 年起改由受託人申報，受託人須用「Register for Other Financial Institutions」為該信託登記；信託已開立自己的 AEOI Account，會繼續收到 AEOI Return，並須提交 nil return。FAQ Q32：已開立自己 AEOI Account 的受管理基金，若現由基金經理登記，應在自己的 AEOI Account 提交 nil return，以避免重複申報。FAQ Q39：RFI 須在 AEOI Account 提供開始維持 reportable account 的日期、停止維持所有 reportable accounts 的日期，以及重新開始維持 reportable account 的日期。\n✗ A：錯。FAQ Q29 要求受託人為該 trustee-documented trust 登記，而信託須提交 nil return；FAQ Q32 要求已有自己帳戶的受管理基金提交 nil return；FAQ Q39 列出三個日期。\n✓ B：啱。三步分別對應 FAQ Q29、Q32 及 Q39。\n✗ C：錯。FAQ Q36 寫明 AEOI Account 一經登記，其後沒有取消機制；FAQ Q29 亦要求信託提交 nil return。\n✗ D：錯。FAQ Q32 寫明該基金應在自己的 AEOI Account 提交 nil return，以避免重複申報。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_049",
+   "updated": "2026-12-30"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -86184,6 +86496,350 @@
    "source_id": "GUID",
    "batch": "integ/batch_033",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "QIB-133",
+   "track": "INTEG",
+   "title": "揾錯處：「CRS 方面，在 2026 年 12 月 31 日或之前已經開立 AEOI Account 的 reporting financial institution，2027 年仍要再登記一次。CARF 方面，HKRCASP 須在首次符合 nexus 準則的同一曆年 1 月 31 日或之前登記。」按 IRD AEOI FAQ 及 s.50O(2)，邊度錯？",
+   "short": "已開戶不用再登記；CARF 限期是翌年 1 月 31 日",
+   "detail": "IRD AEOI FAQ Q25：RFI 如在 2026 年 12 月 31 日或之前已開立 AEOI Account，已符合強制登記要求。CARF 方面，s.50O(2) 規定登記須在 HKRCASP 首次符合 s.50N(1) 及 (2) 準則的曆年之後那一年的 1 月 31 日或之前作出；IRD CARF 專頁亦有相同限期。",
+   "quotes": [
+    {
+     "text": "No. If a reporting financial institution has opened an AEOI Account on or before 31 December 2026, the reporting financial institution has already fulfilled the mandatory registration requirement.",
+     "pin": "IRD AEOI FAQ Q25（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The registration must be made on or before 31 January of the calendar year following the calendar year in which the HKRCASP first meets any of the criteria specified in section 50N(1) and (2).",
+     "pin": "IRO s.50O(2)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The registration must be made on or before 31 January of the calendar year following the calendar year in which the RCASP first meets any of the criteria specified in the nexus rules.",
+     "pin": "IRD CARF 專頁：Reporting portal and mandatory registration requirement",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "O8",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記及停止通知的法定依據分別是 IRO s.50O 及 s.50S。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "兩處都錯。在 2026 年 12 月 31 日或之前已開立 AEOI Account 的 RFI 已符合強制登記，不用再登記；HKRCASP 的登記限期是首次符合 nexus 準則的曆年之後那一年的 1 月 31 日或之前，不是同一年的 1 月 31 日",
+    "只有 CRS 那句錯；CARF 限期確實是首次符合 nexus 的同一曆年 1 月 31 日",
+    "只有 CARF 那句錯；已開立 AEOI Account 的 RFI 仍要再登記",
+    "兩處都啱"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。FAQ Q25 說不用再登記。s.50O(2) 及 IRD CARF 專頁都寫明限期是首次符合準則的曆年之後那一年的 1 月 31 日。",
+    "錯。CARF 限期不是首次符合 nexus 的同一曆年 1 月 31 日。",
+    "錯。FAQ Q25 的答案是 No。",
+    "錯。兩句都不符合 FAQ Q25 及 s.50O(2)。"
+   ],
+   "explain": "IRD AEOI FAQ Q25：RFI 如在 2026 年 12 月 31 日或之前已開立 AEOI Account，已符合強制登記要求。CARF 方面，s.50O(2) 規定登記須在 HKRCASP 首次符合 s.50N(1) 及 (2) 準則的曆年之後那一年的 1 月 31 日或之前作出；IRD CARF 專頁亦有相同限期。\n✓ A：啱。FAQ Q25 說不用再登記。s.50O(2) 及 IRD CARF 專頁都寫明限期是首次符合準則的曆年之後那一年的 1 月 31 日。\n✗ B：錯。CARF 限期不是首次符合 nexus 的同一曆年 1 月 31 日。\n✗ C：錯。FAQ Q25 的答案是 No。\n✗ D：錯。兩句都不符合 FAQ Q25 及 s.50O(2)。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "QIB-134",
+   "track": "INTEG",
+   "title": "揾錯處：「CRS 方面，實體停止做 reporting financial institution 後，可以取消 AEOI Account，亦不用通知 IRD。CARF 方面，個人或實體停止做 HKRCASP 後，沒有向局長發出停止通知的期限。」按 IRD AEOI FAQ 及 s.50S(4)，邊度錯？",
+   "short": "AEOI Account 不能取消；兩邊停止後一個月內通知",
+   "detail": "IRD AEOI FAQ Q36：AEOI Account 一經登記，其後沒有取消機制。實體停止做 reporting financial institution 時，須在停止後一個月內，用 AEOI Account「Message Box」的「Submit Notification」通知 IRD。CARF 方面，s.50S(4) 規定個人或實體停止做 HKRCASP 時，須在停止後 1 個月內向局長發出停止通知。",
+   "quotes": [
+    {
+     "text": "Once the AEOI Account is registered, there is no mechanism to cancel the AEOI Account afterwards.",
+     "pin": "IRD AEOI FAQ Q36（Notification to IRD with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "When an entity ceased to be a reporting financial institution, it is required to notify IRD within one month after its cessation by using the “Submit Notification” function under the “Message Box” tab in its AEOI Account.",
+     "pin": "IRD AEOI FAQ Q36（Notification to IRD with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If an individual or entity ceases to be an HKRCASP, the individual or entity must give a notice of the cessation to the Commissioner within 1 month after the cessation.",
+     "pin": "IRO s.50S(4)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記及停止通知的法定依據分別是 IRO s.50O 及 s.50S。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "紀錄同行政",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "兩處都錯。AEOI Account 一經登記，其後沒有取消機制；實體停止做 RFI 時，須在停止後一個月內通知 IRD。個人或實體停止做 HKRCASP 時，亦須在停止後 1 個月內向局長發出停止通知",
+    "只有 CRS 那句錯；CARF 確實沒有停止通知期限",
+    "只有 CARF 那句錯；停止做 RFI 後可以取消 AEOI Account",
+    "兩處都啱"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。FAQ Q36 寫明沒有取消機制，並須在停止後一個月內通知。s.50S(4) 規定停止做 HKRCASP 後 1 個月內發出停止通知。",
+    "錯。s.50S(4) 有 1 個月期限。",
+    "錯。FAQ Q36 寫明沒有取消 AEOI Account 的機制。",
+    "錯。兩句都與 FAQ Q36 及 s.50S(4) 相反。"
+   ],
+   "explain": "IRD AEOI FAQ Q36：AEOI Account 一經登記，其後沒有取消機制。實體停止做 reporting financial institution 時，須在停止後一個月內，用 AEOI Account「Message Box」的「Submit Notification」通知 IRD。CARF 方面，s.50S(4) 規定個人或實體停止做 HKRCASP 時，須在停止後 1 個月內向局長發出停止通知。\n✓ A：啱。FAQ Q36 寫明沒有取消機制，並須在停止後一個月內通知。s.50S(4) 規定停止做 HKRCASP 後 1 個月內發出停止通知。\n✗ B：錯。s.50S(4) 有 1 個月期限。\n✗ C：錯。FAQ Q36 寫明沒有取消 AEOI Account 的機制。\n✗ D：錯。兩句都與 FAQ Q36 及 s.50S(4) 相反。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "QIB-135",
+   "track": "INTEG",
+   "title": "邊條適用？虛構例子：一個集團有持有第 9 類牌照、但不獲准持有客戶資產的資產管理公司，它是香港 reporting financial institution；同集團的虛擬資產平台是符合 nexus 的 RCASP，但今年沒有任何 CARF 資料要報。兩邊的登記要求分別怎樣？",
+   "short": "第 9 類 RFI 仍要登記；RCASP 沒資料要報仍要登記",
+   "detail": "IRD AEOI FAQ Q31：持有第 9 類牌照的資產管理公司如果是 reporting financial institution，不論是否獲准持有客戶資產，都要在 AEOI Portal 登記。IRD CARF 專頁：所有符合 nexus 規則的 RCASP 都要在 CARF Portal 登記帳戶；這項登記要求不論該 RCASP 有沒有 CARF 資料要向 IRD 申報都適用。s.50O(1) 亦規定，即使有 s.50N(4) 至 (9) 的情況，HKRCASP 仍須登記。",
+   "quotes": [
+    {
+     "text": "If the asset management company is a reporting financial institution, it is required to register in the AEOI Portal, regardless of whether it is allowed to hold client assets.",
+     "pin": "IRD AEOI FAQ Q31（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "All RCASPs meeting the nexus rules are required to register an account in the CARF Portal.",
+     "pin": "IRD CARF 專頁：Reporting portal and mandatory registration requirement",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The registration requirement applies irrespective of whether the RCASP has any CARF information to be reported to the Department.",
+     "pin": "IRD CARF 專頁：Reporting portal and mandatory registration requirement",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Despite section 50N(4), (5), (6), (7), (8) and (9), an HKRCASP must register with the Commissioner in accordance with subsection (2) and section 50V(1).",
+     "pin": "IRO s.50O(1)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記及停止通知的法定依據分別是 IRO s.50O 及 s.50S。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "CRS：不用登記，因為不獲准持有客戶資產；CARF：沒有資料要報就不用登記",
+    "CRS：如果它是 reporting financial institution，不論是否獲准持有客戶資產，都要在 AEOI Portal 登記；CARF：符合 nexus 的 RCASP 都要在 CARF Portal 登記帳戶，不論有沒有 CARF 資料要向 IRD 申報",
+    "CRS：要登記；CARF：只有有 CARF 資料要報的 RCASP 才要登記",
+    "CRS：不用登記；CARF：符合 nexus 的 RCASP 仍要登記，不論有沒有資料要報"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q31 不因不獲准持有客戶資產而免除登記；IRD CARF 專頁亦寫明登記要求不論有沒有 CARF 資料要報都適用。",
+    "啱。兩邊都要求登記，而且都不以「能否持有客戶資產」或「有沒有資料要報」作為豁免。",
+    "錯。IRD CARF 專頁：The registration requirement applies irrespective of whether the RCASP has any CARF information to be reported to the Department.",
+    "錯。FAQ Q31 要求屬 RFI 的資產管理公司登記，不論是否獲准持有客戶資產。"
+   ],
+   "explain": "IRD AEOI FAQ Q31：持有第 9 類牌照的資產管理公司如果是 reporting financial institution，不論是否獲准持有客戶資產，都要在 AEOI Portal 登記。IRD CARF 專頁：所有符合 nexus 規則的 RCASP 都要在 CARF Portal 登記帳戶；這項登記要求不論該 RCASP 有沒有 CARF 資料要向 IRD 申報都適用。s.50O(1) 亦規定，即使有 s.50N(4) 至 (9) 的情況，HKRCASP 仍須登記。\n✗ A：錯。FAQ Q31 不因不獲准持有客戶資產而免除登記；IRD CARF 專頁亦寫明登記要求不論有沒有 CARF 資料要報都適用。\n✓ B：啱。兩邊都要求登記，而且都不以「能否持有客戶資產」或「有沒有資料要報」作為豁免。\n✗ C：錯。IRD CARF 專頁：The registration requirement applies irrespective of whether the RCASP has any CARF information to be reported to the Department.\n✗ D：錯。FAQ Q31 要求屬 RFI 的資產管理公司登記，不論是否獲准持有客戶資產。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "QIB-136",
+   "track": "INTEG",
+   "title": "多步案例：虛構例子。第 1 步（CRS）：一個強積金計劃是 RFI，以往資料由核准匯集投資基金申報，而該基金會繼續申報其資料（包括 nil reporting）。它要怎樣登記？第 2 步（CRS）：一個 sub-fund 是 RFI，尚未開始維持 reportable account。它要不要登記？第 3 步（CARF）：一個 RCASP 在某曆年首次符合 nexus 準則。它的登記限期是哪一天？",
+   "short": "強積金及未開始的子基金仍要登記；CARF 限期翌年 1 月 31 日",
+   "detail": "IRD AEOI FAQ Q28：強積金計劃仍要登記；如果其資料（包括 nil reporting）會繼續由核准匯集投資基金申報，它必須在該核准匯集投資基金的 AEOI Account 下登記。FAQ Q27：尚未開始維持 reportable account 的 sub-fund 仍要登記，可以自行開立 AEOI Account，或在 umbrella fund 的帳戶下登記。CARF 方面，s.50O(2) 規定登記限期是 HKRCASP 首次符合準則的曆年之後那一年的 1 月 31 日或之前。",
+   "quotes": [
+    {
+     "text": "If the financial account information (including nil reporting) of the mandatory provident fund scheme will continue to be reported by the approved pooled investment fund in its AEOI Return, the mandatory provident fund scheme must be registered under the AEOI Account of the approved pooled investment fund.",
+     "pin": "IRD AEOI FAQ Q28（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Yes. The sub-fund can either open its own AEOI Account or can be registered under the AEOI Account of the umbrella fund to fulfil the mandatory registration requirement.",
+     "pin": "IRD AEOI FAQ Q27（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The registration must be made on or before 31 January of the calendar year following the calendar year in which the HKRCASP first meets any of the criteria specified in section 50N(1) and (2).",
+     "pin": "IRO s.50O(2)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 3,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記及停止通知的法定依據分別是 IRO s.50O 及 s.50S。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "fund",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "第 1 步：不用登記；第 2 步：不用登記；第 3 步：首次符合 nexus 的同一曆年 1 月 31 日或之前",
+    "第 1 步：要登記，而且必須在核准匯集投資基金的 AEOI Account 下登記；第 2 步：仍要登記，可以自行開立 AEOI Account，或在 umbrella fund 的 AEOI Account 下登記；第 3 步：首次符合 nexus 準則的曆年之後那一年的 1 月 31 日或之前",
+    "第 1 步：要登記，但必須自行開立帳戶；第 2 步：仍要登記；第 3 步：首次符合 nexus 準則的曆年之後那一年的 1 月 31 日或之前",
+    "第 1 步：要登記，而且必須在核准匯集投資基金的帳戶下登記；第 2 步：不用登記；第 3 步：2027 年 3 月 31 日"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q28 及 Q27 都要求登記；CARF 限期是之後那一年的 1 月 31 日。",
+    "啱。三步分別對應 FAQ Q28、FAQ Q27，以及 s.50O(2)。",
+    "錯。FAQ Q28 寫明，如果資料繼續由核准匯集投資基金申報，該計劃必須在該基金的 AEOI Account 下登記。",
+    "錯。FAQ Q27 表明尚未開始維持 reportable account 的 sub-fund 仍要登記；CARF 限期不是 2027 年 3 月 31 日。"
+   ],
+   "explain": "IRD AEOI FAQ Q28：強積金計劃仍要登記；如果其資料（包括 nil reporting）會繼續由核准匯集投資基金申報，它必須在該核准匯集投資基金的 AEOI Account 下登記。FAQ Q27：尚未開始維持 reportable account 的 sub-fund 仍要登記，可以自行開立 AEOI Account，或在 umbrella fund 的帳戶下登記。CARF 方面，s.50O(2) 規定登記限期是 HKRCASP 首次符合準則的曆年之後那一年的 1 月 31 日或之前。\n✗ A：錯。FAQ Q28 及 Q27 都要求登記；CARF 限期是之後那一年的 1 月 31 日。\n✓ B：啱。三步分別對應 FAQ Q28、FAQ Q27，以及 s.50O(2)。\n✗ C：錯。FAQ Q28 寫明，如果資料繼續由核准匯集投資基金申報，該計劃必須在該基金的 AEOI Account 下登記。\n✗ D：錯。FAQ Q27 表明尚未開始維持 reportable account 的 sub-fund 仍要登記；CARF 限期不是 2027 年 3 月 31 日。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
   }
  ]
 }

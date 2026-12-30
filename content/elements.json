@@ -1996,7 +1996,7 @@
    ],
    "status": "UNVERIFIED",
    "unverified_reason": "OECD 範本冇統一登記規定（各地自定）",
-   "updated": "2026-11-27",
+   "updated": "2026-12-30",
    "legacy_note": null,
    "terms": [
     {
@@ -2067,7 +2067,23 @@
    "provision_ids": [
     "O4-s50AB"
    ],
-   "provisions_label": "睇條文全文"
+   "provisions_label": "睇條文全文",
+   "update_flags": [
+    {
+     "news_id": "N-2026-12-30-01",
+     "date": "2026-12-30",
+     "needs_review": true,
+     "note": "IRD 2026-12-29 新 FAQ：2027 年起所有 RFI 都要登記；停止或恢復做 RFI 要一個月內經 AEOI Portal 通知。部分舊題目引用已刪除嘅舊 FAQ，待覆核。",
+     "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm"
+    },
+    {
+     "news_id": "N-2026-12-30-02",
+     "date": "2026-12-30",
+     "needs_review": true,
+     "note": "IRD 2026-12-29 新 FAQ：2027 年起所有 RFI 都要登記；停止或恢復做 RFI 要一個月內經 AEOI Portal 通知。部分舊題目引用已刪除嘅舊 FAQ，待覆核。",
+     "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm"
+    }
+   ]
   },
   {
    "id": "ret2",
@@ -2236,7 +2252,7 @@
    ],
    "status": "UNVERIFIED",
    "unverified_reason": "香港 XML Schema 3.0 檔案未公佈（U7）",
-   "updated": "2026-11-27",
+   "updated": "2026-12-30",
    "legacy_note": null,
    "terms": [
     {
@@ -2323,7 +2339,16 @@
    "provision_ids": [
     "O8-s20"
    ],
-   "provisions_label": "睇條文全文"
+   "provisions_label": "睇條文全文",
+   "update_flags": [
+    {
+     "news_id": "N-2026-12-30-02",
+     "date": "2026-12-30",
+     "needs_review": true,
+     "note": "IRD 2026-12-29 新 FAQ：代其他 RFI 登記須負責申報（包括零申報）；停止做 RFI 及清盤時嘅報表通知安排已更新，引用舊 FAQ 嘅題目待覆核。",
+     "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm"
+    }
+   ]
   },
   {
    "id": "rec2",
@@ -2420,13 +2445,22 @@
    "unverified_notes": [],
    "status": "verified",
    "unverified_reason": null,
-   "updated": "2026-11-27",
+   "updated": "2026-12-30",
    "legacy_note": null,
    "terms": [],
    "provision_ids": [
     "O4-s50D-2"
    ],
-   "provisions_label": "睇條文全文"
+   "provisions_label": "睇條文全文",
+   "update_flags": [
+    {
+     "news_id": "N-2026-12-30-02",
+     "date": "2026-12-30",
+     "needs_review": true,
+     "note": "IRD 2026-12-29 新 FAQ：停止或恢復做 RFI，要一個月內經 AEOI Portal 提交通知；須喺帳戶更新開始、停止及重新備存 reportable account 嘅日期。",
+     "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm"
+    }
+   ]
   },
   {
    "id": "pen2",
@@ -8232,7 +8266,7 @@
    ],
    "status": "UNVERIFIED",
    "unverified_reason": "香港 CARF data schema 未公佈（U4）",
-   "updated": "2026-11-27",
+   "updated": "2026-12-30",
    "legacy_note": null,
    "terms": [
     {
@@ -8288,7 +8322,16 @@
     "O8-s50V",
     "O4-s50AB"
    ],
-   "provisions_label": "睇條文全文"
+   "provisions_label": "睇條文全文",
+   "update_flags": [
+    {
+     "news_id": "N-2026-12-30-01",
+     "date": "2026-12-30",
+     "needs_review": true,
+     "note": "IRD 2026-12-29 新 FAQ：新增 AEOI Portal 登入及身份驗證方式，以及代其他 RFI 登記嘅做法。",
+     "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm"
+    }
+   ]
   },
   {
    "id": "prog",

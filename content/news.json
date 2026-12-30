@@ -3,6 +3,73 @@
  "order": "newest first; prepend new cards",
  "items": [
   {
+   "id": "N-2026-12-30-01",
+   "track": "CRS2",
+   "date": "2026-12-30",
+   "title": "IRD FAQ（2026-12-29）：新增 AEOI 強制登記常見問題",
+   "short": "冇須申報帳戶嘅 RFI 都要登記。",
+   "detail": "冇須申報帳戶嘅 RFI 都要登記。稅務局 2026-12-29 新增 AEOI FAQ（新 Q24–Q35）：由 2027-01-01 起，香港所有申報財務機構不論有冇資料要申報，都要喺 AEOI Portal 登記；2026-12-31 已屬 RFI 而又未登記嘅，要喺 2027-03-31 或之前登記。舊 FAQ 話冇 reportable account 就唔使登記嘅答案已刪除，唔好再跟舊說法。2026-12-31 或之前已開 AEOI Account 嘅 RFI 唔使再登記。由受託人申報嘅信託、子基金、部分退休計劃同基金管理嘅基金或信託，可以喺另一間 RFI 帳戶下登記；代為登記嘅 RFI 要負責申報（包括零申報），要用相同申報期，每間 RFI 用獨立數據檔。FAQ 亦列明直接登入、經商業稅務網站或稅務代表網站進入 AEOI Portal 嘅驗證方式。呢啲係解釋已制定法例嘅官方指引，規定 2027-01-01 起生效；改正咗 FAQ 編號。繁中版：https://www.ird.gov.hk/chi/faq/dta_aeoi.htm 。唔改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "Starting from 1 January 2027, all reporting financial institutions in Hong Kong are required to register in the AEOI Portal, irrespective of whether they have any information to report to IRD. If an entity is a reporting financial institution as of 31 December 2026, it is required to register in the AEOI Portal on or before 31 March 2027.",
+     "pin": null,
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "status": "planned",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "reg2",
+    "sys"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "N-2026-12-30-02",
+   "track": "CRS2",
+   "date": "2026-12-30",
+   "title": "IRD FAQ（2026-12-29）：新增停止或恢復做 RFI 嘅通知常見問題",
+   "short": "唔再做 RFI 要一個月內網上通知稅務局。",
+   "detail": "唔再做 RFI 要一個月內網上通知稅務局。稅務局 2026-12-29 新增 AEOI FAQ（新 Q36–Q39），通知規定由 2027-01-01 起生效：AEOI Account 開咗之後仍然取消唔到；實體停止做 RFI，要喺停止後一個月內，用 AEOI Account「Message Box」標籤下嘅「Submit Notification」通知稅務局，稅務局之後會發電子通知要求交 AEOI Return。重新成為 RFI，同樣要喺一個月內用呢個功能通知。舊 FAQ 講嘅書面要求暫停發報表等內容已由新答案取代。另 RFI 要用「Profile」標籤下嘅「Update Details of the Financial Institution」提供開始備存 reportable account、停止備存全部 reportable accounts 及重新開始備存嘅日期。清盤期間想交當年 AEOI Return，仍然可以書面要求稅務局發出報表。現有部分題目同閃卡引用舊版 FAQ（例如 Q2B-610、Q2B-611、Q2B-1440、Q2B-1441、F2B-603），建議覆核；本次冇改任何條文引文或遊戲答案。",
+   "quotes": [
+    {
+     "text": "When an entity ceased to be a reporting financial institution, it is required to notify IRD within one month after its cessation by using the “Submit Notification” function under the “Message Box” tab in its AEOI Account.",
+     "pin": null,
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "status": "planned",
+   "verification": "verified",
+   "unverified_reason": null,
+   "element_ids": [
+    "reg2",
+    "ret2",
+    "rec2"
+   ],
+   "minutes": 0.5,
+   "updated": "2026-12-30"
+  },
+  {
    "id": "N-2026-12-16-01",
    "track": "CARF",
    "date": "2026-12-16",

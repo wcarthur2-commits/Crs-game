@@ -17965,6 +17965,154 @@
    "baseline": true
   },
   {
+   "date": "2026-12-30",
+   "item_id": "reg2",
+   "file": "elements.json",
+   "change": "modified",
+   "fields": [
+    "update_flags"
+   ],
+   "note": "更新：更新標記",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "ret2",
+   "file": "elements.json",
+   "change": "modified",
+   "fields": [
+    "update_flags"
+   ],
+   "note": "更新：更新標記",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "rec2",
+   "file": "elements.json",
+   "change": "modified",
+   "fields": [
+    "update_flags"
+   ],
+   "note": "更新：更新標記",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "sys",
+   "file": "elements.json",
+   "change": "modified",
+   "fields": [
+    "update_flags"
+   ],
+   "note": "更新：更新標記",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "N-2026-12-30-01",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "N-2026-12-30-02",
+   "file": "news.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": false
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "Q2B-1613",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "Q2B-1614",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "Q2B-1615",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "Q2B-1616",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "QIB-133",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "QIB-134",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "QIB-135",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "QIB-136",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "FIB-097",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "FIB-098",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "FIB-099",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -18651,6 +18799,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_048",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "batch-crs2-049",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2026-12-30）：新增 4 題（IRD AEOI FAQ 2026-12-29 新增的強制登記及通知問答：第 9 類資產管理公司不持有客戶資產仍要登記、強積金計劃在核准匯集投資基金帳戶下登記、已開 AEOI Account 不用再登記及未開始維持 reportable account 的子基金仍要登記、trustee-documented trust 及受管理基金的 nil return 與三個日期）",
+   "note": "CRS 2.0 每日加題（2026-12-30）：新增 4 題（IRD AEOI FAQ 2026-12-29 新增的強制登記及通知問答：第 9 類資產管理公司不持有客戶資產仍要登記、強積金計劃在核准匯集投資基金帳戶下登記、已開 AEOI Account 不用再登記及未開始維持 reportable account 的子基金仍要登記、trustee-documented trust 及受管理基金的 nil return 與三個日期）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_049",
    "counts": {
     "quiz": 4
    }
@@ -19410,6 +19572,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_033",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "item_id": "batch-integ-034",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2026-12-30）：新增 4 題＋3 張閃卡（IRD 新增強制登記 FAQ 與 CARF 登記／停止通知對照：已開 AEOI Account 不用再登記對 s.50O(2) 翌年 1 月 31 日、不能取消 AEOI Account 及兩邊一個月停止通知、第 9 類 RFI 與沒有 CARF 資料要報的 RCASP 仍要登記、強積金及未開始的子基金登記對 CARF 限期）",
+   "note": "跨框架整合每日加題（2026-12-30）：新增 4 題＋3 張閃卡（IRD 新增強制登記 FAQ 與 CARF 登記／停止通知對照：已開 AEOI Account 不用再登記對 s.50O(2) 翌年 1 月 31 日、不能取消 AEOI Account 及兩邊一個月停止通知、第 9 類 RFI 與沒有 CARF 資料要報的 RCASP 仍要登記、強積金及未開始的子基金登記對 CARF 限期）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_034",
    "counts": {
     "quiz": 4,
     "flashcards": 3

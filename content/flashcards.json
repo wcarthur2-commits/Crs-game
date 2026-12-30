@@ -8190,6 +8190,172 @@
    "source_id": "FAQ",
    "batch": "integ/batch_033",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "FIB-097",
+   "track": "INTEG",
+   "title": "已開 AEOI Account 與 CARF 登記限期",
+   "short": "年底前已開戶不用再登記；CARF 限期是翌年 1 月 31 日",
+   "detail": "IRD AEOI FAQ Q25：RFI 如在 2026 年 12 月 31 日或之前已開立 AEOI Account，已符合強制登記要求。s.50O(2)：HKRCASP 須在首次符合準則的曆年之後那一年的 1 月 31 日或之前登記。",
+   "quotes": [
+    {
+     "text": "No. If a reporting financial institution has opened an AEOI Account on or before 31 December 2026, the reporting financial institution has already fulfilled the mandatory registration requirement.",
+     "pin": "IRD AEOI FAQ Q25（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The registration must be made on or before 31 January of the calendar year following the calendar year in which the HKRCASP first meets any of the criteria specified in section 50N(1) and (2).",
+     "pin": "IRO s.50O(2)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記及停止通知的法定依據分別是 IRO s.50O 及 s.50S。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "2026 年 12 月 31 日或之前已開立 AEOI Account 的 RFI，要不要再登記？HKRCASP 的登記限期又是哪一天？",
+   "back": "不用再登記，因為已符合強制登記要求。HKRCASP 須在首次符合 nexus 準則的曆年之後那一年的 1 月 31 日或之前登記。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "FIB-098",
+   "track": "INTEG",
+   "title": "可在另一 RFI 帳戶下登記的 Subject Entities",
+   "short": "TDT、子基金、強積金及受管理基金可在另一 RFI 帳戶下登記",
+   "detail": "IRD AEOI FAQ Q24：RFI 須開立 AEOI Account，或在適用情況下在另一 RFI 的 AEOI Account 下登記。可這樣登記的 Subject Entities 包括 trustee-documented trust（在受託人帳戶下）、sub-fund（在 umbrella fund 帳戶下）、強積金計劃或職業退休計劃（在 pooling agreement 或核准匯集投資基金帳戶下），以及由基金經理或投資經理管理的基金或信託（在該經理帳戶下）。",
+   "quotes": [
+    {
+     "text": "A reporting financial institution is required to open an AEOI Account or register under the AEOI Account of another reporting financial institution (if applicable).",
+     "pin": "IRD AEOI FAQ Q24（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Starting from 1 January 2027, all reporting financial institutions in Hong Kong are required to register in the AEOI Portal, irrespective of whether they have any information to report to IRD.",
+     "pin": "IRD AEOI FAQ Q24（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "哪些 Subject Entities 可以在另一 reporting financial institution 的 AEOI Account 下登記？",
+   "back": "Trustee-documented trust 可在受託人帳戶下；sub-fund 可在 umbrella fund 帳戶下；強積金計劃或職業退休計劃可在 pooling agreement 或核准匯集投資基金帳戶下；由基金經理或投資經理管理的基金或信託可在該經理帳戶下。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
+  },
+  {
+   "id": "FIB-099",
+   "track": "INTEG",
+   "title": "停止做 RFI 或 HKRCASP：取消帳戶與一個月通知",
+   "short": "AEOI Account 不能取消；兩邊停止後都要在一個月內通知",
+   "detail": "IRD AEOI FAQ Q36：AEOI Account 一經登記，其後沒有取消機制；實體停止做 RFI 時，須在停止後一個月內通知 IRD。s.50D(4) 亦規定停止做 RFI 後 1 個月內通知局長。s.50S(4)：停止做 HKRCASP 後 1 個月內發出停止通知。",
+   "quotes": [
+    {
+     "text": "Once the AEOI Account is registered, there is no mechanism to cancel the AEOI Account afterwards.",
+     "pin": "IRD AEOI FAQ Q36（Notification to IRD with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "When an entity ceased to be a reporting financial institution, it is required to notify IRD within one month after its cessation by using the “Submit Notification” function under the “Message Box” tab in its AEOI Account.",
+     "pin": "IRD AEOI FAQ Q36（Notification to IRD with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If an entity ceases to be a reporting financial institution, it must give a notice of the cessation to the Commissioner within 1 month after the cessation.",
+     "pin": "IRO s.50D(4)（Ord. No. 4 of 2026）",
+     "source_id": "O4",
+     "url": "https://www.ird.gov.hk/eng/pdf/aeoi/Inland%20Revenue%20(Amendment)%20(Automatic%20Exchange%20of%20Information)%20Ordinance%202026_Eng.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If an individual or entity ceases to be an HKRCASP, the individual or entity must give a notice of the cessation to the Commissioner within 1 month after the cessation.",
+     "pin": "IRO s.50S(4)（Ord. No. 8 of 2026）",
+     "source_id": "O8",
+     "url": "https://www.ird.gov.hk/eng/pdf/iro/gazette/ord_112_8_2026.pdf",
+     "lang": "en",
+     "accessed": "2026-12-30",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "O4",
+    "O8"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記及停止通知的法定依據分別是 IRO s.50O 及 s.50S。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "停止做 RFI 後可否取消 AEOI Account？停止做 RFI 或 HKRCASP 後，通知期限是多久？",
+   "back": "不可以取消 AEOI Account。停止做 RFI 須在停止後一個月內通知 IRD；停止做 HKRCASP 須在停止後 1 個月內向局長發出停止通知。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_034",
+   "updated": "2026-12-30"
   }
  ]
 }
