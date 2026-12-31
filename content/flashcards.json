@@ -8356,6 +8356,192 @@
    "source_id": "FAQ",
    "batch": "integ/batch_034",
    "updated": "2026-12-30"
+  },
+  {
+   "id": "FIB-100",
+   "track": "INTEG",
+   "title": "AEOI Portal 進入途徑與 CARF Portal",
+   "short": "AEOI Portal 三個途徑；CARF 設專用 Portal",
+   "detail": "IRD AEOI FAQ Q34：AEOI Portal 可以由直接登入、Business Tax Portal（有商業登記號碼的 RFI）或 Tax Representative Portal（有商業登記號碼的 service provider 或維持財務帳戶的人）進入。IRD CARF 專頁：IRD 會設立專用 CARF Portal，作為 RCASP 提交 CARF returns 及資料的渠道；所有符合 nexus 規則的 RCASP 都要在 CARF Portal 登記帳戶，不論有沒有 CARF 資料要向 IRD 申報。",
+   "quotes": [
+    {
+     "text": "The AEOI Portal can be accessed: by direct login; through the Business Tax Portal (for reporting financial institution with a Business Registration Number); or through the Tax Representative Portal (for service provider or person maintaining financial accounts with a Business Registration Number).",
+     "pin": "IRD AEOI FAQ Q34",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Department will develop a dedicated portal (i.e. CARF Portal) to provide RCASPs with a secure, efficient and user-friendly channel for submitting CARF returns and information.",
+     "pin": "IRD CARF 專頁：Reporting portal and mandatory registration requirement",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "All RCASPs meeting the nexus rules are required to register an account in the CARF Portal.",
+     "pin": "IRD CARF 專頁：Reporting portal and mandatory registration requirement",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "sys",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記的法定依據是 IRO s.50O。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "AEOI Portal 可以經哪些途徑進入？CARF 方面，IRD 為 RCASP 設立甚麼 Portal？",
+   "back": "直接登入、Business Tax Portal，或 Tax Representative Portal。CARF 方面，IRD 會設立專用 CARF Portal，供 RCASP 提交 CARF returns 及資料；符合 nexus 規則的 RCASP 都要在該 Portal 登記帳戶。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_035",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "FIB-101",
+   "track": "INTEG",
+   "title": "進入 AEOI Portal 的認證方式",
+   "short": "直接登入用機構 e-Cert；經 BTP／TRP 可用個人認證",
+   "detail": "IRD AEOI FAQ Q35：直接登入 AEOI Portal 並使用網上服務（例如提交 AEOI Returns），以及加密 data files，必須使用 e-Cert (Organisational) with AEOI Functions。如果經 Business Tax Portal 或 Tax Representative Portal 進入，則須用 e-Cert (Personal)、個人稅務網站帳戶的 Taxpayer Identification Number 及密碼，或 iAM Smart+，在 AEOI Portal 認證。",
+   "quotes": [
+    {
+     "text": "You must use the e-Cert (Organisational) with AEOI Functions in the following two scenarios: log in to the AEOI Portal directly and use the online services (e.g. file AEOI Returns); encrypt data files.",
+     "pin": "IRD AEOI FAQ Q35",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If you gain access to the AEOI Portal through logging in to the Business Tax Portal or Tax Representative Portal, you must use the following means to authenticate on the AEOI Portal: e-Cert (Personal); the Taxpayer Identification Number and password of the Individual Tax Portal Account; or iAM Smart+.",
+     "pin": "IRD AEOI FAQ Q35",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "sys",
+    "reg2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "直接登入 AEOI Portal 使用網上服務，與經 Business Tax Portal 或 Tax Representative Portal 進入，認證方式有何不同？",
+   "back": "直接登入並使用網上服務，以及加密 data files，必須使用 e-Cert (Organisational) with AEOI Functions。經 BTP 或 TRP 進入時，須用 e-Cert (Personal)、個人稅務網站帳戶的 TIN 及密碼，或 iAM Smart+。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_035",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "FIB-102",
+   "track": "INTEG",
+   "title": "信託尚未有 reportable account 的登記",
+   "short": "信託與受託人都是 RFI 時兩者都要登記",
+   "detail": "IRD AEOI FAQ Q30：由 2027 年 1 月 1 日起，所有 RFI 都要在 AEOI Portal 登記，不論有沒有資料要申報。如果信託和受託人都是 RFI，兩者都要登記。如果信託是 trustee-documented trust，它可以自行開立 AEOI Account，或在受託人的 AEOI Account 下登記；若不自行開立，必須確保受託人在限期前已為它登記。",
+   "quotes": [
+    {
+     "text": "Starting from 1 January 2027, all reporting financial institutions are required to register in the AEOI Portal, irrespective of whether they have any information to report to IRD.",
+     "pin": "IRD AEOI FAQ Q30（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If both the trust and trustee are reporting financial institutions, they are required to register in the AEOI Portal.",
+     "pin": "IRD AEOI FAQ Q30（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the trust is a trustee-documented trust, it can either open its own AEOI Account or can be registered under the AEOI Account of the trustee.",
+     "pin": "IRD AEOI FAQ Q30（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If the trustee-documented trust will not open its own AEOI Account, it must ensure that it has been registered by the trustee by the deadline.",
+     "pin": "IRD AEOI FAQ Q30（Mandatory Registration Requirement with effect from 1 January 2027）",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The registration requirement applies irrespective of whether the RCASP has any CARF information to be reported to the Department.",
+     "pin": "IRD CARF 專頁：Reporting portal and mandatory registration requirement",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "cmp",
+    "reg2",
+    "reg"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明；CARF 登記的法定依據是 IRO s.50O。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "信託是 RFI，尚未開始維持 reportable account，而信託和受託人都是 RFI。誰要登記？CARF 登記是否以有資料要報為條件？",
+   "back": "兩者都要在 AEOI Portal 登記。若信託是 trustee-documented trust，可自行開立 AEOI Account，或在受託人的帳戶下登記。CARF 登記要求不論 RCASP 有沒有 CARF 資料要報都適用。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_035",
+   "updated": "2026-12-31"
   }
  ]
 }
