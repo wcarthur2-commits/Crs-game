@@ -8542,6 +8542,127 @@
    "source_id": "FAQ",
    "batch": "integ/batch_035",
    "updated": "2026-12-31"
+  },
+  {
+   "id": "FIB-103",
+   "track": "INTEG",
+   "title": "「managed by」嘅界線",
+   "short": "冇全權酌情權就唔算 manage 另一實體",
+   "detail": "IRD AEOI FAQ Q44：冇 discretionary authority 去管理另一實體（全部或部分）資產，就唔算 manage 佢。",
+   "quotes": [
+    {
+     "text": "However, an entity does not manage another entity if it does not have the discretionary authority to manage the latter entity’s assets either in whole or in part.",
+     "pin": "IRD AEOI FAQ Q44",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "一間公司幫另一實體執行交易指令，但冇任何酌情權，算唔算「manage」嗰個實體？",
+   "back": "唔算。FAQ Q44：does not manage another entity if it does not have the discretionary authority to manage the latter entity’s assets either in whole or in part。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "FIB-104",
+   "track": "INTEG",
+   "title": "AEOI 資料交換保障",
+   "short": "有安排先交換；違反保障可暫停或終止",
+   "detail": "IRD AEOI FAQ Q43：只喺同有關管轄區有安排時先交換；違反保密或私隱保障，香港可暫停交換或終止協議。",
+   "quotes": [
+    {
+     "text": "IRD will exchange information with AEOI partners only when an arrangement is in place with the relevant jurisdiction to provide the basis for exchange.",
+     "pin": "IRD AEOI FAQ Q43",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Should there be any breach of such rules or safeguards, Hong Kong may suspend the information exchange or terminate the AEOI agreement with the partner concerned.",
+     "pin": "IRD AEOI FAQ Q43",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "gov",
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "IRD 幾時先會同 AEOI 夥伴交換資料？對方違反保密規則點算？",
+   "back": "只有 arrangement is in place 先交換；如違反，Hong Kong may suspend the information exchange or terminate the AEOI agreement（FAQ Q43）。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "FIB-105",
+   "track": "INTEG",
+   "title": "香港實體嘅 TIN equivalent",
+   "short": "BR 證書號碼前面 8 個數字",
+   "detail": "IRD AEOI FAQ Q17：實體嘅 TIN equivalent 係 BR 證書號碼前面 8 個數字。",
+   "quotes": [
+    {
+     "text": "Entities: Business Registration (BR) number of the Hong Kong tax resident. The TIN equivalent for entities includes 8 numerals at the front of BR certificate number.",
+     "pin": "IRD AEOI FAQ Q17",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "香港公司喺 AEOI 自我證明應該填乜嘢做 TIN？",
+   "back": "BR 號碼：includes 8 numerals at the front of BR certificate number（FAQ Q17）。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
   }
  ]
 }

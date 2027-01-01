@@ -163,7 +163,8 @@
     "Q2B-1580",
     "Q2B-1596",
     "Q2B-1600",
-    "Q2B-1612"
+    "Q2B-1612",
+    "Q2B-1623"
    ]
   },
   {
@@ -54363,6 +54364,309 @@
    "updated": "2026-12-31"
   },
   {
+   "id": "Q2B-1621",
+   "track": "CRS2",
+   "title": "香港稅務居民嘅 TIN 點填？",
+   "short": "個人用 HKID（連括號內字，唔要括號）；實體用 BR 前 8 位",
+   "detail": "IRD AEOI FAQ Q17：個人嘅 TIN equivalent 係 HKID 號碼，包括括號內嘅字母或數字（但唔要括號）；實體係 BR 證書號碼前面 8 個數字。個別人士報稅表／評稅通知書上印嘅「TIN」只係用嚟登入 eTAX，唔應該用於 AEOI。",
+   "quotes": [
+    {
+     "text": "Individuals: Hong Kong Identity Card (HKID) number of the Hong Kong tax resident. The TIN equivalent for individuals includes all letters and numerals of the HKID number, including the letter or numeral in the bracket (but without bracket).",
+     "pin": "IRD AEOI FAQ Q17",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Such “TIN” is not used as a tax identifier of a Hong Kong tax resident and therefore should not be provided for AEOI purposes.",
+     "pin": "IRD AEOI FAQ Q17",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Entities: Business Registration (BR) number of the Hong Kong tax resident. The TIN equivalent for entities includes 8 numerals at the front of BR certificate number.",
+     "pin": "IRD AEOI FAQ Q17",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1.5,
+   "element_ids": [
+    "sc",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "個人：報稅表上印嘅「TIN」；實體：BR 證書號碼全部數字",
+    "個人：HKID 號碼，包括括號內嘅字母或數字但唔要括號；實體：BR 證書號碼前面 8 個數字",
+    "個人：HKID 號碼但刪走括號內嘅字；實體：公司註冊證書號碼",
+    "個人：eTAX 登入用嘅 TIN；實體：BR 證書號碼前面 8 個數字"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q17 話報稅表上嘅「TIN」只係用嚟登入 eTAX，should not be provided for AEOI purposes；實體亦只用 BR 前 8 個數字。",
+    "啱。FAQ Q17 原文：includes all letters and numerals of the HKID number, including the letter or numeral in the bracket (but without bracket)；實體用 8 numerals at the front of BR certificate number。",
+    "錯。括號內嘅字母或數字要保留，只係唔要括號；實體用 BR 號碼，唔係公司註冊證書號碼。",
+    "錯。eTAX 登入用嘅「TIN」唔係稅務識別號碼，唔應該用於 AEOI。"
+   ],
+   "explain": "IRD AEOI FAQ Q17：個人嘅 TIN equivalent 係 HKID 號碼，包括括號內嘅字母或數字（但唔要括號）；實體係 BR 證書號碼前面 8 個數字。個別人士報稅表／評稅通知書上印嘅「TIN」只係用嚟登入 eTAX，唔應該用於 AEOI。\n✗ A：錯。FAQ Q17 話報稅表上嘅「TIN」只係用嚟登入 eTAX，should not be provided for AEOI purposes；實體亦只用 BR 前 8 個數字。\n✓ B：啱。FAQ Q17 原文：includes all letters and numerals of the HKID number, including the letter or numeral in the bracket (but without bracket)；實體用 8 numerals at the front of BR certificate number。\n✗ C：錯。括號內嘅字母或數字要保留，只係唔要括號；實體用 BR 號碼，唔係公司註冊證書號碼。\n✗ D：錯。eTAX 登入用嘅「TIN」唔係稅務識別號碼，唔應該用於 AEOI。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_051",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "Q2B-1622",
+   "track": "CRS2",
+   "title": "揾錯處：PIC 交畀私人銀行全權管理就一定係 FI？",
+   "short": "錯：仲要過 50%「primarily」test",
+   "detail": "IRD AEOI FAQ Q45：PIC 係咪 professionally managed investment entity 要睇事實。除咗要由 FI「managed by」，仲要過「primarily」test：有關總收入 ≥ 50%，期間取較短者：(a) 判斷年度前一年 12 月 31 日止嘅三年；或 (b) 實體存在期間。位於 non-participating jurisdiction 嘅 professionally managed investment entity 會當 passive NFE。",
+   "quotes": [
+    {
+     "text": "Whether an entity is a professionally managed investment entity depends on the facts and circumstances.",
+     "pin": "IRD AEOI FAQ Q45",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "is met if an entity’s gross income attributable to investing, reinvesting, or trading in financial assets equals or exceeds 50% of the entity’s gross income during the shorter of (a) the three-year period ending on 31 December of the year preceding the year in which the determination is made; or (b) the period during which the entity has been in existence.",
+     "pin": "IRD AEOI FAQ Q45",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "if a professionally managed investment entity is resident or located in a non-participating jurisdiction, it is treated as a passive NFE, rather than a financial institution.",
+     "pin": "IRD AEOI FAQ Q45",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 3,
+   "format": "揾錯處",
+   "options": [
+    "PIC 開咗 discretionary mandate 戶口，被 FI「managed by」，所以一定係 investment entity",
+    "係咪 professionally managed investment entity 要睇事實，除咗「managed by」仲要過「primarily」test",
+    "「primarily」test：有關總收入 ≥ 50%，期間取三年期（截至判斷年度前一年 12 月 31 日）同實體存在期間較短者",
+    "如果 professionally managed investment entity 位於 non-participating jurisdiction，會當 passive NFE"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "呢句錯。FAQ Q45 話 depends on the facts and circumstances，單靠「managed by」唔夠，仲要過「primarily」test。",
+    "呢句啱，係 FAQ Q45 原意。",
+    "呢句啱。FAQ Q45：equals or exceeds 50% … during the shorter of (a) the three-year period … or (b) the period during which the entity has been in existence。",
+    "呢句啱。FAQ Q45：it is treated as a passive NFE, rather than a financial institution。"
+   ],
+   "explain": "IRD AEOI FAQ Q45：PIC 係咪 professionally managed investment entity 要睇事實。除咗要由 FI「managed by」，仲要過「primarily」test：有關總收入 ≥ 50%，期間取較短者：(a) 判斷年度前一年 12 月 31 日止嘅三年；或 (b) 實體存在期間。位於 non-participating jurisdiction 嘅 professionally managed investment entity 會當 passive NFE。\n✓ A：呢句錯。FAQ Q45 話 depends on the facts and circumstances，單靠「managed by」唔夠，仲要過「primarily」test。\n✗ B：呢句啱，係 FAQ Q45 原意。\n✗ C：呢句啱。FAQ Q45：equals or exceeds 50% … during the shorter of (a) the three-year period … or (b) the period during which the entity has been in existence。\n✗ D：呢句啱。FAQ Q45：it is treated as a passive NFE, rather than a financial institution。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_051",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "Q2B-1623",
+   "track": "CRS2",
+   "title": "PIC 自稱 passive NFE 但有全權委託",
+   "short": "開戶攞近期財報；新資料有疑點就要新自我證明",
+   "detail": "IRD AEOI FAQ Q46：PIC 自我證明申報 passive NFE，但有 discretionary mandate，可以合理預期 RFI 開戶時會攞埋近期財務報表去確認自我證明係咪有效。之後攞到嘅新資料令人懷疑其分類，就構成 reason to know，RFI 要攞一份新嘅有效自我證明。",
+   "quotes": [
+    {
+     "text": "it would be reasonable to expect that the reporting financial institution has ensured that the relevant information, in particular recent financial statements, are obtained as part of the account opening process to confirm the validity of the self-certification.",
+     "pin": "IRD AEOI FAQ Q46",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "would constitute a reason to know that the self-certification is incorrect or unreliable. In such instances, the reporting financial institution would be required to obtain a new and valid self-certification to confirm the status of the entity account holder.",
+     "pin": "IRD AEOI FAQ Q46",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2.5,
+   "element_ids": [
+    "sc",
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 3,
+   "format": "多步案例",
+   "options": [
+    "自我證明已經簽咗，RFI 唔使再理，亦唔使攞財務報表",
+    "開戶時攞近期財務報表確認自我證明；之後新資料令人懷疑 passive NFE／investment entity 分類，就構成 reason to know，要攞新嘅有效自我證明",
+    "RFI 要自己做獨立法律分析，再直接幫 PIC 改分類，唔使再攞自我證明",
+    "只有 IRD 發信查詢先需要重新攞自我證明"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q46 預期 RFI 會攞 recent financial statements 去 confirm the validity of the self-certification。",
+    "啱。FAQ Q46：新資料 would constitute a reason to know … required to obtain a new and valid self-certification。",
+    "錯。FAQ Q46 要求係攞新嘅有效自我證明，唔係由 RFI 自己改分類。",
+    "錯。FAQ Q46 以 RFI 手上新資料觸發，唔係等 IRD 查詢。"
+   ],
+   "explain": "IRD AEOI FAQ Q46：PIC 自我證明申報 passive NFE，但有 discretionary mandate，可以合理預期 RFI 開戶時會攞埋近期財務報表去確認自我證明係咪有效。之後攞到嘅新資料令人懷疑其分類，就構成 reason to know，RFI 要攞一份新嘅有效自我證明。\n✗ A：錯。FAQ Q46 預期 RFI 會攞 recent financial statements 去 confirm the validity of the self-certification。\n✓ B：啱。FAQ Q46：新資料 would constitute a reason to know … required to obtain a new and valid self-certification。\n✗ C：錯。FAQ Q46 要求係攞新嘅有效自我證明，唔係由 RFI 自己改分類。\n✗ D：錯。FAQ Q46 以 RFI 手上新資料觸發，唔係等 IRD 查詢。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_051",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "Q2B-1624",
+   "track": "CRS2",
+   "title": "Lead Operator 點樣管理多個 AEOI Account？",
+   "short": "一個 LORN、一次登入，唔使逐個帳戶登入",
+   "detail": "IRD AEOI FAQ Q42：每個 Lead Operator 會獲分配一個獨有嘅 LORN，可以一次登入就操作佢代表嘅各間 RFI 嘅 AEOI Account，唔使逐個帳戶分開登入。",
+   "quotes": [
+    {
+     "text": "Each Lead Operator will be allotted a unique Lead Operator Reference Number (LORN), which will enable the Lead Operator to operate the AEOI Accounts of reporting financial institutions for which it is acting by a single login.",
+     "pin": "IRD AEOI FAQ Q42",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Lead Operator does not need to log into each of the AEOI Account separately.",
+     "pin": "IRD AEOI FAQ Q42",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1,
+   "element_ids": [
+    "reg2",
+    "sys"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "Nexus 同登記",
+   "difficulty": 1,
+   "format": "邊條適用？",
+   "options": [
+    "每間 RFI 嘅 AEOI Account 都要分開登入",
+    "Lead Operator 會獲分配獨有嘅 LORN，一次登入就可以操作佢代表嘅各 RFI 嘅 AEOI Account",
+    "Lead Operator 只可以代表一間 RFI",
+    "Lead Operator 要用每間 RFI 嘅 BR 號碼分別登入"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q42：The Lead Operator does not need to log into each of the AEOI Account separately。",
+    "啱。FAQ Q42：unique Lead Operator Reference Number (LORN) … by a single login。",
+    "錯。FAQ Q42 講明可以操作 AEOI Accounts of reporting financial institutions for which it is acting（多過一間）。",
+    "錯。FAQ Q42 講嘅係用單一 LORN 登入。"
+   ],
+   "explain": "IRD AEOI FAQ Q42：每個 Lead Operator 會獲分配一個獨有嘅 LORN，可以一次登入就操作佢代表嘅各間 RFI 嘅 AEOI Account，唔使逐個帳戶分開登入。\n✗ A：錯。FAQ Q42：The Lead Operator does not need to log into each of the AEOI Account separately。\n✓ B：啱。FAQ Q42：unique Lead Operator Reference Number (LORN) … by a single login。\n✗ C：錯。FAQ Q42 講明可以操作 AEOI Accounts of reporting financial institutions for which it is acting（多過一間）。\n✗ D：錯。FAQ Q42 講嘅係用單一 LORN 登入。",
+   "source_id": "FAQ",
+   "batch": "crs2/batch_051",
+   "updated": "2027-01-01"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -87557,6 +87861,316 @@
    "source_id": "FAQ",
    "batch": "integ/batch_035",
    "updated": "2026-12-31"
+  },
+  {
+   "id": "QIB-141",
+   "track": "INTEG",
+   "title": "自我證明合理性：CRS vs CARF",
+   "short": "兩者都要確認合理性；CARF 舊客限 12 個月內",
+   "detail": "AEOI（CRS）：IRD AEOI FAQ Q21 話，RFI 可以依賴自我證明，前提係佢通過 reasonableness test（以開戶時所得資料，包括 KYC 文件為基礎），唔使做獨立法律分析。CARF：IRD CARF 專頁話 RCASP 接新客時要攞用戶同控權人嘅自我證明並確認合理性；pre-existing crypto-asset users 就要喺 CARF 規則生效後 12 個月內攞齊並確認。",
+   "quotes": [
+    {
+     "text": "Reporting financial institutions are expected to rely on the self-certification if it satisfies the reasonableness test based on the information obtained by the institution in connection with the opening of the account, including any documentation collected pursuant to the prevailing due diligence or Know-Your-Customers procedures. Reporting financial institutions are not expected to carry out an independent legal analysis of relevant tax laws to determine the residence of an account holder.",
+     "pin": "IRD AEOI FAQ Q21",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The RCASP must obtain self-certifications from the crypto-asset users and controlling persons when taking in new customers and confirm the reasonableness of such self-certifications for identifying their jurisdictions of residence.",
+     "pin": "IRD CARF 專頁 — Due diligence requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In respect of pre-existing crypto-asset users, the RCASP must obtain self-certification and confirm its reasonableness by 12 months after the CARF rules have come into operation in the jurisdiction.",
+     "pin": "IRD CARF 專頁 — Due diligence requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "dual",
+    "ddshare",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "CRS 下 RFI 要做獨立法律分析去判斷居民身份；CARF 下舊客唔使自我證明",
+    "CRS：自我證明通過以開戶資料（包括 KYC）為基礎嘅 reasonableness test 就可依賴；CARF：新客要攞自我證明並確認合理性，舊客喺規則生效後 12 個月內完成",
+    "CRS 同 CARF 都只需要新客自我證明，舊客一律豁免",
+    "CARF 下 RCASP 只需要攞控權人嘅自我證明，唔使攞用戶本人嘅"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q21：are not expected to carry out an independent legal analysis；CARF 專頁要求舊客都要攞自我證明。",
+    "啱。FAQ Q21 講 reasonableness test；CARF 專頁講 new customers 同 pre-existing users by 12 months after the CARF rules have come into operation。",
+    "錯。CARF 專頁明確要求 pre-existing crypto-asset users 都要攞自我證明。",
+    "錯。CARF 專頁：from the crypto-asset users and controlling persons（兩者都要）。"
+   ],
+   "explain": "AEOI（CRS）：IRD AEOI FAQ Q21 話，RFI 可以依賴自我證明，前提係佢通過 reasonableness test（以開戶時所得資料，包括 KYC 文件為基礎），唔使做獨立法律分析。CARF：IRD CARF 專頁話 RCASP 接新客時要攞用戶同控權人嘅自我證明並確認合理性；pre-existing crypto-asset users 就要喺 CARF 規則生效後 12 個月內攞齊並確認。\n✗ A：錯。FAQ Q21：are not expected to carry out an independent legal analysis；CARF 專頁要求舊客都要攞自我證明。\n✓ B：啱。FAQ Q21 講 reasonableness test；CARF 專頁講 new customers 同 pre-existing users by 12 months after the CARF rules have come into operation。\n✗ C：錯。CARF 專頁明確要求 pre-existing crypto-asset users 都要攞自我證明。\n✗ D：錯。CARF 專頁：from the crypto-asset users and controlling persons（兩者都要）。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "QIB-142",
+   "track": "INTEG",
+   "title": "揾錯處：CARF 申報邊啲「帳戶」？",
+   "short": "錯：CARF 管三類交易，唔係 CRS 財務帳戶",
+   "detail": "AEOI 管嘅係財務帳戶（IRD AEOI FAQ Q19：custodial、depository、investment entity 嘅 equity／debt interest、cash value insurance 同 annuity contracts）；CARF 管嘅係三類 relevant transactions（IRD CARF 專頁：加密資產同法定貨幣互換、加密資產之間互換、加密資產轉移）。",
+   "quotes": [
+    {
+     "text": "Financial accounts include - custodial accounts; depository accounts; equity or debt interests in investment entities; and cash value insurance contracts and annuity contracts.",
+     "pin": "IRD AEOI FAQ Q19",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The following three types of transactions are relevant transactions that are reportable under CARF: any exchange between relevant crypto-assets and fiat currencies; any exchange between one or more forms of relevant crypto-assets; and transfer of relevant crypto-assets (including reportable retail payment transactions, other transfers to and by a reportable user, and transfers to external wallet addresses).",
+     "pin": "IRD CARF 專頁 — Transactions subject to reporting",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1.5,
+   "element_ids": [
+    "cmp",
+    "rtx"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "AEOI 財務帳戶包括 custodial accounts 同 depository accounts",
+    "AEOI 財務帳戶包括 cash value insurance contracts 同 annuity contracts",
+    "CARF 同 AEOI 一樣，申報對象係 custodial、depository 同保險帳戶",
+    "CARF 申報嘅 relevant transactions 包括加密資產轉去 external wallet addresses"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "呢句啱。FAQ Q19 列明。",
+    "呢句啱。FAQ Q19 列明。",
+    "呢句錯。CARF 專頁講嘅係 three types of transactions，唔係 FAQ Q19 嗰類財務帳戶。",
+    "呢句啱。CARF 專頁：transfers to external wallet addresses。"
+   ],
+   "explain": "AEOI 管嘅係財務帳戶（IRD AEOI FAQ Q19：custodial、depository、investment entity 嘅 equity／debt interest、cash value insurance 同 annuity contracts）；CARF 管嘅係三類 relevant transactions（IRD CARF 專頁：加密資產同法定貨幣互換、加密資產之間互換、加密資產轉移）。\n✗ A：呢句啱。FAQ Q19 列明。\n✗ B：呢句啱。FAQ Q19 列明。\n✓ C：呢句錯。CARF 專頁講嘅係 three types of transactions，唔係 FAQ Q19 嗰類財務帳戶。\n✗ D：呢句啱。CARF 專頁：transfers to external wallet addresses。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "QIB-143",
+   "track": "INTEG",
+   "title": "同一客戶：銀行戶口＋加密平台",
+   "short": "AEOI 報帳戶資料；CARF 報三類交易",
+   "detail": "IRD AEOI FAQ Q15 列出 AEOI 交換嘅個人資料（姓名、地址、居住管轄區、TIN、出生日期及地點）同帳戶資料（帳戶號碼、年底結餘或價值、利息、股息同出售金融資產所得總額）。CARF 就要申報三類 relevant transactions（IRD CARF 專頁）。同一客戶喺銀行同加密平台都有業務，兩個框架各自申報。",
+   "quotes": [
+    {
+     "text": "As far as personal data is concerned, the information to be exchanged includes name, address, jurisdiction of residence, taxpayer identification number (TIN), and the date and place of birth. As for financial account data, it includes the account number, account balance or value (year-end), and the gross amount of interests, dividends and sale proceeds of financial assets as appropriate for the year concerned.",
+     "pin": "IRD AEOI FAQ Q15",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The following three types of transactions are relevant transactions that are reportable under CARF: any exchange between relevant crypto-assets and fiat currencies; any exchange between one or more forms of relevant crypto-assets; and transfer of relevant crypto-assets (including reportable retail payment transactions, other transfers to and by a reportable user, and transfers to external wallet addresses).",
+     "pin": "IRD CARF 專頁 — Transactions subject to reporting",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "dual",
+    "rec",
+    "rtx"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "AEOI 報帳戶號碼、年底結餘或價值同利息／股息／出售所得總額；CARF 報加密資產同法定貨幣互換、加密資產之間互換同轉移",
+    "兩邊都只報年底結餘，唔報交易",
+    "AEOI 只報交易，CARF 只報年底結餘",
+    "只要銀行報咗 AEOI，加密平台就唔使報 CARF"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。FAQ Q15 列出帳戶資料；CARF 專頁列出三類 relevant transactions。",
+    "錯。FAQ Q15 仲包括利息、股息同出售所得；CARF 專頁講交易。",
+    "錯。倒轉咗：FAQ Q15 包括 account balance or value (year-end)；CARF 講交易。",
+    "錯。兩個框架各有申報責任，資料來源都冇講一邊報咗另一邊可免。"
+   ],
+   "explain": "IRD AEOI FAQ Q15 列出 AEOI 交換嘅個人資料（姓名、地址、居住管轄區、TIN、出生日期及地點）同帳戶資料（帳戶號碼、年底結餘或價值、利息、股息同出售金融資產所得總額）。CARF 就要申報三類 relevant transactions（IRD CARF 專頁）。同一客戶喺銀行同加密平台都有業務，兩個框架各自申報。\n✓ A：啱。FAQ Q15 列出帳戶資料；CARF 專頁列出三類 relevant transactions。\n✗ B：錯。FAQ Q15 仲包括利息、股息同出售所得；CARF 專頁講交易。\n✗ C：錯。倒轉咗：FAQ Q15 包括 account balance or value (year-end)；CARF 講交易。\n✗ D：錯。兩個框架各有申報責任，資料來源都冇講一邊報咗另一邊可免。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
+  },
+  {
+   "id": "QIB-144",
+   "track": "INTEG",
+   "title": "香港稅務居民（AEOI 用途）",
+   "short": "個人 >180 日／兩年 >300 日；公司在港成立或管理",
+   "detail": "IRD AEOI FAQ Q16（for AEOI purposes）：個人在一個課稅年度內留港超過 180 日，或連續兩個課稅年度（其中一個是有關年度）留港超過 300 日，即屬香港稅務居民（另一準則係通常居於香港）；公司則看是否在港成立，或在港外成立但通常在港管理或控制。CARF 方面，IRD CARF 專頁講 RCASP 用自我證明去 identify jurisdictions of residence。注意：Q16 只係講 AEOI 用途，本題唔假設 CARF 有同一套定義。",
+   "quotes": [
+    {
+     "text": "An individual stays in Hong Kong for more than 180 days during a year of assessment or for more than 300 days in two consecutive years of assessment one of which is the relevant year of assessment.",
+     "pin": "IRD AEOI FAQ Q16",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "the company is incorporated in Hong Kong; or if the company is incorporated outside Hong Kong, being normally managed or controlled in Hong Kong;",
+     "pin": "IRD AEOI FAQ Q16",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The RCASP must obtain self-certifications from the crypto-asset users and controlling persons when taking in new customers and confirm the reasonableness of such self-certifications for identifying their jurisdictions of residence.",
+     "pin": "IRD CARF 專頁 — Due diligence requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2026-12-31",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1.5,
+   "element_ids": [
+    "dual",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "概念題",
+   "options": [
+    "個人一個課稅年度留港超過 90 日",
+    "個人一個課稅年度留港超過 180 日，或連續兩個課稅年度（其中一個是有關年度）超過 300 日",
+    "公司一定要在香港成立先算香港稅務居民",
+    "IRD CARF 專頁話 RCASP 唔使理客戶嘅居住管轄區"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q16 用嘅係 180 日／300 日。",
+    "啱。FAQ Q16：more than 180 days … or for more than 300 days in two consecutive years of assessment。",
+    "錯。FAQ Q16：在港外成立但 normally managed or controlled in Hong Kong 都算。",
+    "錯。CARF 專頁：confirm the reasonableness of such self-certifications for identifying their jurisdictions of residence。"
+   ],
+   "explain": "IRD AEOI FAQ Q16（for AEOI purposes）：個人在一個課稅年度內留港超過 180 日，或連續兩個課稅年度（其中一個是有關年度）留港超過 300 日，即屬香港稅務居民（另一準則係通常居於香港）；公司則看是否在港成立，或在港外成立但通常在港管理或控制。CARF 方面，IRD CARF 專頁講 RCASP 用自我證明去 identify jurisdictions of residence。注意：Q16 只係講 AEOI 用途，本題唔假設 CARF 有同一套定義。\n✗ A：錯。FAQ Q16 用嘅係 180 日／300 日。\n✓ B：啱。FAQ Q16：more than 180 days … or for more than 300 days in two consecutive years of assessment。\n✗ C：錯。FAQ Q16：在港外成立但 normally managed or controlled in Hong Kong 都算。\n✗ D：錯。CARF 專頁：confirm the reasonableness of such self-certifications for identifying their jurisdictions of residence。",
+   "source_id": "FAQ",
+   "batch": "integ/batch_036",
+   "updated": "2027-01-01"
   }
  ]
 }
