@@ -18289,6 +18289,94 @@
    "baseline": true
   },
   {
+   "date": "2027-01-02",
+   "item_id": "Q2B-1625",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "Q2B-1626",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "Q2B-1627",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "Q2B-1628",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "QIB-145",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "QIB-146",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "QIB-147",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "QIB-148",
+   "file": "quiz.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "FIB-106",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "FIB-107",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "FIB-108",
+   "file": "flashcards.json",
+   "change": "added",
+   "note": "新增",
+   "baseline": true
+  },
+  {
    "date": "2026-11-27",
    "item_id": "batch-crs2-001",
    "file": "meta.json",
@@ -19017,6 +19105,20 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "crs2/batch_051",
+   "counts": {
+    "quiz": 4
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "batch-crs2-052",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "CRS 2.0 每日加題（2027-01-02）：新增 4 題（IRD AEOI FAQ Q18 財務機構類別同 reporting financial institution、Guidance Ch.17 ¶36 passive NFE 信託酌情受益人、FAQ Q51 個人帳戶持有人自我證明罰則、FAQ Q2 實施時間）",
+   "note": "CRS 2.0 每日加題（2027-01-02）：新增 4 題（IRD AEOI FAQ Q18 財務機構類別同 reporting financial institution、Guidance Ch.17 ¶36 passive NFE 信託酌情受益人、FAQ Q51 個人帳戶持有人自我證明罰則、FAQ Q2 實施時間）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "crs2/batch_052",
    "counts": {
     "quiz": 4
    }
@@ -19821,6 +19923,21 @@
    "baseline": false,
    "batch_summary": true,
    "batch": "integ/batch_036",
+   "counts": {
+    "quiz": 4,
+    "flashcards": 3
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "item_id": "batch-integ-037",
+   "file": "meta.json",
+   "change": "added",
+   "summary": "跨框架整合每日加題（2027-01-02）：新增 4 題＋3 張閃卡（IRD AEOI FAQ Q1、Q6、Q18、Q51 與 IRD CARF 專頁 RCASP 範圍、申報對象、自我證明罪行及情況改變對照）",
+   "note": "跨框架整合每日加題（2027-01-02）：新增 4 題＋3 張閃卡（IRD AEOI FAQ Q1、Q6、Q18、Q51 與 IRD CARF 專頁 RCASP 範圍、申報對象、自我證明罪行及情況改變對照）",
+   "baseline": false,
+   "batch_summary": true,
+   "batch": "integ/batch_037",
    "counts": {
     "quiz": 4,
     "flashcards": 3

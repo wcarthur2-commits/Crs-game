@@ -8663,6 +8663,139 @@
    "source_id": "FAQ",
    "batch": "integ/batch_036",
    "updated": "2027-01-01"
+  },
+  {
+   "id": "FIB-106",
+   "track": "INTEG",
+   "title": "AEOI 傳出甚麼資料",
+   "short": "只涉及 AEOI 夥伴管轄區的稅務居民",
+   "detail": "IRD AEOI FAQ Q1：AEOI 把財務帳戶資料由香港傳送至 AEOI 夥伴；資料只涉及該夥伴管轄區的稅務居民。",
+   "quotes": [
+    {
+     "text": "AEOI is a system that involves the transmission of financial account information from Hong Kong to a tax jurisdiction with which Hong Kong has entered into an AEOI arrangement (or known as an \"AEOI partner\"). The information relates only to the tax residents of the jurisdiction of the AEOI partner.",
+     "pin": "IRD AEOI FAQ Q1",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "mcaa",
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "香港按 AEOI 傳給夥伴的財務帳戶資料，涉及誰的資料？",
+   "back": "只涉及該 AEOI 夥伴管轄區的稅務居民。FAQ Q1：The information relates only to the tax residents of the jurisdiction of the AEOI partner.",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "FIB-107",
+   "track": "INTEG",
+   "title": "CRS 四類財務機構與 CARF RCASP",
+   "short": "CRS 列四類 FI；RCASP 看是否經營兌換服務",
+   "detail": "FAQ Q18 列出 AEOI 涵蓋的四類財務機構。CARF 專頁以業務方式提供促成兌換交易的服務界定 RCASP，例子包括加密資產 ATM 營運者。",
+   "quotes": [
+    {
+     "text": "Financial institutions covered include - custodial institutions; depository institutions; investment entities; and specified insurance companies.",
+     "pin": "IRD AEOI FAQ Q18",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Under CARF, any individual or entity that, as a business, provides a service effectuating exchange transactions (i.e. exchanges between relevant crypto-assets, as well as between relevant crypto-assets and fiat currencies) for or on behalf of customers, including by acting as a counterparty or as an intermediary to such exchange transactions, or by making available a trading platform, is an RCASP.",
+     "pin": "IRD CARF 專頁 — Individuals and entities subject to due diligence and reporting requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "operators of crypto-asset automated teller machines (ATMs), permitting the exchange of relevant crypto-assets for fiat currencies or other relevant crypto-assets through such ATMs;",
+     "pin": "IRD CARF 專頁 — Individuals and entities subject to due diligence and reporting requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "fi",
+    "rcasp",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "CRS／AEOI 涵蓋哪四類財務機構？CARF 的 RCASP 是否就是這四類？",
+   "back": "四類是 custodial institutions、depository institutions、investment entities 同 specified insurance companies。RCASP 不是這四類的同義詞：以業務方式提供促成兌換交易服務的個人或實體才是 RCASP，例如加密資產 ATM 營運者。",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "FIB-108",
+   "track": "INTEG",
+   "title": "為甚麼要在自我證明提供稅務居民地",
+   "short": "因為 RFI 要識別帳戶持有人及控權人的稅務居民地",
+   "detail": "IRD AEOI FAQ Q6：RFI 須應用盡職審查程序識別帳戶持有人及控權人的稅務居民地，因此他們須提供稅務居民地。",
+   "quotes": [
+    {
+     "text": "Reporting financial institutions are required to apply the due diligence procedures to identify the tax residency of the account holders and controlling persons for the purpose of AEOI. Therefore, the account holders and controlling persons are required to provide their tax residency to the reporting financial institution concerned.",
+     "pin": "IRD AEOI FAQ Q6",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 0.5,
+   "element_ids": [
+    "sc",
+    "ddshare"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "front": "為甚麼 reporting financial institution 會要求帳戶持有人及控權人在自我證明提供稅務居民地？",
+   "back": "因為 RFI 須應用盡職審查程序，識別帳戶持有人及控權人的稅務居民地（FAQ Q6）。",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
   }
  ]
 }

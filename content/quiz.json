@@ -94,7 +94,8 @@
     "Q2B-1552",
     "Q2B-1556",
     "Q2B-1560",
-    "Q2B-1616"
+    "Q2B-1616",
+    "Q2B-1628"
    ]
   },
   {
@@ -54667,6 +54668,318 @@
    "updated": "2027-01-01"
   },
   {
+   "id": "Q2B-1625",
+   "track": "CRS2",
+   "title": "邊條適用？AEOI 涵蓋邊類財務機構？",
+   "short": "四類 FI；要係香港 RFI 或非居民 FI 嘅香港分行先有義務",
+   "detail": "IRD AEOI FAQ Q18：AEOI 涵蓋 custodial institutions、depository institutions、investment entities 同 specified insurance companies。財務機構除非係 reporting financial institution（香港居民的財務機構，或非居民財務機構位於香港的分行），否則沒有香港 AEOI 義務。",
+   "quotes": [
+    {
+     "text": "Financial institutions covered include - custodial institutions; depository institutions; investment entities; and specified insurance companies.",
+     "pin": "IRD AEOI FAQ Q18",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A financial institution does not have obligations under the AEOI regime in Hong Kong, unless it is a \"reporting financial institution\" which is defined to mean a financial institution resident in Hong Kong or a branch of a non-resident financial institution located in Hong Kong.",
+     "pin": "IRD AEOI FAQ Q18",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1.5,
+   "element_ids": [
+    "fi"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund",
+    "ins"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "只涵蓋銀行同證券行；任何在海外註冊的財務機構，只要有香港客戶，都有香港 AEOI 義務",
+    "涵蓋 custodial institutions、depository institutions、investment entities 同 specified insurance companies；除非是香港居民的 reporting financial institution，或非居民財務機構位於香港的分行，否則沒有香港 AEOI 義務",
+    "涵蓋上述四類，但非居民財務機構的香港分行一律沒有香港 AEOI 義務",
+    "只涵蓋 specified insurance companies；財務機構只要是 financial institution，不論是否香港居民，都有香港 AEOI 義務"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q18 列出四類：custodial institutions、depository institutions、investment entities 同 specified insurance companies，並不是只限銀行同證券行。義務亦限於 reporting financial institution。",
+    "啱。FAQ Q18：Financial institutions covered include custodial institutions; depository institutions; investment entities; and specified insurance companies. 除非是 reporting financial institution（resident in Hong Kong or a branch of a non-resident financial institution located in Hong Kong），否則沒有香港 AEOI 義務。",
+    "錯。FAQ Q18 明確把 branch of a non-resident financial institution located in Hong Kong 包括在 reporting financial institution 之內。",
+    "錯。涵蓋範圍是四類，不是只有 specified insurance companies；而且不是 financial institution 就一定有香港 AEOI 義務。"
+   ],
+   "explain": "IRD AEOI FAQ Q18 列出四類財務機構，並說明只有 reporting financial institution（香港居民的財務機構，或非居民財務機構位於香港的分行）才有香港 AEOI 義務。",
+   "batch": "crs2/batch_052",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "Q2B-1626",
+   "track": "CRS2",
+   "title": "邊條適用？passive NFE 信託的酌情受益人何時要當作控權人申報？",
+   "short": "預設不論當年有冇分派都報；對齊選項則只報分派當年",
+   "detail": "IRD Guidance Ch.17 ¶36：mandatory 同 discretionary beneficiaries 都屬 controlling persons。作為 passive NFE 信託的控權人，discretionary beneficiaries 原則上不論當年有沒有收到分派都要報。RFI 可以選擇把這範圍對齊信託作為 FI 時被當作 reportable persons 的受益人範圍；這樣就只須在 discretionary beneficiary 收到分派的當年申報，但必須有程序識別該年的分派。",
+   "quotes": [
+    {
+     "text": "A settlor is reported regardless of whether it is a revocable or irrevocable trust. Likewise, both mandatory and discretionary beneficiaries are included within the definition of controlling persons.",
+     "pin": "IRD Guidance for FIs（2016）Ch.17 ¶36（p.17-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Unlike the case of an equity interest in a trust that is a reporting financial institution, discretionary beneficiaries would be reported regardless of whether a distribution is received in a given year.",
+     "pin": "IRD Guidance for FIs（2016）Ch.17 ¶36（p.17-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "In such case the reporting financial institution would only need to report discretionary beneficiaries in the year they receive distributions from the trust.",
+     "pin": "IRD Guidance for FIs（2016）Ch.17 ¶36（p.17-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Where financial institutions make use of this option, they must ensure that appropriate procedures must be in place to identify when a distribution is made to a discretionary beneficiary of the trust in a given year that enables the trust to report such beneficiary as a controlling person to the financial institution.",
+     "pin": "IRD Guidance for FIs（2016）Ch.17 ¶36（p.17-7）",
+     "source_id": "GUID",
+     "url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+     "lang": "en",
+     "accessed": "2026-12-29",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "GUID"
+   ],
+   "source_id": "GUID",
+   "source_url": "https://www.ird.gov.hk/eng/pdf/2016/guidance.pdf",
+   "minutes": 2,
+   "element_ids": [
+    "cp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD《Guidance for Financial Institutions》（2016）屬行政指引，其後法例修訂（包括 2026 年 CRS 修訂）如有不同，以 IRO（Cap. 112）為準；虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "trust",
+    "bank"
+   ],
+   "set": "bank",
+   "topic": "申報資料",
+   "difficulty": 3,
+   "format": "邊條適用？",
+   "options": [
+    "discretionary beneficiary 永遠只在收到分派的當年才要當作控權人申報，RFI 沒有其他做法",
+    "只有 mandatory beneficiary 才是控權人；discretionary beneficiary 不是 controlling person",
+    "原則上 discretionary beneficiary 不論當年有沒有收到分派都要報；若 RFI 選擇對齊信託作為 FI 時的受益人範圍，則只在收到分派的當年申報，並須有程序識別該年分派",
+    "settlor 只有在可撤銷信託才要報；discretionary beneficiary 則一律不用報"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "錯。¶36 說 discretionary beneficiaries would be reported regardless of whether a distribution is received in a given year。只在分派當年申報，是 RFI 選擇對齊範圍之後的做法，不是唯一規則。",
+    "錯。¶36：both mandatory and discretionary beneficiaries are included within the definition of controlling persons。",
+    "啱。¶36 先說不論當年有沒有分派都要報；其後容許 RFI 對齊範圍，only need to report discretionary beneficiaries in the year they receive distributions，並要求有程序識別該年分派。",
+    "錯。¶36：A settlor is reported regardless of whether it is a revocable or irrevocable trust。discretionary beneficiaries 亦包括在 controlling persons 之內。"
+   ],
+   "explain": "IRD Guidance Ch.17 ¶36：passive NFE 信託的 discretionary beneficiary 屬 controlling person，原則上不論當年有沒有收到分派都要報。RFI 可選擇對齊信託作為 FI 時的受益人範圍，屆時只在收到分派的當年申報，但必須有程序識別該年分派。",
+   "batch": "crs2/batch_052",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "Q2B-1627",
+   "track": "CRS2",
+   "title": "揾錯處：個人帳戶持有人在 AEOI 下完全不會被制裁？",
+   "short": "錯：明知或罔顧的虛假自我證明，個人可被罰第 3 級",
+   "detail": "IRD AEOI FAQ Q51：盡職審查不合規、以及意圖欺詐提交不正確報表的制裁，針對 reporting financial institutions。但個人帳戶持有人如果在向財務機構作出的自我證明中，明知或罔顧地在重要事項上提供誤導、虛假或不正確資料，即屬罪行，罰款為第 3 級／$10,000。",
+   "quotes": [
+    {
+     "text": "The legal obligations imposed under the IRO are to ensure compliance by reporting financial institutions; hence, the sanctions for non-compliance of the due diligence requirements and for filing of incorrect returns with intent to defraud are targeted at reporting financial institutions.",
+     "pin": "IRD AEOI FAQ Q51",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "As far as individual account holders are concerned, it is an offence for a person to provide, knowingly or in a reckless manner, misleading, false or incorrect information in a material particular, in making a self-certification to financial institutions. The penalty is fine at Level 3/$10,000.",
+     "pin": "IRD AEOI FAQ Q51",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1.5,
+   "element_ids": [
+    "pen2",
+    "sc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "盡職審查不合規，以及意圖欺詐提交不正確報表的制裁，針對 reporting financial institutions",
+    "個人帳戶持有人在 AEOI 下完全不會被制裁；就算明知或罔顧而在自我證明的重要事項上提供誤導、虛假或不正確資料，也只會罰財務機構",
+    "個人在自我證明中明知或罔顧地提供重要事項上誤導、虛假或不正確的資料，屬罪行",
+    "上述自我證明罪行的罰款是第 3 級／$10,000"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "這句符合 FAQ Q51：sanctions for non-compliance of the due diligence requirements and for filing of incorrect returns with intent to defraud are targeted at reporting financial institutions。",
+    "這句錯。FAQ Q51 雖然說上述機構責任的制裁針對 RFI，但個人帳戶持有人若明知或罔顧地在自我證明的重要事項上提供誤導、虛假或不正確資料，即屬罪行。",
+    "這句符合 FAQ Q51：it is an offence for a person to provide, knowingly or in a reckless manner, misleading, false or incorrect information in a material particular, in making a self-certification。",
+    "這句符合 FAQ Q51：The penalty is fine at Level 3/$10,000。"
+   ],
+   "explain": "錯處是「個人帳戶持有人完全不會被制裁」。FAQ Q51：機構層面的盡職審查及欺詐報表制裁針對 RFI；但個人若明知或罔顧地在自我證明的重要事項上提供誤導、虛假或不正確資料，屬罪行，罰款第 3 級／$10,000。",
+   "batch": "crs2/batch_052",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "Q2B-1628",
+   "track": "CRS2",
+   "title": "多步案例：香港 AEOI 由國際標準到首次交換",
+   "short": "2014 年標準同承諾；2016 年條例生效；2018 年 9 月首次交換",
+   "detail": "IRD AEOI FAQ Q2：OECD 在 2014 年 7 月發布自動交換財務帳戶資料標準。香港在 2014 年 9 月表示承諾實施 AEOI，並在 2018 年底前開始首次資料交換。《2016 年稅務（修訂）（第 3 號）條例》在 2016 年 6 月 30 日開始實施。香港自 2018 年 9 月起開始首次交換。",
+   "quotes": [
+    {
+     "text": "The Organisation for Economic Co-operation and Development (OECD) released in July 2014 the Standard for Automatic Exchange of Financial Account Information in Tax Matters, calling on governments of all jurisdictions to obtain relevant financial account information from their financial institutions and exchange that information automatically with jurisdictions of residence of account holders on an annual basis.",
+     "pin": "IRD AEOI FAQ Q2",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "As a responsible international citizen and a leading financial centre, Hong Kong indicated in September 2014 our commitment to implement AEOI and commence the first information exchanges by the end of 2018.",
+     "pin": "IRD AEOI FAQ Q2",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The Inland Revenue (Amendment) (No. 3) Ordinance 2016, which commenced operation on 30 June 2016, has put in place a legislative framework for Hong Kong to implement AEOI. To deliver the commitment, Hong Kong has commenced the first exchanges since September 2018.",
+     "pin": "IRD AEOI FAQ Q2",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2.5,
+   "element_ids": [
+    "rp2"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 屬行政說明，並非法例條文；如與 IRO（Cap. 112）不一致，以條例為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "fund"
+   ],
+   "set": "bank",
+   "topic": "生效同時間表",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "OECD 在 2014 年 9 月發布標準；香港在 2016 年才承諾；條例在 2018 年 9 月才生效；首次交換在 2018 年底之後",
+    "OECD 在 2014 年 7 月發布標準；香港在 2014 年 9 月承諾並表示在 2018 年底前開始首次交換；《2016 年稅務（修訂）（第 3 號）條例》在 2016 年 6 月 30 日開始實施；香港自 2018 年 9 月起開始首次交換",
+    "OECD 在 2014 年 7 月發布標準；香港沒有在 2014 年作出承諾；條例在 2016 年 1 月 1 日生效；首次交換在 2017 年",
+    "標準在 2016 年才發布；香港承諾的首次交換期限是 2016 年底；條例在 2018 年 9 月生效；首次交換在 2020 年"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q2：OECD released in July 2014 the Standard；香港在 September 2014 表示承諾；條例 commenced operation on 30 June 2016；首次交換 since September 2018。",
+    "啱。FAQ Q2 的時間順序就是：July 2014 標準、September 2014 承諾並在 end of 2018 前開始首次交換、Ordinance commenced operation on 30 June 2016、first exchanges since September 2018。",
+    "錯。香港在 September 2014 已表示承諾；條例是 30 June 2016 開始實施；首次交換是 since September 2018。",
+    "錯。標準是 July 2014 發布；承諾是 commence the first information exchanges by the end of 2018；條例 30 June 2016 開始實施；首次交換 since September 2018。"
+   ],
+   "explain": "多步案例按 IRD AEOI FAQ Q2：第 1 步 OECD 在 July 2014 發布標準；第 2 步香港在 September 2014 承諾，並表示在 2018 年底前開始首次交換；第 3 步《2016 年稅務（修訂）（第 3 號）條例》在 30 June 2016 開始實施，香港自 September 2018 起開始首次交換。",
+   "batch": "crs2/batch_052",
+   "updated": "2027-01-02"
+  },
+  {
    "id": "QCB-001",
    "track": "CARF",
    "title": "HKRCASP 用法幣賣出 crypto，一半收 HKD、一半收 USD。s.50R 下金額點報？",
@@ -88171,6 +88484,319 @@
    "source_id": "FAQ",
    "batch": "integ/batch_036",
    "updated": "2027-01-01"
+  },
+  {
+   "id": "QIB-145",
+   "track": "INTEG",
+   "title": "揾錯處：CARF 的 RCASP 是否等於 CRS 的四類財務機構？",
+   "short": "錯：RCASP 按是否經營加密資產兌換服務判斷",
+   "detail": "IRD AEOI FAQ Q18 列出 CRS／AEOI 涵蓋的四類財務機構。IRD CARF 專頁則以業務方式提供 effectuating exchange transactions 服務來界定 RCASP，包括作為對手方、中介，或提供交易平台；例子包括加密資產 ATM 營運者。兩者不是同一組類別。",
+   "quotes": [
+    {
+     "text": "Financial institutions covered include - custodial institutions; depository institutions; investment entities; and specified insurance companies.",
+     "pin": "IRD AEOI FAQ Q18",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Under CARF, any individual or entity that, as a business, provides a service effectuating exchange transactions (i.e. exchanges between relevant crypto-assets, as well as between relevant crypto-assets and fiat currencies) for or on behalf of customers, including by acting as a counterparty or as an intermediary to such exchange transactions, or by making available a trading platform, is an RCASP.",
+     "pin": "IRD CARF 專頁 — Individuals and entities subject to due diligence and reporting requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "operators of crypto-asset automated teller machines (ATMs), permitting the exchange of relevant crypto-assets for fiat currencies or other relevant crypto-assets through such ATMs;",
+     "pin": "IRD CARF 專頁 — Individuals and entities subject to due diligence and reporting requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "fi",
+    "rcasp",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "CRS／AEOI 涵蓋的財務機構包括 custodial institutions、depository institutions、investment entities 同 specified insurance companies",
+    "CARF 下，以業務方式為客戶提供促成兌換交易服務的個人或實體，包括提供交易平台者，是 RCASP",
+    "CARF 的 RCASP 與 CRS 的財務機構是同一組類別：只有上述四類財務機構才要按 CARF 做盡職審查同申報",
+    "OECD 例子中的 RCASP 包括加密資產 ATM 營運者"
+   ],
+   "answer": 2,
+   "option_explains": [
+    "這句符合 FAQ Q18 列出的四類財務機構。",
+    "這句符合 IRD CARF 專頁對 RCASP 的描述：as a business, provides a service effectuating exchange transactions … or by making available a trading platform。",
+    "這句錯。CARF 專頁不是用 CRS 的四類財務機構來界定 RCASP，而是看該人是否以業務方式提供促成相關加密資產兌換交易的服務。",
+    "這句符合 CARF 專頁例子：operators of crypto-asset automated teller machines (ATMs)。"
+   ],
+   "explain": "錯處是把 RCASP 等同 CRS 的四類財務機構。FAQ Q18 的四類是 AEOI 財務機構；CARF 專頁的 RCASP 是以業務方式提供促成兌換交易服務的個人或實體。",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "QIB-146",
+   "track": "INTEG",
+   "title": "揾錯處：兩制的自我證明虛假陳述是否都只罰機構？",
+   "short": "錯：兩制下明知或罔顧的個人都可構成罪行",
+   "detail": "IRD AEOI FAQ Q51：個人若在向財務機構作出的自我證明中，明知或罔顧地在重要事項上提供誤導、虛假或不正確資料，屬罪行，罰款第 3 級／$10,000。IRD CARF 專頁：任何人在作出自我證明時，明知或罔顧地在重要事項上提供誤導、虛假或不正確資料，亦構成罪行。",
+   "quotes": [
+    {
+     "text": "As far as individual account holders are concerned, it is an offence for a person to provide, knowingly or in a reckless manner, misleading, false or incorrect information in a material particular, in making a self-certification to financial institutions. The penalty is fine at Level 3/$10,000.",
+     "pin": "IRD AEOI FAQ Q51",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "Moreover, any person who knowingly or recklessly provides misleading, false or incorrect information in a material particular in making a self-certification commits an offence.",
+     "pin": "IRD CARF 專頁 — Penalty provisions",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2,
+   "element_ids": [
+    "pen2",
+    "pen",
+    "cmp"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "罰則同執法",
+   "difficulty": 2,
+   "format": "揾錯處",
+   "options": [
+    "CRS 方面，個人在自我證明中明知或罔顧地在重要事項上提供誤導、虛假或不正確資料，屬罪行，罰款第 3 級／$10,000",
+    "CARF 方面，任何人在作出自我證明時明知或罔顧地在重要事項上提供誤導、虛假或不正確資料，構成罪行",
+    "CRS 的盡職審查不合規制裁針對 reporting financial institutions，但這不代表個人的虛假自我證明沒有罪行",
+    "CRS 同 CARF 的自我證明虛假陳述都只針對機構；個人客戶就算明知或罔顧，也不會因為自我證明而構成罪行"
+   ],
+   "answer": 3,
+   "option_explains": [
+    "這句符合 FAQ Q51。",
+    "這句符合 CARF 專頁 Penalty provisions。",
+    "這句符合 FAQ Q51 對機構制裁與個人自我證明罪行的區分。",
+    "這句錯。FAQ Q51 與 CARF 專頁都說明，明知或罔顧地在自我證明的重要事項上提供誤導、虛假或不正確資料的人，可以構成罪行。"
+   ],
+   "explain": "錯處是「只針對機構、個人不會構成罪行」。FAQ Q51 與 CARF 專頁都把明知或罔顧的自我證明失實陳述列為罪行。",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "QIB-147",
+   "track": "INTEG",
+   "title": "邊條適用？AEOI 傳出的資料與 CARF 的 reportable user 分別指向誰？",
+   "short": "AEOI 只涉夥伴稅區居民；CARF 申報對象是申報稅區稅務居民",
+   "detail": "IRD AEOI FAQ Q1：AEOI 是把財務帳戶資料由香港傳送至與香港訂有 AEOI 安排的稅務管轄區；資料只涉及該 AEOI 夥伴管轄區的稅務居民。IRD CARF 專頁：reportable user／reportable person 是按該申報管轄區稅法屬該申報管轄區稅務居民的個人或實體。",
+   "quotes": [
+    {
+     "text": "AEOI is a system that involves the transmission of financial account information from Hong Kong to a tax jurisdiction with which Hong Kong has entered into an AEOI arrangement (or known as an \"AEOI partner\"). The information relates only to the tax residents of the jurisdiction of the AEOI partner.",
+     "pin": "IRD AEOI FAQ Q1",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "A reportable user / reportable person refers to an individual or entity that is a tax resident in a reportable jurisdiction under the tax laws of that jurisdiction.",
+     "pin": "IRD CARF 專頁 — Reporting requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 1.5,
+   "element_ids": [
+    "rp2",
+    "rp",
+    "mcaa"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "定義同範圍",
+   "difficulty": 2,
+   "format": "邊條適用？",
+   "options": [
+    "AEOI 會把所有香港帳戶持有人的資料傳給每一個夥伴；CARF 的 reportable user 則只包括香港稅務居民",
+    "AEOI 由香港傳出的資料只涉及 AEOI 夥伴管轄區的稅務居民；CARF 的 reportable user／reportable person 是按該申報管轄區稅法屬該申報管轄區稅務居民的個人或實體",
+    "AEOI 資料只涉及香港稅務居民；CARF 則申報所有 crypto-asset users，不論稅務居民地",
+    "兩邊都只申報持有香港身份證的個人，實體一律不在範圍內"
+   ],
+   "answer": 1,
+   "option_explains": [
+    "錯。FAQ Q1：The information relates only to the tax residents of the jurisdiction of the AEOI partner。CARF 專頁也不是只包括香港稅務居民。",
+    "啱。FAQ Q1 與 CARF 專頁 Reporting requirements 的原文分別如此界定。",
+    "錯。AEOI 傳出的資料涉及 AEOI 夥伴的稅務居民，不是只涉及香港稅務居民；CARF 的 reportable user／reportable person 是申報管轄區的稅務居民。",
+    "錯。FAQ Q1 講的是稅務居民，不是身份證；CARF 專頁亦包括 individual or entity。"
+   ],
+   "explain": "FAQ Q1：香港傳出的 AEOI 資料只涉及 AEOI 夥伴管轄區的稅務居民。CARF 專頁：reportable user／reportable person 是按申報管轄區稅法屬該管轄區稅務居民的個人或實體。",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
+  },
+  {
+   "id": "QIB-148",
+   "track": "INTEG",
+   "title": "多步案例：為甚麼要收集稅務居民地，以及 CARF 遇到情況改變怎樣處理",
+   "short": "CRS 為識別稅務居民地而收集；CARF 情況改變後不可依賴原自我證明",
+   "detail": "IRD AEOI FAQ Q6：RFI 須應用盡職審查程序，識別帳戶持有人及控權人的稅務居民地，因此他們須向有關 RFI 提供稅務居民地。IRD CARF 專頁：RCASP 在接收新客戶時，須向 crypto-asset users 及 controlling persons 取得自我證明，並確認其合理性，以識別其居民管轄區。若情況改變令 RCASP 合理地知道原自我證明不正確或不可靠，就不可依賴原自我證明，並須重新取得有效自我證明，或取得支持原自我證明仍然有效的合理解釋及文件。",
+   "quotes": [
+    {
+     "text": "Reporting financial institutions are required to apply the due diligence procedures to identify the tax residency of the account holders and controlling persons for the purpose of AEOI. Therefore, the account holders and controlling persons are required to provide their tax residency to the reporting financial institution concerned.",
+     "pin": "IRD AEOI FAQ Q6",
+     "source_id": "FAQ",
+     "url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "The RCASP must obtain self-certifications from the crypto-asset users and controlling persons when taking in new customers and confirm the reasonableness of such self-certifications for identifying their jurisdictions of residence.",
+     "pin": "IRD CARF 專頁 — Due diligence requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    },
+    {
+     "text": "If there is a change of circumstances with respect to an individual or entity crypto-asset user (including its controlling person(s)) that causes the RCASP to reasonably know that the original self-certification is incorrect or unreliable, the RCASP should not rely on the original self-certification and must obtain afresh a valid self-certification, or a reasonable explanation and documentation supporting the validity of the original self-certification.",
+     "pin": "IRD CARF 專頁 — Due diligence requirements",
+     "source_id": "CARF",
+     "url": "https://www.ird.gov.hk/eng/tax/dta_carf.htm",
+     "lang": "en",
+     "accessed": "2027-01-02",
+     "status": "verified",
+     "unverified_reason": null
+    }
+   ],
+   "sources": [
+    "FAQ",
+    "CARF"
+   ],
+   "source_id": "FAQ",
+   "source_url": "https://www.ird.gov.hk/eng/faq/dta_aeoi.htm",
+   "minutes": 2.5,
+   "element_ids": [
+    "sc",
+    "csc",
+    "ddshare",
+    "coc"
+   ],
+   "status": "verified",
+   "unverified_reason": null,
+   "non_statutory": true,
+   "caveat": "IRD AEOI FAQ 及 IRD CARF 專頁屬行政說明，並非法例條文；如有不一致，以 IRO（Cap. 112）為準。虛構例子只作教學；教育用途，唔係正式稅務意見。",
+   "roles": [
+    "r2",
+    "r5"
+   ],
+   "industries": [
+    "bank",
+    "vasp"
+   ],
+   "set": "bank",
+   "topic": "盡職審查",
+   "difficulty": 2,
+   "format": "多步案例",
+   "options": [
+    "CRS：客戶提供稅務居民地，是因為 RFI 要應用盡職審查程序識別帳戶持有人及控權人的稅務居民地。CARF：新客戶及其控權人要提交自我證明，RCASP 要確認合理性以識別居民管轄區；若情況改變令 RCASP 合理地知道原自我證明不正確或不可靠，不可依賴原自我證明，須重新取得有效自我證明，或取得合理解釋及支持文件",
+    "CRS：收集稅務居民地只是為了銀行內部信貸評分。CARF：情況改變後可以繼續依賴原自我證明，不必再取得任何文件",
+    "CRS：只有控權人要提供稅務居民地，帳戶持有人不用。CARF：新客戶不必提交自我證明",
+    "CRS：RFI 不必識別控權人的稅務居民地。CARF：情況改變後只需口頭確認，不必取得新的有效自我證明或支持文件"
+   ],
+   "answer": 0,
+   "option_explains": [
+    "啱。FAQ Q6 說明收集稅務居民地的原因；CARF 專頁說明新客戶自我證明，以及情況改變後不可依賴原自我證明。",
+    "錯。FAQ Q6 的原因是 due diligence procedures to identify the tax residency。CARF 專頁要求情況改變後 should not rely on the original self-certification。",
+    "錯。FAQ Q6：the account holders and controlling persons are required to provide their tax residency。CARF 專頁要求向新客戶的 users and controlling persons 取得自我證明。",
+    "錯。FAQ Q6 包括 controlling persons。CARF 專頁要求 obtain afresh a valid self-certification, or a reasonable explanation and documentation。"
+   ],
+   "explain": "第 1 步（CRS）FAQ Q6：RFI 要識別帳戶持有人及控權人的稅務居民地，所以他們要提供稅務居民地。第 2 步（CARF）新客戶：取得 users 及 controlling persons 的自我證明並確認合理性。第 3 步（CARF）情況改變：不可依賴原自我證明，須重新取得有效自我證明，或合理解釋及支持文件。",
+   "batch": "integ/batch_037",
+   "updated": "2027-01-02"
   }
  ]
 }
